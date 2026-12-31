@@ -29,7 +29,29 @@ for (let i = 0; i < 4; i++) assert.equal((await send(good)).status, 200);
 assert.equal((await send(good)).status, 429, "the sixth report of one sender in an hour is refused"); assert.equal((await send(good, { ip: "203.0.113.9" })).status, 200);
 assert.ok(![...env.LIMITS.m.keys()].some((k) => k.includes("203.0.113")), "no address is kept");
 assert.deepEqual(check({ exercise: "goblet_squat", kinds: ["The text"], moment: "x" }, catalog).seen, "");
+// a review: verdict from the fixed list, the profession and the name as one plain line, the texts in code blocks
+const rv = { type: "review", exercise: "goblet_squat", verdict: "Small fault", who: " Physio @someone [x](https://spam.example) **DPT**\n# h ", name: "A. <b>Name</b>", movement: "Heels lift.", muscles: "", proof: "https://register.example/123", website: "" };
+const ri = issue(check(rv, catalog)); assert.equal(ri.title, "Review: Goblet squat"); assert.deepEqual(ri.labels, ["review", "from the viewer"]);
+assert.ok(ri.body.startsWith("### Exercise\n\ngoblet_squat\n\n### Your profession or qualification\n\nPhysio someone x DPT h\n\n### Verdict\n\nSmall fault\n\n### The movement\n\n```text\nHeels lift.\n```\n\n### The muscles\n\n_No response_\n\n### Name to show\n\nA. bName/b\n\n"), ri.body);
+assert.ok(ri.body.includes("```text\nhttps://register.example/123\n```"));
+assert.equal(check({ ...rv, verdict: "Great" }, catalog).error, "a review needs a verdict"); assert.equal(check({ ...rv, who: "@@ https://x.example" }, catalog).error, "a review needs your profession or qualification");
 assert.equal(issue(check({ exercise: "goblet_squat", kinds: ["The text"] }, catalog)).body.includes("```"), false);
+
+// a request: the name as one plain line, an exercise that has a figure is refused, the listed spelling is kept
+const cat2 = { exercises: catalog.exercises, planned: [{ title: "Air Bike" }] };
+assert.equal(check({ type: "request", title: "goblet SQUAT" }, cat2).error, "this exercise already has a figure"); assert.equal(check({ type: "request", title: " @ " }, cat2).error, "a request needs the name of the exercise");
+const rq = check({ type: "request", title: "air bike", how: "Pedal in the air. ```", source: "https://example.org/x" }, cat2); assert.equal(rq.title, "Air Bike"); assert.equal(rq.listed, true);
+const qi = issue(rq); assert.equal(qi.title, "Exercise: Air Bike"); assert.deepEqual(qi.labels, ["new exercise", "from the viewer"]); assert.ok(qi.body.startsWith("### Exercise\n\nAir Bike\n\n### How is it done?\n\n```text\nPedal in the air. '''\n```\n\n### Sources\n\n```text\nhttps://example.org/x\n```"));
+assert.equal(issue(check({ type: "request", title: "Brand [New](x) Move" }, cat2)).title, "Exercise: Brand Newx Move");
+// a second request for the same exercise becomes a comment on the open issue
+{ const seen = []; const keep = globalThis.fetch;
+  globalThis.fetch = async (url, init = {}) => { url = String(url); seen.push([init.method ?? "GET", url]);
+    if (url === env.CATALOG) return new Response(JSON.stringify(cat2));
+    if (url.includes("/issues?state=open")) return new Response(JSON.stringify([{ number: 12, title: "Exercise: air bike" }]));
+    return new Response("{}", { status: 201 }); };
+  const e2 = { ...env, CATALOG: env.CATALOG, LIMITS: undefined };
+  const res = await worker.fetch(new Request("https://receiver.example/flag", { method: "POST", headers: { Origin: e2.ALLOWED_ORIGIN, "Content-Type": "application/json" }, body: JSON.stringify({ type: "request", title: "Air Bike" }) }), e2);
+  assert.equal(res.status, 200); assert.deepEqual(seen.at(-1), ["POST", "https://api.github.com/repos/owner/name/issues/12/comments"]); globalThis.fetch = keep; }
 
 // signing in as a GitHub App: a signed pass, the installation looked up, a token limited to issues of the one repository
 const { generateKeyPairSync, createVerify } = await import("node:crypto"), { appToken } = await import("./worker.js");

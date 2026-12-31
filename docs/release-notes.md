@@ -1,10 +1,10 @@
-Eleven more dumbbell figures, and flagging without an account. 61 exercises.
+Six yoga poses, and reviewing and asking for exercises from the viewer.
 
-- New, lying on a bench or the floor: dumbbell fly, floor press, incline press, lying triceps extension, glute bridge with a dumbbell.
-- New, standing: dumbbell squat, deadlift, sumo squat, upright row, overhead triceps extension with one dumbbell, and a lunge with the feet in place.
-- Nine of the eleven pass all model checks. The incline press and the lunge fail the balance check; their records say why. Every record lists the opened sources and the known faults. The glute bridge is not confirmed by a source that describes the dumbbell version.
-- **Flag this exercise** now sends without a GitHub account, through the project's own receiver (`receiver/`, described in docs/feedback.md). What is sent arrives as an issue and is checked before anything changes.
-- 13 figures have not had a second review yet and say so.
+- New yoga poses: sphinx, plank, upward-facing dog, locust, low lunge and tree. Sphinx, upward-facing dog and tree pass all model checks; the records of the other three list what fails and why. None has had a second review yet.
+- **Review this exercise** in the viewer, for trainers, physiotherapists and yoga teachers: a verdict, your profession and what you see. It needs no account. A maintainer checks the qualification before a review is shown.
+- **Ask for this exercise** on an exercise that is listed but not made, and **Ask for “…”** when the search finds nothing. One issue is kept per exercise; further requests are noted on it.
+- `report_url` in `catalog.json`, and "Flag a fault" in STATUS.md, now open the viewer with **Flag this exercise** ready for that exercise.
+- Reports from the viewer are written by the project's own bot. `main` is protected: a change needs a passing check, and the check fails when STATUS.md or the numbers in the README are out of date.
 - 1 still needs redrawing (plank pull-through). No trainer or physiotherapist has reviewed any figure yet.
 
 If you host your own copy of `embed.html` and `viewer.js`, replace both together.

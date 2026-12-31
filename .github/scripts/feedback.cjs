@@ -48,10 +48,23 @@ function acceptCorrection(x, sentence) {
 function acceptReview(x, form, issue, today) {
   const verdict = VERDICT[(form["verdict"] || "").toLowerCase()];
   if (!verdict) throw new Error("the form has no verdict");
-  const name = line(form["name to show"], 80) || line(issue.user, 80), role = line(form["your profession or qualification"], 120);
+  const name = line(form["name to show"], 80) || (/\[bot\]$/.test(issue.user) ? "Name not given" : line(issue.user, 80)), role = line(form["your profession or qualification"], 120);
   if (!role) throw new Error("the form has no profession or qualification");
   x.reviews.push({ date: today, by: "person", name, role, verdict, issue: issue.number });
   return `Record a review of ${x.title} by a person`;
 }
 
-module.exports = { parseForm, findExercise, line, save, acceptCorrection, acceptReview, records, ROOT };
+// A request the maintainer accepted: the exercise joins the list of those not made yet, under the maintainer's title
+// if one is given after /accept, else under the name in the form.
+function acceptRequest(form, sentence, all = records()) {
+  const title = line(sentence, 80) || line(form["exercise"], 80), file = path.join(ROOT, "planned.json");
+  if (title.length < 3) throw new Error("the request has no name; write it after /accept");
+  const same = (t) => t.toLowerCase() === title.toLowerCase(), planned = JSON.parse(fs.readFileSync(file, "utf8"));
+  if (all.some((x) => same(x.title))) throw new Error(`${title} already has a figure`);
+  if (planned.some((p) => same(p.title))) throw new Error(`${title} is already on the list of exercises not made yet`);
+  planned.push({ title, catalogs: {} }); planned.sort((a, b) => a.title.toLowerCase() < b.title.toLowerCase() ? -1 : 1);
+  fs.writeFileSync(file, "[\n" + planned.map((p) => "  " + JSON.stringify(p).replace(/":/g, '": ').replace(/,"/g, ', "')).join(",\n") + "\n]\n");
+  return `List ${title} as an exercise to make`;
+}
+
+module.exports = { acceptRequest,  parseForm, findExercise, line, save, acceptCorrection, acceptReview, records, ROOT };

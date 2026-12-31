@@ -1,0 +1,60 @@
+{
+  "id": "low_lunge",
+  "title": "Low lunge",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "One foot is forward between the hands and the back knee rests on the floor. The hips sink forward while the trunk comes upright and the arms reach up.",
+  "catalogs": {},
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "gluteus_maximus"
+    ],
+    "holds": [
+      "erector_spinae"
+    ],
+    "stretched": [
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris",
+      "adductor_longus",
+      "pectoralis_major_sternocostal"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/low-lunge/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/low-lunge-pose/"
+    }
+  ],
+  "disputed": [
+    "One source steps the foot forward from downward dog and lifts the trunk at once; the other first rests with the hands beside the front foot, as the figure does.",
+    "One source takes the head back to look up; the figure looks ahead.",
+    "The step forward is not drawn: the clip starts with the foot already between the hands."
+  ],
+  "open": [
+    "The toes of the back foot press 16.6 mm into the floor (limit 15).",
+    "The hips sink only 4 cm, and they stand about 5 cm nearer the front foot's side than the middle, which keeps the weight over the foot and the knee."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

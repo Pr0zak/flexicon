@@ -4,10 +4,9 @@ You can help without writing code. Pick what fits:
 
 | You want to | Do this |
 |---|---|
-| Flag an exercise while you look at it | **Flag this exercise** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/). It sends the exercise, the moment and the view with what you tick and write. No account is needed. |
-| Say that a movement, muscle or text is wrong | [Open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml) |
-| Review an exercise as a trainer, physiotherapist or yoga teacher | [Open a review](https://github.com/Pr0zak/flexicon/issues/new?template=review.yml) |
-| Ask for an exercise that is missing | [Ask for an exercise](https://github.com/Pr0zak/flexicon/issues/new?template=request.yml) |
+| Say that a movement, muscle or text is wrong | **Flag this exercise** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/). It sends what you tick and write with the exercise, the moment and the view. No account is needed. If you prefer GitHub, [open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml). |
+| Review an exercise as a trainer, physiotherapist or yoga teacher | **Review this exercise** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/): your verdict, your profession, and what you see. No account is needed. If you prefer GitHub, [open a review](https://github.com/Pr0zak/flexicon/issues/new?template=review.yml). |
+| Ask for an exercise that is missing | In the [viewer](https://pr0zak.github.io/flexicon/): **Ask for this exercise** on one that is listed as not made yet, or search for its name and press **Ask for “…”**. No account is needed. If you prefer GitHub, [ask for an exercise](https://github.com/Pr0zak/flexicon/issues/new?template=request.yml). |
 | Change it yourself | Open a pull request, see below |
 
 ## What makes a correction easy to accept
@@ -50,7 +49,7 @@ A review by a person looks like this. Use a name or handle you are happy to have
 
 1. It arrives as an issue. A workflow answers with the exercise it is about, the faults already listed, and what is missing (for example a source).
 2. A maintainer checks it against sources. A review by a qualified person is checked once against a public register or page.
-3. The maintainer comments `/accept`. A workflow makes the change to `exercises/<id>.json` on a branch: a review is recorded with name, role and verdict; a correction is listed as a known fault in the maintainer's own sentence (`/accept The knees cave in at the bottom.`).
+3. The maintainer comments `/accept`. A request is put on the list of exercises not made yet. For the others a workflow makes the change to `exercises/<id>.json` on a branch: a review is recorded with name, role and verdict; a correction is listed as a known fault in the maintainer's own sentence (`/accept The knees cave in at the bottom.`).
 4. The pull request is checked by the same tests as any other and merged. The fault stays listed until the figure or the text is fixed.
 
 How the pieces fit, and how a report can be sent without a GitHub account, is in [docs/feedback.md](docs/feedback.md).

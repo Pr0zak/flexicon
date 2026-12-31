@@ -69,7 +69,7 @@ def status_page(entries, planned, version):
     out += ["## Open points", "", "What is known to be wrong with each figure, and where sources disagree.", ""]
     for e in entries:
         out += [f"<a id=\"{e['id']}\"></a>", f"### {e['title']}", "", e["movement"], "",
-                f"[See it]({'https://pr0zak.github.io/flexicon/#' + e['id']}) · [Report a problem]({report(e)})", ""]
+                f"[See it]({'https://pr0zak.github.io/flexicon/#' + e['id']}) · [Flag a fault]({report(e)})", ""]
         out += [f"- Fault: {t}" for t in e["open"]] + [f"- Sources disagree: {t}" if e["verification"] != "unconfirmed" else f"- Not confirmed: {t}" for t in e["disputed"]]
         if not e["open"] and not e["disputed"]:
             out.append("- Nothing open.")
@@ -79,7 +79,8 @@ def status_page(entries, planned, version):
 
 
 def report(e):
-    return f"{REPO}/issues/new?template=correction.yml&title={quote('Correction: ' + e['title'])}&exercise={quote(e['id'])}"
+    """Where to flag this exercise: the viewer, with its panel open. It needs no account."""
+    return f"https://pr0zak.github.io/flexicon/?flag=1#{quote(e['id'])}"
 
 
 def readme(entries, planned):

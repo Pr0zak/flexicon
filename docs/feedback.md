@@ -4,8 +4,9 @@ Everything ends up as a GitHub issue, so there is one queue and one history.
 
 | Step | Where | What it does |
 |---|---|---|
-| Flag | **Flag this exercise** in the viewer | Collects what is wrong, a note, and the moment and view on screen |
-| Send | The correction form on GitHub, filled in (needs a GitHub account); or the project's own receiver (no account) | Opens an issue with the label `correction` |
+| Ask for an exercise | **Ask for this exercise** on one that is listed but not made, or **Ask for “…”** when the search finds nothing | Sends the name |
+| Flag or review | **Flag this exercise** or **Review this exercise** in the viewer | A flag collects what is wrong, a note, and the moment and view on screen. A review collects a verdict, the reviewer's profession and what they see |
+| Send | The project's own receiver (no account); or the form on GitHub, filled in (needs a GitHub account) | Opens an issue with the label `correction` or `review` |
 | Answer | `.github/workflows/triage.yml` | Comments which exercise it is about, the faults already listed and what is missing |
 | Accept | A maintainer comments `/accept` | `.github/workflows/accept.yml` makes the change on the branch `feedback/issue-<n>` and links the pull request |
 | Check | `.github/workflows/check.yml` | Validates the files, builds the site, tests the scripts |
@@ -31,6 +32,10 @@ The panel then shows **Send** and posts this as JSON:
 | `who` | What the visitor does, if they want it shown |
 | `website` | Always empty when a person sends it. A filled value means a bot: drop the report |
 | `version` | The catalogue's version |
+
+A review is posted with `type` set to `review` and these fields: `exercise`, `verdict` ("No fault", "Small fault" or "Wrong"), `who` (the profession or qualification, required), `movement`, `muscles`, `name` (to show, may be empty), `proof` (where the qualification can be checked), `website` and `version`. The profession and the name are cut to one plain line without markup, because the accept step reads them from the issue; the other texts sit inside code blocks.
+
+A request for an exercise is posted with `type` set to `request` and `title`, the name of the exercise (`how` and `source` may be added). An exercise that already has a figure is refused. One issue is kept per exercise: a further request for the same name becomes a comment on the open issue. When a maintainer comments `/accept` on a request, the exercise is put on the list of those not made yet (`planned.json`); `/accept <Title>` lists it under another name.
 
 The receiver is in `receiver/`: `worker.js` is a Cloudflare Worker that does this, `wrangler.toml` holds its settings and `node receiver/test.js` tests it. It accepts reports only from the viewer's own origin, drops a report whose `website` field is filled, checks the exercise against the published catalogue, cuts every field to a fixed length, and opens the issue with the labels `correction` and `from the viewer` and the same headings as the correction form, so the answer and accept steps work unchanged. What the visitor wrote sits inside code blocks in the issue: it makes no links, mentions or markup. No address of a sender is kept; with the limits turned on, a hash that changes daily counts reports per sender.
 

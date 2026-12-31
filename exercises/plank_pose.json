@@ -1,0 +1,68 @@
+{
+  "id": "plank_pose",
+  "title": "Plank pose",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From hands and knees one leg after the other steps back. The body is held in one straight line from head to heels over straight arms.",
+  "catalogs": {},
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_anterior",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "rhomboids",
+      "trapezius_middle"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/plank-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/plank-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/plank-pose"
+    }
+  ],
+  "disputed": [
+    "Two sources start on hands and knees, one steps back from a standing forward bend.",
+    "One source also lists the biceps and the hamstrings as working. They are not coloured.",
+    "The sources say shoulders, core and legs without naming every muscle; the muscles shown are a reading of those words."
+  ],
+  "open": [
+    "The tucked toes press 33 mm into the floor at the start (limit 15).",
+    "At the start the heels point inward instead of straight back.",
+    "The left foot slides 5.5 mm as it leaves the floor (limit 5)."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 13,
+    "failed": [
+      "contact with floor and equipment",
+      "feet"
+    ]
+  },
+  "reviews": []
+}

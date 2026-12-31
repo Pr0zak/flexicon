@@ -7,7 +7,7 @@
 
 ## What is in it
 
-<!-- counts -->61 exercises have a 3D figure: 41 with dumbbells, 7 with body weight and 13 yoga poses and stretches. Another 335 are listed as not made yet.<!-- /counts -->
+<!-- counts -->67 exercises have a 3D figure: 41 with dumbbells, 7 with body weight and 19 yoga poses and stretches. Another 329 are listed as not made yet.<!-- /counts -->
 The viewer lists them all from A to Z with their status. Each figure has
 
 - an animation you can turn, slow down and stop;
@@ -23,9 +23,9 @@ The figures were posed by script and compared with published sources and studies
 
 ## Found a mistake?
 
-- **In the viewer:** open the exercise, press **Flag this exercise**, tick what is wrong and send. It needs no account and no code.
-- **On GitHub:** [open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml).
-- **If you are a trainer, physiotherapist or yoga teacher:** [review an exercise](https://github.com/Pr0zak/flexicon/issues/new?template=review.yml). Reviews by qualified people are what this catalogue needs most.
+- [Open the viewer](https://pr0zak.github.io/flexicon/), pick the exercise and press **Flag this exercise**. Tick what is wrong, add a line if you like, and send. It needs no account and no code.
+- **If you are a trainer, physiotherapist or yoga teacher:** press **Review this exercise** under it in the viewer, give your verdict and your profession, and send. It needs no account either. Reviews by qualified people are what this catalogue needs most.
+- **If an exercise is missing:** press **Ask for this exercise** on one that is listed as not made yet, or search for its name and press **Ask for “…”**.
 
 Every report is checked against sources before anything changes. [docs/feedback.md](docs/feedback.md) says how a report is handled, and [CONTRIBUTING.md](CONTRIBUTING.md) how to add or change an exercise yourself.
 

@@ -1,0 +1,55 @@
+{
+  "id": "sphinx",
+  "title": "Sphinx pose",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying face down with the forearms on the floor. The chest lifts until the elbows are under the shoulders; hips and legs stay on the floor.",
+  "catalogs": {},
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae"
+    ],
+    "assists": [
+      "latissimus_dorsi",
+      "gluteus_maximus"
+    ],
+    "stretched": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/sphinx-pose/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/sphinx/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/sphinx-pose"
+    }
+  ],
+  "disputed": [
+    "One source wants the abdominal muscles tightened; two list the abdomen as stretched. It is shown as stretched.",
+    "Two sources set the elbows under the shoulders before the chest lifts; one starts with the forehead resting on the hands."
+  ],
+  "open": [
+    "The hands slide about 27 cm back along the floor while the chest lifts; a person sets the elbows in place first."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

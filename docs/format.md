@@ -14,7 +14,7 @@ Get the newest version from `https://api.github.com/repos/Pr0zak/flexicon/releas
 | `muscle_names` | The muscles of each role as text |
 | `status` | `view` (`ready`, `faults`, `redraw`), `verification`, `person_reviewed`, and texts to show |
 | `view` | Best viewing angle: turn and height, in degrees |
-| `report_url` | Opens a correction for this exercise |
+| `report_url` | Opens the viewer at this exercise with the panel for flagging a fault |
 
 `credit` must be shown somewhere in your app.
 

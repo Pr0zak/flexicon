@@ -1,0 +1,71 @@
+{
+  "id": "locust",
+  "title": "Locust pose",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying face down with the arms along the body. Head, chest, arms and legs lift off the floor together; the belly and hips stay down.",
+  "catalogs": {},
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "quadratus_lumborum",
+      "trapezius_lower",
+      "rhomboids"
+    ],
+    "holds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "stretched": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "rectus_abdominis",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/locust-pose/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/locust/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/locust-pose"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/locust-pose/"
+    }
+  ],
+  "disputed": [
+    "Two sources lift the arms with the chest and legs; one keeps the hands lightly on the floor and one clasps them behind the back with the legs down.",
+    "One source says not to grip the buttocks, another tells to squeeze them."
+  ],
+  "open": [
+    "The weight is 46 mm behind what the model rests on (the lower belly), so the figure would tip towards the feet; a person also rests on the pubic bone and the tops of the thighs."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

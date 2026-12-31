@@ -1,0 +1,56 @@
+{
+  "id": "upward_dog",
+  "title": "Upward-facing dog",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying face down with the hands beside the lower ribs. The arms straighten and the chest lifts; thighs and knees leave the floor, and only the hands and the tops of the feet stay on it.",
+  "catalogs": {},
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "erector_spinae"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "holds": [
+      "gluteus_maximus"
+    ],
+    "stretched": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/upward-facing-dog/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/upward-facing-dog-pose/"
+    }
+  ],
+  "disputed": [
+    "One source lists the buttocks as working, the other wants them released. They are shown as steadying.",
+    "One source builds the pose in stages with blocks under the hands; the figure goes straight up."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

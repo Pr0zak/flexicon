@@ -1,0 +1,61 @@
+{
+  "id": "tree_pose",
+  "title": "Tree pose",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing on one leg. The other foot is placed against the inner thigh of the standing leg with the knee out to the side, and the palms meet in front of the chest.",
+  "catalogs": {},
+  "view": [
+    15,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_medius"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "deep_hip_rotators"
+    ],
+    "stretched": [
+      "adductor_longus",
+      "adductor_magnus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/tree-pose-2/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/tree-pose/"
+    }
+  ],
+  "disputed": [
+    "One source lets the lifted knee drift forward so that the hips stay square; the figure turns it out to the side.",
+    "Both sources first put the hands on the hips and allow the arms overhead; the figure keeps the palms at the chest.",
+    "The sources name the calves, the ankle and the core without every muscle; the muscles shown are a reading of those words."
+  ],
+  "open": [
+    "The heel of the lifted foot stays 15 mm off the thigh; the foot lies on the lower inner thigh, its ball 9 cm above the knee joint."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
