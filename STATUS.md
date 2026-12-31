@@ -1,13 +1,13 @@
 # Status of every exercise
 
-Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version 0.1.0.
+Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version 0.2.0.
 
 | | Number |
 |---|---|
 | With a 3D view | 43 |
 | – ready, no known faults | 17 |
-| – ready, small faults listed | 24 |
-| – needs redrawing | 2 |
+| – ready, small faults listed | 25 |
+| – needs redrawing | 1 |
 | Sources agree | 4 |
 | Sources agree on the movement, differ on details | 36 |
 | Not confirmed by any source | 3 |
@@ -66,7 +66,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Cat-cow](#cat_cow) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://health.clevelandclinic.org/cat-cow-stretch "health.clevelandclinic.org") [2](https://www.acefitness.org/resources/everyone/exercise-library/15/cat-cow/ "acefitness.org") |
 | [Child's pose](#childs_pose) | Ready, small faults | Sources agree | AI: small fault | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/child-s-pose/ "yogajournal.com") [2](https://health.clevelandclinic.org/childs-pose "health.clevelandclinic.org") |
 | [Cobra pose](#cobra) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/cobra-pose-2 "yogajournal.com") [2](https://yogauonline.com/yoga-poses/cobra-pose/ "yogauonline.com") [3](https://www.healthline.com/health/fitness/benefits-of-cobra-pose "healthline.com") |
-| [Downward dog](#downward_dog) | Needs redrawing | Sources agree on the movement, differ on details | AI: objection | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/types/downward-facing-dog/ "yogajournal.com") [2](https://health.clevelandclinic.org/downward-dog-adho-mukha-svanasana "health.clevelandclinic.org") |
+| [Downward dog](#downward_dog) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/types/downward-facing-dog/ "yogajournal.com") [2](https://health.clevelandclinic.org/downward-dog-adho-mukha-svanasana "health.clevelandclinic.org") |
 | [Happy baby](#happy_baby) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.yogajournal.com/poses/happy-baby-pose "yogajournal.com") [2](https://yogauonline.com/yoga-poses/happy-baby-pose/ "yogauonline.com") |
 | [Lizard](#lizard) | Ready, small faults | Sources agree on the movement, differ on details | AI: objection, not upheld | Failed: joint limits, contact with floor and equipment, feet | [1](https://www.yogajournal.com/practice/yoga-for-hip-flexors "yogajournal.com") [2](https://www.yogajournal.com/poses/anatomy/hip-flexors/stretch-tight-hip-flexors/ "yogajournal.com") [3](https://yogainternational.com/article/view/lizard-pose-simple-ways-to-make-it-work-for-you "yogainternational.com") [4](https://www.onepeloton.com/blog/lizard-pose "onepeloton.com") [5](https://www.brettlarkin.com/lizard-pose-utthan-pristhasana/ "brettlarkin.com") [6](https://www.yogapedia.com/yoga-poses/lizard-pose/11/11804 "yogapedia.com") [7](https://jasonyoga.com/2018/03/26/lizard-pose-yoga/ "jasonyoga.com") |
 | [Reclined spinal twist](#reclined_twist) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.yogapedia.com/yoga-poses/supine-spinal-twist-pose/11/11132 "yogapedia.com") [2](https://www.artofliving.org/us-en/supine-spinal-twist-supta-matsyendrasana "artofliving.org") [3](https://www.yogajournal.com/practice/beginners/yoga-poses-you-can-practice-while-lying-on-your-back/ "yogajournal.com") [4](https://www.yogamatters.com/blogs/pose-library/supine-twist-supta-matsyendrasana "yogamatters.com") [5](https://runningmagazine.ca/?p=27828 "runningmagazine.ca") [6](https://yinyoga.com/yinsights/reclining-twist "yinyoga.com") |
@@ -447,13 +447,13 @@ Lying face down with the hands under the shoulders. The chest lifts while the hi
 <a id="downward_dog"></a>
 ### Downward dog
 
-From hands and feet with the knees bent and off the floor, the hips rise and the knees and arms straighten into an upside-down V.
+From hands and knees with the toes tucked, the knees lift, the hips rise and the knees and arms straighten into an upside-down V.
 
 [See it](https://pr0zak.github.io/flexicon/#downward_dog) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Downward%20dog&exercise=downward_dog)
 
-- Fault: The start should be on hands and knees; here the knees hover above the floor.
-- Fault: The toes press 11.5 mm into the floor at the start.
-- Fault: The shoulders do not open into a fully straight line.
+- Fault: The tucked toes press 31 mm into the floor at the start, and the feet slip 13 mm as the knees lift.
+- Fault: At the start the heels point inward instead of straight back.
+- Fault: The shoulders do not open into a fully straight line, and the heels stay 35 mm above the floor.
 - Sources disagree: The front of the thighs is named as working and is coloured; the upper trapezius is disputed.
 
 <a id="happy_baby"></a>

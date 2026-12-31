@@ -89,10 +89,15 @@ H4 = {"flat_palm": {"prop": "floor"}, "ball": {"prop": "floor"}}
 pose("dog_low", None, {"root": {"flexion": 100}, "spine": {"flexion": 2}, "neck": {"flexion": 4}, "upper_arm": {"flexion": 128, "abduction": 4, "rotation": -30},
      "forearm": {"flexion": 0}, "radius": {"supination": -130}, "hand": {"flexion": -78}, **FLAT,
      "thigh": {"flexion": 108, "abduction": 7}, "shin": {"flexion": 68}, "foot": {"dorsiflexion": 22, "inversion": 9}, "toes": {"extension": 28}}, hold=H4, reach=["upper_arm"])
-pose("dog_top", None, {"root": {"flexion": 134}, "spine": {"flexion": 0}, "neck": {"flexion": 0}, "upper_arm": {"flexion": 168, "abduction": 4, "rotation": -30},
+pose("dog_top", None, {"root": {"flexion": 134}, "spine": {"flexion": 0}, "neck": {"flexion": 9}, "upper_arm": {"flexion": 168, "abduction": 4, "rotation": -30},
      "forearm": {"flexion": 0}, "radius": {"supination": -130}, "hand": {"flexion": -56}, **FLAT,
      "thigh": {"flexion": 102, "abduction": 3}, "shin": {"flexion": 4}, "foot": {"dorsiflexion": 14, "inversion": 9}, "toes": {"extension": 22}}, hold=H4, reach=["upper_arm"])
-C["downward_dog"] = dict(keys=[(0, "dog_low"), (.4, "dog_low"), (1.1, "dog_q1", 1), (1.6, "dog_mid", 1), (2.1, "dog_q3", 1), (2.9, "dog_top"), (4.6, "dog_top")])
+# the start is on hands and knees with the toes tucked; the knees lift, then the legs straighten
+pose("dog_table", None, {"root": {"flexion": 90}, "spine": {"flexion": 0}, "neck": {"flexion": 12}, "upper_arm": {"flexion": 110, "abduction": 4, "rotation": -30},
+     "forearm": {"flexion": 0}, "radius": {"supination": -130}, "hand": {"flexion": -70}, **FLAT,
+     "thigh": {"flexion": 90, "abduction": 0}, "shin": {"flexion": 94}, "foot": {"dorsiflexion": 14, "inversion": 9}, "toes": {"extension": 76}},
+     hold={"flat_palm": {"prop": "floor"}, "knee": {"prop": "floor"}, "ball": {"prop": "floor"}}, reach=["upper_arm"])
+C["downward_dog"] = dict(keys=[(0, "dog_table"), (.6, "dog_leave"), (1.3, "dog_lift", 1), (2.0, "dog_low", 1), (2.6, "dog_q1", 1), (3.1, "dog_mid", 1), (3.6, "dog_q3", 1), (4.4, "dog_top"), (6.2, "dog_top")])
 
 # ---- cobra
 HC = {"flat_palm": {"prop": "floor"}, "hips_front": {"prop": "floor"}, "toes": {"prop": "floor"}}
@@ -115,7 +120,7 @@ pose("warrior_low", None, war({"flexion": 62, "abduction": 56, "rotation": 40}, 
 C["warrior_2"] = dict(keys=[(0, "warrior_high"), (.4, "warrior_high"), (1.0, "warrior_q1", 1), (1.5, "warrior_mid", 1), (2.0, "warrior_q3", 1), (2.7, "warrior_low"), (4.2, "warrior_low")])
 
 M = {"one_arm_row": {"bells": ["l"], "mid": 1.5}, "pullover": {"bells": ["both"], "mid": 2.5}, "romanian_deadlift": {"bells": ["r", "l"], "mid": 2.6}, "biceps_curl": {"bells": ["r", "l"], "mid": 1.5}, "bridge": {"mid": 3.5},
-     "downward_dog": {"mid": 4}, "cat_cow": {"mid": 3}, "cobra": {"mid": 4}, "warrior_2": {"mid": 4}}  # dumbbells, and the moment of the second photo
+     "downward_dog": {"mid": 5.5}, "cat_cow": {"mid": 3}, "cobra": {"mid": 4}, "warrior_2": {"mid": 4}}  # dumbbells, and the moment of the second photo
 
 # ---- where hands, feet and weight must be (solve.py turns these into angles). x: the figure's left, y: up, z: its front
 DOWN, UP = [0, -1, 0], [0, 1, 0]
@@ -130,11 +135,15 @@ for n in ("row_low",):
             "points": {"flat_palm_r": [-.10, .42, 1.52], "knee_r": [-.08, .425, 1.00], "instep_r": [None, .478, None], "heel_l": [.262, 0, .69], "ball_l": [.312, 0, .82]}, "com": [.10, None], "faces": {"palm_face": DOWN, "sole_l": UP}}
 for n, y, z, face, line in (("pullover_top", None, None, [0, 1, 0], [1, -.12]), ("pullover_mid", None, None, [0, 1, 0], [.62, -.8]), ("pullover_low", None, None, [0, .6, -.8], [-.04, -1])):
     G[n] = {"free": {k: v for k, v in ARMS.items() if k != "forearm"}, "spread": .1, "palms": 20, "points": both("flat_palm", .055, y, z), "faces": {"palm_face": face, "palm_face_l": face}, "bone": {"upper_arm_r>hand_r": [.3, *line], "upper_arm_l>hand_l": [-.3, *line]}, "bones": 60}
-def dog(n, heel):
-    G[n] = {"soles": 20, "within": {"thigh": 20, "shin": 20, "foot": 25, "toes": 45, "root": 12}, "free": {**ARMS, "thigh": ["flexion", "abduction"], "shin": ["flexion"], "foot": ["dorsiflexion"], "root": ["flexion"], "scapula": ["upward"]}, "points": {**both("flat_palm", .21, 0, 1.45), **both("ball", .15, 0, .31), **both("heel", None, heel, None)}, "faces": PALMS}
+def dog(n, heel, knee=None):
+    start = heel is None  # hands and knees, and the knees leaving the floor: the toes are tucked and free to bend
+    G[n] = {"soles": 20, "within": {"thigh": 20, "shin": 20, "foot": 25, "toes": 18 if knee else 45, "root": 12}, "free": {**ARMS, "thigh": ["flexion", "abduction", "rotation"] if start else ["flexion", "abduction"], "shin": ["flexion"], "foot": ["dorsiflexion"], **({"toes": ["extension"]} if start else {}), "root": ["flexion"], "scapula": ["upward"]},
+            "points": {**both("flat_palm", .21, 0, 1.40), **both("ball", .15, 0, .31), **({} if start else both("heel", None, heel, None)), **({} if knee is None else both("knee", .14, knee, None))}, "faces": PALMS,
+            **({"bone": {"thigh_r>shin_r": DOWN, "thigh_l>shin_l": DOWN}, "bones": 40, "within": {"thigh": 20, "shin": 25, "foot": 25, "toes": 18, "root": 6, "forearm": 4}} if knee else {})}
 def cobra(n, z=1.36):
     G[n] = {"free": ARMS, "points": both("flat_palm", .235, 0, None), "faces": PALMS}
-for n, h in (("dog_low", .042), ("dog_q1", .04), ("dog_mid", .038), ("dog_q3", .036), ("dog_top", .035)): dog(n, h)
+for n, h in (("dog_low", .10), ("dog_q1", .08), ("dog_mid", .06), ("dog_q3", .045), ("dog_top", .035)): dog(n, h)
+dog("dog_table", None, .004); dog("dog_lift", None); G["dog_leave"] = G["dog_table"]
 for n in ("cobra_low", "cobra_mid", "cobra_top"): cobra(n)
 WFREE = {**{k: v for k, v in LEGS3.items() if k != "shin"}, "shin_r": ["flexion", "rotation"], "shin_l": ["flexion"], "toes": ["extension"], "root": ["flexion", "side_bend", "rotation"], "spine": ["flexion", "side_bend"], "upper_arm": ["abduction", "horizontal"]}
 WFEET = {"heel_r": [-.64, 0, 0], "ball_r": [-.779, 0, .0], "heel_l": [.40, 0, -.04], "ball_l": [.387, 0, .098]}
@@ -153,6 +162,8 @@ def between(name, a, b, u, **kw):
     P[name] = {**{k: v for k, v in P[a].items() if k not in ("angles", "chains")}, "angles": out}
 
 for n, u in (("dog_q1", .25), ("dog_mid", .5), ("dog_q3", .75)): between(n, "dog_low", "dog_top", u)
+between("dog_lift", "dog_table", "dog_low", .5); P["dog_lift"]["hold"] = H4  # the knees are off the floor
+P["dog_leave"] = {**P["dog_table"], "hold": H4}  # the same pose at the moment the knees are let go
 between("pullover_mid", "pullover_top", "pullover_low", .5)
 between("cobra_mid", "cobra_low", "cobra_top", .5)
 for n, u in (("warrior_q1", .25), ("warrior_mid", .5), ("warrior_q3", .75)): between(n, "warrior_high", "warrior_low", u)

@@ -2,16 +2,31 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Flexicon</title>
 <style>
-:root{--bg:transparent;--ink:#17191c;--dim:#5c636c;--line:#cfd3d8;--accent:#b4420a;--stage:#e6e9ec;color-scheme:light}
-:root[data-theme=dark]{--ink:#eceef0;--dim:#9aa2ab;--line:#353b42;--accent:#ff9150;--stage:#1d2125;color-scheme:dark}
-*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,sans-serif;display:flex;flex-direction:column}
-.stage{position:relative;flex:1;min-height:0;background:var(--stage);border-radius:12px;overflow:hidden}
-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
-#wait{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);padding:16px;text-align:center}
-.bar{display:flex;gap:6px;align-items:center;margin-top:8px}.bar input{flex:1;min-width:60px;height:44px;accent-color:var(--accent)}
-button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:8px;min-height:44px;min-width:44px;padding:0 10px;cursor:pointer}
-button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+:root{--bg:transparent;--ink:#14171a;--dim:#535b64;--line:#cfd5db;--track:#c3c9d0;--accent:#a63a05;--on-accent:#fff;--tint:#f9e9df;--stage:#d9dee4;--stage2:#eef1f4;color-scheme:light}
+:root[data-theme=dark]{--ink:#eceef0;--dim:#9ea6af;--line:#353b42;--track:#3b434c;--accent:#ff9150;--on-accent:#1a1005;--tint:#33231a;--stage:#14171b;--stage2:#272c33;color-scheme:dark}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column}
+.stage{position:relative;flex:1;min-height:0;background:radial-gradient(90% 60% at 50% 96%,var(--stage2),var(--stage));border-radius:12px;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}canvas:active{cursor:grabbing}
+#wait{position:absolute;inset:0;display:grid;place-items:center;background:var(--stage);color:var(--dim);padding:16px;text-align:center}#wait[data-error]{color:var(--ink)}
+.bar{display:flex;gap:6px;align-items:center;margin-top:8px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:8px;min-height:44px;min-width:44px;padding:0 10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+button:hover{border-color:var(--dim)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button[aria-pressed=true]{background:var(--tint);border-color:var(--accent);color:var(--accent)}
+#play{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600;min-width:92px;justify-content:flex-start}
+#play svg{width:18px;height:18px;flex:none;fill:currentColor}
+#play[data-playing="1"] .i-play,#play:not([data-playing="1"]) .i-pause{display:none}
+.scrub{position:relative;flex:1;min-width:60px;height:44px}
+.scrub input{position:absolute;inset:0;width:100%;height:100%;margin:0;-webkit-appearance:none;appearance:none;background:none;cursor:pointer;border-radius:8px}
+.scrub input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(to right,var(--accent) calc(8px + (100% - 16px)*var(--p,0)),var(--track) 0)}
+.scrub input::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;margin-top:-5px;border-radius:50%;background:var(--accent);border:2px solid var(--stage)}
+.scrub input::-moz-range-track{height:6px;border-radius:3px;background:var(--track)}
+.scrub input::-moz-range-progress{height:6px;border-radius:3px;background:var(--accent)}
+.scrub input::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--stage)}
+.marks{position:absolute;left:8px;right:8px;top:50%;height:0;pointer-events:none}
+.marks i{position:absolute;left:calc(var(--x)*100%);width:2px;height:16px;margin:-8px 0 0 -1px;border-radius:1px;background:var(--ink)}
 </style></head><body data-mode="embed">
-<div class="stage"><canvas id="c" role="img" aria-label="3D figure doing the exercise. Drag to turn it."></canvas><div id="wait">Loading the figure…</div></div>
-<div class="bar"><button id="play">Pause</button><input id="t" type="range" min="0" max="1" step="0.001" value="0" aria-label="Position in the movement"><button id="slow" aria-pressed="false" aria-label="Half speed">½×</button><button id="turn" aria-label="Next side">Turn</button></div>
+<div class="stage"><canvas id="c" role="img" aria-label="3D figure doing the exercise. Drag to turn it."></canvas><div id="wait" role="status">Loading the figure…</div></div>
+<div class="bar"><button id="play"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z"/></svg><span>Pause</span></button><div class="scrub"><input id="t" type="range" min="0" max="1" step="0.001" value="0" aria-label="Position in the movement"><div class="marks" id="marks"></div></div><button id="slow" aria-pressed="false" aria-label="Half speed">½×</button><button id="turn" aria-label="Next side">Turn</button></div>
 <script type="module" src="viewer.js"></script></body></html>
