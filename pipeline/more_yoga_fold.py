@@ -16,3 +16,10 @@ def add(L):
     pose("mountain_top", None, {**FLAT, **LEGS, "spine": {"flexion": -1}, "neck": {"flexion": -1}, "scapula": {"protraction": -12, "elevation": -8}, "upper_arm": {"flexion": -4, "abduction": 9, "rotation": 30}, "forearm": {"flexion": 3}, "radius": {"supination": -20}}, hold=FEET, reach=["thigh"])
     onfeet("mountain_top", faces={"palm_face": [.1, 0, 1], "palm_face_l": [-.1, 0, 1]}, bone={"upper_arm_r>hand_r": [-.22, -1, -.02], "upper_arm_l>hand_l": [.22, -1, -.02], "spine_01>neck_01": [0, 1, 0]})
     there("mountain_pose", "mountain_low", "mountain_top", t=(.6, 1.9, 4.4))
+    # ---- arms overhead: from mountain pose the arms sweep out to the sides and up, palms facing each other
+    P["raise_low"] = {**P["mountain_top"]}; G["raise_low"] = G["mountain_top"]
+    pose("raise_mid", None, {**FLAT, **LEGS, "upper_arm": {"flexion": 4, "abduction": 90, "rotation": 40}, "forearm": {"flexion": 4}, "radius": {"supination": -30}}, hold=FEET, reach=["thigh"])
+    onfeet("raise_mid", faces={"palm_face": [0, 1, .3], "palm_face_l": [0, 1, .3]}, bone={"upper_arm_r>hand_r": [-1, .05, .08], "upper_arm_l>hand_l": [1, .05, .08], "spine_01>neck_01": [0, 1, 0]})
+    pose("raise_top", None, {**FLAT, **LEGS, "neck": {"flexion": -4}, "upper_arm": {"flexion": 168, "abduction": 6}, "forearm": {"flexion": 4}, "radius": {"supination": -85}}, hold=FEET, reach=["thigh"])
+    onfeet("raise_top", faces=IN, bone={"upper_arm_r>hand_r": [-.06, 1, .02], "upper_arm_l>hand_l": [.06, 1, .02], "spine_01>neck_01": [0, 1, 0]})
+    there("arms_overhead", "raise_low", "raise_top", t=(.5, 2.4, 4.4), mid="raise_mid")

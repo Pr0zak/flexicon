@@ -12,7 +12,7 @@
 
 | With dumbbells | With body weight | Yoga and stretching | 3D figures made | Planned |
 |:-:|:-:|:-:|:-:|:-:|
-| 41 | 7 | 21 | **69** | 327 |
+| 41 | 7 | 22 | **70** | 327 |
 
 <!-- /counts -->
 

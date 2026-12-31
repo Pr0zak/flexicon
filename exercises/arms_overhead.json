@@ -1,0 +1,62 @@
+{
+  "id": "arms_overhead",
+  "title": "Raised arms pose",
+  "also_called": [
+    "Urdhva Hastasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From mountain pose, the arms sweep out to the sides and up until they reach overhead with the palms facing each other.",
+  "catalogs": {},
+  "view": [
+    20,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "trapezius_upper",
+      "serratus_anterior"
+    ],
+    "assists": [
+      "trapezius_lower"
+    ],
+    "holds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/upward-salute/"
+    },
+    {
+      "url": "https://rte.ie/lifestyle/living/2017/1024/914795-yoga-pose-of-the-month-urdhva-hastasana"
+    },
+    {
+      "url": "https://yogauonline.com/pose-library/yoga-pose-primer-upward-hands-pose-urdvha-hastasana"
+    },
+    {
+      "url": "https://www.prathamyoga.com/blog/urdhva-hastasana"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-practice-teaching-tips/yoga-anatomy/dr-ray-long-stabilizing-the-shoulders-in-downward-dog-and-upward-hands-pose/"
+    }
+  ],
+  "disputed": [
+    "Palms facing each other, as here, or touching.",
+    "Shoulder blades lifted, or drawn down the back.",
+    "The sources name the muscles that turn the shoulder blades, but not the shoulder muscles that lift the arms."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

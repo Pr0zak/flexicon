@@ -4,14 +4,14 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 
 | | Number |
 |---|---|
-| With a 3D figure | 69 |
-| – ready, no known faults | 22 |
+| With a 3D figure | 70 |
+| – ready, no known faults | 23 |
 | – ready, small faults listed | 46 |
 | – needs redrawing | 1 |
 | Sources agree | 7 |
-| Sources agree on the movement, differ on details | 58 |
+| Sources agree on the movement, differ on details | 59 |
 | Not confirmed by any source | 4 |
-| Needs a second review (made, not reviewed by anyone yet) | 21 |
+| Needs a second review (made, not reviewed by anyone yet) | 22 |
 | Not made yet | 327 |
 
 **What the checks are.** *Sources*: published pages and studies were opened and compared with the movement and the muscles. *Reviews*: an AI model looked at pictures of each figure and gave a verdict; the last verdict is shown. *Model checks*: the figure's own rules on joints, contact, feet and balance. [Report a mistake or help out](CONTRIBUTING.md).
@@ -90,6 +90,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Low lunge](#low_lunge) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/low-lunge/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/low-lunge-pose/ "yogauonline.com") |
 | [Mountain pose](#mountain_pose) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/mountain-pose/ "yogajournal.com") [2](https://health.clevelandclinic.org/mountain-pose "health.clevelandclinic.org") [3](https://www.yogabasics.com/asana/mountain/ "yogabasics.com") [4](https://yogauonline.com/yoga-poses/mountain-pose/ "yogauonline.com") |
 | [Plank pose](#plank_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment, feet | [1](https://www.yogajournal.com/poses/plank-pose/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/plank-pose/ "yogauonline.com") [3](https://www.yogaeasy.com/artikel/plank-pose "yogaeasy.com") |
+| [Raised arms pose](#arms_overhead) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/upward-salute/ "yogajournal.com") [2](https://rte.ie/lifestyle/living/2017/1024/914795-yoga-pose-of-the-month-urdhva-hastasana "rte.ie") [3](https://yogauonline.com/pose-library/yoga-pose-primer-upward-hands-pose-urdvha-hastasana "yogauonline.com") [4](https://www.prathamyoga.com/blog/urdhva-hastasana "prathamyoga.com") [5](https://yogauonline.com/yoga-practice-teaching-tips/yoga-anatomy/dr-ray-long-stabilizing-the-shoulders-in-downward-dog-and-upward-hands-pose/ "yogauonline.com") |
 | [Reclined spinal twist](#reclined_twist) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.yogapedia.com/yoga-poses/supine-spinal-twist-pose/11/11132 "yogapedia.com") [2](https://www.artofliving.org/us-en/supine-spinal-twist-supta-matsyendrasana "artofliving.org") [3](https://www.yogajournal.com/practice/beginners/yoga-poses-you-can-practice-while-lying-on-your-back/ "yogajournal.com") [4](https://www.yogamatters.com/blogs/pose-library/supine-twist-supta-matsyendrasana "yogamatters.com") [5](https://runningmagazine.ca/?p=27828 "runningmagazine.ca") [6](https://yinyoga.com/yinsights/reclining-twist "yinyoga.com") |
 | [Seated forward bend](#seated_fold) | Ready | Sources agree | AI: small fault | All passed | [1](https://www.yogajournal.com/poses/seated-forward-bend/ "yogajournal.com") [2](https://yogauonline.com/?p=864 "yogauonline.com") |
 | [Sphinx pose](#sphinx) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/sphinx-pose/ "yogajournal.com") [2](https://www.yogabasics.com/asana/sphinx/ "yogabasics.com") [3](https://www.yogaeasy.com/artikel/sphinx-pose "yogaeasy.com") |
@@ -760,6 +761,17 @@ From hands and knees one leg after the other steps back. The body is held in one
 - Sources disagree: Two sources start on hands and knees, one steps back from a standing forward bend.
 - Sources disagree: One source also lists the biceps and the hamstrings as working. They are not coloured.
 - Sources disagree: The sources say shoulders, core and legs without naming every muscle; the muscles shown are a reading of those words.
+
+<a id="arms_overhead"></a>
+### Raised arms pose
+
+From mountain pose, the arms sweep out to the sides and up until they reach overhead with the palms facing each other.
+
+[See it](https://pr0zak.github.io/flexicon/#arms_overhead) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#arms_overhead)
+
+- Sources disagree: Palms facing each other, as here, or touching.
+- Sources disagree: Shoulder blades lifted, or drawn down the back.
+- Sources disagree: The sources name the muscles that turn the shoulder blades, but not the shoulder muscles that lift the arms.
 
 <a id="reclined_twist"></a>
 ### Reclined spinal twist
