@@ -1,0 +1,60 @@
+{
+  "id": "dumbbell_deadlift",
+  "title": "Dumbbell deadlift",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell at each side. The hips and knees bend and the straight back leans forward until the dumbbells are beside the shins near the floor, then the body stands up again.",
+  "catalogs": {},
+  "view": [
+    60,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "erector_spinae"
+    ],
+    "assists": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "rectus_femoris",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "soleus"
+    ],
+    "holds": [
+      "trapezius_upper",
+      "trapezius_middle",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/dumbbell-deadlift/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-deadlift/"
+    }
+  ],
+  "disputed": [
+    "One source starts with the dumbbells on the floor in front of the feet and sets them down each time; the other starts standing and lowers them close to the floor. The figure holds them at the sides, which the first source names as a common way.",
+    "One source counts the lower back as a main muscle, the other as a helper."
+  ],
+  "open": [
+    "The plates stop 10 cm above the floor.",
+    "Only two published instructions could be opened, and no measured (EMG) study."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

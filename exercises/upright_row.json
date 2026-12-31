@@ -1,0 +1,58 @@
+{
+  "id": "upright_row",
+  "title": "Dumbbell upright row",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the dumbbells in front of the thighs, palms facing back. The elbows lead up and out to the sides until the dumbbells are at chest height, then lower.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Dumbbell_Upright_Row"
+    ]
+  },
+  "view": [
+    20,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral",
+      "deltoid_anterior",
+      "trapezius_upper"
+    ],
+    "assists": [
+      "deltoid_posterior",
+      "rhomboids",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/upright-rows/dumbbell-upright-row/"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/upright-rows"
+    },
+    {
+      "url": "https://barbend.com/upright-row-dumbbell"
+    }
+  ],
+  "disputed": [
+    "Height: one source says mid-chest or shoulder height, another collarbone height with the elbows not much above the shoulders.",
+    "One source also names the triceps; the others do not.",
+    "The sources list the muscles without ranking them; main and helping roles here follow the source that says the shoulders and the trapezius do most of the work."
+  ],
+  "open": [
+    "The plates press 6 mm into the chest at the top.",
+    "No measured (EMG) study was opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

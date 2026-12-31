@@ -1,0 +1,69 @@
+{
+  "id": "dumbbell_squat",
+  "title": "Dumbbell squat",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell hanging at each side. The hips and knees bend until the thighs are about level, then straighten again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Squat"
+    ]
+  },
+  "view": [
+    40,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "rectus_femoris",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "soleus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "quadratus_lumborum",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/dumbbell-squat/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-squat/"
+    },
+    {
+      "url": "https://barbend.com/dumbbell-squat/"
+    }
+  ],
+  "disputed": [
+    "Depth: one source says as deep as possible, one at least until the thighs are level, one until the hips are below the knees.",
+    "One source counts the adductors and the lower back as main muscles; another calls the hamstrings and the trunk muscles helpers that steady the body."
+  ],
+  "open": [
+    "The squat stops with the thighs about level, the least depth the sources give.",
+    "The plates overlap the thighs by up to 18 mm on the way down and up.",
+    "No measured (EMG) study was opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

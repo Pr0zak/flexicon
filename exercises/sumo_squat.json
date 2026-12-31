@@ -1,0 +1,68 @@
+{
+  "id": "sumo_squat",
+  "title": "Dumbbell sumo squat",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the feet wide apart and turned out, one dumbbell hanging from both hands between the legs. The knees bend out over the toes until the thighs are about level, then straighten again.",
+  "catalogs": {},
+  "view": [
+    25,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "rectus_femoris"
+    ],
+    "assists": [
+      "gluteus_maximus",
+      "adductor_magnus",
+      "adductor_longus",
+      "adductor_brevis",
+      "pectineus",
+      "gracilis",
+      "soleus"
+    ],
+    "holds": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-sumo-squat/"
+    },
+    {
+      "url": "https://legionathletics.com/sumo-squat"
+    },
+    {
+      "url": "https://fitnessvolt.com/24055/dumbbell-sumo-squat/"
+    }
+  ],
+  "disputed": [
+    "Main muscle: the front of the thigh in one source, the buttocks in another.",
+    "Trunk: two sources keep it upright, one lets it lean forward about 30 degrees."
+  ],
+  "open": [
+    "The trunk leans 36 degrees forward at the bottom, more than any source describes, so that the weight stays over the feet.",
+    "The thighs stop about 15 degrees above level; the sources say level.",
+    "The hands are open under the top plate; the fingers do not wrap round the dumbbell.",
+    "Standing, the arms point about 20 degrees forward to keep the dumbbell clear of the hips.",
+    "No measured (EMG) study was opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
