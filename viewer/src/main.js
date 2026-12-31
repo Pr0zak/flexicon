@@ -9,7 +9,7 @@ const MARK = { good: ["is-good", "m-dot"], warn: ["is-warn", "m-tri"], bad: ["is
 const VIEW_MARK = { ready: "good", faults: "warn", redraw: "bad" };
 const base = new URL((q.get("data") ?? "./").replace(/\/?$/, "/"), location.href);
 if (q.get("theme")) root.dataset.theme = q.get("theme") === "dark" ? "dark" : "light";
-let playing = !matchMedia("(prefers-reduced-motion: reduce)").matches, slow = false, t = 0, last = 0, on = null, side = 0, catalog, figure, asked = 0, clock = "", only = null, need = 2, wanted = "", shownX = null;   // need: frames still to draw while nothing moves
+let playing = !matchMedia("(prefers-reduced-motion: reduce)").matches, slow = false, t = 0, last = 0, on = null, side = 0, catalog, figure, asked = 0, clock = "", only = null, need = 2, wanted = "", shownX = null, mix = null;   // need: frames still to draw while nothing moves
 
 const play = (v) => { playing = v; need = 2; const b = $("play"); (b.querySelector("span") ?? b).textContent = v ? "Pause" : "Play"; b.dataset.playing = v ? "1" : "0"; };
 const get = async (path, kind) => { const r = await fetch(new URL(path, base)); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r[kind](); };
@@ -139,7 +139,7 @@ async function pick(id) {
   const slowly = setTimeout(() => { if (mine === asked && !$("wait")) $("c").after(el("div", { id: "wait", role: "status" }, "Loading the figure…")); }, 250);   // said only when it takes a moment
   let motion; try { motion = await get(x.motion, "json"); } finally { clearTimeout(slowly); }
   if (mine !== asked) return;
-  on = { ...motion, id: x.id, use: x.muscles, camera: [...x.view, motion.reach * 1.75, ...motion.centre] }; on.view = on.camera; t = 0; side = 0; only = null; figure.open(on); pressed(0); need = 2;
+  on = { ...motion, id: x.id, use: x.muscles, camera: [...x.view, motion.reach * 1.75, ...motion.centre] }; on.view = on.camera; t = 0; side = 0; only = null; figure.open(on); mix?.(x.id); pressed(0); need = 2;
   const at = on.checkAt ?? []; $("marks")?.replaceChildren(...at.map((s) => { const i = document.createElement("i"); i.style.setProperty("--x", s / on.duration); return i; }));
   for (const [k, b] of [$("to0"), $("to1")].entries()) if (b) b.hidden = at[k] == null;
   $("wait")?.remove();
@@ -220,7 +220,7 @@ try {
   const [c, meta, glb] = await Promise.all([get("catalog.json", "json"), get("model/meta.json", "json"), get("model/figure.glb", "arrayBuffer")]);
   catalog = c; const taken = new Set(); catalog.planned = (c.planned ?? []).map((p) => { let id = slug(p.title); while (taken.has(id)) id += "_2"; taken.add(id); return { ...p, id }; });
   catalog.all = [...c.exercises, ...catalog.planned].sort((a, b) => a.title.localeCompare(b.title, "en", { numeric: true, sensitivity: "base" })); figure = new Figure($("c"), meta); await figure.load(glb);
-  if (!embed && inSeason(q)) glasses(figure.bones.head);
+  if (!embed && inSeason(q)) mix = glasses(figure.bones.head);
   new ResizeObserver(() => { const r = $("c").parentElement.getBoundingClientRect(); if (r.width && r.height) { figure.size(r.width, r.height); need = 2; } }).observe($("c").parentElement);
   figure.ctl.addEventListener("change", () => { need = 2; });
   if (!embed) page();
