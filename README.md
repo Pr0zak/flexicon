@@ -7,7 +7,14 @@
 
 ## What is in it
 
-<!-- counts -->67 exercises have a 3D figure: 41 with dumbbells, 7 with body weight and 19 yoga poses and stretches. Another 329 are listed as not made yet.<!-- /counts -->
+<!-- counts -->
+
+| With dumbbells | With body weight | Yoga and stretching | 3D figures made | Planned |
+|:-:|:-:|:-:|:-:|:-:|
+| 41 | 7 | 19 | **67** | 329 |
+
+<!-- /counts -->
+
 The viewer lists them all from A to Z with their status. Each figure has
 
 - an animation you can turn, slow down and stop;
@@ -15,9 +22,9 @@ The viewer lists them all from A to Z with their status. Each figure has
 - links to the pages and studies it was compared with, and where those disagree;
 - the faults that are known, measured where possible.
 
-## Help make it correct
+## Community feedback and involvement
 
-The figures and their muscle lists are a first version, made by script and AI models from published sources. They get more correct through the people who use them. In the [viewer](https://pr0zak.github.io/flexicon/), with no account:
+Flexicon is corrected and extended by the people who use it. The figures and their muscle lists are a first version, made by script and AI models from published sources, and every one of them is open to feedback. In the [viewer](https://pr0zak.github.io/flexicon/), with no account:
 
 - **Give feedback** under an exercise when a movement, a muscle, a text or a source looks wrong. Tick what it is and add a line if you like.
 - **If you are a trainer, physiotherapist or yoga teacher**, tick the box for that in the same panel and give a verdict. A review by a qualified person is shown with the exercise.
