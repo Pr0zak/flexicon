@@ -50,10 +50,27 @@ function describe(x) {
   $("pick").value = x.id;
   for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + x.id; a.toggleAttribute("aria-current", now); if (now) a.scrollIntoView({ block: "nearest" }); }
 }
+// Exercises that are listed but have no figure yet: the page says so in place of the figure
+const slug = (title) => "todo-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
+function absent(p) {
+  $("name").textContent = p.title; $("group").textContent = "Not made yet"; document.title = `${p.title} · Flexicon`;
+  $("movement").textContent = "This exercise has no 3D figure yet. Nothing about it has been checked here and it has no sources.";
+  $("roles").replaceChildren();
+  const facts = [["3D view", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Qualified person", "Not reviewed yet"], ["Model checks", "None yet"]];
+  $("status").replaceChildren(...facts.flatMap(([k, v]) => [el("dt", {}, k), el("dd", { className: MARK.info[0] }, mark("info"), el("span", {}, v))]));
+  for (const k of ["open", "disputed"]) $(k + "box").hidden = true;
+  items("sources", ["None yet"]); $("report").textContent = "Ask for this exercise";
+  $("report").href = `${catalog.home}/issues/new?template=request.yml&title=${encodeURIComponent("Exercise: " + p.title)}`;
+  $("pick").value = p.id; for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + p.id; a.toggleAttribute("aria-current", now); if (now) a.scrollIntoView({ block: "nearest" }); }
+  play(false); document.body.dataset.todo = "1";
+  if (!$("none")) $("c").after(el("div", { id: "none", role: "status" }, "No 3D figure yet"));
+}
 async function pick(id) {
-  const x = catalog.exercises.find((e) => e.id === id) ?? (embed ? null : catalog.exercises[0]), mine = ++asked;
+  const todo = embed ? null : catalog.planned.find((p) => p.id === id), mine = ++asked;
+  if (todo) { if (!on) await pick(catalog.exercises[0].id); asked = mine; absent(todo); return; }
+  const x = catalog.exercises.find((e) => e.id === id) ?? (embed ? null : catalog.exercises[0]);
   if (!x) throw new Error("this exercise is not in the catalogue");
-  if (!embed) describe(x);
+  if (!embed) { describe(x); $("none")?.remove(); delete document.body.dataset.todo; $("report").textContent = "Report a problem"; }
   const motion = await get(x.motion, "json"); if (mine !== asked) return;
   on = { ...motion, id: x.id, use: x.muscles, camera: [...x.view, motion.reach * 1.75, ...motion.centre] }; on.view = on.camera; t = 0; side = 0; only = null; figure.open(on); pressed(0);
   const at = on.checkAt ?? []; $("marks")?.replaceChildren(...at.map((s) => { const i = document.createElement("i"); i.style.setProperty("--x", s / on.duration); return i; }));
@@ -65,6 +82,8 @@ function list() {
   const text = (e) => [e.title, e.group, ...Object.values(e.muscle_names)].join(" ").toLowerCase(), said = { ready: "no known faults", faults: "small faults listed", redraw: "needs redrawing" };
   const rows = [...groups].flatMap(([g, all]) => { const hit = all.filter((e) => words.every((w) => text(e).includes(w))); if (!hit.length) return [];
     return [el("h3", {}, g, el("span", {}, String(hit.length))), ...hit.map((e) => { const a = el("a", { href: "#" + e.id }, mark(VIEW_MARK[e.status.view] ?? "info"), e.title, el("span", { className: "sr" }, ", " + (said[e.status.view] ?? e.status.view_text))); a.toggleAttribute("aria-current", e.id === $("pick").value); return a; })]; });
+  const todo = catalog.planned.filter((p) => words.every((w) => (p.title + " not made yet").toLowerCase().includes(w)));
+  if (todo.length) rows.push(el("h3", {}, "Not made yet", el("span", {}, String(todo.length))), ...todo.map((p) => { const a = el("a", { href: "#" + p.id }, mark("info"), p.title, el("span", { className: "sr" }, ", not made yet")); a.toggleAttribute("aria-current", p.id === $("pick").value); return a; }));
   $("list").replaceChildren(...(rows.length ? rows : [el("p", { className: "none" }, `No exercise matches “${$("find").value.trim()}”.`)]));
 }
 const fail = (e) => { let w = $("wait"); if (!w) { w = el("div", { id: "wait" }); $("c").after(w); } w.setAttribute("role", "alert"); w.dataset.error = "1"; w.textContent = "The 3D figure could not be shown: " + e.message; };
@@ -94,6 +113,7 @@ function page() {                           // everything the embed does not hav
     themed(); };
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", themed); themed();
   $("credit").textContent = catalog.credit; for (const e of catalog.exercises) { let g = [...$("pick").children].find((o) => o.label === e.group); if (!g) $("pick").append(g = el("optgroup", { label: e.group })); g.append(new Option(e.title, e.id)); }
+  if (catalog.planned.length) { const g = el("optgroup", { label: "Not made yet" }); $("pick").append(g); for (const p of catalog.planned) g.append(new Option(p.title, p.id)); }
   const go = (id) => { location.hash = id; }, near = (d) => { const all = catalog.exercises, i = all.findIndex((e) => e.id === $("pick").value); go(all[(i + d + all.length) % all.length].id); };
   $("pick").onchange = (e) => go(e.target.value); $("prev").onclick = () => near(-1); $("next").onclick = () => near(1);
   $("find").oninput = list; list();
@@ -113,7 +133,7 @@ function page() {                           // everything the embed does not hav
 try {
   if (base.origin !== location.origin) throw new Error("data must come from the same site");
   const [c, meta, glb] = await Promise.all([get("catalog.json", "json"), get("model/meta.json", "json"), get("model/figure.glb", "arrayBuffer")]);
-  catalog = c; figure = new Figure($("c"), meta); await figure.load(glb);
+  catalog = c; const taken = new Set(); catalog.planned = (c.planned ?? []).map((p) => { let id = slug(p.title); while (taken.has(id)) id += "_2"; taken.add(id); return { ...p, id }; }); figure = new Figure($("c"), meta); await figure.load(glb);
   new ResizeObserver(() => { const r = $("c").parentElement.getBoundingClientRect(); if (r.width && r.height) figure.size(r.width, r.height); }).observe($("c").parentElement);
   if (!embed) page();
   await pick(embed ? q.get("e") : location.hash.slice(1)); $("wait")?.remove(); play(playing); if ($("hint")) $("hint").hidden = false; document.body.dataset.ready = "1";

@@ -80,8 +80,9 @@ h2{font-size:1.6rem;line-height:1.2;font-weight:650;letter-spacing:-.015em;text-
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
 canvas:active{cursor:grabbing}
 canvas:focus-visible{outline-offset:-2px}
-#wait{position:absolute;inset:0;display:grid;place-items:center;background:var(--stage);color:var(--dim);padding:24px;text-align:center}
+#wait,#none{position:absolute;inset:0;display:grid;place-items:center;background:var(--stage);color:var(--dim);padding:24px;text-align:center}
 #wait[data-error]{color:var(--ink)}
+body[data-todo] .bar,body[data-todo] #hint,body[data-todo] #roles~.note{display:none}
 #hint{position:absolute;right:10px;bottom:8px;color:var(--dim);font-size:.8rem;pointer-events:none}
 .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px}
 .bar+.bar{padding-top:0;padding-bottom:12px}
@@ -155,7 +156,7 @@ article li+li{margin-top:4px}
 <div class="picker"><button id="prev" class="icon" aria-label="Previous exercise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><select id="pick" aria-label="Exercise"></select><button id="next" class="icon" aria-label="Next exercise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <div class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="find" type="search" placeholder="Find by name or muscle" aria-label="Find an exercise by name or muscle" autocomplete="off"></div>
 <div id="list"></div>
-<p class="key"><span><span class="m m-dot is-good"></span>No known faults</span><span><span class="m m-tri is-warn"></span>Small faults listed</span><span><span class="m m-dia is-bad"></span>Needs redrawing</span></p>
+<p class="key"><span><span class="m m-dot is-good"></span>No known faults</span><span><span class="m m-tri is-warn"></span>Small faults listed</span><span><span class="m m-dia is-bad"></span>Needs redrawing</span><span><span class="m m-ring is-info"></span>Not made yet</span></p>
 </nav>
 <div>
 <div class="title"><h2 id="name"></h2><span id="group"></span></div>
