@@ -4,14 +4,14 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 
 | | Number |
 |---|---|
-| With a 3D figure | 85 |
+| With a 3D figure | 86 |
 | – ready, no known faults | 25 |
-| – ready, small faults listed | 59 |
+| – ready, small faults listed | 60 |
 | – needs redrawing | 1 |
 | Sources agree | 11 |
-| Sources agree on the movement, differ on details | 70 |
+| Sources agree on the movement, differ on details | 71 |
 | Not confirmed by any source | 4 |
-| Needs a second review (made, not reviewed by anyone yet) | 37 |
+| Needs a second review (made, not reviewed by anyone yet) | 38 |
 | Not made yet | 312 |
 
 **What the checks are.** *Sources*: published pages and studies were opened and compared with the movement and the muscles. *Reviews*: an AI model looked at pictures of each figure and gave a verdict; the last verdict is shown. *Model checks*: the figure's own rules on joints, contact, feet and balance. [Report a mistake or help out](CONTRIBUTING.md).
@@ -109,6 +109,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Staff pose](#staff_pose) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/staff-pose/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/staff-pose/ "yogauonline.com") [3](https://yogainternational.com/article/view/dandasana-the-staff-pose "yogainternational.com") [4](https://www.yogabasics.com/asana/staff/ "yogabasics.com") [5](https://www.yogaeasy.com/artikel/staff-pose "yogaeasy.com") [6](https://health.clevelandclinic.org/yoga-poses-improve-flexibility "health.clevelandclinic.org") |
 | [Standing forward fold](#forward_fold) | Ready | Sources agree | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/standing-forward-bend/ "yogajournal.com") [2](https://www.yogabasics.com/asana/standing-forward-fold/ "yogabasics.com") [3](https://yogainternational.com/article/view/standing-forward-bend "yogainternational.com") [4](https://yogauonline.com/yoga-poses/standing-forward-bend/ "yogauonline.com") [5](https://www.yogaeasy.com/artikel/standing-forward-bend "yogaeasy.com") [6](https://health.clevelandclinic.org/yoga-for-beginners "health.clevelandclinic.org") |
 | [Standing half forward bend](#half_forward_bend) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/standing-half-forward-bend/ "yogajournal.com") [2](https://www.yogaeasy.com/artikel/half-standing-forward-bend "yogaeasy.com") [3](https://yogainternational.com/article/view/standing-forward-bend/ "yogainternational.com") [4](https://www.yogabasics.com/asana/half-forward-fold/ "yogabasics.com") |
+| [Sun salutation A](#sun_salutation_a) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Made from checked poses | [1](https://www.onepeloton.com/blog/sun-salutations "onepeloton.com") [2](https://practicingashtanga.com/surya-namaskara-a/ "practicingashtanga.com") [3](https://rajyogarishikesh.com/sun-salutation-a-surya-namaskara-a.html "rajyogarishikesh.com") [4](https://pranayoga.co.in/asana/surya-namaskar-a-ashtanga-yoga/ "pranayoga.co.in") [5](https://downunderyoga.com/blog-voices/learning-to-count-ashtanga-led-primary "downunderyoga.com") [6](https://www.yogajournal.com/practice/sun-salutation-surya-namaskar/ "yogajournal.com") |
 | [Thread the needle](#thread_the_needle) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: contact with floor and equipment, feet, balance | [1](https://www.yogamatters.com/blogs/pose-library/thread-the-needle-pose-parsva-balasana "yogamatters.com") [2](https://gaia.com/article/thread-needle-pose-parsva-balasana "gaia.com") [3](https://samarpanphysioclinic.com/?p=77449 "samarpanphysioclinic.com") [4](https://www.hingehealth.com/gb/en/resources/articles/thread-the-needle/ "hingehealth.com") [5](https://www.rehabhero.ca/exercise/thread-the-needle "rehabhero.ca") [6](https://us.physitrack.com/home-exercise-video/%2522thread-the-needle%2522-thoracic-rotation "us.physitrack.com") [7](https://www.yogapedia.com/definition/7344/thread-the-needle-pose "yogapedia.com") |
 | [Tree pose](#tree_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/tree-pose-2/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/tree-pose/ "yogauonline.com") |
 | [Triangle pose](#triangle_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: feet | [1](https://www.yogajournal.com/poses/extended-triangle-pose/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/triangle-pose/ "yogauonline.com") [3](https://www.yogaeasy.com/artikel/triangle-pose "yogaeasy.com") [4](https://www.yogabasics.com/asana/triangle/ "yogabasics.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC6134746/ "pmc.ncbi.nlm.nih.gov") |
@@ -998,6 +999,19 @@ From the standing forward fold, the trunk lifts until it is level with a long ba
 
 - Fault: The palms stay about 3 cm off the shins.
 - Sources disagree: Where the hands go: the floor or blocks beside the feet, the shins as here, or the thighs.
+
+<a id="sun_salutation_a"></a>
+### Sun salutation A
+
+A round of poses that flow into each other: from standing, arms up, fold, half bend, back to plank, four-limbed staff, upward-facing dog, downward dog, and forward again to standing.
+
+[See it](https://pr0zak.github.io/flexicon/#sun_salutation_a) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#sun_salutation_a)
+
+- Fault: Downward dog is held for about 3 seconds; the sources hold it for about five breaths.
+- Fault: The feet slide a little between plank, four-limbed staff and the two dogs.
+- Sources disagree: Some versions go from the half bend straight to the four-limbed staff pose, without the plank as a step of its own.
+- Sources disagree: Stepping back and forward one foot at a time, as here, or jumping.
+- Sources disagree: Breathing out or in while stepping back to the plank.
 
 <a id="thread_the_needle"></a>
 ### Thread the needle

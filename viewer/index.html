@@ -101,6 +101,7 @@ canvas:focus-visible{outline-offset:-2px}
 #wait,#none{position:absolute;inset:0;display:grid;place-items:center;background:var(--stage);color:var(--dim);padding:24px;text-align:center}
 #wait{align-content:center;gap:12px}#wait[data-error]{color:var(--ink)}
 body[data-todo] .bar,body[data-todo] #hint,body[data-todo] #roles~.note{display:none}
+@media(max-width:700px){#steps:not([hidden]){flex-wrap:nowrap!important;overflow-x:auto;padding-bottom:6px!important}#steps li{flex:none}}#steps[hidden]{display:none!important}#steps{list-style:none;margin:12px 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px}#steps button{min-height:40px;padding:4px 12px;flex-direction:column;align-items:flex-start;gap:0;line-height:1.25}#steps small{color:var(--dim);font-size:.8rem;font-weight:400}#steps button[aria-current]{background:var(--tint);border-color:var(--accent);color:var(--accent)}#steps button[aria-current] small{color:inherit}
 #hint{position:absolute;right:10px;bottom:8px;color:var(--dim);font-size:.8rem;pointer-events:none}
 .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px}
 .bar+.bar{padding-top:0;padding-bottom:12px}
@@ -197,6 +198,7 @@ article li+li{margin-top:4px}
 <span class="spacer"></span><div class="seg" role="group" aria-label="Go to"><button id="to0" aria-label="Go to the start position">Start</button><button id="to1" aria-label="Go to the end position">End</button></div><button id="slow" aria-pressed="false">Half speed</button></div>
 </div>
 <p id="movement"></p>
+<ol id="steps" hidden></ol>
 <ul id="roles"></ul>
 <p class="note">The colours show which muscles the sources name, not how hard they work. Select a row to colour only those muscles.</p>
 </div>

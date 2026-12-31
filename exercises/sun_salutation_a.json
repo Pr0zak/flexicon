@@ -1,0 +1,58 @@
+{
+  "id": "sun_salutation_a",
+  "title": "Sun salutation A",
+  "also_called": [
+    "Surya Namaskar A"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A round of poses that flow into each other: from standing, arms up, fold, half bend, back to plank, four-limbed staff, upward-facing dog, downward dog, and forward again to standing.",
+  "catalogs": {},
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": []
+  },
+  "sources": [
+    {
+      "url": "https://www.onepeloton.com/blog/sun-salutations"
+    },
+    {
+      "url": "https://practicingashtanga.com/surya-namaskara-a/"
+    },
+    {
+      "url": "https://rajyogarishikesh.com/sun-salutation-a-surya-namaskara-a.html"
+    },
+    {
+      "url": "https://pranayoga.co.in/asana/surya-namaskar-a-ashtanga-yoga/"
+    },
+    {
+      "url": "https://downunderyoga.com/blog-voices/learning-to-count-ashtanga-led-primary"
+    },
+    {
+      "url": "https://www.yogajournal.com/practice/sun-salutation-surya-namaskar/"
+    }
+  ],
+  "disputed": [
+    "Some versions go from the half bend straight to the four-limbed staff pose, without the plank as a step of its own.",
+    "Stepping back and forward one foot at a time, as here, or jumping.",
+    "Breathing out or in while stepping back to the plank."
+  ],
+  "open": [
+    "Downward dog is held for about 3 seconds; the sources hold it for about five breaths.",
+    "The feet slide a little between plank, four-limbed staff and the two dogs."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 0,
+    "failed": []
+  },
+  "reviews": []
+}

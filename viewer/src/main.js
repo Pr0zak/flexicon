@@ -14,7 +14,7 @@ let playing = !matchMedia("(prefers-reduced-motion: reduce)").matches, slow = fa
 const play = (v) => { playing = v; need = 2; const b = $("play"); (b.querySelector("span") ?? b).textContent = v ? "Pause" : "Play"; b.dataset.playing = v ? "1" : "0"; };
 const get = async (path, kind) => { const r = await fetch(new URL(path, base)); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r[kind](); };
 const items = (id, texts) => $(id).replaceChildren(...texts.map((x) => el("li", {}, x)));
-const current = (a, now) => { if (now) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); };
+const current = (a, now, kind = "page") => { if (now) a.setAttribute("aria-current", kind); else a.removeAttribute("aria-current"); };
 const mark = (kind) => el("span", { className: `m ${MARK[kind][1]} ${MARK[kind][0]}` });
 function link(url) { const a = document.createElement("a"), u = new URL(url); a.href = /^https?:$/.test(u.protocol) ? u.href : "#"; a.textContent = u.hostname.replace(/^www\./, "") + (u.pathname + u.search).slice(0, 80); a.rel = "noopener nofollow"; return a; }
 const views = () => { const [a, e, ...r] = on.camera; return [on.camera, [0, 8, ...r], [a < 0 ? -90 : 90, 8, ...r], [180, 8, ...r]]; };
@@ -33,19 +33,35 @@ function colour(role) {                     // one role only, or all of them
   if ($("roles")) { $("roles").toggleAttribute("data-only", !!role); for (const b of $("roles").querySelectorAll("button")) b.setAttribute("aria-pressed", b.dataset.role === role); }
 }
 
-function describe(x) {
-  shownX = x; feedback(false, true);
-  $("name").textContent = x.title; $("group").textContent = [x.group, ...(x.also_called ?? [])].join(" · "); $("movement").textContent = x.movement; document.title = `${x.title} · Flexicon`;
+// A sequence: the step that is on now gives the figure its colours and the page its muscles
+let stage = -1; const known = (id) => catalog.exercises.find((e) => e.id === id);
+function muscles(x) {
   $("roles").removeAttribute("data-only");
   $("roles").replaceChildren(...Object.keys(LABEL).filter((r) => x.muscle_names[r]).map((r) => {
     const i = el("span", { className: "swatch" }), b = el("button", { type: "button", className: "role" }, i, el("span", {}, el("b", {}, LABEL[r] + ": "), x.muscle_names[r]));
-    i.style.background = `rgb(${ROLE[r]})`; b.dataset.role = r; b.setAttribute("aria-pressed", "false"); b.onclick = () => { if (on?.id === x.id) colour(only === r ? null : r); }; return el("li", {}, b); }));
+    i.style.background = `rgb(${ROLE[r]})`; b.dataset.role = r; b.setAttribute("aria-pressed", "false"); b.onclick = () => { if (on) colour(only === r ? null : r); }; return el("li", {}, b); }));
+}
+function steps() {                          // the buttons of a sequence, one for each step
+  const box = $("steps"); stage = -1; if (!box) return; box.hidden = !on?.steps; if (!on?.steps) { box.replaceChildren(); return; }
+  box.replaceChildren(...on.steps.map((s, i) => { const x = known(s.exercise), b = el("button", { type: "button" }, x.title, el("small", {}, [x.also_called?.[0], s.breath && `breathe ${s.breath}`].filter(Boolean).join(" · ")));
+    b.onclick = () => seek((on.steps[i + 1]?.time ?? on.duration) - .2); return el("li", {}, b); }));
+}
+function stepNow() {
+  if (!on?.steps) return; let i = on.steps.findLastIndex((s) => t >= s.time); if (i < 0) i = 0; if (i === stage) return;
+  stage = i; const x = known(on.steps[i].exercise); on.use = x.muscles; only = null; figure.roles(on.use); if (embed) return;
+  muscles(x); for (const [k, b] of [...$("steps").querySelectorAll("button")].entries()) { current(b, k === i, "step"); if (k === i) { const row = $("steps"); if (row.scrollWidth > row.clientWidth) row.scrollTo({ left: b.parentElement.offsetLeft - row.offsetLeft - 12, behavior: "smooth" }); } }
+}
+
+function describe(x) {
+  shownX = x; feedback(false, true);
+  $("name").textContent = x.title; $("group").textContent = [x.group, ...(x.also_called ?? [])].join(" · "); $("movement").textContent = x.movement; document.title = `${x.title} · Flexicon`;
+  muscles(x);
   const review = x.reviews.at(-1), said = { ok: "no fault found", minor: "small fault", wrong: "objection" }, failed = x.checks.failed;
   const facts = [
     ["3D figure", x.status.view_text, VIEW_MARK[x.status.view]],
     ["Sources", x.status.verification_text, { agree: "good", unconfirmed: "warn" }[x.status.verification]],
     ["Last review", review ? `${review.by === "person" ? "Person" : "AI model"}: ${said[review.verdict]}${review.answer ? ", not upheld" : ""} ` : "Needs a second review", !review ? "warn" : review.answer ? "info" : { ok: "good", minor: "warn", wrong: "bad" }[review.verdict], review && el("span", { className: "nb" }, `(${review.date})`)],
-    ["Model checks", failed.length ? `Failed: ${failed.join(", ")}` : "All passed", failed.length ? "warn" : "good"]];
+    ["Model checks", !x.checks.passed ? "Made from checked poses" : failed.length ? `Failed: ${failed.join(", ")}` : "All passed", !x.checks.passed ? "info" : failed.length ? "warn" : "good"]];
   $("status").replaceChildren(...facts.flatMap(([k, v, kind = "info", more = ""]) => [el("dt", {}, k), el("dd", { className: MARK[kind][0] }, mark(kind), el("span", {}, v, more || ""))]));
   for (const k of ["open", "disputed"]) { $(k + "box").hidden = !x[k].length; items(k, x[k]); }
   $("disputedbox").firstElementChild.textContent = x.verification === "unconfirmed" ? "Not confirmed" : "Where sources disagree";
@@ -119,7 +135,7 @@ const slug = (title) => "todo-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "_"
 function absent(p) {
   $("name").textContent = p.title; $("group").textContent = "Not made yet"; document.title = `${p.title} · Flexicon`;
   $("movement").textContent = "This exercise has no 3D figure yet. Nothing about it has been checked here and it has no sources.";
-  $("roles").replaceChildren();
+  $("roles").replaceChildren(); $("steps").hidden = true;
   const facts = [["3D figure", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Model checks", "None yet"]];
   $("status").replaceChildren(...facts.flatMap(([k, v]) => [el("dt", {}, k), el("dd", { className: MARK.info[0] }, mark("info"), el("span", {}, v))]));
   for (const k of ["open", "disputed"]) $(k + "box").hidden = true;
@@ -139,9 +155,10 @@ async function pick(id) {
   const slowly = setTimeout(() => { if (mine === asked && !$("wait")) $("c").after(el("div", { id: "wait", role: "status" }, "Loading the figure…")); }, 250);   // said only when it takes a moment
   let motion; try { motion = await get(x.motion, "json"); } finally { clearTimeout(slowly); }
   if (mine !== asked) return;
-  on = { ...motion, id: x.id, use: x.muscles, camera: [...x.view, motion.reach * 1.75, ...motion.centre] }; on.view = on.camera; t = 0; side = 0; only = null; figure.open(on); mix?.(x.id); pressed(0); need = 2;
-  const at = on.checkAt ?? []; $("marks")?.replaceChildren(...at.map((s) => { const i = document.createElement("i"); i.style.setProperty("--x", s / on.duration); return i; }));
-  for (const [k, b] of [$("to0"), $("to1")].entries()) if (b) b.hidden = at[k] == null;
+  on = { ...motion, id: x.id, use: x.muscles, camera: [...x.view, motion.reach * 1.75, ...motion.centre] }; on.view = on.camera; t = 0; side = 0; only = null; figure.open(on); mix?.(x.id); pressed(0); need = 2; steps(); stepNow();
+  const at = on.checkAt ?? []; $("marks")?.replaceChildren(...(on.steps ? on.steps.slice(1).map((s) => s.time) : at).map((s) => { const i = document.createElement("i"); i.style.setProperty("--x", s / on.duration); return i; }));
+  for (const [k, b] of [$("to0"), $("to1")].entries()) if (b) b.hidden = at[k] == null || !!on.steps;
+  const ends = $("to0")?.parentElement; if (ends && !embed) ends.style.display = on.steps ? "none" : "";
   $("wait")?.remove();
 }
 let madeOnly = false, told;
@@ -228,7 +245,7 @@ try {
   if (!embed && shownX && (q.has("flag"))) feedback(true);
   if (!embed && q.has("ask")) askFor();       // ?ask=1 opens the form for asking for an exercise   // a link such as ?flag=1#goblet_squat opens the panel
   const loop = (now) => { const dt = Math.min((now - last) / 1000, .1); last = now; if (playing) t = (t + dt * (slow ? .5 : 1)) % on.duration;
-    if (playing || need > 0) { need--; shown(); figure.seek(t); figure.draw(); }   // nothing is drawn while nothing changes
+    if (playing || need > 0) { need--; stepNow(); shown(); figure.seek(t); figure.draw(); }   // nothing is drawn while nothing changes
     requestAnimationFrame(loop); };
   requestAnimationFrame(loop);
 } catch (e) { fail(e); }

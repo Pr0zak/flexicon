@@ -80,6 +80,9 @@ def check_motion(path, bones):
             bad.append(f"no joint called {bone}")
         if len(track) not in (1, n) or not all(unit(q) for q in track):
             bad.append(f"{bone}: needs one rotation, or one for every frame, each of length 1")
+    for s in m.get("steps", []):
+        if not (ROOT / "exercises" / f"{s.get('exercise')}.json").exists() or not 0 <= s.get("time", -1) < m["duration"] or s.get("breath", "in") not in ("in", "out"):
+            bad.append(f"a step needs a known exercise, a time and breath in or out: {s}")
     for b in m["dumbbells"]:
         if len(b["at"]) != n or len(b["turn"]) != n or not all(numbers(v, 3) for v in b["at"]) or not all(unit(q) for q in b["turn"]):
             bad.append("a dumbbell needs a place and a rotation for every frame")

@@ -63,7 +63,7 @@ def status_page(entries, planned, version):
             review = "Needs a second review" if not last else f"{'Person' if last['by'] == 'person' else 'AI'}: {VERDICT[last['verdict']]}" + (", not upheld" if last.get("answer") else "")
             links = " ".join(f"[{n}]({s['url'].replace('(', '%28').replace(')', '%29')} \"{urlsplit(s['url']).hostname.removeprefix('www.')}\")" for n, s in enumerate(e["sources"], 1)) or "None"
             failed = e["checks"]["failed"]
-            out.append(f"| [{e['title']}](#{e['id']}) | {e['status']['view_text']} | {e['status']['verification_text']} | {review} | {'All passed' if not failed else 'Failed: ' + ', '.join(failed)} | {links} |")
+            out.append(f"| [{e['title']}](#{e['id']}) | {e['status']['view_text']} | {e['status']['verification_text']} | {review} | {'Made from checked poses' if not e['checks']['passed'] else 'All passed' if not failed else 'Failed: ' + ', '.join(failed)} | {links} |")
         out.append("")
     out += ["## Open points", "", "What is known to be wrong with each figure, and where sources disagree.", ""]
     for e in entries:
