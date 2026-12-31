@@ -1,0 +1,85 @@
+{
+  "id": "goddess_pose",
+  "title": "Goddess pose",
+  "also_called": [
+    "Utkata Konasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Feet wide apart, toes turned out. Both knees bend while the trunk stays upright, and the bent arms rise to shoulder height with the palms facing each other.",
+  "catalogs": {},
+  "view": [
+    12,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "gluteus_medius",
+      "gluteus_minimus",
+      "tensor_fasciae_latae",
+      "erector_spinae",
+      "external_oblique"
+    ],
+    "stretched": [
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogabasics.com/asana/goddess-squat/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/chandra-namaskar-moon-salutations"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/10-best-yoga-poses-for-tight-hips"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-practice-teaching-tips/yoga-teaching/strong-muscles-strong-bones-plus-a-younger-brain/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-practice-teaching-tips/yoga-practice-tips/4-yoga-poses-to-build-hip-stability-and-balance/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068463/"
+    }
+  ],
+  "disputed": [
+    "How far the toes turn out: slightly or 45 degrees.",
+    "The arms: elbows bent at shoulder height, palms together or overhead."
+  ],
+  "open": [
+    "The knees point more to the front than the toes do; seen from the front they stay above the ankles.",
+    "The toes turn out 56 degrees; the source that gives a number says 45.",
+    "The heels are 70 cm apart; one source gives 3 to 4 feet (90 to 120 cm).",
+    "The thighs slope 23 degrees and the trunk leans forward 10 degrees."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

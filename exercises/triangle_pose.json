@@ -1,0 +1,89 @@
+{
+  "id": "triangle_pose",
+  "title": "Triangle pose",
+  "also_called": [
+    "Trikonasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Feet wide apart, both legs straight. The trunk tips sideways over the right leg, the right hand goes to the shin and the left arm points to the ceiling.",
+  "catalogs": {},
+  "view": [
+    4,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_l",
+      "gluteus_medius_l",
+      "external_oblique_r",
+      "internal_oblique_r"
+    ],
+    "assists": [
+      "psoas_major_r"
+    ],
+    "holds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "rectus_abdominis",
+      "quadratus_lumborum_l",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "stretched": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gluteus_maximus_r",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "gastrocnemius_lateral_l",
+      "gastrocnemius_medial_l",
+      "soleus_l",
+      "external_oblique_l",
+      "internal_oblique_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/extended-triangle-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/triangle-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/triangle-pose"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/triangle/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6134746/"
+    }
+  ],
+  "disputed": [
+    "How long the stance is.",
+    "How far the back foot turns in: from slightly to 45 degrees.",
+    "Whether the hips stay square to the side or the back hip rolls forward."
+  ],
+  "open": [
+    "The trunk stays 25 degrees above level; some sources take it to level.",
+    "The back knee slants inward more than the model's rule allows, as it does in any wide stance with the front foot turned out."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

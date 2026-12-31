@@ -1,0 +1,79 @@
+{
+  "id": "side_angle",
+  "title": "Extended side angle",
+  "also_called": [
+    "Utthita Parsvakonasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From warrior 2 with the right knee bent, the trunk tips over the right thigh and the forearm rests on it. The left arm reaches over the ear in line with the back leg.",
+  "catalogs": {},
+  "view": [
+    4,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "external_oblique"
+    ],
+    "assists": [
+      "internal_oblique"
+    ],
+    "holds": [
+      "rectus_femoris_l",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "erector_spinae_l"
+    ],
+    "stretched": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "gluteus_maximus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/extended-side-angle-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/extended-side-angle/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/extended-side-angle-variation-a/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/pose-of-the-week-extended-side-angle-pose-utthita-parsvakonasana"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068463/"
+    }
+  ],
+  "disputed": [
+    "The lower arm: forearm on the thigh, or hand on the floor or a block.",
+    "Which side of the waist works more: one source stresses the upper side, a muscle measurement found more on the lower side."
+  ],
+  "open": [
+    "The back foot rolls 5 degrees (limit 3).",
+    "The back knee slants inward more than the model's rule allows, as it does in any Warrior 2.",
+    "The front knee bends to 119 degrees; the sources ask for about 90."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

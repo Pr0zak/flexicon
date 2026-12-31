@@ -1,0 +1,71 @@
+{
+  "id": "reverse_warrior",
+  "title": "Reverse warrior",
+  "also_called": [
+    "Viparita Virabhadrasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From warrior 2 with the right knee bent, the trunk leans back over the straight left leg. The left hand rests on that leg and the right arm reaches up and over.",
+  "catalogs": {},
+  "view": [
+    4,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r"
+    ],
+    "assists": [],
+    "holds": [
+      "rectus_femoris_l",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l",
+      "external_oblique",
+      "erector_spinae_l",
+      "biceps_femoris_long",
+      "biceps_femoris_short"
+    ],
+    "stretched": [
+      "intercostals_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogabasics.com/asana/reverse-warrior/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/reverse-warrior-pose"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/stand-strong-in-your-true-self-the-mythology-and-practice-of-reverse-warrio/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068463/"
+    }
+  ],
+  "disputed": [
+    "Where to look: at the top hand, straight ahead or at the back foot.",
+    "How far down the back leg the lower hand rests."
+  ],
+  "open": [
+    "The back foot rolls 6 degrees (limit 3).",
+    "The back knee slants inward more than the model's rule allows, as it does in any Warrior 2.",
+    "The front knee bends to 130 degrees; the sources describe a thigh close to level."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

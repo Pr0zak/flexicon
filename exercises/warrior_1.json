@@ -1,0 +1,104 @@
+{
+  "id": "warrior_1",
+  "title": "Warrior 1",
+  "also_called": [
+    "Virabhadrasana I"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "One foot ahead of the other, hips and chest to the front. The right knee bends over the ankle, the left leg stays straight with the heel down, and both arms rise overhead.",
+  "catalogs": {},
+  "view": [
+    -50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "iliacus_r",
+      "psoas_major_r",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "serratus_anterior",
+      "trapezius_lower",
+      "gastrocnemius_lateral_r",
+      "gastrocnemius_medial_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "gluteus_maximus",
+      "gluteus_medius",
+      "gluteus_minimus",
+      "tensor_fasciae_latae_r",
+      "adductor_magnus",
+      "tibialis_anterior",
+      "erector_spinae",
+      "quadratus_lumborum",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ],
+    "stretched": [
+      "biceps_femoris_long_l",
+      "biceps_femoris_short_l",
+      "semitendinosus_l",
+      "semimembranosus_l",
+      "gastrocnemius_lateral_l",
+      "gastrocnemius_medial_l",
+      "soleus_l",
+      "psoas_major_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/warrior-i-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/warrior-i-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/warrior-1-pose"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/warrior-i/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8391656/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068463/"
+    }
+  ],
+  "disputed": [
+    "Whether the hips are set square to the front or may stay turned a little.",
+    "The palms: facing each other or touching."
+  ],
+  "open": [
+    "The front knee bends to 127 degrees; the sources ask for about 90.",
+    "The back foot turns out 65 degrees; two sources say 45.",
+    "The back foot rolls 4 degrees (limit 3).",
+    "The back knee slants inward more than the model's rule allows."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}
