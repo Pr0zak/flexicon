@@ -5,7 +5,7 @@
   "equipment": [
     "bodyweight"
   ],
-  "movement": "From standing, the hips fold until the trunk hangs down the front of nearly straight legs with the fingertips at the floor.",
+  "movement": "From standing, the hips fold until the trunk hangs down in front of the legs with a long back, the knees slightly bent and the fingertips on the floor.",
   "catalogs": {},
   "view": [
     70,
@@ -49,9 +49,7 @@
     "Knees straight or slightly bent.",
     "No opened source names the muscles that do the work; they name what is stretched."
   ],
-  "open": [
-    "The back rounds. The sources ask for a long spine and a fold from the hips."
-  ],
+  "open": [],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",

@@ -1,0 +1,29 @@
+{
+  "id": "half_forward_bend",
+  "title": "Standing half forward bend",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From the standing forward fold, the trunk lifts until it is level with a long back, the hands resting on the shins.",
+  "catalogs": {},
+  "view": [
+    70,
+    6
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": []
+  },
+  "sources": [],
+  "disputed": [],
+  "open": [],
+  "verification": "unconfirmed",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

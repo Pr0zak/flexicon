@@ -1,0 +1,29 @@
+{
+  "id": "mountain_pose",
+  "title": "Mountain pose",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with the feet hip-width apart. The shoulders draw back and down, the arms lengthen beside the body and the palms turn to the front.",
+  "catalogs": {},
+  "view": [
+    20,
+    4
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": []
+  },
+  "sources": [],
+  "disputed": [],
+  "open": [],
+  "verification": "unconfirmed",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

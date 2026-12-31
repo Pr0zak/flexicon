@@ -324,10 +324,11 @@ def add(g):
     between("chair_mid", "stand_tall", "chair_top", .5); onfeet("chair_mid")
     there("chair_pose", "stand_tall", "chair_top", t=(.5, 2.4, 4.6), mid="chair_mid")
     # forward fold: the hips fold until the trunk hangs down the front of nearly straight legs, the fingertips at the floor
-    pose("fold_top", None, {**FLAT, "root": {"flexion": 100}, **back(38), "neck": {"flexion": 18}, "thigh": {"flexion": 112, "abduction": 2}, "shin": {"flexion": 6}, "foot": {"dorsiflexion": 0},
-         "upper_arm": {"flexion": 120, "abduction": 4}, "forearm": {"flexion": 10}, "radius": {"supination": -150}}, hold=FEET, reach=["thigh"])
-    onfeet("fold_top", within={"shin": 8, "root": 30}, points={"fingertip_r": [-.16, .015, None], "fingertip_l": [.16, .015, None]}, bone={"forearm_r>hand_r": [0, -1, .05], "forearm_l>hand_l": [0, -1, .05]}, faces={"palm_face": [0, 0, -1], "palm_face_l": [0, 0, -1]})
-    between("fold_mid", "stand_tall", "fold_top", .5); onfeet("fold_mid", within={"shin": 8})
+    # the back stays long: the hips do the folding, the knees give a little, the elbows bend so that the fingertips rest on the floor
+    pose("fold_top", None, {**FLAT, "root": {"flexion": 124}, **back(12), "neck": {"flexion": 6}, "thigh": {"flexion": 132, "abduction": 2}, "shin": {"flexion": 12}, "foot": {"dorsiflexion": 4},
+         "upper_arm": {"flexion": 112, "abduction": 8}, "forearm": {"flexion": 40}, "radius": {"supination": -150}}, hold=FEET, reach=["thigh"])
+    onfeet("fold_top", within={"shin": 5, "root": 10, "thigh": 14}, points={"fingertip_r": [-.17, .012, .17], "fingertip_l": [.17, .012, .17]}, bone={"spine_01>neck_01": [0, -.70, .71]}, faces={"palm_face": [0, 0, -1], "palm_face_l": [0, 0, -1]})
+    between("fold_mid", "stand_tall", "fold_top", .5); onfeet("fold_mid", within={"shin": 8}, bone={"spine_01>neck_01": [0, .35, 1], "upper_arm_r>hand_r": [-.1, -1, .1], "upper_arm_l>hand_l": [.1, -1, .1]})
     there("forward_fold", "stand_tall", "fold_top", t=(.5, 2.8, 5.2), mid="fold_mid")
     arms("rdl_top", [.17, -1, .02], [.15, -1, .10], [-1, 0, 0]); arms("rdl_mid", [.16, -1, .0], [.14, -1, .06], [-1, 0, 0]); arms("rdl_low", [.14, -1, -.10], [.12, -1, -.04], [-1, 0, 0])
     arms("row_palms_in_low", [.06, -1, 0], [.04, -1, .05], [-1, 0, 0]); arms("row_palms_in_top", [.30, .30, -1], [.10, -1, .12], [-1, 0, 0])
