@@ -29,6 +29,7 @@ Then run `python3 tools/validate.py`, and `python3 tools/build.py --status-only`
 
 | Field | Meaning |
 |---|---|
+| `also_called` | Other names, such as the Sanskrit name of a yoga pose. Can be left out |
 | `movement` | What the figure does, in your own words. Don't copy text from other sites. |
 | `muscles` | `drives` (main work), `assists` (helping), `holds` (steadying), `stretched`. Names are in [model/names.json](model/names.json); add `_l` or `_r` for one side only. |
 | `sources` | Pages that were really opened and compared |

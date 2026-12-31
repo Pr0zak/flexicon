@@ -1,6 +1,9 @@
 {
   "id": "mountain_pose",
   "title": "Mountain pose",
+  "also_called": [
+    "Tadasana"
+  ],
   "group": "Yoga and stretching",
   "equipment": [
     "bodyweight"

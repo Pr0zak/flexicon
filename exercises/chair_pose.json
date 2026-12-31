@@ -1,6 +1,9 @@
 {
   "id": "chair_pose",
   "title": "Chair pose",
+  "also_called": [
+    "Utkatasana"
+  ],
   "group": "Yoga and stretching",
   "equipment": [
     "bodyweight"

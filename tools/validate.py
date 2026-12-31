@@ -29,8 +29,8 @@ def check_record(path, cells, names):
             bad.append(f"{field} is missing or not a {kind.__name__}")
     if bad:
         return bad
-    if set(x) - set(FIELDS) - {"redraw"}:
-        bad.append(f"unknown fields: {sorted(set(x) - set(FIELDS) - {'redraw'})}")
+    if set(x) - set(FIELDS) - {"redraw", "also_called"}:
+        bad.append(f"unknown fields: {sorted(set(x) - set(FIELDS) - {'redraw', 'also_called'})}")
     if x["id"] != path.stem or not re.fullmatch(r"[a-z0-9_]{2,60}", x["id"]):
         bad.append("id must be the file name, in lower case letters, digits and _")
     if x["group"] not in GROUPS:
@@ -41,6 +41,8 @@ def check_record(path, cells, names):
         bad.append("an exercise without sources is unconfirmed")
     if not numbers(x["view"], 2):
         bad.append("view must be [turn, height] in degrees")
+    if not isinstance(x.get("also_called", []), list) or not all(isinstance(n, str) and 2 < len(n) < 60 and not re.search(r"[<>]", n) for n in x.get("also_called", [])):
+        bad.append("also_called must be a list of names")
     seen = set()
     for role, ids in x["muscles"].items():
         if role not in ROLES:

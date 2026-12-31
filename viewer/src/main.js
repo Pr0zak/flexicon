@@ -35,7 +35,7 @@ function colour(role) {                     // one role only, or all of them
 
 function describe(x) {
   shownX = x; feedback(false, true);
-  $("name").textContent = x.title; $("group").textContent = x.group; $("movement").textContent = x.movement; document.title = `${x.title} · Flexicon`;
+  $("name").textContent = x.title; $("group").textContent = [x.group, ...(x.also_called ?? [])].join(" · "); $("movement").textContent = x.movement; document.title = `${x.title} · Flexicon`;
   $("roles").removeAttribute("data-only");
   $("roles").replaceChildren(...Object.keys(LABEL).filter((r) => x.muscle_names[r]).map((r) => {
     const i = el("span", { className: "swatch" }), b = el("button", { type: "button", className: "role" }, i, el("span", {}, el("b", {}, LABEL[r] + ": "), x.muscle_names[r]));
@@ -147,7 +147,7 @@ async function pick(id) {
 let madeOnly = false, told;
 function list() {                           // every exercise in one list from A to Z, made or not, under its first letter
   const words = $("find").value.toLowerCase().split(/\s+/).filter(Boolean), said = { ready: "no known faults", faults: "small faults listed", redraw: "needs redrawing" };
-  const text = (e) => (e.status ? [e.title, e.group, ...Object.values(e.muscle_names)] : [e.title, "not made yet"]).join(" ").toLowerCase();
+  const text = (e) => (e.status ? [e.title, ...(e.also_called ?? []), e.group, ...Object.values(e.muscle_names)] : [e.title, "not made yet"]).join(" ").toLowerCase();
   const hit = catalog.all.filter((e) => (!madeOnly || e.status) && words.every((w) => text(e).includes(w))), rows = []; let letter = "";
   $("count").textContent = `${hit.length} of ${catalog.all.length}`; clearTimeout(told); told = setTimeout(() => { $("live").textContent = hit.length === 1 ? "1 exercise found" : `${hit.length} exercises found`; }, 600);
   for (const e of hit) {

@@ -1,6 +1,9 @@
 {
   "id": "tree_pose",
   "title": "Tree pose",
+  "also_called": [
+    "Vrksasana"
+  ],
   "group": "Yoga and stretching",
   "equipment": [
     "bodyweight"

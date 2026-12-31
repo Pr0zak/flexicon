@@ -17,6 +17,7 @@ Each entry of `exercises`:
 |---|---|
 | `id` | Never changes |
 | `title`, `movement` | The name, and what the figure does |
+| `also_called` | Other names, for example the Sanskrit name of a yoga pose. Not every exercise has it |
 | `group` | `Dumbbell`, `Bodyweight` or `Yoga and stretching` |
 | `equipment` | A list of `dumbbell`, `bench`, `bodyweight` |
 | `muscles` | Lists of muscle ids: `drives`, `assists`, `holds`, `stretched`. `_l` or `_r` at the end means one side only |
