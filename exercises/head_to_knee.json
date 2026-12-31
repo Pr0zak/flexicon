@@ -1,0 +1,86 @@
+{
+  "id": "head_to_knee",
+  "title": "Head-to-knee forward bend",
+  "also_called": [
+    "Janu Sirsasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting with the right leg straight and the left sole against its thigh. The trunk turns a little to the right and folds forward over the straight leg, and the hands reach for the foot.",
+  "catalogs": {},
+  "view": [
+    60,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique_l",
+      "internal_oblique_r"
+    ],
+    "assists": [
+      "psoas_major",
+      "rectus_abdominis"
+    ],
+    "holds": [
+      "trapezius_lower",
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r"
+    ],
+    "stretched": [
+      "erector_spinae",
+      "quadratus_lumborum",
+      "gluteus_maximus_r",
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gastrocnemius_lateral_r",
+      "gastrocnemius_medial_r",
+      "soleus_r",
+      "rectus_femoris_l",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l",
+      "deep_hip_rotators_l",
+      "adductor_longus_l",
+      "adductor_brevis_l",
+      "pectineus_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/head-to-knee-forward-bend/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/head-to-knee-pose/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/seated-head-to-knee/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/head-to-knee-pose"
+    }
+  ],
+  "disputed": [
+    "One source brings the head to the knee and bends the straight leg for it; two others keep the back long and do not force the fold.",
+    "Some sources add a turn of the trunk towards the straight leg, others do not mention one.",
+    "The sources do not rank the muscles and name some only as a region; the muscles shown and their roles are a reading of those words."
+  ],
+  "open": [
+    "The left buttock and the left shin are 13 to 17 mm above the floor. The balance check therefore finds the weight 39 mm outside the support at the start.",
+    "In the simplified model the figure is 10 mm in the floor (limit 8 mm)."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "balance",
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

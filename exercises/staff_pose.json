@@ -1,0 +1,87 @@
+{
+  "id": "staff_pose",
+  "title": "Staff pose",
+  "also_called": [
+    "Dandasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting with straight legs together and the hands beside the hips. The trunk rises from a slump until it is upright, and the feet flex until the toes point up.",
+  "catalogs": {},
+  "view": [
+    65,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "psoas_major",
+      "erector_spinae"
+    ],
+    "assists": [
+      "quadratus_lumborum",
+      "pectineus",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "tibialis_anterior"
+    ],
+    "holds": [
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "adductor_magnus",
+      "adductor_longus",
+      "adductor_brevis",
+      "transversus_abdominis"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/staff-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/staff-pose/"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/dandasana-the-staff-pose"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/staff/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/staff-pose"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/yoga-poses-improve-flexibility"
+    }
+  ],
+  "disputed": [
+    "The hands are beside the hips or a little behind them.",
+    "One source holds a strap round the feet instead of pressing the hands down.",
+    "The sources do not rank the muscles and name some only as a region; the muscles shown and their roles are a reading of those words."
+  ],
+  "open": [
+    "In the upright position only the fingers touch the floor: the palms are about 50 mm above it, because this figure's arms are too short for a flat palm."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

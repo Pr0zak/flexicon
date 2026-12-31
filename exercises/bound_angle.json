@@ -1,0 +1,67 @@
+{
+  "id": "bound_angle",
+  "title": "Bound angle pose",
+  "also_called": [
+    "Baddha Konasana",
+    "Butterfly pose"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting with the soles of the feet together in front of the pelvis and the hands on the feet. The knees sink to the sides while the trunk rises from a slump until it is tall.",
+  "catalogs": {},
+  "view": [
+    25,
+    14
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis"
+    ],
+    "stretched": [
+      "adductor_magnus",
+      "adductor_longus",
+      "adductor_brevis",
+      "gracilis",
+      "pectineus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/bound-angle-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/bound-angle-pose-tailors-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-practice-teaching-tips/yoga-practice-tips/peak-pose-baddha-konasana/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/bound-angle/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/bound-angle-pose"
+    }
+  ],
+  "disputed": [
+    "The hands hold the ankles, the outer feet or the toes, or rest on the floor.",
+    "One source presses the knees towards the floor; two others say not to push them down.",
+    "The sources do not rank the muscles and name some only as a region; the muscles shown and their roles are a reading of those words."
+  ],
+  "open": [
+    "At the widest position the inner thigh muscles are distorted: 0.24 % of the view rays pass through the surface (limit 0.16 %), most at the gracilis."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "see-through"
+    ]
+  },
+  "reviews": []
+}

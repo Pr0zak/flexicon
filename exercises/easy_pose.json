@@ -1,0 +1,65 @@
+{
+  "id": "easy_pose",
+  "title": "Easy pose",
+  "also_called": [
+    "Sukhasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting cross-legged with the right shin in front and the hands on the knees. The trunk rises from a slump until it is tall.",
+  "catalogs": {},
+  "view": [
+    30,
+    12
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "erector_spinae",
+      "transversus_abdominis",
+      "trapezius_middle",
+      "rhomboids"
+    ],
+    "stretched": [
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/easy-pose/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/easy-pose/"
+    },
+    {
+      "url": "https://www.yogabasics.com/connect/yoga-blog/comfortable-seated-cross-legged-position/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/easy-pose"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/easy-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/yoga-hip-openers"
+    }
+  ],
+  "disputed": [
+    "The hands rest on the knees or in the lap, or the palms meet at the chest.",
+    "The sources do not rank the muscles and name some only as a region; the muscles shown and their roles are a reading of those words."
+  ],
+  "open": [
+    "The knees are about 20 cm higher than the hip joints; the sources want them no higher than the hips.",
+    "The shins cross nearer to the ankles than to their middles."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,86 @@
+{
+  "id": "boat_pose",
+  "title": "Boat pose",
+  "also_called": [
+    "Paripurna Navasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting with bent knees and the feet on the floor. The trunk leans back, the feet lift, and the knees straighten until trunk and legs form a V over the sit bones, the arms reaching forward beside the knees.",
+  "catalogs": {},
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "psoas_major",
+      "iliacus",
+      "rectus_femoris"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "pectineus",
+      "sartorius",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "holds": [
+      "erector_spinae",
+      "quadratus_lumborum",
+      "trapezius_middle",
+      "rhomboids",
+      "adductor_magnus",
+      "adductor_longus",
+      "adductor_brevis",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/full-boat-pose-2/"
+    },
+    {
+      "url": "https://www.yogajournal.com/poses/boat-pose/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/upward-boat/"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/boat-pose"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/how-to-do-boat-pose/"
+    },
+    {
+      "url": "https://read.qxmd.com/read/37949547/electromyographic-analysis-of-trunk-and-hip-muscles-during-yoga-poses-prescribed-for-treating-chronic-low-back-pain"
+    }
+  ],
+  "disputed": [
+    "The palms face each other or face down.",
+    "The toes are pointed, or the heels are pushed away.",
+    "Some sources keep the knees bent with the shins level; the figure shows the version with straight legs.",
+    "The sources do not rank the muscles and name some only as a region; the muscles shown and their roles are a reading of those words."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
