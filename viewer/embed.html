@@ -5,7 +5,7 @@
 :root{--bg:transparent;--ink:#14171a;--dim:#535b64;--line:#cfd5db;--track:#c3c9d0;--accent:#a63a05;--on-accent:#fff;--tint:#f9e9df;--stage:#d9dee4;--stage2:#eef1f4;color-scheme:light}
 :root[data-theme=dark]{--ink:#eceef0;--dim:#9ea6af;--line:#353b42;--track:#3b434c;--accent:#ff9150;--on-accent:#1a1005;--tint:#33231a;--stage:#14171b;--stage2:#272c33;color-scheme:dark}
 *{box-sizing:border-box}html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column}
+body{margin:0;background:var(--bg);color:var(--ink);font:.9375rem/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column}
 .stage{position:relative;flex:1;min-height:0;background:radial-gradient(90% 60% at 50% 96%,var(--stage2),var(--stage));border-radius:12px;overflow:hidden}
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}canvas:active{cursor:grabbing}
 #wait{position:absolute;inset:0;display:grid;place-items:center;background:var(--stage);color:var(--dim);padding:16px;text-align:center}#wait[data-error]{color:var(--ink)}
@@ -28,5 +28,5 @@ button[aria-pressed=true]{background:var(--tint);border-color:var(--accent);colo
 .marks i{position:absolute;left:calc(var(--x)*100%);width:2px;height:16px;margin:-8px 0 0 -1px;border-radius:1px;background:var(--ink)}
 </style></head><body data-mode="embed">
 <div class="stage"><canvas id="c" role="img" aria-label="3D figure doing the exercise. Drag to turn it."></canvas><div id="wait" role="status">Loading the figure…</div></div>
-<div class="bar"><button id="play"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z"/></svg><span>Pause</span></button><div class="scrub"><input id="t" type="range" min="0" max="1" step="0.001" value="0" aria-label="Position in the movement"><div class="marks" id="marks"></div></div><button id="slow" aria-pressed="false" aria-label="Half speed">½×</button><button id="turn" aria-label="Next side">Turn</button></div>
+<div class="bar"><button id="play"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z"/></svg><span>Pause</span></button><div class="scrub"><input id="t" type="range" min="0" max="1" step="0.001" value="0" aria-label="Position in the movement"><div class="marks" id="marks"></div></div><button id="slow" aria-pressed="false" aria-label="Half speed">½×</button><button id="turn" aria-label="Turn to the next view">Turn</button></div>
 <script type="module" src="viewer.js"></script></body></html>

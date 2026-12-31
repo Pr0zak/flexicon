@@ -6,19 +6,23 @@
 <script>try{var t=localStorage.getItem("flexicon-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
 /* Colours. Light is the default; dark follows the system unless the visitor chose one with the theme button. */
-:root{--bg:#eef0f2;--panel:#fff;--raise:#f6f7f8;--ink:#14171a;--dim:#535b64;--line:#cfd5db;--track:#c3c9d0;--accent:#a63a05;--on-accent:#fff;--tint:#f9e9df;
+:root{--bg:#eef0f2;--panel:#fff;--raise:#f6f7f8;--ink:#14171a;--dim:#535b64;--line:#cfd5db;--edge:#7d8690;--track:#868f99;--accent:#a63a05;--on-accent:#fff;--tint:#f9e9df;
   --stage:#d9dee4;--stage2:#eef1f4;--good:#17663a;--warn:#7a4f00;--bad:#a8281f;--fault:#fbf3e2;color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1013;--panel:#16191d;--raise:#1d2126;--ink:#eceef0;--dim:#9ea6af;--line:#2c3239;--track:#3b434c;--accent:#ff9150;--on-accent:#1a1005;--tint:#33231a;
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1013;--panel:#16191d;--raise:#1d2126;--ink:#eceef0;--dim:#9ea6af;--line:#2c3239;--edge:#69737e;--track:#69737e;--accent:#ff9150;--on-accent:#1a1005;--tint:#33231a;
   --stage:#14171b;--stage2:#272c33;--good:#62d08c;--warn:#f1b94d;--bad:#ff8d7e;--fault:#231d10;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0e1013;--panel:#16191d;--raise:#1d2126;--ink:#eceef0;--dim:#9ea6af;--line:#2c3239;--track:#3b434c;--accent:#ff9150;--on-accent:#1a1005;--tint:#33231a;
+:root[data-theme=dark]{--bg:#0e1013;--panel:#16191d;--raise:#1d2126;--ink:#eceef0;--dim:#9ea6af;--line:#2c3239;--edge:#69737e;--track:#69737e;--accent:#ff9150;--on-accent:#1a1005;--tint:#33231a;
   --stage:#14171b;--stage2:#272c33;--good:#62d08c;--warn:#f1b94d;--bad:#ff8d7e;--fault:#231d10;color-scheme:dark}
 
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:.9375rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
 ::selection{background:var(--accent);color:var(--on-accent)}
 a{color:var(--accent);text-underline-offset:2px}
 h1,h2,h3,p,ul,ol,dl{margin:0}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:12px;z-index:5;background:var(--panel);color:var(--ink);padding:10px 14px;border-radius:8px}.skip:focus{left:12px}
+.m,.swatch{forced-color-adjust:none}
+#sources[data-empty]{list-style:none;padding-left:0}
+.filter{display:flex;align-items:center;gap:10px;margin-top:8px;flex:none}.filter button{min-height:36px;padding:0 12px;font-size:.8667rem}.filter span{color:var(--dim);font-size:.8667rem;font-variant-numeric:tabular-nums}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 [hidden]{display:none!important}
@@ -38,17 +42,17 @@ header nav{margin-left:auto;display:flex;gap:4px}
 header nav a,footer nav a{color:var(--ink);text-decoration:none;padding:10px;border-radius:8px}
 header nav a:hover,footer nav a:hover{text-decoration:underline}
 #theme{background:none;border-color:transparent}#theme:hover{border-color:var(--line)}
-#theme[data-now=dark] .sun,#theme:not([data-now=dark]) .moon{display:none}
+#theme[data-now=dark] .moon,#theme:not([data-now=dark]) .sun{display:none}
 footer{color:var(--dim);font-size:.8667rem;padding-top:28px;padding-bottom:28px}
 footer p{max-width:75ch;margin-top:6px}
 footer nav{display:flex;flex-wrap:wrap;gap:4px;margin:0 -10px 4px}
 
 /* Three columns: the list, the exercise, how far it is checked */
 .layout{display:grid;grid-template-columns:248px minmax(0,1fr) 360px;gap:24px;align-items:start}
-.list{position:sticky;top:12px;max-height:calc(100vh - 72px);display:flex;flex-direction:column}
+.list{position:sticky;top:12px;max-height:calc(100vh - 72px);max-height:calc(100dvh - 72px);display:flex;flex-direction:column}
 .find{position:relative;flex:none}
 .find svg{position:absolute;left:12px;top:13px;color:var(--dim);pointer-events:none}
-.find input{width:100%;height:44px;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 10px 0 38px}
+.find input{width:100%;height:44px;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--edge);border-radius:8px;padding:0 10px 0 38px}
 .find input::placeholder{color:var(--dim);opacity:1}
 #list{overflow:auto;flex:1;min-height:0;margin-top:4px;padding:0 4px 4px 0;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 #list h3{display:flex;justify-content:space-between;font-size:.8667rem;font-weight:600;color:var(--dim);padding:14px 8px 4px;font-variant-numeric:tabular-nums}
@@ -60,8 +64,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px;margin:0 -10px 4px}
 #list .none{color:var(--dim);padding:14px 8px}
 .key{flex:none;display:flex;flex-wrap:wrap;gap:2px 14px;padding:10px 8px 0;border-top:1px solid var(--line);color:var(--dim);font-size:.8rem}
 .key span{display:inline-flex;align-items:center;gap:6px}
+#top{position:absolute;right:14px;bottom:104px;z-index:3;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;background:var(--panel);border:1px solid var(--line);color:inherit;font:inherit;cursor:pointer;box-shadow:0 2px 10px rgb(0 0 0/.25)}
+#top[hidden]{display:none}#top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .picker{display:none;gap:8px}
-#pick{flex:1;min-width:0;height:44px;font:inherit;font-weight:600;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 10px}
+#pick{flex:1;min-width:0;height:44px;font:inherit;font-weight:600;color:inherit;background:var(--panel);border:1px solid var(--edge);border-radius:8px;padding:0 10px}
 
 /* State marks: a shape as well as a colour */
 .m{width:10px;height:10px;flex:none;display:inline-block;background:currentColor}
@@ -136,7 +142,9 @@ article li+li{margin-top:4px}
   .layout{grid-template-columns:minmax(0,1fr) 340px}
   .list{grid-column:1/-1;top:0;z-index:2;background:var(--bg);padding:8px 0;max-height:none;margin-bottom:-12px}
   .list>:not(.picker){display:none}.picker{display:flex}
-  .title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .list>#top{display:inline-flex;position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom))}.list>#top[hidden]{display:none}
+  footer{padding-bottom:76px}
+  html{scroll-padding-top:72px}.role{min-height:44px}
 }
 @media(max-width:760px){
   .layout{grid-template-columns:minmax(0,1fr);gap:20px}
@@ -148,18 +156,22 @@ article li+li{margin-top:4px}
 }
 @media(prefers-reduced-motion:no-preference){button,.button,#list a{transition:background-color .12s,border-color .12s,color .12s}}
 </style></head><body data-mode="page">
+<a class="skip" href="#name">Skip to the exercise</a>
 <header><img src="mark.svg" alt=""><h1>Flexicon</h1>
 <nav aria-label="Project"><a href="https://github.com/Pr0zak/flexicon/blob/main/STATUS.md">Status list</a><a href="https://github.com/Pr0zak/flexicon/blob/main/CONTRIBUTING.md">Help out</a><a href="https://github.com/Pr0zak/flexicon">GitHub</a>
 <button id="theme" class="icon" aria-label="Switch theme"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></nav></header>
 <main class="layout">
 <nav class="list" aria-label="Exercises">
+<h2 class="sr">Exercises</h2>
 <div class="picker"><button id="prev" class="icon" aria-label="Previous exercise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><select id="pick" aria-label="Exercise"></select><button id="next" class="icon" aria-label="Next exercise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <div class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="find" type="search" placeholder="Find by name or muscle" aria-label="Find an exercise by name or muscle" autocomplete="off"></div>
+<div class="filter"><button id="made" aria-pressed="false">With a 3D figure</button><span id="count"></span></div>
 <div id="list"></div>
+<button id="top" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Top</button>
 <p class="key"><span><span class="m m-dot is-good"></span>No known faults</span><span><span class="m m-tri is-warn"></span>Small faults listed</span><span><span class="m m-dia is-bad"></span>Needs redrawing</span><span><span class="m m-ring is-info"></span>Not made yet</span></p>
 </nav>
 <div>
-<div class="title"><h2 id="name"></h2><span id="group"></span></div>
+<div class="title"><h2 id="name" tabindex="-1"></h2><span id="group"></span></div>
 <div class="player">
 <div class="stage"><canvas id="c" role="img" aria-label="3D figure doing the exercise. Drag to turn it."></canvas><span id="hint" hidden>Drag to turn</span><div id="wait" role="status">Loading the figure…</div></div>
 <div class="bar"><button id="play"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z"/></svg><span>Pause</span></button>
@@ -179,7 +191,8 @@ article li+li{margin-top:4px}
 <section class="acts"><a class="button" id="report">Report a problem</a><button id="share" hidden>Copy link</button></section>
 </article>
 </main>
-<footer><nav aria-label="Project"><a href="https://github.com/Pr0zak/flexicon/blob/main/STATUS.md">Status list</a><a href="https://github.com/Pr0zak/flexicon/blob/main/CONTRIBUTING.md">Help out</a><a href="https://github.com/Pr0zak/flexicon">GitHub</a></nav>
+<div id="live" class="sr" role="status"></div>
+<footer><nav aria-label="More project links"><a href="https://github.com/Pr0zak/flexicon/blob/main/STATUS.md">Status list</a><a href="https://github.com/Pr0zak/flexicon/blob/main/CONTRIBUTING.md">Help out</a><a href="https://github.com/Pr0zak/flexicon">GitHub</a></nav>
 <p>The figures were posed by script and compared with published sources and studies. AI models did that work, including the reviews. No trainer or physiotherapist has reviewed them yet.</p>
 <p>An illustration, not coaching or medical advice. Colours come from anatomy and published sources, not from measurements of a person.</p><p id="credit"></p></footer>
 <script type="module" src="viewer.js"></script></body></html>

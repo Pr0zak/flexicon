@@ -13,6 +13,7 @@ let playing = !matchMedia("(prefers-reduced-motion: reduce)").matches, slow = fa
 const play = (v) => { playing = v; const b = $("play"); (b.querySelector("span") ?? b).textContent = v ? "Pause" : "Play"; b.dataset.playing = v ? "1" : "0"; };
 const get = async (path, kind) => { const r = await fetch(new URL(path, base)); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r[kind](); };
 const items = (id, texts) => $(id).replaceChildren(...texts.map((x) => el("li", {}, x)));
+const current = (a, now) => { if (now) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); };
 const mark = (kind) => el("span", { className: `m ${MARK[kind][1]} ${MARK[kind][0]}` });
 function link(url) { const a = document.createElement("a"), u = new URL(url); a.href = /^https?:$/.test(u.protocol) ? u.href : "#"; a.textContent = u.hostname.replace(/^www\./, "") + (u.pathname + u.search).slice(0, 80); a.rel = "noopener nofollow"; return a; }
 const views = () => { const [a, e, ...r] = on.camera; return [on.camera, [0, 8, ...r], [a < 0 ? -90 : 90, 8, ...r], [180, 8, ...r]]; };
@@ -21,7 +22,8 @@ const views = () => { const [a, e, ...r] = on.camera; return [on.camera, [0, 8, 
 function seek(x) { if (on) { play(false); t = Math.min(Math.max(x, 0), on.duration); } }
 function shown() {
   const p = t / on.duration, s = $("t"), text = `${t.toFixed(1)} / ${on.duration.toFixed(1)} s`; s.value = p; s.style.setProperty("--p", p);
-  if (text !== clock) { clock = text; if ($("time")) $("time").textContent = text; s.setAttribute("aria-valuetext", `${t.toFixed(1)} of ${on.duration.toFixed(1)} seconds`); }
+  if (text !== clock) { clock = text; if ($("time")) $("time").textContent = text; }
+  const say = `${t.toFixed(1)} of ${on.duration.toFixed(1)} seconds`; if (!playing && s.getAttribute("aria-valuetext") !== say) s.setAttribute("aria-valuetext", say);   // not while it plays: a reader would speak every change
 }
 const pressed = (i) => { for (const b of document.querySelectorAll("[data-v]")) b.setAttribute("aria-pressed", +b.dataset.v === i); };
 function look(i) { if (on) { const v = views(); side = ((i % v.length) + v.length) % v.length; figure.view(v[side]); pressed(side); } }
@@ -46,9 +48,10 @@ function describe(x) {
   $("status").replaceChildren(...facts.flatMap(([k, v, kind = "info", more = ""]) => [el("dt", {}, k), el("dd", { className: MARK[kind][0] }, mark(kind), el("span", {}, v, more || ""))]));
   for (const k of ["open", "disputed"]) { $(k + "box").hidden = !x[k].length; items(k, x[k]); }
   $("disputedbox").firstElementChild.textContent = x.verification === "unconfirmed" ? "Not confirmed" : "Where sources disagree";
-  items("sources", x.sources.length ? x.sources.map((s) => link(s.url)) : ["None found"]); $("report").href = x.report_url;
+  items("sources", x.sources.length ? x.sources.map((s) => link(s.url)) : ["None found"]); $("sources").toggleAttribute("data-empty", !x.sources.length);
+  $("c").removeAttribute("aria-hidden"); $("c").setAttribute("aria-label", `3D figure doing ${x.title}. Use the view buttons or drag to turn it.`); $("report").href = x.report_url;
   $("pick").value = x.id;
-  for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + x.id; a.toggleAttribute("aria-current", now); if (now) a.scrollIntoView({ block: "nearest" }); }
+  for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + x.id; current(a, now); if (now) a.scrollIntoView({ block: "nearest" }); }
 }
 // Exercises that are listed but have no figure yet: the page says so in place of the figure
 const slug = (title) => "todo-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
@@ -59,9 +62,9 @@ function absent(p) {
   const facts = [["3D view", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Qualified person", "Not reviewed yet"], ["Model checks", "None yet"]];
   $("status").replaceChildren(...facts.flatMap(([k, v]) => [el("dt", {}, k), el("dd", { className: MARK.info[0] }, mark("info"), el("span", {}, v))]));
   for (const k of ["open", "disputed"]) $(k + "box").hidden = true;
-  items("sources", ["None yet"]); $("report").textContent = "Ask for this exercise";
+  items("sources", ["None yet"]); $("sources").setAttribute("data-empty", ""); $("c").setAttribute("aria-hidden", "true"); $("report").textContent = "Ask for this exercise";
   $("report").href = `${catalog.home}/issues/new?template=request.yml&title=${encodeURIComponent("Exercise: " + p.title)}`;
-  $("pick").value = p.id; for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + p.id; a.toggleAttribute("aria-current", now); if (now) a.scrollIntoView({ block: "nearest" }); }
+  $("pick").value = p.id; for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + p.id; current(a, now); if (now) a.scrollIntoView({ block: "nearest" }); }
   play(false); document.body.dataset.todo = "1";
   if (!$("none")) $("c").after(el("div", { id: "none", role: "status" }, "No 3D figure yet"));
 }
@@ -77,13 +80,18 @@ async function pick(id) {
   for (const [k, b] of [$("to0"), $("to1")].entries()) if (b) b.hidden = at[k] == null;
   $("wait")?.remove();
 }
-function list() {
-  const words = $("find").value.toLowerCase().split(/\s+/).filter(Boolean), groups = Map.groupBy ? Map.groupBy(catalog.exercises, (e) => e.group) : new Map([...new Set(catalog.exercises.map((e) => e.group))].map((g) => [g, catalog.exercises.filter((e) => e.group === g)]));
-  const text = (e) => [e.title, e.group, ...Object.values(e.muscle_names)].join(" ").toLowerCase(), said = { ready: "no known faults", faults: "small faults listed", redraw: "needs redrawing" };
-  const rows = [...groups].flatMap(([g, all]) => { const hit = all.filter((e) => words.every((w) => text(e).includes(w))); if (!hit.length) return [];
-    return [el("h3", {}, g, el("span", {}, String(hit.length))), ...hit.map((e) => { const a = el("a", { href: "#" + e.id }, mark(VIEW_MARK[e.status.view] ?? "info"), e.title, el("span", { className: "sr" }, ", " + (said[e.status.view] ?? e.status.view_text))); a.toggleAttribute("aria-current", e.id === $("pick").value); return a; })]; });
-  const todo = catalog.planned.filter((p) => words.every((w) => (p.title + " not made yet").toLowerCase().includes(w)));
-  if (todo.length) rows.push(el("h3", {}, "Not made yet", el("span", {}, String(todo.length))), ...todo.map((p) => { const a = el("a", { href: "#" + p.id }, mark("info"), p.title, el("span", { className: "sr" }, ", not made yet")); a.toggleAttribute("aria-current", p.id === $("pick").value); return a; }));
+let madeOnly = false, told;
+function list() {                           // every exercise in one list from A to Z, made or not, under its first letter
+  const words = $("find").value.toLowerCase().split(/\s+/).filter(Boolean), said = { ready: "no known faults", faults: "small faults listed", redraw: "needs redrawing" };
+  const text = (e) => (e.status ? [e.title, e.group, ...Object.values(e.muscle_names)] : [e.title, "not made yet"]).join(" ").toLowerCase();
+  const hit = catalog.all.filter((e) => (!madeOnly || e.status) && words.every((w) => text(e).includes(w))), rows = []; let letter = "";
+  $("count").textContent = `${hit.length} of ${catalog.all.length}`; clearTimeout(told); told = setTimeout(() => { $("live").textContent = hit.length === 1 ? "1 exercise found" : `${hit.length} exercises found`; }, 600);
+  for (const e of hit) {
+    const l = /^[a-z]/i.test(e.title) ? e.title[0].toUpperCase() : "0–9";
+    if (l !== letter) { letter = l; rows.push(el("h3", {}, l, el("span", {}, String(hit.filter((x) => (/^[a-z]/i.test(x.title) ? x.title[0].toUpperCase() : "0–9") === l).length)))); }
+    const a = el("a", { href: "#" + e.id }, mark(e.status ? VIEW_MARK[e.status.view] ?? "info" : "info"), e.title, el("span", { className: "sr" }, ", " + (e.status ? said[e.status.view] ?? e.status.view_text : "not made yet")));
+    current(a, e.id === $("pick").value); rows.push(a);
+  }
   $("list").replaceChildren(...(rows.length ? rows : [el("p", { className: "none" }, `No exercise matches “${$("find").value.trim()}”.`)]));
 }
 const fail = (e) => { let w = $("wait"); if (!w) { w = el("div", { id: "wait" }); $("c").after(w); } w.setAttribute("role", "alert"); w.dataset.error = "1"; w.textContent = "The 3D figure could not be shown: " + e.message; };
@@ -96,13 +104,12 @@ $("t").oninput = (e) => { if (on) { play(false); t = e.target.value * on.duratio
 for (const b of document.querySelectorAll("[data-v]")) b.onclick = () => look(+b.dataset.v);
 for (const [k, b] of [$("to0"), $("to1")].entries()) if (b) b.onclick = () => seek(on?.checkAt?.[k] ?? 0);
 addEventListener("keydown", (e) => {        // Space plays, the arrows step one frame; the slider steps by frames too
-  if (!on || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (!on || document.body.dataset.todo || e.ctrlKey || e.metaKey || e.altKey) return;
   const tag = e.target.tagName, step = { ArrowLeft: -1, ArrowRight: 1, ArrowDown: -1, ArrowUp: 1, PageDown: -10, PageUp: 10 }[e.key];
   if (e.target.id === "t") { if (step) { e.preventDefault(); seek(t + step / on.fps); } return; }
   if (/^(INPUT|SELECT|TEXTAREA)$/.test(tag)) return;
   if (e.key === " " && !/^(BUTTON|A)$/.test(tag)) { e.preventDefault(); play(!playing); }
   else if ((e.key === "ArrowLeft" || e.key === "ArrowRight") && !/^(BUTTON|A)$/.test(tag)) { e.preventDefault(); seek(t + step / on.fps); }
-  else if (e.key === "/" && $("find")?.offsetParent) { e.preventDefault(); $("find").focus(); }
 });
 
 function page() {                           // everything the embed does not have
@@ -112,11 +119,10 @@ function page() {                           // everything the embed does not hav
     try { if (dark() === (to === "dark")) localStorage.removeItem("flexicon-theme"); else { root.dataset.theme = to; localStorage.setItem("flexicon-theme", to); } } catch { root.dataset.theme = to; }
     themed(); };
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", themed); themed();
-  $("credit").textContent = catalog.credit; for (const e of catalog.exercises) { let g = [...$("pick").children].find((o) => o.label === e.group); if (!g) $("pick").append(g = el("optgroup", { label: e.group })); g.append(new Option(e.title, e.id)); }
-  if (catalog.planned.length) { const g = el("optgroup", { label: "Not made yet" }); $("pick").append(g); for (const p of catalog.planned) g.append(new Option(p.title, p.id)); }
-  const go = (id) => { location.hash = id; }, near = (d) => { const all = catalog.exercises, i = all.findIndex((e) => e.id === $("pick").value); go(all[(i + d + all.length) % all.length].id); };
+  $("credit").textContent = catalog.credit; for (const e of catalog.all) $("pick").append(new Option(e.status ? e.title : e.title + " · not made yet", e.id));
+  const go = (id) => { location.hash = id; }, near = (d) => { const all = catalog.all.filter((e) => e.status), i = all.findIndex((e) => e.id === $("pick").value); go(all[(i + d + all.length) % all.length].id); };
   $("pick").onchange = (e) => go(e.target.value); $("prev").onclick = () => near(-1); $("next").onclick = () => near(1);
-  $("find").oninput = list; list();
+  $("find").oninput = list; $("made").onclick = () => { madeOnly = !madeOnly; $("made").setAttribute("aria-pressed", madeOnly); list(); }; list();
   $("find").closest("nav").addEventListener("keydown", (e) => {   // up and down walk the list, Enter in the box opens the first match
     const links = [...$("list").querySelectorAll("a")], i = links.indexOf(document.activeElement), box = e.target === $("find");
     if (box && e.key === "Enter" && links[0]) go(links[0].hash.slice(1));
@@ -127,13 +133,17 @@ function page() {                           // everything the embed does not hav
     try { await navigator.clipboard.writeText(u.href); $("share").textContent = "Link copied"; } catch { $("share").textContent = "The link could not be copied"; }
     clearTimeout(back); back = setTimeout(() => { $("share").textContent = "Copy link"; }, 2500); }; }
   figure.ctl.addEventListener("start", () => { pressed(-1); $("hint").hidden = true; });
+  const top = $("top"), far = () => { top.hidden = scrollY < 400 && $("list").scrollTop < 400; };   // back to the top of the page and of the list
+  addEventListener("scroll", far, { passive: true }); $("list").addEventListener("scroll", far, { passive: true });
+  top.onclick = () => { const how = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"; scrollTo({ top: 0, behavior: how }); $("list").scrollTo({ top: 0, behavior: how }); ($("find").offsetParent ? $("find") : $("pick")).focus({ preventScroll: true }); };
   addEventListener("hashchange", () => open(location.hash.slice(1)));
 }
 
 try {
   if (base.origin !== location.origin) throw new Error("data must come from the same site");
   const [c, meta, glb] = await Promise.all([get("catalog.json", "json"), get("model/meta.json", "json"), get("model/figure.glb", "arrayBuffer")]);
-  catalog = c; const taken = new Set(); catalog.planned = (c.planned ?? []).map((p) => { let id = slug(p.title); while (taken.has(id)) id += "_2"; taken.add(id); return { ...p, id }; }); figure = new Figure($("c"), meta); await figure.load(glb);
+  catalog = c; const taken = new Set(); catalog.planned = (c.planned ?? []).map((p) => { let id = slug(p.title); while (taken.has(id)) id += "_2"; taken.add(id); return { ...p, id }; });
+  catalog.all = [...c.exercises, ...catalog.planned].sort((a, b) => a.title.localeCompare(b.title, "en", { numeric: true, sensitivity: "base" })); figure = new Figure($("c"), meta); await figure.load(glb);
   new ResizeObserver(() => { const r = $("c").parentElement.getBoundingClientRect(); if (r.width && r.height) figure.size(r.width, r.height); }).observe($("c").parentElement);
   if (!embed) page();
   await pick(embed ? q.get("e") : location.hash.slice(1)); $("wait")?.remove(); play(playing); if ($("hint")) $("hint").hidden = false; document.body.dataset.ready = "1";
