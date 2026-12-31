@@ -1,0 +1,53 @@
+{
+  "id": "dumbbell_glute_bridge",
+  "title": "Dumbbell glute bridge",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Lying on the back with the knees bent and the feet flat, one dumbbell across the hips with a hand on each end. The hips rise until the body is one line from the knees to the shoulders, and lower.",
+  "catalogs": {},
+  "view": [
+    68,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/fitness-exercise/glute-bridge-variations"
+    },
+    {
+      "url": "https://www.strengthlog.com/glute-bridge/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/"
+    }
+  ],
+  "disputed": [
+    "One source lists the quadriceps as the secondary muscles; another names the hamstrings beside the glutes.",
+    "Two sources end in a straight line through the hips; one warns against lifting the hips too high."
+  ],
+  "open": [
+    "No opened source describes the dumbbell version in full: two say a weight can rest on the hips, none says how the hands hold it.",
+    "The plates overlap the pelvis by 14 mm at the top."
+  ],
+  "verification": "unconfirmed",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

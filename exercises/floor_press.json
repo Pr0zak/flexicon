@@ -1,0 +1,57 @@
+{
+  "id": "floor_press",
+  "title": "Dumbbell floor press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Lying on the floor with the knees bent and the feet flat. The dumbbells go from where the upper arms rest on the floor to straight arms above the chest.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Floor_Press"
+    ]
+  },
+  "view": [
+    50,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "rhomboids"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/dumbbell-floor-press/"
+    },
+    {
+      "url": "https://barbend.com/floor-press/"
+    }
+  ],
+  "disputed": [
+    "One source bends the knees with the feet flat; the other allows straight or bent legs.",
+    "One source calls the chest and the front of the shoulder the main muscles and the triceps secondary; the other names the chest and the triceps."
+  ],
+  "open": [
+    "The opened sources do not give the grip or the elbow angle; the figure uses the grip of the bench press, elbows about 45 degrees from the body.",
+    "Only two sources could be opened, and one describes the barbell version and says the dumbbell steps are nearly the same."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
