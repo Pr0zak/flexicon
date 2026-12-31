@@ -26,7 +26,7 @@ Each entry of `exercises`:
 | `muscle_names` | The muscles of each list as readable text |
 | `sources` | The pages it was compared with, each with a `url` |
 | `disputed`, `open` | Where the sources disagree, and the known faults |
-| `checks` | The figure's own checks: `date`, number `passed`, names of those `failed` |
+| `checks` | The figure's own checks: `date`, number `passed`, names of those `failed`. `passed` is 0 with an empty `failed` for a sequence: it is made from checked poses and has no checks of its own |
 | `reviews` | Each with `date`, `by` (`ai`), `model`, `round`, `verdict` (`ok`, `minor`, `wrong`) and sometimes `answer` |
 | `status` | `view` (`ready`, `faults`, `redraw`) and `verification` (`agree`, `details_differ`, `unconfirmed`), each with a text to show in `view_text` and `verification_text`. `person_reviewed` is not used |
 | `view` | Best viewing angle: turn and height, in degrees |
@@ -42,6 +42,7 @@ Each entry of `exercises`:
 | `props` | Boxes: `size`, `at` (middle), `tilt` (degrees about X, turned by the negative), `edge` (rounding), `finish` (`rubber`, `steel`, `wood`, `iron`, `textile` or `mat`) |
 | `dumbbells` | `size` (`length`, `plate` thickness, and radius of `handle` and `head`, in metres), and place `at` and rotation `turn` for every frame. The handle lies along Z. |
 | `checkAt` | Times of the start and the end position |
+| `steps` | Only in a sequence: for each step its start `time` in seconds, the id of its `exercise`, and `breath` (`in` or `out`) where the sources name one. The muscles of a step are those of its exercise; the sequence's own `muscles` lists are empty |
 | `centre`, `reach` | Where to point the camera, and the size of the figure with its equipment |
 
 ## Drawing it

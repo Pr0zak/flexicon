@@ -1,6 +1,6 @@
 # Status of every exercise
 
-Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version 0.5.0.
+Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version 0.6.0.
 
 | | Number |
 |---|---|
@@ -1009,6 +1009,7 @@ A round of poses that flow into each other: from standing, arms up, fold, half b
 
 - Fault: Downward dog is held for about 3 seconds; the sources hold it for about five breaths.
 - Fault: The feet slide a little between plank, four-limbed staff and the two dogs.
+- Fault: While stepping back or forward, a part of the body goes up to 23 mm into the floor for a moment.
 - Sources disagree: Some versions go from the half bend straight to the four-limbed staff pose, without the plank as a step of its own.
 - Sources disagree: Stepping back and forward one foot at a time, as here, or jumping.
 - Sources disagree: Breathing out or in while stepping back to the plank.

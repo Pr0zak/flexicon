@@ -1,10 +1,13 @@
-Six yoga poses, and feedback and requests from the viewer.
+Sun salutation A as one flowing sequence, and 18 new yoga poses.
 
-- New yoga poses: sphinx, plank, upward-facing dog, locust, low lunge and tree. Sphinx, upward-facing dog and tree pass all model checks; the records of the other three list what fails and why. None has had a second review yet.
-- **Give feedback** under an exercise in the viewer: what is wrong, a note, and the moment and view on screen.
-- **Ask for this exercise** on an exercise that is listed but not made, and **Ask for “…”** when the search finds nothing. One issue is kept per exercise; further requests are noted on it.
-- `report_url` in `catalog.json`, and "Flag a fault" in STATUS.md, now open the viewer with **Flag this exercise** ready for that exercise.
-- Reports from the viewer are written by the project's own bot. `main` is protected: a change needs a passing check, and the check fails when STATUS.md or the numbers in the README are out of date.
+- **Sun salutation A**: 12 steps in 32 seconds. The viewer shows each step as a button with its Sanskrit name and the breath, and colours the muscles of the step that is on. The page lists its known faults.
+- Standing: mountain pose, raised arms pose, standing half forward bend, reverse warrior, triangle pose, extended side angle, goddess pose and warrior 1.
+- On hands, knees and forearms: puppy pose, dolphin pose, four-limbed staff pose, camel pose and side plank.
+- Seated: staff pose, boat pose, bound angle pose, head-to-knee forward bend and easy pose.
+- Nine of the 18 fail one or more model checks: the five from reverse warrior to warrior 1, dolphin pose, side plank, bound angle pose and head-to-knee forward bend. Each record lists what is off. None has had a second review yet.
+- The standing forward fold is redrawn with a longer back.
+- Yoga poses show their Sanskrit names, and the search finds them (`also_called` in the records).
+- A motion file can have `steps` (see `docs/format.md`). A sequence has empty `muscles` lists of its own; take them from the exercise of each step.
 - 1 still needs redrawing (plank pull-through).
 
 If you host your own copy of `embed.html` and `viewer.js`, replace both together.
