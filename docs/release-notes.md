@@ -1,11 +1,10 @@
-Seven new figures, a longer list, and an easier way to flag a fault. 50 exercises.
+Eleven more dumbbell figures, and flagging without an account. 61 exercises.
 
-- New, all passing the model checks: hammer curl with both arms, front raise with two dumbbells, side lateral raise, standing dumbbell press, dumbbell shrug, chair pose and standing forward fold. Each was compared with four to six opened sources. The forward fold rounds its back, which the sources do not ask for; that is listed as a fault.
-- The list of exercises not made yet grew from 233 to 346: stretches, 45 yoga poses and 12 dumbbell exercises.
-- The viewer shows every exercise from A to Z with a status and has a **Flag this exercise** panel: tick what is wrong, add a line, and it fills in the correction form with the exercise, the moment and the view.
-- A correction or review is answered by a workflow and, once a maintainer accepts it, turned into a change on a branch. See docs/feedback.md.
-- A figure nobody has reviewed yet says "Needs a second review": 2 of them.
-- 1 still needs redrawing (plank pull-through) and 3 are not confirmed by any independent source.
-- No trainer or physiotherapist has reviewed them yet.
+- New, lying on a bench or the floor: dumbbell fly, floor press, incline press, lying triceps extension, glute bridge with a dumbbell.
+- New, standing: dumbbell squat, deadlift, sumo squat, upright row, overhead triceps extension with one dumbbell, and a lunge with the feet in place.
+- Nine of the eleven pass all model checks. The incline press and the lunge fail the balance check; their records say why. Every record lists the opened sources and the known faults. The glute bridge is not confirmed by a source that describes the dumbbell version.
+- **Flag this exercise** now sends without a GitHub account, through the project's own receiver (`receiver/`, described in docs/feedback.md). What is sent arrives as an issue and is checked before anything changes.
+- 13 figures have not had a second review yet and say so.
+- 1 still needs redrawing (plank pull-through). No trainer or physiotherapist has reviewed any figure yet.
 
 If you host your own copy of `embed.html` and `viewer.js`, replace both together.

@@ -9,8 +9,8 @@ REPO = "Pr0zak/flexicon"
 ALLOWED_ORIGIN = "https://pr0zak.github.io"
 CATALOG = "https://pr0zak.github.io/flexicon/catalog.json"
 
-# Limits per sender and per day need a KV namespace. Create one with `wrangler kv namespace create LIMITS`
-# and put its id here, then remove the # signs:
-# [[kv_namespaces]]
-# binding = "LIMITS"
-# id = "<the id wrangler printed>"
+# Limits per sender and per day are counted in this KV namespace. For a copy of this project make your own with
+# `wrangler kv namespace create LIMITS` and put its id here.
+[[kv_namespaces]]
+binding = "LIMITS"
+id = "124b85dc8cc940a3b1ecd75ae4fa471e"

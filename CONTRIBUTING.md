@@ -4,7 +4,7 @@ You can help without writing code. Pick what fits:
 
 | You want to | Do this |
 |---|---|
-| Flag an exercise while you look at it | **Flag this exercise** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/). It fills in the correction form with the exercise, the moment and the view. |
+| Flag an exercise while you look at it | **Flag this exercise** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/). It sends the exercise, the moment and the view with what you tick and write. No account is needed. |
 | Say that a movement, muscle or text is wrong | [Open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml) |
 | Review an exercise as a trainer, physiotherapist or yoga teacher | [Open a review](https://github.com/Pr0zak/flexicon/issues/new?template=review.yml) |
 | Ask for an exercise that is missing | [Ask for an exercise](https://github.com/Pr0zak/flexicon/issues/new?template=request.yml) |
