@@ -1,0 +1,59 @@
+{
+  "id": "puppy_pose",
+  "title": "Puppy pose",
+  "also_called": [
+    "Uttana Shishosana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From hands and knees the hands slide forward along the floor and the chest sinks until the forehead rests on the floor. The hips stay over the knees.",
+  "catalogs": {},
+  "view": [
+    80,
+    8
+  ],
+  "muscles": {
+    "stretched": [
+      "latissimus_dorsi",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_posterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/extended-puppy-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-practice-teaching-tips/yoga-practice-tips/create-mobility-in-the-upper-body-with-puppy-pose-yoga-2-0"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/puppy-power/"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/three-alternatives-to-downward-facing-dog/"
+    }
+  ],
+  "disputed": [
+    "One source moves the hips halfway back to the heels; another keeps them about over the knees, as shown here.",
+    "One source rests the elbows on blocks; the others keep the arms long with the elbows off the floor.",
+    "One source names the stretched muscles; it says only \"abdominal muscles\" for the front of the trunk."
+  ],
+  "open": [
+    "The hands slide about 47 cm forward along the floor; a person walks them forward.",
+    "Two sources tuck the toes; here the tops of the feet lie on the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

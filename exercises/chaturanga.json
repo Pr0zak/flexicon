@@ -1,0 +1,82 @@
+{
+  "id": "chaturanga",
+  "title": "Four-limbed staff pose",
+  "also_called": [
+    "Chaturanga Dandasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From the plank the elbows bend back along the ribs until the upper arms are level with the floor, with the body in one straight line. Then the arms straighten again.",
+  "catalogs": {},
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "serratus_anterior"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "psoas_major",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus",
+      "infraspinatus",
+      "rhomboids"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/four-limbed-staff-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/four-limbed-staff-pose"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/four-limbed-staff/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/four-limbed-staff-pose/"
+    },
+    {
+      "url": "https://www.yogajournal.com/practice/cues-for-chaturanga/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-practice-teaching-tips/yoga-anatomy/yoga-anatomy-easing-in-to-chaturanga-dandasana/"
+    }
+  ],
+  "disputed": [
+    "The sources differ a little on the height above the floor and on whether the elbows touch the ribs or only stay near them.",
+    "No source ranks the muscles; which ones do the main work is a reading of their words."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

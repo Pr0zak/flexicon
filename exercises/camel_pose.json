@@ -1,0 +1,79 @@
+{
+  "id": "camel_pose",
+  "title": "Camel pose",
+  "also_called": [
+    "Ustrasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Kneeling upright, the hands go to the back of the pelvis. The chest lifts, the hips move slightly forward and the back bends, with the hands staying on the back of the pelvis.",
+  "catalogs": {},
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae"
+    ],
+    "assists": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_medius",
+      "tensor_fasciae_latae",
+      "pectoralis_minor",
+      "transversus_abdominis"
+    ],
+    "stretched": [
+      "rectus_femoris",
+      "iliacus",
+      "psoas_major",
+      "rectus_abdominis",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/camel-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/camel-pose/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/camel/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-practice-teaching-tips/yoga-practice-tips/yoga-backbends-6-keys-to-healthy-alignment-in-ustrasana-camel-pose/"
+    }
+  ],
+  "disputed": [
+    "One source squeezes the buttocks; two say to relax them.",
+    "One source may drop the head all the way back; the others keep the neck supported.",
+    "One source lists the quadriceps as both working and stretched. Here the part that crosses the hip is shown as stretched, the rest as steadying."
+  ],
+  "open": [
+    "The hands stay on the back of the pelvis, a step the sources describe on the way in. The full pose with the hands on the heels is not shown: within the limits of the spine and hips the hands stay several centimetres short."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

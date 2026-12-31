@@ -1,0 +1,78 @@
+{
+  "id": "side_plank",
+  "title": "Side plank pose",
+  "also_called": [
+    "Vasisthasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the right hand and the outer edge of the right foot, with the left foot stacked on the right, the hips lift from low until the body is one line. The left arm rises to the ceiling.",
+  "catalogs": {},
+  "view": [
+    20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_medius_r",
+      "external_oblique_r",
+      "internal_oblique_r",
+      "quadratus_lumborum_r"
+    ],
+    "assists": [
+      "gluteus_medius_l",
+      "tensor_fasciae_latae_r",
+      "erector_spinae",
+      "rectus_abdominis",
+      "transversus_abdominis"
+    ],
+    "holds": [
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r",
+      "latissimus_dorsi_r",
+      "gluteus_maximus",
+      "external_oblique_l",
+      "internal_oblique_l",
+      "quadratus_lumborum_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/side-plank-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/side-plank-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-pose-primer/yoga-pose-primer-side-plank-pose-vasisthasana/"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/yoga-poses-that-can-strengthen-your-core-muscles"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137676/"
+    }
+  ],
+  "disputed": [
+    "The hand is under the shoulder in one source and slightly ahead of it in another.",
+    "The top arm points to the ceiling, as shown, or rests on the hip.",
+    "The measured study tested a side support on the forearm, not the yoga pose on a straight arm."
+  ],
+  "open": [
+    "The figure starts on one hand and one foot with low hips; the sources turn over from the plank.",
+    "The supporting foot moves 7 mm while the hips lift (limit 5).",
+    "The upper foot is held just above the lower one instead of resting on it."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

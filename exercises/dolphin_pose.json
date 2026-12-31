@@ -1,0 +1,72 @@
+{
+  "id": "dolphin_pose",
+  "title": "Dolphin pose",
+  "also_called": [
+    "Ardha Pincha Mayurasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From knees and forearms with the toes tucked, the knees lift, the hips rise and the legs straighten until the body is an upside-down V on forearms and feet.",
+  "catalogs": {},
+  "view": [
+    80,
+    8
+  ],
+  "muscles": {
+    "holds": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "rectus_abdominis"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/dolphin-pose/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/dolphin-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/dolphin-pose"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/dolphin/"
+    }
+  ],
+  "disputed": [
+    "The forearms are parallel with the palms down, as shown, or the fingers are interlaced.",
+    "One source allows the forehead to rest on the floor; the others keep the head off the floor."
+  ],
+  "open": [
+    "The tucked toes press 25 mm into the floor at the start (limit 15).",
+    "The balls of the feet move 7 mm while the hips rise (limit 5).",
+    "At the start the heels point inward instead of straight back."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}
