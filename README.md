@@ -34,19 +34,17 @@ Every report and request is checked against sources before anything changes, and
 
 [docs/feedback.md](docs/feedback.md) says how a report is handled, and [CONTRIBUTING.md](CONTRIBUTING.md) how to add or change an exercise yourself. The colours show which muscles the sources name, not how hard they work. It is an illustration, not coaching or medical advice.
 
-## Use it in your app
+## Use it in an app
 
-Each [release](https://github.com/Pr0zak/flexicon/releases/latest) has two files:
+An exercise can be shown on any page with one line, without hosting anything:
 
-| File | What it is |
-|---|---|
-| `manifest.json` | The version, and the size and SHA-256 of every data file |
-| `flexicon-data.zip` | `catalog.json`, `motion/<id>.json`, `model/figure.glb`, `model/meta.json` and the manifest |
+```html
+<iframe src="https://pr0zak.github.io/flexicon/embed.html?e=goblet_squat" title="Goblet squat in 3D" width="100%" height="420" style="border:0"></iframe>
+```
 
-`catalog.json` holds the texts, muscles, sources and status. Its `catalogs` field links an exercise to the ids of other catalogues, such as `free-exercise-db`. How to read the files and draw them is in [docs/format.md](docs/format.md).
+The texts, muscles, sources and status of every exercise are in one file, [`catalog.json`](https://pr0zak.github.io/flexicon/catalog.json), which can be loaded from any site. Each [release](https://github.com/Pr0zak/flexicon/releases/latest) has all the data as a zip, for hosting a copy.
 
-To show one exercise on a web page, host the built viewer and use
-`embed.html?e=goblet_squat&theme=dark` in a frame.
+[docs/use.md](docs/use.md) has examples for embedding, reading the catalogue, hosting a copy and drawing the figure with three.js. [docs/format.md](docs/format.md) describes the files. The data is CC BY 4.0, so the app has to show the [credit](docs/use.md#credit).
 
 ## Build it
 
