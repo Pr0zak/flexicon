@@ -58,8 +58,11 @@ function describe(x) {
 // ticked it is a review with a verdict. It goes to the project's own receiver (the feedback-endpoint meta) when there is
 // one, and it can always fill in the form on GitHub.
 const endpoint = () => document.querySelector('meta[name="feedback-endpoint"]')?.content.trim();
+let held = false;                           // the panel paused the animation, so that the moment stays the one on screen
 function feedback(open, clear, pro) {
-  if (embed) return; $("feedback").hidden = !open; $("fbopen").setAttribute("aria-expanded", open);
+  if (embed) return;
+  if (open && playing) { play(false); held = true; } else if (!open && held) { held = false; play(true); }
+  $("feedback").hidden = !open; $("fbopen").setAttribute("aria-expanded", open);
   if (clear) { $("fbsaid").textContent = ""; for (const i of $("feedback").querySelectorAll("input, textarea")) { if (i.type === "checkbox" || i.type === "radio") i.checked = false; else i.value = ""; } }
   if (pro != null) $("fbpro").checked = pro;
   if (open) { const own = !!endpoint(); $("fbsend").hidden = !own; $("fbhow").hidden = own; $("fbgit").textContent = own ? "Send on GitHub instead" : "Send on GitHub"; $("fbgit").classList.toggle("quiet", own); collected(); $("feedback").scrollIntoView({ block: "nearest" }); }
