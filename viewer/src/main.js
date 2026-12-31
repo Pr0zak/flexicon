@@ -233,7 +233,8 @@ try {
   figure.ctl.addEventListener("change", () => { need = 2; });
   if (!embed) page();
   await pick(embed ? q.get("e") : location.hash.slice(1)); $("wait")?.remove(); play(playing); if ($("hint")) $("hint").hidden = false; document.body.dataset.ready = "1";
-  if (!embed && shownX && (q.has("flag") || q.has("review"))) feedback(true, false, q.has("review"));   // a link such as ?flag=1#goblet_squat opens the panel
+  if (!embed && shownX && (q.has("flag") || q.has("review"))) feedback(true, false, q.has("review"));
+  if (!embed && q.has("ask")) askFor();       // ?ask=1 opens the form for asking for an exercise   // a link such as ?flag=1#goblet_squat opens the panel
   const loop = (now) => { const dt = Math.min((now - last) / 1000, .1); last = now; if (playing) t = (t + dt * (slow ? .5 : 1)) % on.duration;
     if (playing || need > 0) { need--; shown(); figure.seek(t); figure.draw(); }   // nothing is drawn while nothing changes
     requestAnimationFrame(loop); };

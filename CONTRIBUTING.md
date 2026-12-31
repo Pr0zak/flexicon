@@ -4,9 +4,9 @@ You can help without writing code. Pick what fits:
 
 | You want to | Do this |
 |---|---|
-| Say that a movement, muscle or text is wrong | **Give feedback** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/). It sends what you tick and write with the exercise, the moment and the view. No account is needed. If you prefer GitHub, [open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml). |
-| Review an exercise as a trainer, physiotherapist or yoga teacher | **Give feedback** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/), tick the box for qualified people and give your verdict and profession. No account is needed. If you prefer GitHub, [open a review](https://github.com/Pr0zak/flexicon/issues/new?template=review.yml). |
-| Ask for an exercise that is missing | In the [viewer](https://pr0zak.github.io/flexicon/): **Ask for this exercise** on one that is listed as not made yet, or search for its name and press **Ask for “…”**. No account is needed. If you prefer GitHub, [ask for an exercise](https://github.com/Pr0zak/flexicon/issues/new?template=request.yml). |
+| Say that a movement, muscle or text is wrong | **Give feedback** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/). It sends what you tick and write with the exercise, the moment and the view. If you prefer GitHub, [open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml). |
+| Review an exercise as a trainer, physiotherapist or yoga teacher | **Give feedback** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/), tick the box for qualified people and give your verdict and profession. If you prefer GitHub, [open a review](https://github.com/Pr0zak/flexicon/issues/new?template=review.yml). |
+| Ask for an exercise that is missing | In the [viewer](https://pr0zak.github.io/flexicon/): **Ask for this exercise** on one that is listed as not made yet, or search for its name and press **Ask for “…”**. If you prefer GitHub, [ask for an exercise](https://github.com/Pr0zak/flexicon/issues/new?template=request.yml). |
 | Change it yourself | Open a pull request, see below |
 
 ## What makes a correction easy to accept
@@ -52,7 +52,7 @@ A review by a person looks like this. Use a name or handle you are happy to have
 3. The maintainer comments `/accept`. A request is put on the list of exercises not made yet. For the others a workflow makes the change to `exercises/<id>.json` on a branch: a review is recorded with name, role and verdict; a correction is listed as a known fault in the maintainer's own sentence (`/accept The knees cave in at the bottom.`).
 4. The pull request is checked by the same tests as any other and merged. The fault stays listed until the figure or the text is fixed.
 
-How the pieces fit, and how a report can be sent without a GitHub account, is in [docs/feedback.md](docs/feedback.md).
+How the pieces fit is in [docs/feedback.md](docs/feedback.md).
 
 ## Licence of what you add
 
