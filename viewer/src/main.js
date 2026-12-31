@@ -62,14 +62,14 @@ function feedback(open, clear, pro) {
   if (embed) return; $("feedback").hidden = !open; $("fbopen").setAttribute("aria-expanded", open);
   if (clear) { $("fbsaid").textContent = ""; for (const i of $("feedback").querySelectorAll("input, textarea")) { if (i.type === "checkbox" || i.type === "radio") i.checked = false; else i.value = ""; } }
   if (pro != null) $("fbpro").checked = pro;
-  if (open) { const own = !!endpoint(); $("fbsend").hidden = !own; $("fbhow").hidden = own; $("fbgit").textContent = own ? "Send on GitHub instead" : "Send on GitHub"; collected(); $("feedback").scrollIntoView({ block: "nearest" }); }
+  if (open) { const own = !!endpoint(); $("fbsend").hidden = !own; $("fbhow").hidden = own; $("fbgit").textContent = own ? "Send on GitHub instead" : "Send on GitHub"; $("fbgit").classList.toggle("quiet", own); collected(); $("feedback").scrollIntoView({ block: "nearest" }); }
 }
 function collected() {                      // what is filled in right now, with the moment and the view
   const x = shownX; if (!x || !on) return null;
   const pro = $("fbpro").checked, v = (id) => $(id).value.trim(), q = encodeURIComponent; $("fbreview").hidden = !pro;
   const kinds = [...$("feedback").querySelectorAll(".kinds input[type=checkbox]:checked")].map((i) => i.value), note = v("fbnote"), verdict = $("feedback").querySelector("input[name=fbverdict]:checked")?.value ?? "";
   const view = document.querySelector("[data-v][aria-pressed=true]")?.textContent ?? "turned by hand", at = `${t.toFixed(1)} s of ${on.duration.toFixed(1)} s, ${view.toLowerCase()}`;
-  $("fbat").textContent = `The moment and view on screen are added: ${at}.`;
+  $("fbat").textContent = `Sent with the report: where the animation is now (${t.toFixed(1)} s, ${view.toLowerCase()}).`;
   const text = [kinds.join(", "), note, `Seen at ${at}.`].filter(Boolean).join("\n\n");
   $("fbgit").href = pro ? `${catalog.home}/issues/new?template=review.yml&title=${q("Review: " + x.title)}&exercise=${q(x.id)}&who=${q(v("fbwho"))}${verdict ? "&verdict=" + q(verdict) : ""}&movement=${q(text)}&name=${q(v("fbname"))}`
     : `${catalog.home}/issues/new?template=correction.yml&title=${q("Correction: " + x.title)}&exercise=${q(x.id)}${kinds[0] ? "&kind=" + q(kinds[0]) : ""}&wrong=${q(text)}`;
