@@ -14,23 +14,40 @@
   "muscles": {
     "drives": [],
     "assists": [
+      "iliacus",
+      "psoas_major",
       "rectus_abdominis"
     ],
-    "holds": [],
+    "holds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "tensor_fasciae_latae",
+      "gluteus_medius"
+    ],
     "stretched": [
       "biceps_femoris_long",
       "biceps_femoris_short",
       "semitendinosus",
       "semimembranosus",
+      "gluteus_maximus",
+      "erector_spinae",
+      "quadratus_lumborum",
       "gastrocnemius_lateral",
       "gastrocnemius_medial",
-      "soleus",
-      "erector_spinae"
+      "soleus"
     ]
   },
   "sources": [
     {
       "url": "https://www.yogajournal.com/poses/standing-forward-bend/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/standing-forward-fold/"
     },
     {
       "url": "https://yogainternational.com/article/view/standing-forward-bend"
@@ -46,11 +63,10 @@
     }
   ],
   "disputed": [
-    "Knees straight or slightly bent.",
-    "No opened source names the muscles that do the work; they name what is stretched."
+    "Knees straight or slightly bent."
   ],
   "open": [],
-  "verification": "details_differ",
+  "verification": "agree",
   "checks": {
     "date": "2026-12-31",
     "passed": 17,

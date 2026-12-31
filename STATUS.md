@@ -5,12 +5,12 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | | Number |
 |---|---|
 | With a 3D figure | 69 |
-| – ready, no known faults | 23 |
-| – ready, small faults listed | 45 |
+| – ready, no known faults | 22 |
+| – ready, small faults listed | 46 |
 | – needs redrawing | 1 |
-| Sources agree | 5 |
+| Sources agree | 7 |
 | Sources agree on the movement, differ on details | 58 |
-| Not confirmed by any source | 6 |
+| Not confirmed by any source | 4 |
 | Needs a second review (made, not reviewed by anyone yet) | 21 |
 | Not made yet | 327 |
 
@@ -88,13 +88,13 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Lizard](#lizard) | Ready, small faults | Sources agree on the movement, differ on details | AI: objection, not upheld | Failed: joint limits, contact with floor and equipment, feet | [1](https://www.yogajournal.com/practice/yoga-for-hip-flexors "yogajournal.com") [2](https://www.yogajournal.com/poses/anatomy/hip-flexors/stretch-tight-hip-flexors/ "yogajournal.com") [3](https://yogainternational.com/article/view/lizard-pose-simple-ways-to-make-it-work-for-you "yogainternational.com") [4](https://www.onepeloton.com/blog/lizard-pose "onepeloton.com") [5](https://www.brettlarkin.com/lizard-pose-utthan-pristhasana/ "brettlarkin.com") [6](https://www.yogapedia.com/yoga-poses/lizard-pose/11/11804 "yogapedia.com") [7](https://jasonyoga.com/2018/03/26/lizard-pose-yoga/ "jasonyoga.com") |
 | [Locust pose](#locust) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: balance | [1](https://www.yogajournal.com/poses/locust-pose/ "yogajournal.com") [2](https://www.yogabasics.com/asana/locust/ "yogabasics.com") [3](https://www.yogaeasy.com/artikel/locust-pose "yogaeasy.com") [4](https://yogauonline.com/yoga-poses/locust-pose/ "yogauonline.com") |
 | [Low lunge](#low_lunge) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/low-lunge/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/low-lunge-pose/ "yogauonline.com") |
-| [Mountain pose](#mountain_pose) | Ready | Not confirmed by any source | Needs a second review | All passed | None |
+| [Mountain pose](#mountain_pose) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/mountain-pose/ "yogajournal.com") [2](https://health.clevelandclinic.org/mountain-pose "health.clevelandclinic.org") [3](https://www.yogabasics.com/asana/mountain/ "yogabasics.com") [4](https://yogauonline.com/yoga-poses/mountain-pose/ "yogauonline.com") |
 | [Plank pose](#plank_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment, feet | [1](https://www.yogajournal.com/poses/plank-pose/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/plank-pose/ "yogauonline.com") [3](https://www.yogaeasy.com/artikel/plank-pose "yogaeasy.com") |
 | [Reclined spinal twist](#reclined_twist) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.yogapedia.com/yoga-poses/supine-spinal-twist-pose/11/11132 "yogapedia.com") [2](https://www.artofliving.org/us-en/supine-spinal-twist-supta-matsyendrasana "artofliving.org") [3](https://www.yogajournal.com/practice/beginners/yoga-poses-you-can-practice-while-lying-on-your-back/ "yogajournal.com") [4](https://www.yogamatters.com/blogs/pose-library/supine-twist-supta-matsyendrasana "yogamatters.com") [5](https://runningmagazine.ca/?p=27828 "runningmagazine.ca") [6](https://yinyoga.com/yinsights/reclining-twist "yinyoga.com") |
 | [Seated forward bend](#seated_fold) | Ready | Sources agree | AI: small fault | All passed | [1](https://www.yogajournal.com/poses/seated-forward-bend/ "yogajournal.com") [2](https://yogauonline.com/?p=864 "yogauonline.com") |
 | [Sphinx pose](#sphinx) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/sphinx-pose/ "yogajournal.com") [2](https://www.yogabasics.com/asana/sphinx/ "yogabasics.com") [3](https://www.yogaeasy.com/artikel/sphinx-pose "yogaeasy.com") |
-| [Standing forward fold](#forward_fold) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/standing-forward-bend/ "yogajournal.com") [2](https://yogainternational.com/article/view/standing-forward-bend "yogainternational.com") [3](https://yogauonline.com/yoga-poses/standing-forward-bend/ "yogauonline.com") [4](https://www.yogaeasy.com/artikel/standing-forward-bend "yogaeasy.com") [5](https://health.clevelandclinic.org/yoga-for-beginners "health.clevelandclinic.org") |
-| [Standing half forward bend](#half_forward_bend) | Ready | Not confirmed by any source | Needs a second review | All passed | None |
+| [Standing forward fold](#forward_fold) | Ready | Sources agree | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/standing-forward-bend/ "yogajournal.com") [2](https://www.yogabasics.com/asana/standing-forward-fold/ "yogabasics.com") [3](https://yogainternational.com/article/view/standing-forward-bend "yogainternational.com") [4](https://yogauonline.com/yoga-poses/standing-forward-bend/ "yogauonline.com") [5](https://www.yogaeasy.com/artikel/standing-forward-bend "yogaeasy.com") [6](https://health.clevelandclinic.org/yoga-for-beginners "health.clevelandclinic.org") |
+| [Standing half forward bend](#half_forward_bend) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/standing-half-forward-bend/ "yogajournal.com") [2](https://www.yogaeasy.com/artikel/half-standing-forward-bend "yogaeasy.com") [3](https://yogainternational.com/article/view/standing-forward-bend/ "yogainternational.com") [4](https://www.yogabasics.com/asana/half-forward-fold/ "yogabasics.com") |
 | [Thread the needle](#thread_the_needle) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: contact with floor and equipment, feet, balance | [1](https://www.yogamatters.com/blogs/pose-library/thread-the-needle-pose-parsva-balasana "yogamatters.com") [2](https://gaia.com/article/thread-needle-pose-parsva-balasana "gaia.com") [3](https://samarpanphysioclinic.com/?p=77449 "samarpanphysioclinic.com") [4](https://www.hingehealth.com/gb/en/resources/articles/thread-the-needle/ "hingehealth.com") [5](https://www.rehabhero.ca/exercise/thread-the-needle "rehabhero.ca") [6](https://us.physitrack.com/home-exercise-video/%2522thread-the-needle%2522-thoracic-rotation "us.physitrack.com") [7](https://www.yogapedia.com/definition/7344/thread-the-needle-pose "yogapedia.com") |
 | [Tree pose](#tree_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/tree-pose-2/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/tree-pose/ "yogauonline.com") |
 | [Upward-facing dog](#upward_dog) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/upward-facing-dog/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/upward-facing-dog-pose/ "yogauonline.com") |
@@ -744,7 +744,8 @@ Standing with the feet hip-width apart. The shoulders draw back and down, the ar
 
 [See it](https://pr0zak.github.io/flexicon/#mountain_pose) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#mountain_pose)
 
-- Nothing open.
+- Sources disagree: Feet together, or hip-width apart as here.
+- Sources disagree: Whether the tailbone is tucked slightly or left as it is.
 
 <a id="plank_pose"></a>
 ### Plank pose
@@ -797,7 +798,6 @@ From standing, the hips fold until the trunk hangs down in front of the legs wit
 [See it](https://pr0zak.github.io/flexicon/#forward_fold) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#forward_fold)
 
 - Sources disagree: Knees straight or slightly bent.
-- Sources disagree: No opened source names the muscles that do the work; they name what is stretched.
 
 <a id="half_forward_bend"></a>
 ### Standing half forward bend
@@ -806,7 +806,8 @@ From the standing forward fold, the trunk lifts until it is level with a long ba
 
 [See it](https://pr0zak.github.io/flexicon/#half_forward_bend) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#half_forward_bend)
 
-- Nothing open.
+- Fault: The palms stay about 3 cm off the shins.
+- Sources disagree: Where the hands go: the floor or blocks beside the feet, the shins as here, or the thighs.
 
 <a id="thread_the_needle"></a>
 ### Thread the needle

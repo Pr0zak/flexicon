@@ -12,14 +12,39 @@
     6
   ],
   "muscles": {
-    "drives": [],
+    "drives": [
+      "erector_spinae"
+    ],
     "assists": [],
-    "holds": []
+    "holds": [],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ]
   },
-  "sources": [],
-  "disputed": [],
-  "open": [],
-  "verification": "unconfirmed",
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/standing-half-forward-bend/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/half-standing-forward-bend"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/standing-forward-bend/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/half-forward-fold/"
+    }
+  ],
+  "disputed": [
+    "Where the hands go: the floor or blocks beside the feet, the shins as here, or the thighs."
+  ],
+  "open": [
+    "The palms stay about 3 cm off the shins."
+  ],
+  "verification": "agree",
   "checks": {
     "date": "2026-12-31",
     "passed": 17,

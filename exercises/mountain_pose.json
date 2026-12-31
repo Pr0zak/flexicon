@@ -14,12 +14,57 @@
   "muscles": {
     "drives": [],
     "assists": [],
-    "holds": []
+    "holds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "gluteus_medius",
+      "tensor_fasciae_latae",
+      "iliacus",
+      "psoas_major",
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "trapezius_lower",
+      "rhomboids",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ]
   },
-  "sources": [],
-  "disputed": [],
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/mountain-pose/"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/mountain-pose"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/mountain/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/mountain-pose/"
+    }
+  ],
+  "disputed": [
+    "Feet together, or hip-width apart as here.",
+    "Whether the tailbone is tucked slightly or left as it is."
+  ],
   "open": [],
-  "verification": "unconfirmed",
+  "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
     "passed": 17,
