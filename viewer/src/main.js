@@ -115,6 +115,25 @@ async function ask(title, button) {
     button.textContent = "Asked. A maintainer decides what is made next.";
   } catch (e) { button.textContent = `It could not be sent (${e.message})`; setTimeout(() => { button.textContent = was; button.disabled = false; }, 4000); }
 }
+// The form behind "Ask for an exercise" in the header: a name, and how it is done and a source if the visitor has them
+function askFor() {
+  const box = $("askbox"), said = $("asksaid"), typed = $("find").value.trim();
+  $("askname").value = typed && !$("list").querySelector("a") ? typed.slice(0, 80) : ""; $("askhow").value = ""; $("asksrc").value = ""; said.textContent = ""; $("asksend").disabled = false; box.showModal(); $("askname").focus();
+}
+async function askSend() {
+  const said = $("asksaid"), title = $("askname").value.trim(), same = (e) => e.title.toLowerCase() === title.toLowerCase(), made = catalog.exercises.find(same);
+  if (title.length < 3) { said.textContent = "A request needs the name of the exercise."; $("askname").focus(); return; }
+  if (made) { said.replaceChildren(`${made.title} already has a figure: `, el("a", { href: "#" + made.id, onclick: () => $("askbox").close() }, "open it"), "."); return; }
+  const what = { type: "request", title, how: $("askhow").value.trim(), source: $("asksrc").value.trim(), website: $("asktrap").value, version: catalog.version }, q = encodeURIComponent;
+  if (!endpoint()) { window.open(`${catalog.home}/issues/new?template=request.yml&title=${q("Exercise: " + title)}&exercise=${q(title)}&how=${q(what.how)}&source=${q(what.source)}`, "_blank", "noopener"); return; }
+  $("asksend").disabled = true; said.textContent = "Sending…";
+  try {
+    const r = await fetch(endpoint(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(what) });
+    if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error ?? String(r.status));
+    said.textContent = `Sent: ${title}. A maintainer decides what is made next.`; $("askname").value = ""; $("askhow").value = ""; $("asksrc").value = "";
+  } catch (e) { said.textContent = `Not sent: ${e.message}.`; }
+  $("asksend").disabled = false;
+}
 // Exercises that are listed but have no figure yet: the page says so in place of the figure
 const slug = (title) => "todo-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
 function absent(p) {
@@ -189,6 +208,8 @@ function page() {                           // everything the embed does not hav
   $("credit").textContent = catalog.credit; for (const e of catalog.all) $("pick").append(new Option(e.status ? e.title : e.title + " · not made yet", e.id));
   const go = (id) => { location.hash = id; }, near = (d) => { const all = catalog.all.filter((e) => e.status), i = all.findIndex((e) => e.id === $("pick").value); go(all[(i + d + all.length) % all.length].id); };
   $("pick").onchange = (e) => go(e.target.value); $("prev").onclick = () => near(-1); $("next").onclick = () => near(1);
+  $("askbox").addEventListener("input", () => { $("asksaid").textContent = ""; });
+  $("askopen").onclick = askFor; $("asksend").onclick = askSend; $("askclose").onclick = () => $("askbox").close();
   $("reviewopen").onclick = () => judging($("review").hidden); $("review").addEventListener("input", reviewed); $("rvsend").onclick = reviewSend;
   for (const ev of ["pointerdown", "focus", "click"]) $("rvgit").addEventListener(ev, reviewed);
   $("flagopen").onclick = () => flag($("flag").hidden); $("flag").addEventListener("input", flagged); $("flagsend").onclick = flagSend;

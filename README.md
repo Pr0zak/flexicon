@@ -15,19 +15,17 @@ The viewer lists them all from A to Z with their status. Each figure has
 - links to the pages and studies it was compared with, and where those disagree;
 - the faults that are known, measured where possible.
 
-## How far to trust it
+## Help make it correct
 
-The figures were posed by script and compared with published sources and studies. AI models did that work, including the reviews. <!-- reviewed -->**No trainer or physiotherapist has reviewed them yet.**<!-- /reviewed --> The colours show which muscles the sources name, not how hard they work. It is an illustration, not coaching or medical advice.
+The figures and their muscle lists are a first version, made by script and AI models from published sources. They get more correct through the people who use them. In the [viewer](https://pr0zak.github.io/flexicon/), with no account:
 
-[STATUS.md](STATUS.md) says for each exercise what was checked and what is still wrong.
+- **Flag this exercise** when a movement, a muscle, a text or a source looks wrong. Tick what it is and add a line if you like.
+- **Review this exercise** if you are a trainer, physiotherapist or yoga teacher. Your verdict is shown with the exercise.
+- **Ask for an exercise** that is missing, from the top of the page.
 
-## Found a mistake?
+Every flag, review and request is checked against sources before anything changes, and a fault that is confirmed stays listed with the exercise until it is fixed. [STATUS.md](STATUS.md) shows for each exercise what was checked, what is still wrong and who has reviewed it. <!-- reviewed -->**No trainer or physiotherapist has reviewed them yet.**<!-- /reviewed -->
 
-- [Open the viewer](https://pr0zak.github.io/flexicon/), pick the exercise and press **Flag this exercise**. Tick what is wrong, add a line if you like, and send. It needs no account and no code.
-- **If you are a trainer, physiotherapist or yoga teacher:** press **Review this exercise** under it in the viewer, give your verdict and your profession, and send. It needs no account either. Reviews by qualified people are what this catalogue needs most.
-- **If an exercise is missing:** press **Ask for this exercise** on one that is listed as not made yet, or search for its name and press **Ask for “…”**.
-
-Every report is checked against sources before anything changes. [docs/feedback.md](docs/feedback.md) says how a report is handled, and [CONTRIBUTING.md](CONTRIBUTING.md) how to add or change an exercise yourself.
+[docs/feedback.md](docs/feedback.md) says how a report is handled, and [CONTRIBUTING.md](CONTRIBUTING.md) how to add or change an exercise yourself. The colours show which muscles the sources name, not how hard they work. It is an illustration, not coaching or medical advice.
 
 ## Use it in your app
 
