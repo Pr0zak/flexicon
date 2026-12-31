@@ -1,0 +1,112 @@
+"""Builds the catalogue: python3 tools/build.py [--status-only]
+
+Writes STATUS.md (the list of exercises and how far each is checked) and dist/:
+  catalog.json, motion/, model/   the data other apps read
+  manifest.json                   the version, and size and SHA-256 of every data file
+  flexicon-data.zip               all of the above in one file, the release download
+  index.html, embed.html, viewer.js   the web viewer
+"""
+import hashlib, json, shutil, subprocess, sys, zipfile
+from pathlib import Path
+from urllib.parse import quote, urlsplit
+
+ROOT = Path(__file__).resolve().parent.parent
+DIST = ROOT / "dist"
+REPO = "https://github.com/Pr0zak/flexicon"
+CREDIT = ("Flexicon, CC BY 4.0. Figure: human-muscle-rig © 2026 Robin Neubauer, CC BY 4.0, changed: new poses, equipment and colours. "
+          "Adapted from BodyParts3D, © The Database Center for Life Science, CC Attribution 4.0 International.")
+VIEW = {"ready": "Ready", "faults": "Ready, small faults", "redraw": "Needs redrawing", "none": "Not made"}
+CHECKED = {"agree": "Sources agree", "details_differ": "Sources agree on the movement, differ on details", "unconfirmed": "Not confirmed by any source"}
+VERDICT = {"ok": "no fault", "minor": "small fault", "wrong": "objection"}
+
+
+def load():
+    order = {"Dumbbell": 0, "Bodyweight": 1, "Yoga and stretching": 2}
+    records = [json.loads(p.read_text()) for p in (ROOT / "exercises").glob("*.json")]
+    return sorted(records, key=lambda x: (order[x["group"]], x["title"].lower()))
+
+
+def muscle_text(ids, names):
+    seen = []
+    for i in ids:
+        base, side = (i[:-2], {"_l": " (left)", "_r": " (right)"}[i[-2:]]) if i[-2:] in ("_l", "_r") else (i, "")
+        text = names[base] + side
+        if text not in seen:
+            seen.append(text)
+    text = ", ".join(seen)
+    return text[:1].upper() + text[1:]
+
+
+def entry(x, names):
+    people = [r for r in x["reviews"] if r["by"] == "person"]
+    view = "redraw" if x.get("redraw") else "faults" if x["open"] else "ready"
+    return {**{k: v for k, v in x.items() if k != "redraw"}, "motion": f"motion/{x['id']}.json",
+            "muscle_names": {r: muscle_text(ids, names) for r, ids in x["muscles"].items() if ids},
+            "status": {"view": view, "view_text": VIEW[view], "verification": x["verification"], "verification_text": CHECKED[x["verification"]], "person_reviewed": bool(people)}}
+
+
+def status_page(entries, planned, version):
+    count = lambda key, value: sum(e["status"][key] == value for e in entries)
+    people = sum(e["status"]["person_reviewed"] for e in entries)
+    out = ["# Status of every exercise", "",
+           f"Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version {version}.", "",
+           "| | Number |", "|---|---|",
+           f"| With a 3D view | {len(entries)} |", f"| – ready, no known faults | {count('view', 'ready')} |", f"| – ready, small faults listed | {count('view', 'faults')} |", f"| – needs redrawing | {count('view', 'redraw')} |",
+           f"| Sources agree | {count('verification', 'agree')} |", f"| Sources agree on the movement, differ on details | {count('verification', 'details_differ')} |", f"| Not confirmed by any source | {count('verification', 'unconfirmed')} |",
+           f"| Reviewed by a qualified person | {people} |", f"| Not made yet | {len(planned)} |", "",
+           "**What the checks are.** *Sources*: published pages and studies were opened and compared with the movement and the muscles. *Reviews*: an AI model looked at pictures of each figure and gave a verdict; the last verdict is shown. "
+           "*Model checks*: the figure's own rules on joints, contact, feet and balance. **No trainer, physiotherapist or other qualified person has reviewed an exercise unless the table says so.** "
+           "[Help by reviewing one](CONTRIBUTING.md).", ""]
+    for group in dict.fromkeys(e["group"] for e in entries):
+        out += [f"## {group}", "", "| Exercise | 3D view | Checked against sources | Last review | Model checks | Sources |", "|---|---|---|---|---|---|"]
+        for e in [e for e in entries if e["group"] == group]:
+            last = e["reviews"][-1] if e["reviews"] else None
+            review = "None" if not last else f"{'Person' if last['by'] == 'person' else 'AI'}: {VERDICT[last['verdict']]}" + (", not upheld" if last.get("answer") else "")
+            links = " ".join(f"[{n}]({s['url'].replace('(', '%28').replace(')', '%29')} \"{urlsplit(s['url']).hostname.removeprefix('www.')}\")" for n, s in enumerate(e["sources"], 1)) or "None"
+            failed = e["checks"]["failed"]
+            out.append(f"| [{e['title']}](#{e['id']}) | {e['status']['view_text']} | {e['status']['verification_text']} | {review} | {'All passed' if not failed else 'Failed: ' + ', '.join(failed)} | {links} |")
+        out.append("")
+    out += ["## Open points", "", "What is known to be wrong with each figure, and where sources disagree.", ""]
+    for e in entries:
+        out += [f"<a id=\"{e['id']}\"></a>", f"### {e['title']}", "", e["movement"], "",
+                f"[See it]({'https://pr0zak.github.io/flexicon/#' + e['id']}) · [Report a problem]({report(e)})", ""]
+        out += [f"- Fault: {t}" for t in e["open"]] + [f"- Sources disagree: {t}" if e["verification"] != "unconfirmed" else f"- Not confirmed: {t}" for t in e["disputed"]]
+        if not e["open"] and not e["disputed"]:
+            out.append("- Nothing open.")
+        out += [f"- {r['answer']} (Answer to the objection of {r['date']}.)" for r in e["reviews"] if r.get("answer")] + [""]
+    out += ["## Not made yet", "", "Exercises that have no 3D view, no check and no sources here yet. [Ask for one first](" + REPO + "/issues/new?template=request.yml), or make it.", "", ", ".join(p["title"] for p in planned) + ".", ""]
+    return "\n".join(out)
+
+
+def report(e):
+    return f"{REPO}/issues/new?template=correction.yml&title={quote('Correction: ' + e['title'])}&exercise={quote(e['id'])}"
+
+
+def main():
+    version = (ROOT / "VERSION").read_text().strip(); names = json.loads((ROOT / "model/names.json").read_text())
+    entries = [entry(x, names) for x in load()]; planned = json.loads((ROOT / "planned.json").read_text())
+    (ROOT / "STATUS.md").write_text(status_page(entries, planned, version))
+    if "--status-only" in sys.argv:
+        return
+    shutil.rmtree(DIST, ignore_errors=True); (DIST / "model").mkdir(parents=True)
+    shutil.copytree(ROOT / "motion", DIST / "motion")
+    for f in ("figure.glb", "meta.json", "NOTICE.md"):
+        shutil.copy(ROOT / "model" / f, DIST / "model" / f)
+    catalog = {"format": 1, "name": "Flexicon", "version": version, "home": REPO, "credit": CREDIT, "exercises": [{**e, "report_url": report(e)} for e in entries], "planned": planned}
+    (DIST / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + "\n")
+    files = sorted(p for p in DIST.rglob("*") if p.is_file())
+    manifest = {"format": 1, "name": "Flexicon", "version": version, "files": {str(p.relative_to(DIST)): {"size": p.stat().st_size, "sha256": hashlib.sha256(p.read_bytes()).hexdigest()} for p in files}}
+    (DIST / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
+    with zipfile.ZipFile(DIST / "flexicon-data.zip", "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for p in [*files, DIST / "manifest.json"]:
+            z.writestr(zipfile.ZipInfo(str(p.relative_to(DIST)), (2026, 1, 1, 0, 0, 0)), p.read_bytes(), zipfile.ZIP_DEFLATED)
+    subprocess.run([ROOT / "node_modules/.bin/esbuild", "viewer/src/main.js", "--bundle", "--minify", "--format=esm", "--log-level=error", "--outfile=dist/viewer.js", "--legal-comments=none",
+                    "--banner:js=/* Flexicon viewer, MIT. Includes three.js, MIT, (c) 2010-2025 three.js authors. */"], cwd=ROOT, check=True)
+    for f in ("index.html", "embed.html"):
+        shutil.copy(ROOT / "viewer" / f, DIST / f)
+    shutil.copy(ROOT / "brand/mark.svg", DIST / "mark.svg")
+    print(f"Flexicon {version}: {len(entries)} exercises, {(DIST / 'flexicon-data.zip').stat().st_size // 1024} kB zip")
+
+
+if __name__ == "__main__":
+    main()

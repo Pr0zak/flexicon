@@ -1,0 +1,64 @@
+{
+  "id": "incline_row",
+  "title": "Incline dumbbell row",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Chest on a sloped bench, arms hanging. Both elbows go up and back close to the body.",
+  "catalogs": {},
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower",
+      "teres_major"
+    ],
+    "assists": [
+      "deltoid_posterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "brachioradialis",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/chest-supported-dumbbell-row/"
+    }
+  ],
+  "disputed": [
+    "Whether the back of the shoulder is a main or a helping muscle."
+  ],
+  "open": [
+    "The balance check fails because it does not count the bench or rail as support."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

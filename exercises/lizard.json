@@ -1,0 +1,80 @@
+{
+  "id": "lizard",
+  "title": "Lizard",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From hands and knees, the left foot steps forward outside the hands and the hips sink. The back knee stays down.",
+  "catalogs": {},
+  "view": [
+    60,
+    10
+  ],
+  "muscles": {
+    "holds": [
+      "serratus_anterior",
+      "triceps_long"
+    ],
+    "stretched": [
+      "iliacus_r",
+      "psoas_major_r",
+      "rectus_femoris_r",
+      "adductor_magnus_l",
+      "adductor_longus_l",
+      "biceps_femoris_long_l",
+      "semitendinosus_l",
+      "semimembranosus_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/practice/yoga-for-hip-flexors"
+    },
+    {
+      "url": "https://www.yogajournal.com/poses/anatomy/hip-flexors/stretch-tight-hip-flexors/"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/lizard-pose-simple-ways-to-make-it-work-for-you"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/lizard-pose"
+    },
+    {
+      "url": "https://www.brettlarkin.com/lizard-pose-utthan-pristhasana/"
+    },
+    {
+      "url": "https://www.yogapedia.com/yoga-poses/lizard-pose/11/11804"
+    },
+    {
+      "url": "https://jasonyoga.com/2018/03/26/lizard-pose-yoga/"
+    }
+  ],
+  "disputed": [
+    "Back knee down or lifted."
+  ],
+  "open": [
+    "The left foot dips up to 24 mm into the floor as it lands.",
+    "The left foot turns out by about 1 degree more than the model's limit."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 12,
+    "failed": [
+      "joint limits",
+      "contact with floor and equipment",
+      "feet"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "wrong",
+      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
+    }
+  ]
+}

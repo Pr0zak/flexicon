@@ -1,0 +1,72 @@
+{
+  "id": "criss_cross",
+  "title": "Criss-cross",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the back with the hands behind the head and both legs up. The trunk turns towards one bent knee while the other leg stretches, then swaps.",
+  "catalogs": {},
+  "view": [
+    70,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris"
+    ],
+    "holds": [
+      "sternocleidomastoid"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.pilatesanytime.com/exercise-view/5638/video/Pilates-Criss-Cross-by-Sarah-Bertucelli"
+    },
+    {
+      "url": "https://complete-pilates.co.uk/criss-cross-exercise/"
+    },
+    {
+      "url": "https://onlinepilatesclasses.com/pilates-exercises/mat-exercises/mat-criss-cross/"
+    },
+    {
+      "url": "https://pilatesology.com/pilatesology-encyclopedia-criss-cross"
+    },
+    {
+      "url": "https://www.ideafit.com/pilates-exercise-lessons-from-the-lab"
+    }
+  ],
+  "disputed": [
+    "Bent knee drawn to the chest, or kept above the hip."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

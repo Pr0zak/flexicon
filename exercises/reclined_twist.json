@@ -1,0 +1,70 @@
+{
+  "id": "reclined_twist",
+  "title": "Reclined spinal twist",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the back with the arms out. One bent knee drops across the body while the head turns the other way.",
+  "catalogs": {},
+  "view": [
+    30,
+    40
+  ],
+  "muscles": {
+    "stretched": [
+      "external_oblique_r",
+      "internal_oblique_l",
+      "erector_spinae",
+      "quadratus_lumborum",
+      "gluteus_maximus_r",
+      "gluteus_medius_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogapedia.com/yoga-poses/supine-spinal-twist-pose/11/11132"
+    },
+    {
+      "url": "https://www.artofliving.org/us-en/supine-spinal-twist-supta-matsyendrasana"
+    },
+    {
+      "url": "https://www.yogajournal.com/practice/beginners/yoga-poses-you-can-practice-while-lying-on-your-back/"
+    },
+    {
+      "url": "https://www.yogamatters.com/blogs/pose-library/supine-twist-supta-matsyendrasana"
+    },
+    {
+      "url": "https://runningmagazine.ca/?p=27828"
+    },
+    {
+      "url": "https://yinyoga.com/yinsights/reclining-twist"
+    }
+  ],
+  "disputed": [
+    "One knee or both knees. This shows one."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

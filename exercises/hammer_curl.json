@@ -1,0 +1,71 @@
+{
+  "id": "hammer_curl",
+  "title": "Alternate hammer curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing, palms facing in. One forearm rises at a time while the upper arm stays beside the body.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Alternate_Hammer_Curl"
+    ]
+  },
+  "view": [
+    40,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "brachialis",
+      "brachioradialis",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "trapezius_middle",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-hammer-curl/"
+    },
+    {
+      "url": "https://barbend.com/hammer-curls/"
+    },
+    {
+      "url": "https://www.strengthlog.com/hammer-curl/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/"
+    }
+  ],
+  "disputed": [
+    "Which elbow bender does the most work. All three are coloured as main."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "ok"
+    }
+  ]
+}

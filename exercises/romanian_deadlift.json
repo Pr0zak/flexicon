@@ -1,0 +1,73 @@
+{
+  "id": "romanian_deadlift",
+  "title": "Romanian deadlift",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the knees slightly bent. The hips go back and the dumbbells travel down close to the legs, back straight, then up again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Stiff-Legged_Dumbbell_Deadlift"
+    ]
+  },
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "holds": [
+      "latissimus_dorsi",
+      "trapezius_middle",
+      "trapezius_upper",
+      "flexor_digitorum_superficialis",
+      "external_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/dumbbell-romanian-deadlift"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-romanian-deadlift/"
+    }
+  ],
+  "disputed": [
+    "Whether the lower back is a main or a helping muscle."
+  ],
+  "open": [
+    "The plates overlap the thighs by up to 25 mm on the way down."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

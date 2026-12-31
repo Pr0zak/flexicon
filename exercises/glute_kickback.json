@@ -1,0 +1,75 @@
+{
+  "id": "glute_kickback",
+  "title": "Glute kickback",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On hands and knees. One bent leg lifts behind until the thigh is level, then the other.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Glute_Kickback"
+    ]
+  },
+  "view": [
+    90,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_l"
+    ],
+    "assists": [
+      "biceps_femoris_long_l",
+      "semitendinosus_l",
+      "semimembranosus_l"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae",
+      "serratus_anterior",
+      "triceps_long",
+      "gluteus_medius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/270/quadruped-bent-knee-hip-extensions/"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/donkey-kicks"
+    },
+    {
+      "url": "https://healthline.com/health/fitness-exercise/donkey-kick"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6350668"
+    }
+  ],
+  "disputed": [
+    "Change legs every repetition, or finish one side first."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

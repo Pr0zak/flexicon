@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Flexicon">
+  <rect width="512" height="512" rx="112" fill="#17191c"/>
+  <!-- an open book -->
+  <path d="M256 440C206 408 142 400 80 412v-42c62-12 126-4 176 28 50-32 114-40 176-28v42c-62-12-126-4-176 28Z" fill="#eceef0"/>
+  <!-- a flexed arm above it, the biceps in the colour used for "main work" -->
+  <path d="M128 260C150 168 262 150 318 262Z" fill="#ff7a1f"/>
+  <path d="M108 292H384L330 150" fill="none" stroke="#eceef0" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="254" y="72" width="104" height="92" rx="34" fill="#eceef0" transform="rotate(-14 306 118)"/>
+</svg>

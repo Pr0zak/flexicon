@@ -1,0 +1,78 @@
+{
+  "id": "decline_press",
+  "title": "Decline dumbbell press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying head-down on a sloped bench with the legs held by pads. The dumbbells go from beside the chest to above it.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Decline_Dumbbell_Bench_Press"
+    ]
+  },
+  "view": [
+    40,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "serratus_anterior",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/decline-dumbbell-bench-press/"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-decline-chest-press/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5504579"
+    }
+  ],
+  "disputed": [
+    "Whether the slope moves work to the lower chest."
+  ],
+  "open": [
+    "The balance check fails because it does not count the bench or rail as support.",
+    "The pads sink into the thighs by up to 43 mm."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "wrong",
+      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
+    }
+  ]
+}

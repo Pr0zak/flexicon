@@ -1,0 +1,86 @@
+{
+  "id": "plank_pull",
+  "title": "Plank pull-through",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "In a high plank, one hand drags a dumbbell under the chest to the other side; the other hand brings it back.",
+  "catalogs": {},
+  "view": [
+    35,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "latissimus_dorsi",
+      "deltoid_posterior",
+      "rhomboids",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "serratus_anterior",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "triceps_lateral",
+      "deltoid_anterior",
+      "triceps_long"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.t3.com/active/what-are-dumbbell-drags-0125"
+    },
+    {
+      "url": "https://sweat.com/exercises/plank-drag"
+    },
+    {
+      "url": "https://generationiron.com/plank-drag-exercise-guide/"
+    },
+    {
+      "url": "https://generationiron.com/plank-pull-through-exercise-guide/"
+    },
+    {
+      "url": "https://catalystathletics.com/exercise/528/Plank-Pull-Through/"
+    },
+    {
+      "url": "https://fitnessvolt.com/plank-pull-through-guide/"
+    }
+  ],
+  "disputed": [
+    "Drag or lift the dumbbell.",
+    "Feet wide or together."
+  ],
+  "open": [
+    "The reaching upper arm cuts up to 62 mm into the chest as it passes under.",
+    "The body dips 11.6 mm into the floor and a holding hand 20.8 mm.",
+    "The balance is 1.6 mm outside the limit area for a moment."
+  ],
+  "verification": "details_differ",
+  "redraw": true,
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 12,
+    "failed": [
+      "joint limits",
+      "arms and legs clear of the trunk",
+      "contact with floor and equipment",
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+name: Review an exercise
+description: For trainers, physiotherapists, yoga teachers and other qualified people.
+title: "Review: "
+labels: [review]
+body:
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise
+    validations: { required: true }
+  - type: input
+    id: who
+    attributes:
+      label: Your profession or qualification
+      description: It is shown with the review.
+    validations: { required: true }
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Verdict
+      options: [No fault, Small fault, Wrong]
+    validations: { required: true }
+  - type: textarea
+    id: movement
+    attributes:
+      label: The movement
+      description: Start, end, path, posture, contact with the floor or bench.
+  - type: textarea
+    id: muscles
+    attributes:
+      label: The muscles
+      description: Is any role wrong, or a muscle missing?
+  - type: input
+    id: name
+    attributes:
+      label: Name to show
+      description: Leave empty to show your GitHub name.

@@ -1,0 +1,85 @@
+{
+  "id": "pullover",
+  "title": "Bent-arm dumbbell pullover",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying across a bench on the upper back, hips lower than the shoulders. One dumbbell moves from above the chest to behind the head with the elbows bent.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Bent-Arm_Dumbbell_Pullover"
+    ]
+  },
+  "view": [
+    62,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ],
+    "assists": [
+      "triceps_long",
+      "teres_major",
+      "deltoid_posterior",
+      "latissimus_dorsi"
+    ],
+    "holds": [
+      "gluteus_maximus",
+      "rectus_abdominis",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-pullover"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-pullover/"
+    },
+    {
+      "url": "https://barbend.com/dumbbell-pullover-guide"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9362894"
+    },
+    {
+      "url": "https://scielo.br/j/motriz/a/jbfGfJrRsXbfc9BrfXgVSPy/?lang=en"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pullover_(exercise)"
+    }
+  ],
+  "disputed": [
+    "Most sources call the chest the main muscle; one calls the back (latissimus) the main muscle.",
+    "Most sources describe only a slight elbow bend."
+  ],
+  "open": [
+    "The fingers do not wrap round the dumbbell, and one plate overlaps a hand by 9 mm."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

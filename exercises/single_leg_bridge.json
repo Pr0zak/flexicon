@@ -1,0 +1,72 @@
+{
+  "id": "single_leg_bridge",
+  "title": "Single-leg hip thrust (floor)",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with one foot flat and the other leg straight. The hips rise until knee, hip and shoulder are in line.",
+  "catalogs": {},
+  "view": [
+    -68,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "adductor_magnus_r",
+      "gluteus_medius_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "rectus_femoris_l",
+      "iliacus_l",
+      "psoas_major_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/145/glute-bridge-single-leg-progression"
+    },
+    {
+      "url": "https://www.strengthlog.com/one-legged-glute-bridge/"
+    },
+    {
+      "url": "https://www.sussex.ac.uk/sport/documents/single-leg-hip-bridge.pdf"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5534144"
+    }
+  ],
+  "disputed": [
+    "The free leg may point up, be drawn in, or stay in line with the body.",
+    "An EMG study found the hamstrings working harder than the buttocks."
+  ],
+  "open": [
+    "The pelvis sinks 17 mm into the floor at the start."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "wrong",
+      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
+    }
+  ]
+}

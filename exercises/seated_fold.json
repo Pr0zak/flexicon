@@ -1,0 +1,57 @@
+{
+  "id": "seated_fold",
+  "title": "Seated forward bend",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting with straight legs. The body folds forward from the hips and the hands reach for the feet.",
+  "catalogs": {},
+  "view": [
+    80,
+    10
+  ],
+  "muscles": {
+    "stretched": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "erector_spinae",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/seated-forward-bend/"
+    },
+    {
+      "url": "https://yogauonline.com/?p=864"
+    }
+  ],
+  "disputed": [],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

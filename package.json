@@ -1,0 +1,16 @@
+{
+  "name": "flexicon",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "python3 tools/validate.py",
+    "build": "python3 tools/build.py"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

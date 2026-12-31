@@ -1,0 +1,74 @@
+{
+  "id": "goblet_squat",
+  "title": "Goblet squat",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with one upright dumbbell held at the chest. The hips and knees bend into a deep squat and straighten again.",
+  "catalogs": {},
+  "view": [
+    0,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "rectus_femoris",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "soleus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/goblet-squat"
+    },
+    {
+      "url": "https://www.strengthlog.com/goblet-squat/"
+    }
+  ],
+  "disputed": [
+    "Whether the inner thighs are main or helping muscles."
+  ],
+  "open": [
+    "The fingers do not wrap round the dumbbell and the wrists bend up to 7 degrees past the model's limit.",
+    "The feet slant 2 mm further inward than the limit."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 13,
+    "failed": [
+      "joint limits",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "ok"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "biceps_curl",
+  "title": "Dumbbell curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing, palms facing forward. Both forearms rise while the upper arms stay beside the body.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Bicep_Curl"
+    ]
+  },
+  "view": [
+    28,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "brachioradialis",
+      "brachialis"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "trapezius_middle"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/dumbbell-curl/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-curl/"
+    }
+  ],
+  "disputed": [
+    "Palms forward throughout, or palms in and turning up during the curl. Both are in use; this shows the first."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "ok"
+    }
+  ]
+}

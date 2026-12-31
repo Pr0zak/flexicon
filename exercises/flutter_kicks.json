@@ -1,0 +1,70 @@
+{
+  "id": "flutter_kicks",
+  "title": "Flutter kicks",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "Face down on a bench with the hips at its edge. The straight legs rise and lower in turn.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Flutter_Kicks"
+    ]
+  },
+  "view": [
+    70,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://coachweb.com/abs-exercises/8505/flutter-kicks"
+    },
+    {
+      "url": "https://www.greatist.com/health/flutter-kicks"
+    },
+    {
+      "url": "https://www.nike.com/a/what-are-flutter-kicks"
+    },
+    {
+      "url": "https://fitnessvolt.com/flutter-kicks/"
+    }
+  ],
+  "disputed": [
+    "The name usually means the version on the back, which works the belly."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

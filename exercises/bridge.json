@@ -1,0 +1,62 @@
+{
+  "id": "bridge",
+  "title": "Bridge pose",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the feet flat. The hips rise until the body is one line from the knees to the shoulders.",
+  "catalogs": {},
+  "view": [
+    68,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "erector_spinae"
+    ],
+    "holds": [
+      "adductor_magnus",
+      "soleus"
+    ],
+    "stretched": [
+      "rectus_femoris",
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/bridge-pose"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/bridge-pose/"
+    }
+  ],
+  "disputed": [
+    "One source has the buttocks do the lifting, another says to keep them relaxed.",
+    "Chest and front of the shoulders are named as stretched but are not coloured."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

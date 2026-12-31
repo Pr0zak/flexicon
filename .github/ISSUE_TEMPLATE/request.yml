@@ -1,0 +1,21 @@
+name: Ask for an exercise
+description: An exercise that has no 3D view yet.
+title: "Exercise: "
+labels: [new exercise]
+body:
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise
+    validations: { required: true }
+  - type: textarea
+    id: how
+    attributes:
+      label: How is it done?
+      description: In your own words. Say which version you mean if there are several.
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes:
+      label: Sources
+      description: Pages or studies that show it.

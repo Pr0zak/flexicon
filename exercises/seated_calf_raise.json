@@ -1,0 +1,62 @@
+{
+  "id": "seated_calf_raise",
+  "title": "Seated single-leg calf raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting on a bench with one forefoot on a low board and a dumbbell on that knee. The heel rises and lowers.",
+  "catalogs": {},
+  "view": [
+    -55,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "soleus_r"
+    ],
+    "assists": [
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r"
+    ],
+    "holds": [
+      "tibialis_posterior_r",
+      "fibularis_longus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/seated-dumbbell-one-leg-calf-raise"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The hand rests on the dumbbell instead of gripping it."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "ok"
+    }
+  ]
+}

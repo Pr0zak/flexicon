@@ -1,0 +1,70 @@
+{
+  "id": "downward_dog",
+  "title": "Downward dog",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From hands and feet with the knees bent and off the floor, the hips rise and the knees and arms straighten into an upside-down V.",
+  "catalogs": {},
+  "view": [
+    -86,
+    5
+  ],
+  "muscles": {
+    "holds": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "serratus_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "trapezius_upper",
+      "vastus_lateralis",
+      "vastus_medialis"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "latissimus_dorsi"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/types/downward-facing-dog/"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/downward-dog-adho-mukha-svanasana"
+    }
+  ],
+  "disputed": [
+    "The front of the thighs is named as working and is coloured; the upper trapezius is disputed."
+  ],
+  "open": [
+    "The start should be on hands and knees; here the knees hover above the floor.",
+    "The toes press 11.5 mm into the floor at the start.",
+    "The shoulders do not open into a fully straight line."
+  ],
+  "verification": "details_differ",
+  "redraw": true,
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
+}

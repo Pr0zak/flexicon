@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flexicon: exercises in 3D</title>
+<meta name="description" content="A free catalogue of exercises as 3D figures with the worked muscles coloured, each with its sources and known faults.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f3f4f5;--panel:#fff;--ink:#17191c;--dim:#5c636c;--line:#d5d9dd;--accent:#b4420a;--stage:#e6e9ec;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#101215;--panel:#191c20;--ink:#eceef0;--dim:#9aa2ab;--line:#2f353b;--accent:#ff9150;--stage:#22262b;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main,header{max-width:1240px;margin:0 auto;padding:16px}header{display:flex;align-items:center;gap:12px;padding-bottom:0;flex-wrap:wrap}header img{width:40px;height:40px}
+h1{font-size:1.375rem;margin:0}h2{font-size:1.25rem;margin:0 0 4px}h3{font-size:1rem;margin:20px 0 4px}a{color:var(--accent)}header nav{margin-left:auto;display:flex;gap:16px}
+.layout{display:grid;grid-template-columns:260px minmax(0,1.4fr) minmax(0,1fr);gap:20px}
+.list{max-height:calc(100vh - 110px);overflow:auto;position:sticky;top:12px}.list input{width:100%;height:44px;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 12px}
+.list h3{font-size:.875rem;color:var(--dim);margin:14px 0 2px}.list a{display:flex;gap:8px;align-items:center;min-height:36px;padding:4px 8px;border-radius:6px;color:inherit;text-decoration:none}
+.list a:hover{background:var(--panel)}.list a[aria-current]{background:var(--panel);color:var(--accent);font-weight:600}
+#pick{display:none;width:100%;height:44px;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 10px}
+@media(max-width:1000px){.layout{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.list{position:static;max-height:none;grid-column:1/-1}.list>*{display:none}#pick{display:block}}
+@media(max-width:700px){.layout{grid-template-columns:minmax(0,1fr)}header nav{margin-left:0;width:100%}}
+.stage{position:relative;background:var(--stage);border-radius:12px;overflow:hidden;aspect-ratio:4/3}canvas{width:100%;height:100%;display:block;touch-action:pan-y}
+#wait{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);padding:16px;text-align:center}
+.bar{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}.bar input{flex:1;min-width:120px;accent-color:var(--accent);height:44px}
+button,.button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}.button{border-color:var(--accent);color:var(--accent);font-weight:600;margin-top:16px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ul{margin:0;padding-left:1.2rem}#roles{list-style:none;padding:0}#roles li{display:flex;gap:10px;padding:4px 0}i{width:14px;height:14px;border-radius:4px;flex:none;border:1px solid rgba(0,0,0,.3);transform:translateY(5px)}
+#sources{overflow-wrap:anywhere}.dim,footer{color:var(--dim)}footer{max-width:1240px;margin:0 auto;padding:16px;font-size:.875rem}p{margin:6px 0}
+dl{margin:8px 0;display:grid;grid-template-columns:auto 1fr;gap:4px 14px}dt{color:var(--dim)}dd{margin:0}
+</style></head><body data-mode="page">
+<header><img src="mark.svg" alt=""><h1>Flexicon</h1><nav><a href="https://github.com/Pr0zak/flexicon">GitHub</a><a href="https://github.com/Pr0zak/flexicon/blob/main/STATUS.md">Status list</a><a href="https://github.com/Pr0zak/flexicon/blob/main/CONTRIBUTING.md">Help out</a></nav></header>
+<main class="layout">
+<nav class="list" aria-label="Exercises"><select id="pick" aria-label="Exercise"></select><input id="find" type="search" placeholder="Find an exercise" aria-label="Find an exercise"><div id="list"></div></nav>
+<div><div class="stage"><canvas id="c" role="img" aria-label="3D figure doing the exercise. Drag to turn it."></canvas><div id="wait">Loading the figure…</div></div>
+<div class="bar"><button id="play">Pause</button><input id="t" type="range" min="0" max="1" step="0.001" value="0" aria-label="Position in the movement"><button id="slow" aria-pressed="false">Half speed</button><button id="turn">Turn</button></div>
+</div>
+<article><h2 id="name"></h2><p id="movement"></p><ul id="roles"></ul>
+<dl id="status"></dl>
+<div id="openbox"><h3>Known faults</h3><ul id="open"></ul></div><div id="disputedbox"><h3>Where sources disagree</h3><ul id="disputed"></ul></div>
+<h3>Sources compared</h3><ol id="sources"></ol>
+<a class="button" id="report">Report a problem</a></article>
+</main>
+<footer><p>An illustration, not coaching or medical advice. Colours come from anatomy and published sources, not from measurements of a person.</p><p id="credit"></p></footer>
+<script type="module" src="viewer.js"></script></body></html>

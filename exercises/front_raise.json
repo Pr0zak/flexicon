@@ -1,0 +1,76 @@
+{
+  "id": "front_raise",
+  "title": "Front dumbbell raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing. One straight arm rises to the front, palm down, to slightly above level, then the other.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Front_Dumbbell_Raise"
+    ]
+  },
+  "view": [
+    25,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "pectoralis_major_clavicular",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "trapezius_upper",
+      "trapezius_lower",
+      "erector_spinae",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/54/front-raise/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/alternating-dumbbell-front-raise/"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-front-raise/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819/"
+    }
+  ],
+  "disputed": [
+    "Some sources stop at shoulder height.",
+    "An EMG study found the side of the shoulder does very little."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "wrong",
+      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
+    }
+  ]
+}

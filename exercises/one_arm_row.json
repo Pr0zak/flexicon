@@ -1,0 +1,76 @@
+{
+  "id": "one_arm_row",
+  "title": "One-arm dumbbell row",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Right knee and hand on a bench, back about level. The left arm pulls one dumbbell from hanging straight up to the side of the body.",
+  "catalogs": {
+    "free-exercise-db": [
+      "One-Arm_Dumbbell_Row"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi_l",
+      "rhomboids_l",
+      "trapezius_middle_l",
+      "trapezius_lower_l",
+      "teres_major_l"
+    ],
+    "assists": [
+      "deltoid_posterior_l",
+      "biceps_brachii_long_l",
+      "biceps_brachii_short_l",
+      "brachialis_l",
+      "brachioradialis_l",
+      "infraspinatus_l",
+      "teres_minor_l"
+    ],
+    "holds": [
+      "erector_spinae",
+      "external_oblique",
+      "flexor_digitorum_superficialis_l",
+      "triceps_long_r",
+      "triceps_lateral_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/dumbbell-row/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/126/single-arm-row/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/bent-over-dumbbell-row/"
+    }
+  ],
+  "disputed": [
+    "Whether the biceps helps the pull or only steadies it."
+  ],
+  "open": [
+    "The right foot rests on the bench instead of hanging off its end."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

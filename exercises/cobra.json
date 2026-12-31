@@ -1,0 +1,74 @@
+{
+  "id": "cobra",
+  "title": "Cobra pose",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying face down with the hands under the shoulders. The chest lifts while the hips stay on the floor and the elbows stay bent.",
+  "catalogs": {},
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "rhomboids",
+      "trapezius_middle"
+    ],
+    "stretched": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major",
+      "pectoralis_major_sternocostal"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/cobra-pose-2"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/cobra-pose/"
+    },
+    {
+      "url": "https://www.healthline.com/health/fitness/benefits-of-cobra-pose"
+    }
+  ],
+  "disputed": [
+    "Higher versions with straight arms are also valid.",
+    "Some sources want the buttocks relaxed, one lists them as working. They are not coloured."
+  ],
+  "open": [
+    "The body dips 8.4 mm into the floor at the start (limit 8)."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "ok"
+    }
+  ]
+}

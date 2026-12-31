@@ -1,0 +1,83 @@
+{
+  "id": "row_elbows_out",
+  "title": "Elbows-out bent row",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Bent forward with a straight back. The elbows go straight out to the sides until the upper arms are level.",
+  "catalogs": {},
+  "view": [
+    48,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior",
+      "rhomboids",
+      "trapezius_middle"
+    ],
+    "assists": [
+      "trapezius_lower",
+      "teres_major",
+      "latissimus_dorsi",
+      "brachialis",
+      "brachioradialis",
+      "infraspinatus",
+      "teres_minor",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "erector_spinae",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://catalystathletics.com/exercise/832/Dumbbell-Rear-Delt-Row"
+    },
+    {
+      "url": "https://fitnessvolt.com/dumbbell-rear-delt-row/"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-rear-delt-row/"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-back-exercises/"
+    },
+    {
+      "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/"
+    }
+  ],
+  "disputed": [
+    "How much the biceps and the latissimus help."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

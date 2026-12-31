@@ -1,0 +1,67 @@
+{
+  "id": "flexor_incline_curl",
+  "title": "Incline curl, wrists bent back",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "The incline curl with the wrists bent back.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Flexor_Incline_Dumbbell_Curls"
+    ]
+  },
+  "view": [
+    45,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [],
+  "disputed": [
+    "No independent source found. General advice is to keep the wrists straight."
+  ],
+  "open": [
+    "The balance check fails because it does not count the bench or rail as support."
+  ],
+  "verification": "unconfirmed",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "wrong",
+      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "concentration_curl",
+  "title": "Concentration curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting on a bench end, leaning forward, one elbow braced on the inside of the thigh. The forearm rises to the shoulder.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Concentration_Curls"
+    ]
+  },
+  "view": [
+    -20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "assists": [
+      "brachialis_r",
+      "brachioradialis_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "flexor_digitorum_superficialis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/concentration-curl/"
+    },
+    {
+      "url": "https://barbend.com/concentration-curl/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/concentration-curl/"
+    },
+    {
+      "url": "https://repfitness.com/blogs/training/concentration-curls"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/blog/5694/build-your-biceps-workout/"
+    },
+    {
+      "url": "https://www.acefitness.org/education-and-resources/professional/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/"
+    }
+  ],
+  "disputed": [
+    "One source calls the brachialis the main muscle instead of the biceps."
+  ],
+  "open": [
+    "The bench presses 13 mm into one thigh, and the other side of the seat floats 11 mm."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "ok"
+    }
+  ]
+}

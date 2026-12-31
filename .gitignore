@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+*.apk
+.env
+*.env
+# Working notes, kept on the development machine
+CLAUDE.md
+TODO.md
+pipeline/work/

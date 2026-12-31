@@ -1,0 +1,62 @@
+{
+  "id": "happy_baby",
+  "title": "Happy baby",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the back with the knees bent towards the armpits. The hands hold the outer edges of the feet, shins upright.",
+  "catalogs": {},
+  "view": [
+    40,
+    24
+  ],
+  "muscles": {
+    "holds": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "stretched": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/happy-baby-pose"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/happy-baby-pose/"
+    }
+  ],
+  "disputed": [
+    "The hands may hold the feet, the shins or the backs of the thighs."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

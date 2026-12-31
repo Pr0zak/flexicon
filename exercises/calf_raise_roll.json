@@ -1,0 +1,64 @@
+{
+  "id": "calf_raise_roll",
+  "title": "Calf raise on a dumbbell",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing on one foot with its ball on a dumbbell, hands on a rail. The heel rises and lowers.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Calf_Raise_On_A_Dumbbell"
+    ]
+  },
+  "view": [
+    150,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "fibularis_longus_r",
+      "tibialis_posterior_r",
+      "gluteus_medius_r"
+    ]
+  },
+  "sources": [],
+  "disputed": [
+    "No independent source found."
+  ],
+  "open": [
+    "The dumbbell stays still; in the written exercise it may roll slightly.",
+    "The ball of the foot passes the end of the handle at the top.",
+    "The balance check fails because it does not count the bench or rail as support."
+  ],
+  "verification": "unconfirmed",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 14,
+    "failed": [
+      "contact with floor and equipment",
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

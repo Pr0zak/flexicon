@@ -1,0 +1,68 @@
+{
+  "id": "calf_raise",
+  "title": "Standing dumbbell calf raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the balls of the feet on a low board and the dumbbells at the sides. The heels rise as high as they go.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Dumbbell_Calf_Raise"
+    ]
+  },
+  "view": [
+    170,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral"
+    ],
+    "holds": [
+      "trapezius_upper",
+      "flexor_digitorum_superficialis",
+      "erector_spinae"
+    ],
+    "assists": [
+      "soleus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://repfitness.com/blogs/training/dumbbell-calf-raises"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/standing-dumbbell-one-leg-calf-raise"
+    },
+    {
+      "url": "https://biolayne.com/reps/issue-3/toes-in-vs-out-how-does-this-influence-calf-growth/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4738962"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835"
+    }
+  ],
+  "disputed": [
+    "How much the soleus helps when the knees are straight."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "single_leg_stretch",
+  "title": "Single-leg stretch",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the back with head and shoulders lifted. Both hands hold one bent leg while the other stretches, then swap.",
+  "catalogs": {},
+  "view": [
+    70,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "assists": [
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris"
+    ],
+    "holds": [
+      "sternocleidomastoid"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://us.humankinetics.com/blogs/excerpt/pilates-one-leg-stretch"
+    },
+    {
+      "url": "https://powerpilates.com/learn/how-to-do-a-single-leg-stretch-in-pilates"
+    },
+    {
+      "url": "https://ideafit.com/sample-pilates-exercise-single-leg-stretch"
+    }
+  ],
+  "disputed": [
+    "Whether the side belly muscles are main or helping."
+  ],
+  "open": [
+    "The hands do not quite hold the leg, and one overlaps the thigh by up to 30 mm."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "joint limits"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

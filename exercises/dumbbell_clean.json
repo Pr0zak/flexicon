@@ -1,0 +1,91 @@
+{
+  "id": "dumbbell_clean",
+  "title": "Dumbbell clean",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "From a half squat with the dumbbells near the knees, the legs straighten and the dumbbells move to the front of the shoulders. Shown slowly.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Clean"
+    ]
+  },
+  "view": [
+    -62,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "rectus_femoris"
+    ],
+    "assists": [
+      "erector_spinae",
+      "trapezius_upper",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "brachialis",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "flexor_digitorum_superficialis",
+      "external_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.crossfit.com/essentials/the-dumbbell-power-clean"
+    },
+    {
+      "url": "https://www.crossfit.com/essentials/the-dumbbell-hang-clean"
+    },
+    {
+      "url": "https://repfitness.com/blogs/training/how-to-dumbbell-clean"
+    },
+    {
+      "url": "https://us.humankinetics.com/blogs/excerpt/dumbbell-hang-power-clean-to-push-press"
+    },
+    {
+      "url": "https://www.boxrox.com/dumbbell-clean-technique-benefits-variations/"
+    }
+  ],
+  "disputed": [
+    "How deep to catch: from a slight knee bend to a full squat."
+  ],
+  "open": [
+    "The elbows bend 5 degrees past the model's limit for a moment.",
+    "The plates overlap the thighs by up to 27 mm on the way up."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "joint limits"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "ok"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "row_two",
+  "title": "Bent-over two-dumbbell row",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Bent forward with a straight back, palms facing back. Both elbows go back close to the body.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Bent_Over_Two-Dumbbell_Row"
+    ]
+  },
+  "view": [
+    48,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower",
+      "teres_major"
+    ],
+    "assists": [
+      "deltoid_posterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "brachioradialis",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "holds": [
+      "erector_spinae",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/bent-over-two-arm-dumbbell-row/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/back/rows/dumbbell-bent-over-row/"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/dumbbell-rows"
+    },
+    {
+      "url": "https://acefitness.org/continuing-education/certified/january-2023/8214/what-is-the-best-back-exercise"
+    }
+  ],
+  "disputed": [
+    "Torso angle ranges from about 45 degrees to level."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "ok"
+    }
+  ]
+}

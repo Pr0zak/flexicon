@@ -1,0 +1,18 @@
+name: release
+on:
+  push: { tags: ["v*"] }
+permissions: { contents: write }
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - run: test "v$(cat VERSION)" = "$GITHUB_REF_NAME"
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: npm ci --ignore-scripts && node node_modules/esbuild/install.js
+      - run: python3 tools/validate.py && python3 tools/build.py
+      - run: gh release create "$GITHUB_REF_NAME" dist/manifest.json dist/flexicon-data.zip --title "Flexicon $GITHUB_REF_NAME" --notes-file docs/release-notes.md
+        env: { GH_TOKEN: "${{ github.token }}" }

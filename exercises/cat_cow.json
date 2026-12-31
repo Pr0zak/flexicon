@@ -1,0 +1,59 @@
+{
+  "id": "cat_cow",
+  "title": "Cat-cow",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On hands and knees. The back rounds with the chin in, then sinks with the head lifted.",
+  "catalogs": {},
+  "view": [
+    -62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae",
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "serratus_anterior",
+      "trapezius_middle"
+    ],
+    "holds": [
+      "triceps_long",
+      "triceps_lateral",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://health.clevelandclinic.org/cat-cow-stretch"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/15/cat-cow/"
+    }
+  ],
+  "disputed": [
+    "Look up in cow, or only forward."
+  ],
+  "open": [
+    "Belly and back muscles take turns, but both stay coloured all the time."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

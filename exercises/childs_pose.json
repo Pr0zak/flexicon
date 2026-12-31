@@ -1,0 +1,55 @@
+{
+  "id": "childs_pose",
+  "title": "Child's pose",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From hands and knees the hips sink back to the heels, forehead down, arms forward.",
+  "catalogs": {},
+  "view": [
+    90,
+    12
+  ],
+  "muscles": {
+    "stretched": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "gluteus_maximus",
+      "quadratus_lumborum",
+      "rhomboids",
+      "trapezius_middle",
+      "deltoid_posterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/child-s-pose/"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/childs-pose"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The toes press up to 14 mm into the floor.",
+    "The hips sit slightly above the heels."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

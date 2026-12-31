@@ -1,0 +1,81 @@
+{
+  "id": "single_leg_thrust",
+  "title": "Single-leg hip thrust (bench)",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Upper back against a bench, one foot flat, the other leg straight, a dumbbell on the hips. The hips rise until the body is level.",
+  "catalogs": {},
+  "view": [
+    50,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "adductor_magnus_r",
+      "gluteus_medius_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "rectus_femoris_l",
+      "iliacus_l",
+      "psoas_major_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://bretcontreras.com/?p=21003"
+    },
+    {
+      "url": "https://puregym.com/exercises/glutes/hip-thrusts/single-leg-hip-thrust"
+    },
+    {
+      "url": "https://catalystathletics.com/exercise/723/Single-Leg-Bench-Supported-Glute-Bridge/"
+    },
+    {
+      "url": "https://repfitness.com/blogs/training/barbell-hip-thrust"
+    },
+    {
+      "url": "https://breakingmuscle.com/hip-thrust/"
+    },
+    {
+      "url": "https://sweat.com/exercises/single-leg-hip-thrust"
+    },
+    {
+      "url": "https://fitnessvolt.com/barbell-one-leg-hip-thrust-glutes"
+    }
+  ],
+  "disputed": [
+    "The free leg may be bent or straight."
+  ],
+  "open": [
+    "The dumbbell overlaps the right thigh by 26 mm at the start.",
+    "The balance check fails because it does not count the bench or rail as support."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "leg_lift",
+  "title": "Leg lift",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with both hands on a rail. One straight leg lifts behind the body from the hip.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Leg_Lift"
+    ]
+  },
+  "view": [
+    90,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_l"
+    ],
+    "assists": [
+      "biceps_femoris_long_l",
+      "semitendinosus_l",
+      "semimembranosus_l",
+      "adductor_magnus_l"
+    ],
+    "holds": [
+      "gluteus_medius_r",
+      "erector_spinae",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.oncolink.org/support/exercise-cancer/strength-exercises/standing-hip-extension"
+    },
+    {
+      "url": "https://www.hingehealth.com/gb/en/resources/articles/standing-hip-extension/"
+    },
+    {
+      "url": "https://www.healthline.com/health/fitness-exercise/hip-extension"
+    }
+  ],
+  "disputed": [
+    "Trunk upright, or leaning slightly forward."
+  ],
+  "open": [
+    "The standing foot turns 18.5 mm (limit 5).",
+    "The balance check fails because it does not count the bench or rail as support."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 14,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "wrong",
+      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
+    }
+  ]
+}

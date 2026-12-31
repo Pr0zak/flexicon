@@ -1,0 +1,87 @@
+{
+  "id": "warrior_2",
+  "title": "Warrior 2",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Feet wide apart, arms level to the sides. The right knee bends over the ankle while the back leg stays straight.",
+  "catalogs": {},
+  "view": [
+    4,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "rectus_femoris_r"
+    ],
+    "assists": [
+      "gluteus_medius",
+      "tensor_fasciae_latae"
+    ],
+    "holds": [
+      "deltoid_lateral",
+      "trapezius_upper",
+      "vastus_medialis_l",
+      "gluteus_maximus_r",
+      "semitendinosus_l",
+      "deltoid_posterior",
+      "vastus_lateralis_l"
+    ],
+    "stretched": [
+      "adductor_longus",
+      "adductor_magnus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/warrior-ii-pose/"
+    },
+    {
+      "url": "https://www.yogajournal.com/practice/ways-to-practice-warrior-2-pose"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/the-five-most-common-alignment-mistakes-in-warrior-ii"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8391656"
+    },
+    {
+      "url": "https://ijspt.scholasticahq.com/article/22499-gluteal-muscle-activation-during-common-yoga-poses"
+    }
+  ],
+  "disputed": [
+    "How deep the front knee should bend."
+  ],
+  "open": [
+    "The back foot rolls 5 degrees (limit 3).",
+    "The back knee slants inward more than the model's rule allows, as it does in any Warrior 2."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

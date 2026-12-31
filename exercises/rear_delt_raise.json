@@ -1,0 +1,83 @@
+{
+  "id": "rear_delt_raise",
+  "title": "Rear-delt raise, head on bench",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Forehead on a bench, back about level. Both arms rise to the sides, palms facing each other.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench"
+    ]
+  },
+  "view": [
+    50,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "rhomboids",
+      "trapezius_middle",
+      "infraspinatus",
+      "teres_minor",
+      "deltoid_lateral",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "erector_spinae",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/head-supported-bent-over-dumbbell-lateral-raise/"
+    },
+    {
+      "url": "https://catalystathletics.com/exercise/844/Head-Supported-Rear-Delt-Fly/"
+    },
+    {
+      "url": "https://exercise.com/exercises/bent-over-dumbbell-rear-delt-raise-with-head-on-bench"
+    },
+    {
+      "url": "https://nsuworks.nova.edu/hpd_pt_facarticles/147"
+    },
+    {
+      "url": "https://www.strengthlog.com/reverse-dumbbell-flyes/"
+    }
+  ],
+  "disputed": [
+    "Thumbs down or palms facing each other. An EMG study favours palms facing each other."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "ok"
+    }
+  ]
+}

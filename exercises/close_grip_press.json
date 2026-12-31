@@ -1,0 +1,74 @@
+{
+  "id": "close_grip_press",
+  "title": "Close-grip dumbbell press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying across a bench with one upright dumbbell in both hands. It is lowered to the chest and pressed up with the elbows close.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Close-Grip_Dumbbell_Press"
+    ]
+  },
+  "view": [
+    40,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "gluteus_maximus",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/close-grip-dumbbell-press/"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/1166/dumbbell-press-close-grip"
+    },
+    {
+      "url": "https://barbend.com/hex-press/"
+    }
+  ],
+  "disputed": [
+    "Outside sources use this name for two dumbbells pressed close together. None of the pages opened describes this one-dumbbell version."
+  ],
+  "open": [
+    "The plates overlap a forearm by 21 mm at the bottom."
+  ],
+  "verification": "unconfirmed",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    },
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 2,
+      "verdict": "minor"
+    }
+  ]
+}

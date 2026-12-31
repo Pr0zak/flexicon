@@ -1,0 +1,33 @@
+name: Correct an exercise
+description: The movement, a muscle, a text or a source is wrong.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise
+      description: Its name, or the id at the end of the viewer's address.
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      multiple: true
+      options: [The movement, The muscles, The text, A source, Something else]
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and at which moment?
+      placeholder: "At the bottom the elbows point straight out to the sides."
+    validations: { required: true }
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it be?
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A study, book or page that shows it. If you know it from your work, say what you do.

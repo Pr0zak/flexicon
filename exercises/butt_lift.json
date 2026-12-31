@@ -1,0 +1,67 @@
+{
+  "id": "butt_lift",
+  "title": "Butt lift (bridge)",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the feet flat. The hips rise until knees, hips and shoulders are in line.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Butt_Lift_Bridge"
+    ]
+  },
+  "view": [
+    68,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "erector_spinae"
+    ],
+    "holds": [
+      "adductor_magnus",
+      "soleus",
+      "rectus_abdominis"
+    ],
+    "stretched": [
+      "rectus_femoris",
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/49/glute-bridge"
+    },
+    {
+      "url": "https://www.sussex.ac.uk/sport/documents/glute-bridge.pdf"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6350668"
+    }
+  ],
+  "disputed": [],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}
