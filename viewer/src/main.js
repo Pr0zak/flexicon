@@ -1,6 +1,7 @@
 // The page and the embeddable view. Embed: embed.html?e=<exercise id>&theme=dark&data=<folder on the same site>
 // Every element the embed does not have is optional here, so an older embed.html keeps working with this file.
 import { Figure, ROLE } from "./figure.js";
+import { glasses, inSeason } from "./newyear.js";
 const $ = (id) => document.getElementById(id), q = new URLSearchParams(location.search), embed = document.body.dataset.mode === "embed", root = document.documentElement;
 const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const LABEL = { drives: "Main work", assists: "Helping", holds: "Steadying", stretched: "Stretched" };
@@ -219,6 +220,7 @@ try {
   const [c, meta, glb] = await Promise.all([get("catalog.json", "json"), get("model/meta.json", "json"), get("model/figure.glb", "arrayBuffer")]);
   catalog = c; const taken = new Set(); catalog.planned = (c.planned ?? []).map((p) => { let id = slug(p.title); while (taken.has(id)) id += "_2"; taken.add(id); return { ...p, id }; });
   catalog.all = [...c.exercises, ...catalog.planned].sort((a, b) => a.title.localeCompare(b.title, "en", { numeric: true, sensitivity: "base" })); figure = new Figure($("c"), meta); await figure.load(glb);
+  if (!embed && inSeason(q)) glasses(figure.bones.head);
   new ResizeObserver(() => { const r = $("c").parentElement.getBoundingClientRect(); if (r.width && r.height) { figure.size(r.width, r.height); need = 2; } }).observe($("c").parentElement);
   figure.ctl.addEventListener("change", () => { need = 2; });
   if (!embed) page();
