@@ -1,0 +1,16 @@
+# Settings of the receiver. No secret belongs in this file: the token is set with `wrangler secret put GITHUB_TOKEN`.
+name = "flexicon-feedback"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+REPO = "Pr0zak/flexicon"
+ALLOWED_ORIGIN = "https://pr0zak.github.io"
+CATALOG = "https://pr0zak.github.io/flexicon/catalog.json"
+
+# Limits per sender and per day need a KV namespace. Create one with `wrangler kv namespace create LIMITS`
+# and put its id here, then remove the # signs:
+# [[kv_namespaces]]
+# binding = "LIMITS"
+# id = "<the id wrangler printed>"

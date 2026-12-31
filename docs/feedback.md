@@ -32,4 +32,13 @@ The panel then shows **Send** and posts this as JSON:
 | `website` | Always empty when a person sends it. A filled value means a bot: drop the report |
 | `version` | The catalogue's version |
 
-A receiver should: accept only this page's origin, drop reports with `website` filled, limit how many one address can send, cut every field to a sensible length, and open the issue with the label `correction` and the same headings as the correction form (`### Exercise`, `### What is wrong?`, `### What is wrong, and at which moment?`, `### Source`), so that the answer and accept steps work unchanged. It answers 200 when the issue exists. It needs a token that can only create issues in this repository.
+The receiver is in `receiver/`: `worker.js` is a Cloudflare Worker that does this, `wrangler.toml` holds its settings and `node receiver/test.js` tests it. It accepts reports only from the viewer's own origin, drops a report whose `website` field is filled, checks the exercise against the published catalogue, cuts every field to a fixed length, and opens the issue with the labels `correction` and `from the viewer` and the same headings as the correction form, so the answer and accept steps work unchanged. What the visitor wrote sits inside code blocks in the issue: it makes no links, mentions or markup. No address of a sender is kept; with the limits turned on, a hash that changes daily counts reports per sender.
+
+### Putting it online
+
+1. Make a GitHub token that can do one thing: *Settings → Developer settings → Fine-grained tokens*, repository access "Only select repositories" (this one), permission **Issues: Read and write**, nothing else.
+2. In `receiver/`: `npx wrangler login`, then `npx wrangler deploy`, then `npx wrangler secret put GITHUB_TOKEN` and paste the token.
+3. For the limits (5 reports per sender an hour, 200 a day): `npx wrangler kv namespace create LIMITS`, put the id into `wrangler.toml` as the comment there says, and deploy again.
+4. Put the address wrangler printed into the `feedback-endpoint` line of `viewer/index.html` and publish the viewer.
+
+If the receiver is ever misused, delete the token: reports then fail with a message and the panel points to the GitHub form.
