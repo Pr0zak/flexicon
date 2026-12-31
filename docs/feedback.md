@@ -36,9 +36,14 @@ The receiver is in `receiver/`: `worker.js` is a Cloudflare Worker that does thi
 
 ### Putting it online
 
-1. Make a GitHub token that can do one thing: *Settings → Developer settings → Fine-grained tokens*, repository access "Only select repositories" (this one), permission **Issues: Read and write**, nothing else.
-2. In `receiver/`: `npx wrangler login`, then `npx wrangler deploy`, then `npx wrangler secret put GITHUB_TOKEN` and paste the token.
-3. For the limits (5 reports per sender an hour, 200 a day): `npx wrangler kv namespace create LIMITS`, put the id into `wrangler.toml` as the comment there says, and deploy again.
-4. Put the address wrangler printed into the `feedback-endpoint` line of `viewer/index.html` and publish the viewer.
+The receiver signs in as a GitHub App, so its issues are written by `<app name>[bot]` and not by a person.
 
-If the receiver is ever misused, delete the token: reports then fail with a message and the panel points to the GitHub form.
+1. Make the app: *Settings → Developer settings → GitHub Apps → New GitHub App*. Webhook not active, repository permission **Issues: Read and write** and nothing else, installable only on your account. Create it, generate a private key, and install the app on this repository only.
+2. Put the app's id into `receiver/wrangler.toml` as `APP_ID`.
+3. In `receiver/`: `npx wrangler login`, then `npx wrangler kv namespace create LIMITS` and put the id it prints into `wrangler.toml`. That turns on the limits: 5 reports per sender an hour, 200 a day.
+4. Give it the key in PKCS#8 form: `openssl pkey -in the-key.pem | npx wrangler secret put APP_KEY`.
+5. `npx wrangler deploy`, then put the address it prints into the `feedback-endpoint` line of `viewer/index.html` and publish the viewer.
+
+For each report the receiver asks GitHub for a token that lasts an hour and is limited to the issues of this one repository.
+
+If the receiver is ever misused, suspend or uninstall the app: reports then fail with a message and the panel points to the GitHub form.

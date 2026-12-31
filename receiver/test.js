@@ -30,4 +30,22 @@ assert.equal((await send(good)).status, 429, "the sixth report of one sender in 
 assert.ok(![...env.LIMITS.m.keys()].some((k) => k.includes("203.0.113")), "no address is kept");
 assert.deepEqual(check({ exercise: "goblet_squat", kinds: ["The text"], moment: "x" }, catalog).seen, "");
 assert.equal(issue(check({ exercise: "goblet_squat", kinds: ["The text"] }, catalog)).body.includes("```"), false);
+
+// signing in as a GitHub App: a signed pass, the installation looked up, a token limited to issues of the one repository
+const { generateKeyPairSync, createVerify } = await import("node:crypto"), { appToken } = await import("./worker.js");
+const pair = generateKeyPairSync("rsa", { modulusLength: 2048 }), app = { ...env, APP_ID: "42", APP_KEY: pair.privateKey.export({ type: "pkcs8", format: "pem" }), LIMITS: undefined }, asked = [];
+globalThis.fetch = async (url, init = {}) => {
+  url = String(url); asked.push({ url, init });
+  if (url === app.CATALOG) return new Response(JSON.stringify(catalog));
+  if (url.endsWith("/repos/owner/name/installation")) return new Response(JSON.stringify({ id: 7 }));
+  if (url.endsWith("/app/installations/7/access_tokens")) return new Response(JSON.stringify({ token: "inst", expires_at: new Date(Date.now() + 3600000).toISOString() }), { status: 201 });
+  return new Response("{}", { status: 201 });
+};
+r = await worker.fetch(new Request("https://receiver.example/flag", { method: "POST", headers: { Origin: app.ALLOWED_ORIGIN, "Content-Type": "application/json" }, body: JSON.stringify(good) }), app); assert.equal(r.status, 200);
+const jwt = asked.find((a) => a.url.endsWith("/installation")).init.headers.Authorization.slice(7), [h, p, sig] = jwt.split("."), claims = JSON.parse(Buffer.from(p, "base64url"));
+assert.ok(createVerify("RSA-SHA256").update(`${h}.${p}`).verify(pair.publicKey, Buffer.from(sig, "base64url")), "the pass is signed with the app's key");
+assert.equal(claims.iss, "42"); assert.ok(claims.exp - claims.iat <= 600);
+assert.deepEqual(JSON.parse(asked.find((a) => a.url.endsWith("/access_tokens")).init.body), { repositories: ["name"], permissions: { issues: "write" } });
+assert.equal(asked.at(-1).url, "https://api.github.com/repos/owner/name/issues"); assert.equal(asked.at(-1).init.headers.Authorization, "Bearer inst");
+const before = asked.length; assert.equal(await appToken(app), "inst"); assert.equal(asked.length, before, "the token is reused until it is about to end");
 console.log("receiver: all checks passed");
