@@ -68,5 +68,14 @@
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong",
+      "answer": "Checked against pictures and not upheld: the clip does return to its start, and elbows out to the sides is one of the versions the sources describe."
+    }
+  ]
 }

@@ -55,12 +55,22 @@
     "How the hands turn at the top: little finger higher, thumbs out, or neutral.",
     "Whether the trunk leans forward a little or stays upright."
   ],
-  "open": [],
+  "open": [
+    "The elbow bend is slight and the hands tilt a little thumbs-down at the top."
+  ],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

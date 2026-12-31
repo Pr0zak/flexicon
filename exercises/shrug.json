@@ -49,7 +49,8 @@
   ],
   "open": [
     "The plates press 12 mm into the thighs at the top.",
-    "No measured (EMG) study could be opened for this exercise."
+    "No measured (EMG) study could be opened for this exercise.",
+    "The shoulders rise only as far as the model allows (23 degrees at the shoulder blade), less than a full shrug."
   ],
   "verification": "details_differ",
   "checks": {
@@ -57,5 +58,13 @@
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
 }

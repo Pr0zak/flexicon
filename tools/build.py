@@ -53,7 +53,7 @@ def status_page(entries, planned, version):
            "| | Number |", "|---|---|",
            f"| With a 3D view | {len(entries)} |", f"| – ready, no known faults | {count('view', 'ready')} |", f"| – ready, small faults listed | {count('view', 'faults')} |", f"| – needs redrawing | {count('view', 'redraw')} |",
            f"| Sources agree | {count('verification', 'agree')} |", f"| Sources agree on the movement, differ on details | {count('verification', 'details_differ')} |", f"| Not confirmed by any source | {count('verification', 'unconfirmed')} |",
-           f"| Reviewed by a qualified person | {people} |", f"| Not made yet | {len(planned)} |", "",
+           f"| Needs a second review (made, not reviewed by anyone yet) | {sum(1 for e in entries if not e['reviews'])} |", f"| Reviewed by a qualified person | {people} |", f"| Not made yet | {len(planned)} |", "",
            "**What the checks are.** *Sources*: published pages and studies were opened and compared with the movement and the muscles. *Reviews*: an AI model looked at pictures of each figure and gave a verdict; the last verdict is shown. "
            "*Model checks*: the figure's own rules on joints, contact, feet and balance. **No trainer, physiotherapist or other qualified person has reviewed an exercise unless the table says so.** "
            "[Help by reviewing one](CONTRIBUTING.md).", ""]
@@ -61,7 +61,7 @@ def status_page(entries, planned, version):
         out += [f"## {group}", "", "| Exercise | 3D view | Checked against sources | Last review | Model checks | Sources |", "|---|---|---|---|---|---|"]
         for e in [e for e in entries if e["group"] == group]:
             last = e["reviews"][-1] if e["reviews"] else None
-            review = "None" if not last else f"{'Person' if last['by'] == 'person' else 'AI'}: {VERDICT[last['verdict']]}" + (", not upheld" if last.get("answer") else "")
+            review = "Needs a second review" if not last else f"{'Person' if last['by'] == 'person' else 'AI'}: {VERDICT[last['verdict']]}" + (", not upheld" if last.get("answer") else "")
             links = " ".join(f"[{n}]({s['url'].replace('(', '%28').replace(')', '%29')} \"{urlsplit(s['url']).hostname.removeprefix('www.')}\")" for n, s in enumerate(e["sources"], 1)) or "None"
             failed = e["checks"]["failed"]
             out.append(f"| [{e['title']}](#{e['id']}) | {e['status']['view_text']} | {e['status']['verification_text']} | {review} | {'All passed' if not failed else 'Failed: ' + ', '.join(failed)} | {links} |")

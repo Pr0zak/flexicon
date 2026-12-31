@@ -42,7 +42,7 @@ function describe(x) {
   const facts = [
     ["3D view", x.status.view_text, VIEW_MARK[x.status.view]],
     ["Sources", x.status.verification_text, { agree: "good", unconfirmed: "warn" }[x.status.verification]],
-    ["Last review", review ? `${review.by === "person" ? "Person" : "AI model"}: ${said[review.verdict]}${review.answer ? ", not upheld" : ""} ` : "None", review && !review.answer ? { ok: "good", minor: "warn", wrong: "bad" }[review.verdict] : "info", review && el("span", { className: "nb" }, `(${review.date})`)],
+    ["Last review", review ? `${review.by === "person" ? "Person" : "AI model"}: ${said[review.verdict]}${review.answer ? ", not upheld" : ""} ` : "Needs a second review", !review ? "warn" : review.answer ? "info" : { ok: "good", minor: "warn", wrong: "bad" }[review.verdict], review && el("span", { className: "nb" }, `(${review.date})`)],
     ["Qualified person", x.status.person_reviewed ? "Reviewed" : "Not reviewed yet", x.status.person_reviewed ? "good" : "info"],
     ["Model checks", failed.length ? `Failed: ${failed.join(", ")}` : "All passed", failed.length ? "warn" : "good"]];
   $("status").replaceChildren(...facts.flatMap(([k, v, kind = "info", more = ""]) => [el("dt", {}, k), el("dd", { className: MARK[kind][0] }, mark(kind), el("span", {}, v, more || ""))]));

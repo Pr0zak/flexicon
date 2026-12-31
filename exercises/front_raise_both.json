@@ -55,7 +55,8 @@
     "An EMG study ranks the upper chest beside the front of the shoulder; the guides call it a helper or leave it out."
   ],
   "open": [
-    "The arms end slightly above shoulder height, the top of what the sources describe."
+    "The arms end slightly above shoulder height, the top of what the sources describe.",
+    "At the top the palms tilt slightly inward, and the hands are a little closer together than the shoulders."
   ],
   "verification": "details_differ",
   "checks": {
@@ -63,5 +64,13 @@
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2026-12-31",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }
