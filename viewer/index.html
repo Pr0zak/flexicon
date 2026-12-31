@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<!-- Where the "Flag this exercise" panel sends a report without an account: the address of the project's own receiver (see docs/feedback.md). Empty: only the GitHub form is offered. -->
+<!-- Where the "Give feedback" panel sends a report without an account: the address of the project's own receiver (see docs/feedback.md). Empty: only the GitHub form is offered. -->
 <meta name="feedback-endpoint" content="https://flexicon-feedback.pr0zak.workers.dev/">
 <title>Flexicon: exercises in 3D</title>
 <meta name="description" content="A free catalogue of exercises as 3D figures with the worked muscles coloured, each with its sources and known faults.">
@@ -23,8 +23,9 @@ h1,h2,h3,p,ul,ol,dl{margin:0}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .panel{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--panel)}.panel h3{margin-bottom:6px}.panel fieldset{border:0;margin:0;padding:0}.panel legend{padding:0;margin-top:8px;color:var(--dim);font-size:.8667rem}
 .kinds{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 12px}.kinds label{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer}.kinds input{width:18px;height:18px;accent-color:var(--accent)}
-.panel>label{display:block;margin-top:8px;color:var(--dim);font-size:.8667rem}.panel textarea{width:100%;margin-top:4px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--edge);border-radius:8px;padding:8px 10px;resize:vertical}
-.panel>input{width:100%;margin-top:4px;height:40px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--edge);border-radius:8px;padding:0 10px}.panel>input.trap{position:absolute;left:-999px;width:1px;height:1px;opacity:0}
+.panel>label,.panel>div>label{display:block;margin-top:8px;color:var(--dim);font-size:.8667rem}.panel textarea{width:100%;margin-top:4px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--edge);border-radius:8px;padding:8px 10px;resize:vertical}
+.panel>input,.panel>div>input{width:100%;margin-top:4px;height:40px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--edge);border-radius:8px;padding:0 10px}.panel>input.trap{position:absolute;left:-999px;width:1px;height:1px;opacity:0}
+.panel label.check{display:flex;gap:10px;align-items:center;min-height:44px;margin-top:6px;color:var(--ink);font-size:inherit;cursor:pointer}.panel label.check input{width:18px;height:18px;flex:none;accent-color:var(--accent)}
 .panel .acts{margin-top:10px}.panel .note{margin-top:8px}
 .skip{position:absolute;left:-999px;top:12px;z-index:5;background:var(--panel);color:var(--ink);padding:10px 14px;border-radius:8px}.skip:focus{left:12px}
 .m,.swatch{forced-color-adjust:none}
@@ -202,26 +203,22 @@ article li+li{margin-top:4px}
 <section id="openbox"><h3><span class="m m-tri is-warn"></span>Known faults</h3><ul id="open"></ul></section>
 <section id="disputedbox"><h3>Where sources disagree</h3><ul id="disputed"></ul></section>
 <section><h3>Sources compared</h3><ol id="sources"></ol></section>
-<section class="acts"><button id="flagopen" aria-expanded="false" aria-controls="flag">Flag this exercise</button><button id="reviewopen" aria-expanded="false" aria-controls="review">Review this exercise</button><button id="report" hidden>Ask for this exercise</button><button id="share" hidden>Copy link</button></section>
-<section id="flag" class="panel" hidden><h3>What needs changing?</h3>
-<div class="kinds"><label><input type="checkbox" value="The movement">The movement</label><label><input type="checkbox" value="The muscles">The muscles</label><label><input type="checkbox" value="The text">The text</label><label><input type="checkbox" value="A source">A source</label><label><input type="checkbox" value="Something else">Something else</label></div>
-<label for="flagnote">What is wrong, and what should it be? (you can leave this empty)</label><textarea id="flagnote" rows="3"></textarea>
-<label for="flagwho" id="flagwholabel" hidden>Who you are, if you want it shown with your report (for example: physiotherapist)</label><input id="flagwho" hidden autocomplete="off" maxlength="120"><input id="flagtrap" class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<p class="note" id="flagat"></p>
-<div class="acts"><button id="flagsend" hidden>Send</button><a class="button" id="flaggit" target="_blank" rel="noopener">Send on GitHub</a></div>
-<p class="note" id="flagsaid" role="status"></p>
-<p class="note" id="flaghow">Send on GitHub opens a form with your answers filled in. Nothing is sent until you submit it there, and it needs a GitHub account.</p></section>
-<section id="review" class="panel" hidden><h3>Review this exercise</h3>
-<p class="note">For trainers, physiotherapists, yoga teachers and other qualified people. A maintainer checks the qualification before the review is shown with the exercise.</p>
-<fieldset><legend>Your verdict</legend><div class="kinds"><label><input type="radio" name="rvverdict" value="No fault">No fault</label><label><input type="radio" name="rvverdict" value="Small fault">Small fault</label><label><input type="radio" name="rvverdict" value="Wrong">Wrong</label></div></fieldset>
-<label for="rvwho">Your profession or qualification. It is shown with the review.</label><input id="rvwho" autocomplete="off" maxlength="120">
-<label for="rvmove">The movement: start, end, path, posture, contact with the floor or bench (you can leave this empty)</label><textarea id="rvmove" rows="3"></textarea>
-<label for="rvmus">The muscles: a wrong role, or a muscle that is missing (you can leave this empty)</label><textarea id="rvmus" rows="3"></textarea>
-<label for="rvname">Name to show (you can leave this empty)</label><input id="rvname" autocomplete="off" maxlength="80">
-<label for="rvproof">Where your qualification can be checked, for example a register or a clinic or studio page. It is not shown.</label><input id="rvproof" autocomplete="off" maxlength="300"><input id="rvtrap" class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="acts"><button id="rvsend" hidden>Send</button><a class="button" id="rvgit" target="_blank" rel="noopener">Send on GitHub</a></div>
-<p class="note" id="rvsaid" role="status"></p>
-<p class="note" id="rvhow">Send on GitHub opens a form with your answers filled in. Nothing is sent until you submit it there, and it needs a GitHub account.</p></section>
+<section class="acts"><button id="fbopen" aria-expanded="false" aria-controls="feedback">Give feedback</button><button id="report" hidden>Ask for this exercise</button><button id="share" hidden>Copy link</button></section>
+<section id="feedback" class="panel" hidden><h3>Feedback on this exercise</h3>
+<fieldset><legend>What needs changing?</legend><div class="kinds"><label><input type="checkbox" value="The movement">The movement</label><label><input type="checkbox" value="The muscles">The muscles</label><label><input type="checkbox" value="The text">The text</label><label><input type="checkbox" value="A source">A source</label><label><input type="checkbox" value="Something else">Something else</label></div></fieldset>
+<label for="fbnote">What is wrong, and what should it be? (optional)</label><textarea id="fbnote" rows="3" maxlength="1200"></textarea>
+<p class="note" id="fbat"></p>
+<label class="check"><input type="checkbox" id="fbpro">I am a trainer, physiotherapist or yoga teacher and this is my review</label>
+<div id="fbreview" hidden>
+<p class="note">A maintainer checks the qualification before the review is shown with the exercise.</p>
+<fieldset><legend>Verdict</legend><div class="kinds"><label><input type="radio" name="fbverdict" value="No fault">No fault</label><label><input type="radio" name="fbverdict" value="Small fault">Small fault</label><label><input type="radio" name="fbverdict" value="Wrong">Wrong</label></div></fieldset>
+<label for="fbwho">Profession or qualification (shown with the review)</label><input id="fbwho" autocomplete="off" maxlength="120">
+<label for="fbname">Name to show (optional)</label><input id="fbname" autocomplete="off" maxlength="80">
+<label for="fbproof">Where the qualification can be checked, for example a register or a clinic page (not shown)</label><input id="fbproof" autocomplete="off" maxlength="300">
+</div><input id="fbtrap" class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="acts"><button id="fbsend" hidden>Send</button><a class="button" id="fbgit" target="_blank" rel="noopener">Send on GitHub</a></div>
+<p class="note" id="fbsaid" role="status"></p>
+<p class="note" id="fbhow">Send on GitHub opens a form with the answers filled in. It needs a GitHub account, and nothing is sent until that form is submitted.</p></section>
 </article>
 </main>
 <div id="live" class="sr" role="status"></div>

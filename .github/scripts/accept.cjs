@@ -16,5 +16,5 @@ try {
   run("git", "config", "user.name", "github-actions[bot]"); run("git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com");
   run("git", "checkout", "-B", branch); run("git", "add", "exercises", "planned.json", "STATUS.md", "README.md"); run("git", "commit", "-m", `${what}\n\nFrom issue #${issue.number}.`); run("git", "push", "--force", "origin", branch);
   const q = encodeURIComponent;
-  say(`The change is on the branch \`${branch}\`. [Open the pull request](https://github.com/${repo}/compare/main...${q(branch)}?expand=1&title=${q(what)}&body=${q("Closes #" + issue.number)}) and merge it when the check has passed.`);
+  say(`The change is on the branch \`${branch}\`: [open the pull request](https://github.com/${repo}/compare/main...${q(branch)}?expand=1&title=${q(what)}&body=${q("Closes #" + issue.number)}).`);
 } catch (e) { say(`Not accepted: ${String(e.message).split("\n")[0].slice(0, 300)}.`); process.exit(1); }

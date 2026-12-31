@@ -38,11 +38,11 @@ export function check(data, catalog) {
     return { review: true, x, verdict, role, name: plain(data.name, 80), movement: cut(data.movement, 1500), muscles: cut(data.muscles, 1500), proof: cut(data.proof, 300), version: cut(data.version, 20).replace(/[^0-9a-z.+-]/gi, "") };
   }
   const kinds = Array.isArray(data.kinds) ? [...new Set(data.kinds)].filter((k) => KINDS.includes(k)) : [];
-  const note = cut(data.note, 1500), who = cut(data.who, 120).replace(/\s+/g, " ");
+  const note = cut(data.note, 1500);
   if (!kinds.length && !note) return { error: "nothing to report" };
   const moment = Number(data.moment), duration = Number(data.duration), view = ["Best view", "Front", "Side", "Back", "turned by hand"].find((v) => v === data.view) ?? "";
   const at = Number.isFinite(moment) && Number.isFinite(duration) && moment >= 0 && moment <= duration + .1 ? `${moment.toFixed(1)} s of ${duration.toFixed(1)} s` : "";
-  return { x, kinds, note, who, seen: [at, view.toLowerCase()].filter(Boolean).join(", "), version: cut(data.version, 20).replace(/[^0-9a-z.+-]/gi, "") };
+  return { x, kinds, note, seen: [at, view.toLowerCase()].filter(Boolean).join(", "), version: cut(data.version, 20).replace(/[^0-9a-z.+-]/gi, "") };
 }
 
 export function issue(r) {                    // the same headings as the issue forms, so the workflows read it the same way
@@ -50,7 +50,7 @@ export function issue(r) {                    // the same headings as the issue 
   if (r.request) return {
     title: `Exercise: ${r.title}`, labels: ["new exercise", "from the viewer"],
     body: [`### Exercise`, r.title, `### How is it done?`, r.how ? block(r.how) : none, `### Sources`, r.source ? block(r.source) : none,
-      `---\nAsked for from the viewer without an account${r.version ? ` (catalogue ${r.version})` : ""}. ${r.listed ? "It is on the list of exercises not made yet." : "It is not on the list yet."}`].join("\n\n"),
+      `---\nRequested from the viewer without an account${r.version ? ` (catalogue ${r.version})` : ""}. ${r.listed ? "It is on the list of exercises not made yet." : "It is not on the list yet."}`].join("\n\n"),
   };
   if (r.review) return {
     title: `Review: ${r.x.title}`, labels: ["review", "from the viewer"],
@@ -62,7 +62,7 @@ export function issue(r) {                    // the same headings as the issue 
     title: `Correction: ${r.x.title}`, labels: ["correction", "from the viewer"],
     body: [`### Exercise`, r.x.id, `### What is wrong?`, r.kinds.join(", ") || none, `### What is wrong, and at which moment?`,
       [r.note ? block(r.note) : "", r.seen ? `Seen at ${r.seen}.` : ""].filter(Boolean).join("\n\n") || none, `### What should it be?`, none,
-      `### Source`, r.who ? "The sender says they are:\n\n" + block(r.who) : none,
+      `### Source`, none,
       `---\nSent from the viewer without an account${r.version ? ` (catalogue ${r.version})` : ""}. The text in the grey boxes was written by a visitor and has not been checked.`].join("\n\n"),
   };
 }
@@ -118,13 +118,13 @@ export default {
       const r = check(data, await catalogue(env));
       if (r.drop) return answer(200, { ok: true });
       if (r.error) return answer(400, { error: r.error });
-      if (await limited(env, request)) return answer(429, { error: "too many reports, try again later" });
+      if (await limited(env, request)) return answer(429, { error: "too many reports this hour" });
       const token = env.APP_ID && env.APP_KEY ? await appToken(env) : env.GITHUB_TOKEN;
       const filed = issue(r), auth = { ...GH, "Authorization": `Bearer ${token}` };
       if (r.request) {                        // one issue per exercise: a further request is noted on the issue that is already open
         const open = await fetch(`https://api.github.com/repos/${env.REPO}/issues?state=open&labels=${encodeURIComponent("new exercise")}&per_page=100`, { headers: auth });
         const same = open.ok ? (await open.json()).find((i) => !i.pull_request && i.title.toLowerCase() === filed.title.toLowerCase()) : null;
-        if (same) { const noted = await fetch(`https://api.github.com/repos/${env.REPO}/issues/${same.number}/comments`, { method: "POST", headers: auth, body: JSON.stringify({ body: "Asked for again from the viewer." }) }); return noted.ok ? answer(200, { ok: true }) : answer(502, { error: "the request could not be filed" }); }
+        if (same) { const noted = await fetch(`https://api.github.com/repos/${env.REPO}/issues/${same.number}/comments`, { method: "POST", headers: auth, body: JSON.stringify({ body: "Requested again from the viewer." }) }); return noted.ok ? answer(200, { ok: true }) : answer(502, { error: "the request could not be filed" }); }
       }
       const made = await fetch(`https://api.github.com/repos/${env.REPO}/issues`, { method: "POST", body: JSON.stringify(filed), headers: auth });
       if (!made.ok) { console.log("github", made.status); return answer(502, { error: "the report could not be filed" }); }

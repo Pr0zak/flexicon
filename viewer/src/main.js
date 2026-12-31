@@ -33,7 +33,7 @@ function colour(role) {                     // one role only, or all of them
 }
 
 function describe(x) {
-  shownX = x; flag(false, true); judging(false, true);
+  shownX = x; feedback(false, true);
   $("name").textContent = x.title; $("group").textContent = x.group; $("movement").textContent = x.movement; document.title = `${x.title} · Flexicon`;
   $("roles").removeAttribute("data-only");
   $("roles").replaceChildren(...Object.keys(LABEL).filter((r) => x.muscle_names[r]).map((r) => {
@@ -41,7 +41,7 @@ function describe(x) {
     i.style.background = `rgb(${ROLE[r]})`; b.dataset.role = r; b.setAttribute("aria-pressed", "false"); b.onclick = () => { if (on?.id === x.id) colour(only === r ? null : r); }; return el("li", {}, b); }));
   const review = x.reviews.at(-1), said = { ok: "no fault found", minor: "small fault", wrong: "objection" }, failed = x.checks.failed;
   const facts = [
-    ["3D view", x.status.view_text, VIEW_MARK[x.status.view]],
+    ["3D figure", x.status.view_text, VIEW_MARK[x.status.view]],
     ["Sources", x.status.verification_text, { agree: "good", unconfirmed: "warn" }[x.status.verification]],
     ["Last review", review ? `${review.by === "person" ? "Person" : "AI model"}: ${said[review.verdict]}${review.answer ? ", not upheld" : ""} ` : "Needs a second review", !review ? "warn" : review.answer ? "info" : { ok: "good", minor: "warn", wrong: "bad" }[review.verdict], review && el("span", { className: "nb" }, `(${review.date})`)],
     ["Qualified person", x.status.person_reviewed ? "Reviewed" : "Not reviewed yet", x.status.person_reviewed ? "good" : "info"],
@@ -49,61 +49,47 @@ function describe(x) {
   $("status").replaceChildren(...facts.flatMap(([k, v, kind = "info", more = ""]) => [el("dt", {}, k), el("dd", { className: MARK[kind][0] }, mark(kind), el("span", {}, v, more || ""))]));
   for (const k of ["open", "disputed"]) { $(k + "box").hidden = !x[k].length; items(k, x[k]); }
   $("disputedbox").firstElementChild.textContent = x.verification === "unconfirmed" ? "Not confirmed" : "Where sources disagree";
-  items("sources", x.sources.length ? x.sources.map((s) => link(s.url)) : ["None found"]); $("sources").toggleAttribute("data-empty", !x.sources.length); $("report").hidden = true; $("flagopen").hidden = false; $("reviewopen").hidden = false;
+  items("sources", x.sources.length ? x.sources.map((s) => link(s.url)) : ["None found"]); $("sources").toggleAttribute("data-empty", !x.sources.length); $("report").hidden = true; $("fbopen").hidden = false;
   $("c").removeAttribute("aria-hidden"); $("c").setAttribute("aria-label", `3D figure doing ${x.title}. Use the view buttons or drag to turn it.`);
   $("pick").value = x.id;
   for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + x.id; current(a, now); if (now) a.scrollIntoView({ block: "nearest" }); }
 }
-// Flagging an exercise: what is wrong, a note, and the moment and view on screen. With the project's own receiver set
-// (the feedback-endpoint meta) it is sent from here; otherwise, or as well, it fills in the form on GitHub.
+// Feedback on an exercise: what is wrong, a note, and the moment and view on screen. With the box for qualified people
+// ticked it is a review with a verdict. It goes to the project's own receiver (the feedback-endpoint meta) when there is
+// one, and it can always fill in the form on GitHub.
 const endpoint = () => document.querySelector('meta[name="feedback-endpoint"]')?.content.trim();
-function flag(open, clear) {
-  if (embed) return; $("flag").hidden = !open; $("flagopen").setAttribute("aria-expanded", open);
-  if (clear) { $("flagnote").value = ""; $("flagsaid").textContent = ""; for (const i of $("flag").querySelectorAll("input[type=checkbox]")) i.checked = false; }
-  if (open) { judging(false); const own = !!endpoint(); for (const id of ["flagsend", "flagwho", "flagwholabel"]) $(id).hidden = !own; $("flaggit").textContent = own ? "Send on GitHub instead" : "Send on GitHub"; flagged(); $("flag").scrollIntoView({ block: "nearest" }); }
+function feedback(open, clear, pro) {
+  if (embed) return; $("feedback").hidden = !open; $("fbopen").setAttribute("aria-expanded", open);
+  if (clear) { $("fbsaid").textContent = ""; for (const i of $("feedback").querySelectorAll("input, textarea")) { if (i.type === "checkbox" || i.type === "radio") i.checked = false; else i.value = ""; } }
+  if (pro != null) $("fbpro").checked = pro;
+  if (open) { const own = !!endpoint(); $("fbsend").hidden = !own; $("fbhow").hidden = own; $("fbgit").textContent = own ? "Send on GitHub instead" : "Send on GitHub"; collected(); $("feedback").scrollIntoView({ block: "nearest" }); }
 }
-function flagged() {                        // what is filled in right now, with the moment and the view
+function collected() {                      // what is filled in right now, with the moment and the view
   const x = shownX; if (!x || !on) return null;
-  const kinds = [...$("flag").querySelectorAll("input:checked")].map((i) => i.value), note = $("flagnote").value.trim(), q = encodeURIComponent;
+  const pro = $("fbpro").checked, v = (id) => $(id).value.trim(), q = encodeURIComponent; $("fbreview").hidden = !pro;
+  const kinds = [...$("feedback").querySelectorAll(".kinds input[type=checkbox]:checked")].map((i) => i.value), note = v("fbnote"), verdict = $("feedback").querySelector("input[name=fbverdict]:checked")?.value ?? "";
   const view = document.querySelector("[data-v][aria-pressed=true]")?.textContent ?? "turned by hand", at = `${t.toFixed(1)} s of ${on.duration.toFixed(1)} s, ${view.toLowerCase()}`;
-  $("flagat").textContent = `The moment and view on screen are added: ${at}.`;
+  $("fbat").textContent = `The moment and view on screen are added: ${at}.`;
   const text = [kinds.join(", "), note, `Seen at ${at}.`].filter(Boolean).join("\n\n");
-  $("flaggit").href = `${catalog.home}/issues/new?template=correction.yml&title=${q("Correction: " + x.title)}&exercise=${q(x.id)}${kinds[0] ? "&kind=" + q(kinds[0]) : ""}&wrong=${q(text)}`;
-  return { exercise: x.id, title: x.title, kinds, note, moment: +t.toFixed(1), duration: on.duration, view, who: $("flagwho").value.trim(), website: $("flagtrap").value, version: catalog.version };
+  $("fbgit").href = pro ? `${catalog.home}/issues/new?template=review.yml&title=${q("Review: " + x.title)}&exercise=${q(x.id)}&who=${q(v("fbwho"))}${verdict ? "&verdict=" + q(verdict) : ""}&movement=${q(text)}&name=${q(v("fbname"))}`
+    : `${catalog.home}/issues/new?template=correction.yml&title=${q("Correction: " + x.title)}&exercise=${q(x.id)}${kinds[0] ? "&kind=" + q(kinds[0]) : ""}&wrong=${q(text)}`;
+  const common = { exercise: x.id, website: $("fbtrap").value, version: catalog.version };
+  return pro ? { type: "review", ...common, verdict, who: v("fbwho"), name: v("fbname"), proof: v("fbproof"), movement: text, muscles: "" }
+    : { ...common, kinds, note, moment: +t.toFixed(1), duration: on.duration, view };
 }
-async function flagSend() {
-  const what = flagged(), said = $("flagsaid"); if (!what) return;
-  if (!what.kinds.length && !what.note) { said.textContent = "Tick what needs changing or write a line first."; return; }
-  $("flagsend").disabled = true; said.textContent = "Sending…";
+async function feedbackSend() {
+  const what = collected(), said = $("fbsaid"); if (!what) return;
+  if (what.type === "review") {
+    if (!what.verdict) { said.textContent = "A review needs a verdict."; return; }
+    if (!what.who) { said.textContent = "A review needs a profession or qualification."; $("fbwho").focus(); return; }
+  } else if (!what.kinds.length && !what.note) { said.textContent = "A report needs a tick or a line of text."; return; }
+  $("fbsend").disabled = true; said.textContent = "Sending…";
   try {
     const r = await fetch(endpoint(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(what) });
-    if (!r.ok) throw new Error(String(r.status));
-    said.textContent = "Sent. It will be checked against sources before anything changes."; $("flagnote").value = ""; for (const i of $("flag").querySelectorAll("input[type=checkbox]")) i.checked = false;
-  } catch (e) { said.textContent = `It could not be sent (${e.message}). You can use Send on GitHub instead.`; }
-  $("flagsend").disabled = false;
-}
-// A review by a qualified person, sent the same way. A maintainer checks the qualification before it is recorded.
-function judging(open, clear) {
-  if (embed) return; $("review").hidden = !open; $("reviewopen").setAttribute("aria-expanded", open);
-  if (clear) { $("rvsaid").textContent = ""; for (const i of $("review").querySelectorAll("input, textarea")) { if (i.type === "radio") i.checked = false; else i.value = ""; } }
-  if (open) { flag(false); const own = !!endpoint(); $("rvsend").hidden = !own; $("rvhow").hidden = own; $("rvgit").textContent = own ? "Send on GitHub instead" : "Send on GitHub"; reviewed(); $("review").scrollIntoView({ block: "nearest" }); }
-}
-function reviewed() {
-  const x = shownX; if (!x) return null; const q = encodeURIComponent, v = (id) => $(id).value.trim(), verdict = $("review").querySelector("input[name=rvverdict]:checked")?.value ?? "";
-  $("rvgit").href = `${catalog.home}/issues/new?template=review.yml&title=${q("Review: " + x.title)}&exercise=${q(x.id)}&who=${q(v("rvwho"))}${verdict ? "&verdict=" + q(verdict) : ""}&movement=${q(v("rvmove"))}&muscles=${q(v("rvmus"))}&name=${q(v("rvname"))}`;
-  return { type: "review", exercise: x.id, verdict, who: v("rvwho"), movement: v("rvmove"), muscles: v("rvmus"), name: v("rvname"), proof: v("rvproof"), website: $("rvtrap").value, version: catalog.version };
-}
-async function reviewSend() {
-  const what = reviewed(), said = $("rvsaid"); if (!what) return;
-  if (!what.verdict) { said.textContent = "Choose a verdict first."; return; }
-  if (!what.who) { said.textContent = "Write your profession or qualification first."; $("rvwho").focus(); return; }
-  $("rvsend").disabled = true; said.textContent = "Sending…";
-  try {
-    const r = await fetch(endpoint(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(what) });
-    if (!r.ok) throw new Error(String(r.status));
-    judging(true, true); said.textContent = "Sent. A maintainer checks the qualification before the review is shown.";
-  } catch (e) { said.textContent = `It could not be sent (${e.message}). You can use Send on GitHub instead.`; }
-  $("rvsend").disabled = false;
+    if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error ?? String(r.status));
+    feedback(true, true); said.textContent = what.type === "review" ? "Sent. A maintainer checks the qualification before the review is shown." : "Sent. It is checked against sources before anything changes.";
+  } catch (e) { said.textContent = `Not sent: ${e.message}.`; }
+  $("fbsend").disabled = false;
 }
 // Asking for an exercise that has no figure: sent to the receiver when there is one, else the request form on GitHub opens
 async function ask(title, button) {
@@ -113,7 +99,7 @@ async function ask(title, button) {
     const r = await fetch(endpoint(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ type: "request", title, website: "", version: catalog.version }) });
     if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error ?? String(r.status));
     button.textContent = "Asked. A maintainer decides what is made next.";
-  } catch (e) { button.textContent = `It could not be sent (${e.message})`; setTimeout(() => { button.textContent = was; button.disabled = false; }, 4000); }
+  } catch (e) { button.textContent = `Not sent: ${e.message}.`; setTimeout(() => { button.textContent = was; button.disabled = false; }, 4000); }
 }
 // The form behind "Ask for an exercise" in the header: a name, and how it is done and a source if the visitor has them
 function askFor() {
@@ -140,10 +126,10 @@ function absent(p) {
   $("name").textContent = p.title; $("group").textContent = "Not made yet"; document.title = `${p.title} · Flexicon`;
   $("movement").textContent = "This exercise has no 3D figure yet. Nothing about it has been checked here and it has no sources.";
   $("roles").replaceChildren();
-  const facts = [["3D view", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Qualified person", "Not reviewed yet"], ["Model checks", "None yet"]];
+  const facts = [["3D figure", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Qualified person", "Not reviewed yet"], ["Model checks", "None yet"]];
   $("status").replaceChildren(...facts.flatMap(([k, v]) => [el("dt", {}, k), el("dd", { className: MARK.info[0] }, mark("info"), el("span", {}, v))]));
   for (const k of ["open", "disputed"]) $(k + "box").hidden = true;
-  shownX = null; flag(false, true); judging(false, true); $("flagopen").hidden = true; $("reviewopen").hidden = true; $("report").hidden = false;
+  shownX = null; feedback(false, true); $("fbopen").hidden = true; $("report").hidden = false;
   items("sources", ["None yet"]); $("sources").setAttribute("data-empty", ""); $("c").setAttribute("aria-hidden", "true"); $("report").textContent = "Ask for this exercise"; $("report").disabled = false; $("report").onclick = () => ask(p.title, $("report"));
   $("pick").value = p.id; for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + p.id; current(a, now); if (now) a.scrollIntoView({ block: "nearest" }); }
   play(false); need = 2; document.body.dataset.todo = "1";
@@ -210,10 +196,8 @@ function page() {                           // everything the embed does not hav
   $("pick").onchange = (e) => go(e.target.value); $("prev").onclick = () => near(-1); $("next").onclick = () => near(1);
   $("askbox").addEventListener("input", () => { $("asksaid").textContent = ""; });
   $("askopen").onclick = askFor; $("asksend").onclick = askSend; $("askclose").onclick = () => $("askbox").close();
-  $("reviewopen").onclick = () => judging($("review").hidden); $("review").addEventListener("input", reviewed); $("rvsend").onclick = reviewSend;
-  for (const ev of ["pointerdown", "focus", "click"]) $("rvgit").addEventListener(ev, reviewed);
-  $("flagopen").onclick = () => flag($("flag").hidden); $("flag").addEventListener("input", flagged); $("flagsend").onclick = flagSend;
-  for (const ev of ["pointerdown", "focus", "click"]) $("flaggit").addEventListener(ev, flagged);   // the moment is read when the link is used
+  $("fbopen").onclick = () => feedback($("feedback").hidden); $("feedback").addEventListener("input", collected); $("fbsend").onclick = feedbackSend;
+  for (const ev of ["pointerdown", "focus", "click"]) $("fbgit").addEventListener(ev, collected);   // the moment is read when the link is used
   $("find").oninput = list; $("made").onclick = () => { madeOnly = !madeOnly; $("made").setAttribute("aria-pressed", madeOnly); list(); }; list();
   const nav = $("find").closest("nav"), browse = (v) => {      // on narrow screens the search and the list open over the page
     if (v === nav.hasAttribute("data-open")) return; nav.toggleAttribute("data-open", v); document.body.toggleAttribute("data-browse", v); $("browse").setAttribute("aria-expanded", v);
@@ -246,7 +230,7 @@ try {
   figure.ctl.addEventListener("change", () => { need = 2; });
   if (!embed) page();
   await pick(embed ? q.get("e") : location.hash.slice(1)); $("wait")?.remove(); play(playing); if ($("hint")) $("hint").hidden = false; document.body.dataset.ready = "1";
-  if (!embed && q.has("flag") && shownX) flag(true); else if (!embed && q.has("review") && shownX) judging(true);   // a link such as ?flag=1#goblet_squat opens the panel
+  if (!embed && shownX && (q.has("flag") || q.has("review"))) feedback(true, false, q.has("review"));   // a link such as ?flag=1#goblet_squat opens the panel
   const loop = (now) => { const dt = Math.min((now - last) / 1000, .1); last = now; if (playing) t = (t + dt * (slow ? .5 : 1)) % on.duration;
     if (playing || need > 0) { need--; shown(); figure.seek(t); figure.draw(); }   // nothing is drawn while nothing changes
     requestAnimationFrame(loop); };

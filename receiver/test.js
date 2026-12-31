@@ -18,7 +18,7 @@ const made = calls[0]; assert.equal(made.url, "https://api.github.com/repos/owne
 assert.equal(made.body.title, "Correction: Goblet squat"); assert.deepEqual(made.body.labels, ["correction", "from the viewer"]);
 assert.match(made.body.body, /^### Exercise\n\ngoblet_squat\n\n### What is wrong\?\n\nThe movement\n\n### What is wrong, and at which moment\?\n\n```text\n/);
 assert.ok(made.body.body.includes("Seen at 1.5 s of 4.0 s, side.")); assert.ok(!made.body.body.includes("Made up")); assert.ok(!made.body.body.includes("ignored"));
-assert.equal(made.body.body.match(/```/g).length, 4, "the visitor's fences are taken out, so both texts stay inside their blocks");
+assert.equal(made.body.body.match(/```/g).length, 2, "the visitor's fences are taken out, so the text stays inside its block"); assert.ok(!made.body.body.includes("physiotherapist"), "a plain report carries no profession");
 
 assert.equal((await send(good, { origin: "https://elsewhere.example" })).status, 403); assert.equal((await send(good, { origin: null })).status, 403);
 assert.equal((await send(null, { method: "OPTIONS" })).status, 204); assert.equal((await send(null, { method: "GET" })).status, 405);

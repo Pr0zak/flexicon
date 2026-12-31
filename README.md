@@ -1,6 +1,6 @@
 <p align="center"><img src="brand/mark.svg" width="112" alt=""></p>
 <h1 align="center">Flexicon</h1>
-<p align="center">A free catalogue of exercises as moving 3D figures, with the worked muscles coloured.<br>Every exercise lists its sources, its known faults and how far it has been checked.</p>
+<p align="center">A free catalogue of exercises as moving 3D figures, with the worked muscles coloured.</p>
 <p align="center"><b><a href="https://pr0zak.github.io/flexicon/">Open the viewer</a></b> · <a href="STATUS.md">Status of every exercise</a> · <a href="CONTRIBUTING.md">Correct something</a></p>
 
 ![Goblet squat, dumbbell bench press, one-arm row and Warrior 2, with the worked muscles in orange and yellow and the stretched ones in blue](docs/preview.png)
@@ -19,11 +19,11 @@ The viewer lists them all from A to Z with their status. Each figure has
 
 The figures and their muscle lists are a first version, made by script and AI models from published sources. They get more correct through the people who use them. In the [viewer](https://pr0zak.github.io/flexicon/), with no account:
 
-- **Flag this exercise** when a movement, a muscle, a text or a source looks wrong. Tick what it is and add a line if you like.
-- **Review this exercise** if you are a trainer, physiotherapist or yoga teacher. Your verdict is shown with the exercise.
+- **Give feedback** under an exercise when a movement, a muscle, a text or a source looks wrong. Tick what it is and add a line if you like.
+- **If you are a trainer, physiotherapist or yoga teacher**, tick the box for that in the same panel and give a verdict. A review by a qualified person is shown with the exercise.
 - **Ask for an exercise** that is missing, from the top of the page.
 
-Every flag, review and request is checked against sources before anything changes, and a fault that is confirmed stays listed with the exercise until it is fixed. [STATUS.md](STATUS.md) shows for each exercise what was checked, what is still wrong and who has reviewed it. <!-- reviewed -->**No trainer or physiotherapist has reviewed them yet.**<!-- /reviewed -->
+Every report, review and request is checked against sources before anything changes, and a fault that is confirmed stays listed with the exercise until it is fixed. [STATUS.md](STATUS.md) shows for each exercise what was checked, what is still wrong and who has reviewed it. <!-- reviewed -->**No trainer or physiotherapist has reviewed them yet.**<!-- /reviewed -->
 
 [docs/feedback.md](docs/feedback.md) says how a report is handled, and [CONTRIBUTING.md](CONTRIBUTING.md) how to add or change an exercise yourself. The colours show which muscles the sources name, not how hard they work. It is an illustration, not coaching or medical advice.
 

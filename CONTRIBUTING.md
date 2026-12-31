@@ -4,8 +4,8 @@ You can help without writing code. Pick what fits:
 
 | You want to | Do this |
 |---|---|
-| Say that a movement, muscle or text is wrong | **Flag this exercise** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/). It sends what you tick and write with the exercise, the moment and the view. No account is needed. If you prefer GitHub, [open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml). |
-| Review an exercise as a trainer, physiotherapist or yoga teacher | **Review this exercise** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/): your verdict, your profession, and what you see. No account is needed. If you prefer GitHub, [open a review](https://github.com/Pr0zak/flexicon/issues/new?template=review.yml). |
+| Say that a movement, muscle or text is wrong | **Give feedback** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/). It sends what you tick and write with the exercise, the moment and the view. No account is needed. If you prefer GitHub, [open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml). |
+| Review an exercise as a trainer, physiotherapist or yoga teacher | **Give feedback** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/), tick the box for qualified people and give your verdict and profession. No account is needed. If you prefer GitHub, [open a review](https://github.com/Pr0zak/flexicon/issues/new?template=review.yml). |
 | Ask for an exercise that is missing | In the [viewer](https://pr0zak.github.io/flexicon/): **Ask for this exercise** on one that is listed as not made yet, or search for its name and press **Ask for “…”**. No account is needed. If you prefer GitHub, [ask for an exercise](https://github.com/Pr0zak/flexicon/issues/new?template=request.yml). |
 | Change it yourself | Open a pull request, see below |
 

@@ -51,14 +51,14 @@ def status_page(entries, planned, version):
     out = ["# Status of every exercise", "",
            f"Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version {version}.", "",
            "| | Number |", "|---|---|",
-           f"| With a 3D view | {len(entries)} |", f"| – ready, no known faults | {count('view', 'ready')} |", f"| – ready, small faults listed | {count('view', 'faults')} |", f"| – needs redrawing | {count('view', 'redraw')} |",
+           f"| With a 3D figure | {len(entries)} |", f"| – ready, no known faults | {count('view', 'ready')} |", f"| – ready, small faults listed | {count('view', 'faults')} |", f"| – needs redrawing | {count('view', 'redraw')} |",
            f"| Sources agree | {count('verification', 'agree')} |", f"| Sources agree on the movement, differ on details | {count('verification', 'details_differ')} |", f"| Not confirmed by any source | {count('verification', 'unconfirmed')} |",
            f"| Needs a second review (made, not reviewed by anyone yet) | {sum(1 for e in entries if not e['reviews'])} |", f"| Reviewed by a qualified person | {people} |", f"| Not made yet | {len(planned)} |", "",
            "**What the checks are.** *Sources*: published pages and studies were opened and compared with the movement and the muscles. *Reviews*: an AI model looked at pictures of each figure and gave a verdict; the last verdict is shown. "
            "*Model checks*: the figure's own rules on joints, contact, feet and balance. **No trainer, physiotherapist or other qualified person has reviewed an exercise unless the table says so.** "
            "[Help by reviewing one](CONTRIBUTING.md).", ""]
     for group in dict.fromkeys(e["group"] for e in entries):
-        out += [f"## {group}", "", "| Exercise | 3D view | Checked against sources | Last review | Model checks | Sources |", "|---|---|---|---|---|---|"]
+        out += [f"## {group}", "", "| Exercise | 3D figure | Checked against sources | Last review | Model checks | Sources |", "|---|---|---|---|---|---|"]
         for e in [e for e in entries if e["group"] == group]:
             last = e["reviews"][-1] if e["reviews"] else None
             review = "Needs a second review" if not last else f"{'Person' if last['by'] == 'person' else 'AI'}: {VERDICT[last['verdict']]}" + (", not upheld" if last.get("answer") else "")
@@ -69,12 +69,12 @@ def status_page(entries, planned, version):
     out += ["## Open points", "", "What is known to be wrong with each figure, and where sources disagree.", ""]
     for e in entries:
         out += [f"<a id=\"{e['id']}\"></a>", f"### {e['title']}", "", e["movement"], "",
-                f"[See it]({'https://pr0zak.github.io/flexicon/#' + e['id']}) · [Flag a fault]({report(e)})", ""]
+                f"[See it]({'https://pr0zak.github.io/flexicon/#' + e['id']}) · [Give feedback]({report(e)})", ""]
         out += [f"- Fault: {t}" for t in e["open"]] + [f"- Sources disagree: {t}" if e["verification"] != "unconfirmed" else f"- Not confirmed: {t}" for t in e["disputed"]]
         if not e["open"] and not e["disputed"]:
             out.append("- Nothing open.")
         out += [f"- {r['answer']} (Answer to the objection of {r['date']}.)" for r in e["reviews"] if r.get("answer")] + [""]
-    out += ["## Not made yet", "", "Exercises that have no 3D view, no check and no sources here yet. [Ask for one first](" + REPO + "/issues/new?template=request.yml), or make it.", "", ", ".join(p["title"] for p in planned) + ".", ""]
+    out += ["## Not made yet", "", "Exercises that have no 3D figure, no check and no sources here yet. [Ask for one first](" + REPO + "/issues/new?template=request.yml), or make it.", "", ", ".join(p["title"] for p in planned) + ".", ""]
     return "\n".join(out)
 
 

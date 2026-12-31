@@ -5,7 +5,7 @@ Everything ends up as a GitHub issue, so there is one queue and one history.
 | Step | Where | What it does |
 |---|---|---|
 | Ask for an exercise | **Ask for this exercise** on one that is listed but not made, or **Ask for “…”** when the search finds nothing | Sends the name |
-| Flag or review | **Flag this exercise** or **Review this exercise** in the viewer | A flag collects what is wrong, a note, and the moment and view on screen. A review collects a verdict, the reviewer's profession and what they see |
+| Report or review | **Give feedback** under an exercise in the viewer | A report collects what is wrong, a note, and the moment and view on screen. With the box for qualified people ticked it is a review: a verdict, the reviewer's profession and where it can be checked |
 | Send | The project's own receiver (no account); or the form on GitHub, filled in (needs a GitHub account) | Opens an issue with the label `correction` or `review` |
 | Answer | `.github/workflows/triage.yml` | Comments which exercise it is about, the faults already listed and what is missing |
 | Accept | A maintainer comments `/accept` | `.github/workflows/accept.yml` makes the change on the branch `feedback/issue-<n>` and links the pull request |
@@ -29,11 +29,10 @@ The panel then shows **Send** and posts this as JSON:
 | `kinds` | What is wrong: any of "The movement", "The muscles", "The text", "A source", "Something else" |
 | `note` | The visitor's text, may be empty |
 | `moment`, `duration`, `view` | Seconds into the clip, its length, and the view on screen |
-| `who` | What the visitor does, if they want it shown |
 | `website` | Always empty when a person sends it. A filled value means a bot: drop the report |
 | `version` | The catalogue's version |
 
-A review is posted with `type` set to `review` and these fields: `exercise`, `verdict` ("No fault", "Small fault" or "Wrong"), `who` (the profession or qualification, required), `movement`, `muscles`, `name` (to show, may be empty), `proof` (where the qualification can be checked), `website` and `version`. The profession and the name are cut to one plain line without markup, because the accept step reads them from the issue; the other texts sit inside code blocks.
+A review is posted with `type` set to `review` and these fields: `exercise`, `verdict` ("No fault", "Small fault" or "Wrong"), `who` (the profession or qualification, required), `movement` (what was ticked and written, with the moment and view), `muscles`, `name` (to show, may be empty), `proof` (where the qualification can be checked), `website` and `version`. A plain report carries no profession: it could not be checked. The profession and the name are cut to one plain line without markup, because the accept step reads them from the issue; the other texts sit inside code blocks.
 
 A request for an exercise is posted with `type` set to `request` and `title`, the name of the exercise (`how` and `source` may be added). An exercise that already has a figure is refused. One issue is kept per exercise: a further request for the same name becomes a comment on the open issue. When a maintainer comments `/accept` on a request, the exercise is put on the list of those not made yet (`planned.json`); `/accept <Title>` lists it under another name.
 
