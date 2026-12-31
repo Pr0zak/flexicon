@@ -31,7 +31,7 @@ Flexicon is corrected and extended by the people who use it. The figures are pos
 - **Review an exercise** if you are a trainer, physiotherapist or yoga teacher: press **Give feedback**, mark it as your review and give a verdict. It is shown with the exercise once your qualification is checked.
 - **[Ask for an exercise](https://pr0zak.github.io/flexicon/?ask=1)** that is missing.
 
-Every report, review and request is checked against sources before anything changes, and a fault that is confirmed stays listed with the exercise until it is fixed. [STATUS.md](STATUS.md) shows for each exercise what was checked, what is still wrong and who has reviewed it. <!-- reviewed -->**No trainer or physiotherapist has reviewed them yet.**<!-- /reviewed -->
+Every report, review and request is checked against sources before anything changes, and a fault that is confirmed stays listed with the exercise until it is fixed. [STATUS.md](STATUS.md) shows for each exercise what was checked, what is still wrong and who has reviewed it.
 
 [docs/feedback.md](docs/feedback.md) says how a report is handled, and [CONTRIBUTING.md](CONTRIBUTING.md) how to add or change an exercise yourself. The colours show which muscles the sources name, not how hard they work. It is an illustration, not coaching or medical advice.
 

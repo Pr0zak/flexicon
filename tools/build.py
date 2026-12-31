@@ -85,10 +85,9 @@ def report(e):
 
 def readme(entries, planned):
     """The numbers in README.md, between <!-- name --> and <!-- /name -->, so that they never go stale."""
-    groups = {g: sum(e["group"] == g for e in entries) for g in ("Dumbbell", "Bodyweight", "Yoga and stretching")}; people = sum(e["status"]["person_reviewed"] for e in entries)
+    groups = {g: sum(e["group"] == g for e in entries) for g in ("Dumbbell", "Bodyweight", "Yoga and stretching")}
     blocks = {"counts": "\n\n| With dumbbells | With body weight | Yoga and stretching | 3D figures made | Planned |\n|:-:|:-:|:-:|:-:|:-:|\n"
-                        f"| {groups['Dumbbell']} | {groups['Bodyweight']} | {groups['Yoga and stretching']} | **{len(entries)}** | {len(planned)} |\n\n",
-              "reviewed": "**No trainer or physiotherapist has reviewed them yet.**" if not people else f"**A qualified person has reviewed {people} of the {len(entries)}; the others have had no such review yet.**"}
+                        f"| {groups['Dumbbell']} | {groups['Bodyweight']} | {groups['Yoga and stretching']} | **{len(entries)}** | {len(planned)} |\n\n"}
     path = ROOT / "README.md"; text = path.read_text()
     for name, new in blocks.items():
         text, n = re.subn(rf"(<!-- {name} -->).*?(<!-- /{name} -->)", lambda m: m[1] + new + m[2], text, flags=re.S)
