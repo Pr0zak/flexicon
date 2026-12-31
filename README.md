@@ -1,9 +1,10 @@
 <p align="center"><img src="brand/mark.svg" width="112" alt=""></p>
 <h1 align="center">Flexicon</h1>
 <p align="center">A free catalogue of exercises as moving 3D figures, with the worked muscles coloured.</p>
-<p align="center"><b><a href="https://pr0zak.github.io/flexicon/">Open the viewer</a></b> · <a href="STATUS.md">Status of every exercise</a> · <a href="CONTRIBUTING.md">Correct something</a></p>
+<p align="center"><a href="https://pr0zak.github.io/flexicon/"><img src="brand/open-viewer.svg" width="260" alt="Open the viewer"></a><br><b><a href="https://pr0zak.github.io/flexicon/">pr0zak.github.io/flexicon</a></b></p>
+<p align="center"><a href="STATUS.md">Status of every exercise</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 
-![Goblet squat, dumbbell bench press, one-arm row and Warrior 2, with the worked muscles in orange and yellow and the stretched ones in blue](docs/preview.png)
+[![Goblet squat, dumbbell bench press, one-arm row and Warrior 2, with the worked muscles in orange and yellow and the stretched ones in blue](docs/preview.png)](https://pr0zak.github.io/flexicon/)
 
 ## What is in it
 
