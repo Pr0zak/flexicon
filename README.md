@@ -27,8 +27,8 @@ The viewer lists them all from A to Z with their status. Each figure has
 
 Flexicon is corrected and extended by the people who use it. The figures are posed by script and compared with published sources, and every one of them is open to feedback. In the [viewer](https://pr0zak.github.io/flexicon/):
 
-- **Give feedback** under an exercise when a movement, a muscle, a text or a source looks wrong. Tick what it is and add a line if you like.
-- **If you are a trainer, physiotherapist or yoga teacher**, tick the box for that in the same panel and give a verdict. A review by a qualified person is shown with the exercise.
+- **Report a mistake:** open the exercise and press **Give feedback**. Choose what is wrong (the movement, the muscles, the text or a source) and describe it.
+- **Review an exercise** if you are a trainer, physiotherapist or yoga teacher: press **Give feedback**, mark it as your review and give a verdict. It is shown with the exercise once your qualification is checked.
 - **[Ask for an exercise](https://pr0zak.github.io/flexicon/?ask=1)** that is missing.
 
 Every report, review and request is checked against sources before anything changes, and a fault that is confirmed stays listed with the exercise until it is fixed. [STATUS.md](STATUS.md) shows for each exercise what was checked, what is still wrong and who has reviewed it. <!-- reviewed -->**No trainer or physiotherapist has reviewed them yet.**<!-- /reviewed -->
