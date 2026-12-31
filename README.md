@@ -7,7 +7,8 @@
 
 ## What is in it
 
-61 exercises: 41 with dumbbells, 7 with body weight and 13 yoga poses and stretches. Another 335 are listed as not made yet. Each one has
+<!-- counts -->61 exercises have a 3D figure: 41 with dumbbells, 7 with body weight and 13 yoga poses and stretches. Another 335 are listed as not made yet.<!-- /counts -->
+The viewer lists them all from A to Z with their status. Each figure has
 
 - an animation you can turn, slow down and stop;
 - the muscles by role: main work, helping, steadying, stretched;
@@ -16,13 +17,17 @@
 
 ## How far to trust it
 
-The figures were posed by script and compared with published sources and studies. AI models did that work, including the reviews. **No trainer or physiotherapist has reviewed them yet.** The colours show which muscles the sources name, not how hard they work. It is an illustration, not coaching or medical advice.
+The figures were posed by script and compared with published sources and studies. AI models did that work, including the reviews. <!-- reviewed -->**No trainer or physiotherapist has reviewed them yet.**<!-- /reviewed --> The colours show which muscles the sources name, not how hard they work. It is an illustration, not coaching or medical advice.
 
 [STATUS.md](STATUS.md) says for each exercise what was checked and what is still wrong.
 
 ## Found a mistake?
 
-Use **Flag this exercise** under the exercise in the viewer: tick what is wrong, add a line if you like, and send. It needs no account. Or [open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml). You don't need to know any code. Reviews by trainers, physiotherapists and yoga teachers are what this catalogue needs most: see [CONTRIBUTING.md](CONTRIBUTING.md).
+- **In the viewer:** open the exercise, press **Flag this exercise**, tick what is wrong and send. It needs no account and no code.
+- **On GitHub:** [open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml).
+- **If you are a trainer, physiotherapist or yoga teacher:** [review an exercise](https://github.com/Pr0zak/flexicon/issues/new?template=review.yml). Reviews by qualified people are what this catalogue needs most.
+
+Every report is checked against sources before anything changes. [docs/feedback.md](docs/feedback.md) says how a report is handled, and [CONTRIBUTING.md](CONTRIBUTING.md) how to add or change an exercise yourself.
 
 ## Use it in your app
 
@@ -43,7 +48,8 @@ To show one exercise on a web page, host the built viewer and use
 ```bash
 npm ci
 python3 tools/validate.py    # checks every file
-python3 tools/build.py       # writes STATUS.md and dist/
+python3 tools/build.py       # writes STATUS.md, the numbers in this file, and dist/
+node receiver/test.js && node .github/scripts/test.cjs    # tests the feedback receiver and workflows
 python3 -m http.server -d dist 8000
 ```
 

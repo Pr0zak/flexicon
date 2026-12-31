@@ -6,7 +6,7 @@ Writes STATUS.md (the list of exercises and how far each is checked) and dist/:
   flexicon-data.zip               all of the above in one file, the release download
   index.html, embed.html, viewer.js   the web viewer
 """
-import hashlib, json, shutil, subprocess, sys, zipfile
+import hashlib, json, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
@@ -82,10 +82,23 @@ def report(e):
     return f"{REPO}/issues/new?template=correction.yml&title={quote('Correction: ' + e['title'])}&exercise={quote(e['id'])}"
 
 
+def readme(entries, planned):
+    """The numbers in README.md, between <!-- name --> and <!-- /name -->, so that they never go stale."""
+    groups = {g: sum(e["group"] == g for e in entries) for g in ("Dumbbell", "Bodyweight", "Yoga and stretching")}; people = sum(e["status"]["person_reviewed"] for e in entries)
+    blocks = {"counts": f"{len(entries)} exercises have a 3D figure: {groups['Dumbbell']} with dumbbells, {groups['Bodyweight']} with body weight and {groups['Yoga and stretching']} yoga poses and stretches. "
+                        f"Another {len(planned)} are listed as not made yet.",
+              "reviewed": "**No trainer or physiotherapist has reviewed them yet.**" if not people else f"**A qualified person has reviewed {people} of the {len(entries)}; the others have had no such review yet.**"}
+    path = ROOT / "README.md"; text = path.read_text()
+    for name, new in blocks.items():
+        text, n = re.subn(rf"(<!-- {name} -->).*?(<!-- /{name} -->)", lambda m: m[1] + new + m[2], text, flags=re.S)
+        if n != 1: raise SystemExit(f"README.md needs exactly one <!-- {name} --> block")
+    path.write_text(text)
+
+
 def main():
     version = (ROOT / "VERSION").read_text().strip(); names = json.loads((ROOT / "model/names.json").read_text())
     entries = [entry(x, names) for x in load()]; planned = json.loads((ROOT / "planned.json").read_text())
-    (ROOT / "STATUS.md").write_text(status_page(entries, planned, version))
+    (ROOT / "STATUS.md").write_text(status_page(entries, planned, version)); readme(entries, planned)
     if "--status-only" in sys.argv:
         return
     shutil.rmtree(DIST, ignore_errors=True); (DIST / "model").mkdir(parents=True)

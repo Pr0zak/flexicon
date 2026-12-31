@@ -17,4 +17,4 @@ jobs:
       - run: python3 tools/build.py
       - run: node .github/scripts/test.cjs
       - run: node receiver/test.js
-      - run: git diff --quiet STATUS.md || echo "::warning file=STATUS.md::STATUS.md is not up to date. Run python3 tools/build.py --status-only."
+      - run: git diff --quiet STATUS.md README.md || echo "::warning file=STATUS.md::STATUS.md or the numbers in README.md are not up to date. Run python3 tools/build.py --status-only."
