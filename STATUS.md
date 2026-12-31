@@ -12,10 +12,9 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | Sources agree on the movement, differ on details | 58 |
 | Not confirmed by any source | 4 |
 | Needs a second review (made, not reviewed by anyone yet) | 19 |
-| Reviewed by a qualified person | 0 |
 | Not made yet | 329 |
 
-**What the checks are.** *Sources*: published pages and studies were opened and compared with the movement and the muscles. *Reviews*: an AI model looked at pictures of each figure and gave a verdict; the last verdict is shown. *Model checks*: the figure's own rules on joints, contact, feet and balance. **No trainer, physiotherapist or other qualified person has reviewed an exercise unless the table says so.** [Help by reviewing one](CONTRIBUTING.md).
+**What the checks are.** *Sources*: published pages and studies were opened and compared with the movement and the muscles. *Reviews*: an AI model looked at pictures of each figure and gave a verdict; the last verdict is shown. *Model checks*: the figure's own rules on joints, contact, feet and balance. [Report a mistake or help out](CONTRIBUTING.md).
 
 ## Dumbbell
 

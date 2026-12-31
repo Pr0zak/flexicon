@@ -3,7 +3,6 @@
 // goes into the catalogue only through the fields below, cut to one line and checked.
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..", "..");
-const VERDICT = { "no fault": "ok", "small fault": "minor", "wrong": "wrong" };
 
 // "### Heading\n\nvalue" blocks of an issue form, by heading in lower case; "_No response_" is empty
 function parseForm(body) {
@@ -43,17 +42,6 @@ function acceptCorrection(x, sentence) {
   return `List a known fault of ${x.title}`;
 }
 
-// A review by a person the maintainer accepted. The verdict comes from the form; the name and the qualification are
-// cut to one line. The maintainer checks the qualification before writing /accept.
-function acceptReview(x, form, issue, today) {
-  const verdict = VERDICT[(form["verdict"] || "").toLowerCase()];
-  if (!verdict) throw new Error("the form has no verdict");
-  const name = line(form["name to show"], 80) || (/\[bot\]$/.test(issue.user) ? "Name not given" : line(issue.user, 80)), role = line(form["your profession or qualification"], 120);
-  if (!role) throw new Error("the form has no profession or qualification");
-  x.reviews.push({ date: today, by: "person", name, role, verdict, issue: issue.number });
-  return `Record a review of ${x.title} by a person`;
-}
-
 // A request the maintainer accepted: the exercise joins the list of those not made yet, under the maintainer's title
 // if one is given after /accept, else under the name in the form.
 function acceptRequest(form, sentence, all = records()) {
@@ -67,4 +55,4 @@ function acceptRequest(form, sentence, all = records()) {
   return `List ${title} as an exercise to make`;
 }
 
-module.exports = { acceptRequest,  parseForm, findExercise, line, save, acceptCorrection, acceptReview, records, ROOT };
+module.exports = { acceptRequest,  parseForm, findExercise, line, save, acceptCorrection, records, ROOT };

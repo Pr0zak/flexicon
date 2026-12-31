@@ -29,13 +29,8 @@ for (let i = 0; i < 4; i++) assert.equal((await send(good)).status, 200);
 assert.equal((await send(good)).status, 429, "the sixth report of one sender in an hour is refused"); assert.equal((await send(good, { ip: "203.0.113.9" })).status, 200);
 assert.ok(![...env.LIMITS.m.keys()].some((k) => k.includes("203.0.113")), "no address is kept");
 assert.deepEqual(check({ exercise: "goblet_squat", kinds: ["The text"], moment: "x" }, catalog).seen, "");
-// a review: verdict from the fixed list, the profession and the name as one plain line, the texts in code blocks
-const rv = { type: "review", exercise: "goblet_squat", verdict: "Small fault", who: " Physio @someone [x](https://spam.example) **DPT**\n# h ", name: "A. <b>Name</b>", movement: "Heels lift.", muscles: "", proof: "https://register.example/123", website: "" };
-const ri = issue(check(rv, catalog)); assert.equal(ri.title, "Review: Goblet squat"); assert.deepEqual(ri.labels, ["review", "from the viewer"]);
-assert.ok(ri.body.startsWith("### Exercise\n\ngoblet_squat\n\n### Your profession or qualification\n\nPhysio someone x DPT h\n\n### Verdict\n\nSmall fault\n\n### The movement\n\n```text\nHeels lift.\n```\n\n### The muscles\n\n_No response_\n\n### Name to show\n\nA. bName/b\n\n"), ri.body);
-assert.ok(ri.body.includes("```text\nhttps://register.example/123\n```"));
-assert.equal(check({ ...rv, verdict: "Great" }, catalog).error, "a review needs a verdict"); assert.equal(check({ ...rv, who: "@@ https://x.example" }, catalog).error, "a review needs your profession or qualification");
-assert.equal(issue(check({ exercise: "goblet_squat", kinds: ["The text"] }, catalog)).body.includes("```"), false);
+// a review is no longer a kind of report: it is read as a plain one
+assert.equal(check({ type: "review", exercise: "goblet_squat", verdict: "Wrong", who: "x" }, catalog).error, "nothing to report");
 
 // a request: the name as one plain line, an exercise that has a figure is refused, the listed spelling is kept
 const cat2 = { exercises: catalog.exercises, planned: [{ title: "Air Bike" }] };

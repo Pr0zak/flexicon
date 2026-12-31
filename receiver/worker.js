@@ -15,9 +15,8 @@ const PER_SENDER_PER_HOUR = 5, PER_DAY = 200, MAX_BYTES = 4096;
 const cut = (v, max) => String(v ?? "").replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, "").trim().slice(0, max);
 const block = (text) => "```text\n" + text.replace(/`{3,}/g, "'''") + "\n```";   // nothing inside is rendered
 
-const VERDICTS = ["No fault", "Small fault", "Wrong"];
-// One plain line that is safe outside a code block: no markup, no mentions, no addresses. Names and professions are
-// read from the issue by the accept workflow, so they cannot sit in a code block.
+// One plain line that is safe outside a code block: no markup, no mentions, no addresses. The name of a requested
+// exercise is read from the issue by the accept workflow, so it cannot sit in a code block.
 const plain = (v, max) => cut(v, max * 2).replace(/https?:\/\/\S+/gi, "").replace(/[`<>\[\]()*_#|@\\]/g, "").replace(/\s+/g, " ").trim().slice(0, max);
 
 export function check(data, catalog) {
@@ -31,12 +30,6 @@ export function check(data, catalog) {
   }
   const x = catalog.exercises.find((e) => e.id === data.exercise);
   if (!x) return { error: "no such exercise" };
-  if (data.type === "review") {               // a review by someone who says they are qualified; a maintainer checks that before accepting
-    const verdict = VERDICTS.find((v) => v === data.verdict), role = plain(data.who, 120);
-    if (!verdict) return { error: "a review needs a verdict" };
-    if (!role) return { error: "a review needs your profession or qualification" };
-    return { review: true, x, verdict, role, name: plain(data.name, 80), movement: cut(data.movement, 1500), muscles: cut(data.muscles, 1500), proof: cut(data.proof, 300), version: cut(data.version, 20).replace(/[^0-9a-z.+-]/gi, "") };
-  }
   const kinds = Array.isArray(data.kinds) ? [...new Set(data.kinds)].filter((k) => KINDS.includes(k)) : [];
   const note = cut(data.note, 1500);
   if (!kinds.length && !note) return { error: "nothing to report" };
@@ -51,12 +44,6 @@ export function issue(r) {                    // the same headings as the issue 
     title: `Exercise: ${r.title}`, labels: ["new exercise", "from the viewer"],
     body: [`### Exercise`, r.title, `### How is it done?`, r.how ? block(r.how) : none, `### Sources`, r.source ? block(r.source) : none,
       `---\nRequested from the viewer without an account${r.version ? ` (catalogue ${r.version})` : ""}. ${r.listed ? "It is on the list of exercises not made yet." : "It is not on the list yet."}`].join("\n\n"),
-  };
-  if (r.review) return {
-    title: `Review: ${r.x.title}`, labels: ["review", "from the viewer"],
-    body: [`### Exercise`, r.x.id, `### Your profession or qualification`, r.role, `### Verdict`, r.verdict, `### The movement`, r.movement ? block(r.movement) : none,
-      `### The muscles`, r.muscles ? block(r.muscles) : none, `### Name to show`, r.name || none, `### Where the qualification can be checked`, r.proof ? block(r.proof) : none,
-      `---\nSent from the viewer without an account${r.version ? ` (catalogue ${r.version})` : ""}. Nothing here has been checked: the profession, the name and the text were written by a visitor.`].join("\n\n"),
   };
   return {
     title: `Correction: ${r.x.title}`, labels: ["correction", "from the viewer"],

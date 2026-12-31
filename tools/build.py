@@ -47,16 +47,15 @@ def entry(x, names):
 
 def status_page(entries, planned, version):
     count = lambda key, value: sum(e["status"][key] == value for e in entries)
-    people = sum(e["status"]["person_reviewed"] for e in entries)
     out = ["# Status of every exercise", "",
            f"Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version {version}.", "",
            "| | Number |", "|---|---|",
            f"| With a 3D figure | {len(entries)} |", f"| – ready, no known faults | {count('view', 'ready')} |", f"| – ready, small faults listed | {count('view', 'faults')} |", f"| – needs redrawing | {count('view', 'redraw')} |",
            f"| Sources agree | {count('verification', 'agree')} |", f"| Sources agree on the movement, differ on details | {count('verification', 'details_differ')} |", f"| Not confirmed by any source | {count('verification', 'unconfirmed')} |",
-           f"| Needs a second review (made, not reviewed by anyone yet) | {sum(1 for e in entries if not e['reviews'])} |", f"| Reviewed by a qualified person | {people} |", f"| Not made yet | {len(planned)} |", "",
+           f"| Needs a second review (made, not reviewed by anyone yet) | {sum(1 for e in entries if not e['reviews'])} |", f"| Not made yet | {len(planned)} |", "",
            "**What the checks are.** *Sources*: published pages and studies were opened and compared with the movement and the muscles. *Reviews*: an AI model looked at pictures of each figure and gave a verdict; the last verdict is shown. "
-           "*Model checks*: the figure's own rules on joints, contact, feet and balance. **No trainer, physiotherapist or other qualified person has reviewed an exercise unless the table says so.** "
-           "[Help by reviewing one](CONTRIBUTING.md).", ""]
+           "*Model checks*: the figure's own rules on joints, contact, feet and balance. "
+           "[Report a mistake or help out](CONTRIBUTING.md).", ""]
     for group in dict.fromkeys(e["group"] for e in entries):
         out += [f"## {group}", "", "| Exercise | 3D figure | Checked against sources | Last review | Model checks | Sources |", "|---|---|---|---|---|---|"]
         for e in [e for e in entries if e["group"] == group]:

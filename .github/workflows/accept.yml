@@ -1,4 +1,4 @@
-# A maintainer comments "/accept" on a correction or review: the change is made on a branch, ready for a pull request.
+# A maintainer comments "/accept" on a correction or request: the change is made on a branch, ready for a pull request.
 # Only the owner, members and collaborators can start it. What the issue's author wrote is read as data, never run.
 name: accept
 on:

@@ -44,7 +44,6 @@ function describe(x) {
     ["3D figure", x.status.view_text, VIEW_MARK[x.status.view]],
     ["Sources", x.status.verification_text, { agree: "good", unconfirmed: "warn" }[x.status.verification]],
     ["Last review", review ? `${review.by === "person" ? "Person" : "AI model"}: ${said[review.verdict]}${review.answer ? ", not upheld" : ""} ` : "Needs a second review", !review ? "warn" : review.answer ? "info" : { ok: "good", minor: "warn", wrong: "bad" }[review.verdict], review && el("span", { className: "nb" }, `(${review.date})`)],
-    ["Qualified person", x.status.person_reviewed ? "Reviewed" : "Not reviewed yet", x.status.person_reviewed ? "good" : "info"],
     ["Model checks", failed.length ? `Failed: ${failed.join(", ")}` : "All passed", failed.length ? "warn" : "good"]];
   $("status").replaceChildren(...facts.flatMap(([k, v, kind = "info", more = ""]) => [el("dt", {}, k), el("dd", { className: MARK[kind][0] }, mark(kind), el("span", {}, v, more || ""))]));
   for (const k of ["open", "disputed"]) { $(k + "box").hidden = !x[k].length; items(k, x[k]); }
@@ -54,43 +53,34 @@ function describe(x) {
   $("pick").value = x.id;
   for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + x.id; current(a, now); if (now) a.scrollIntoView({ block: "nearest" }); }
 }
-// Feedback on an exercise: what is wrong, a note, and the moment and view on screen. With the box for qualified people
-// ticked it is a review with a verdict. It goes to the project's own receiver (the feedback-endpoint meta) when there is
-// one, and it can always fill in the form on GitHub.
+// Feedback on an exercise: what is wrong, a note, and the moment and view on screen. It goes to the project's own receiver
+// (the feedback-endpoint meta) when there is one, and it can always fill in the form on GitHub.
 const endpoint = () => document.querySelector('meta[name="feedback-endpoint"]')?.content.trim();
 let held = false;                           // the panel paused the animation, so that the moment stays the one on screen
-function feedback(open, clear, pro) {
+function feedback(open, clear) {
   if (embed) return;
   if (open && playing) { play(false); held = true; } else if (!open && held) { held = false; play(true); }
   $("feedback").hidden = !open; $("fbopen").setAttribute("aria-expanded", open);
   if (clear) { $("fbsaid").textContent = ""; for (const i of $("feedback").querySelectorAll("input, textarea")) { if (i.type === "checkbox" || i.type === "radio") i.checked = false; else i.value = ""; } }
-  if (pro != null) $("fbpro").checked = pro;
   if (open) { const own = !!endpoint(); $("fbsend").hidden = !own; $("fbhow").hidden = own; $("fbgit").textContent = own ? "Send on GitHub instead" : "Send on GitHub"; $("fbgit").classList.toggle("quiet", own); collected(); $("feedback").scrollIntoView({ block: "nearest" }); }
 }
 function collected() {                      // what is filled in right now, with the moment and the view
   const x = shownX; if (!x || !on) return null;
-  const pro = $("fbpro").checked, v = (id) => $(id).value.trim(), q = encodeURIComponent; $("fbreview").hidden = !pro;
-  const kinds = [...$("feedback").querySelectorAll(".kinds input[type=checkbox]:checked")].map((i) => i.value), note = v("fbnote"), verdict = $("feedback").querySelector("input[name=fbverdict]:checked")?.value ?? "";
+  const q = encodeURIComponent, kinds = [...$("feedback").querySelectorAll(".kinds input:checked")].map((i) => i.value), note = $("fbnote").value.trim();
   const view = document.querySelector("[data-v][aria-pressed=true]")?.textContent ?? "turned by hand", at = `${t.toFixed(1)} s of ${on.duration.toFixed(1)} s, ${view.toLowerCase()}`;
   $("fbat").textContent = `Sent with the report: where the animation is now (${t.toFixed(1)} s, ${view.toLowerCase()}).`;
   const text = [kinds.join(", "), note, `Seen at ${at}.`].filter(Boolean).join("\n\n");
-  $("fbgit").href = pro ? `${catalog.home}/issues/new?template=review.yml&title=${q("Review: " + x.title)}&exercise=${q(x.id)}&who=${q(v("fbwho"))}${verdict ? "&verdict=" + q(verdict) : ""}&movement=${q(text)}&name=${q(v("fbname"))}`
-    : `${catalog.home}/issues/new?template=correction.yml&title=${q("Correction: " + x.title)}&exercise=${q(x.id)}${kinds[0] ? "&kind=" + q(kinds[0]) : ""}&wrong=${q(text)}`;
-  const common = { exercise: x.id, website: $("fbtrap").value, version: catalog.version };
-  return pro ? { type: "review", ...common, verdict, who: v("fbwho"), name: v("fbname"), proof: v("fbproof"), movement: text, muscles: "" }
-    : { ...common, kinds, note, moment: +t.toFixed(1), duration: on.duration, view };
+  $("fbgit").href = `${catalog.home}/issues/new?template=correction.yml&title=${q("Correction: " + x.title)}&exercise=${q(x.id)}${kinds[0] ? "&kind=" + q(kinds[0]) : ""}&wrong=${q(text)}`;
+  return { exercise: x.id, kinds, note, moment: +t.toFixed(1), duration: on.duration, view, website: $("fbtrap").value, version: catalog.version };
 }
 async function feedbackSend() {
   const what = collected(), said = $("fbsaid"); if (!what) return;
-  if (what.type === "review") {
-    if (!what.verdict) { said.textContent = "A review needs a verdict."; return; }
-    if (!what.who) { said.textContent = "A review needs a profession or qualification."; $("fbwho").focus(); return; }
-  } else if (!what.kinds.length && !what.note) { said.textContent = "A report needs a tick or a line of text."; return; }
+  if (!what.kinds.length && !what.note) { said.textContent = "A report needs a tick or a line of text."; return; }
   $("fbsend").disabled = true; said.textContent = "Sending…";
   try {
     const r = await fetch(endpoint(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(what) });
     if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error ?? String(r.status));
-    feedback(true, true); said.textContent = what.type === "review" ? "Sent. A maintainer checks the qualification before the review is shown." : "Sent. It is checked against sources before anything changes.";
+    feedback(true, true); said.textContent = "Sent. It is checked against sources before anything changes.";
   } catch (e) { said.textContent = `Not sent: ${e.message}.`; }
   $("fbsend").disabled = false;
 }
@@ -129,7 +119,7 @@ function absent(p) {
   $("name").textContent = p.title; $("group").textContent = "Not made yet"; document.title = `${p.title} · Flexicon`;
   $("movement").textContent = "This exercise has no 3D figure yet. Nothing about it has been checked here and it has no sources.";
   $("roles").replaceChildren();
-  const facts = [["3D figure", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Qualified person", "Not reviewed yet"], ["Model checks", "None yet"]];
+  const facts = [["3D figure", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Model checks", "None yet"]];
   $("status").replaceChildren(...facts.flatMap(([k, v]) => [el("dt", {}, k), el("dd", { className: MARK.info[0] }, mark("info"), el("span", {}, v))]));
   for (const k of ["open", "disputed"]) $(k + "box").hidden = true;
   shownX = null; feedback(false, true); $("fbopen").hidden = true; $("report").hidden = false;
@@ -233,7 +223,7 @@ try {
   figure.ctl.addEventListener("change", () => { need = 2; });
   if (!embed) page();
   await pick(embed ? q.get("e") : location.hash.slice(1)); $("wait")?.remove(); play(playing); if ($("hint")) $("hint").hidden = false; document.body.dataset.ready = "1";
-  if (!embed && shownX && (q.has("flag") || q.has("review"))) feedback(true, false, q.has("review"));
+  if (!embed && shownX && (q.has("flag"))) feedback(true);
   if (!embed && q.has("ask")) askFor();       // ?ask=1 opens the form for asking for an exercise   // a link such as ?flag=1#goblet_squat opens the panel
   const loop = (now) => { const dt = Math.min((now - last) / 1000, .1); last = now; if (playing) t = (t + dt * (slow ? .5 : 1)) % on.duration;
     if (playing || need > 0) { need--; shown(); figure.seek(t); figure.draw(); }   // nothing is drawn while nothing changes

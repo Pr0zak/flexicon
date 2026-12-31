@@ -10,13 +10,5 @@ assert.equal(f.line("  two\nlines <b>and</b> `code`  "), "two lines band/b code"
 const x = JSON.parse(JSON.stringify(all[0]));
 f.acceptCorrection(x, " The knees cave in at the bottom.\nmore"); assert.deepEqual(x.open, ["The knees cave in at the bottom. more"]); f.acceptCorrection(x, "The knees cave in at the bottom. more"); assert.equal(x.open.length, 1);
 assert.throws(() => f.acceptCorrection(x, "   ")); assert.throws(() => f.acceptCorrection(x, "visit https://spam.example"));
-const review = f.parseForm("### Exercise\n\nGoblet squat\n\n### Your profession or qualification\n\nPhysiotherapist\n\n### Verdict\n\nSmall fault\n\n### The movement\n\n_No response_\n\n### The muscles\n\n_No response_\n\n### Name to show\n\n_No response_\n");
-f.acceptReview(x, review, { number: 7, user: "someone" }, "2027-01-02");
-assert.deepEqual(x.reviews, [{ date: "2027-01-02", by: "person", name: "someone", role: "Physiotherapist", verdict: "minor", issue: 7 }]);
-assert.throws(() => f.acceptReview(x, { verdict: "great" }, { number: 1, user: "a" }, "2027-01-02")); assert.throws(() => f.acceptReview(x, { verdict: "Wrong" }, { number: 1, user: "a" }, "2027-01-02"));
 assert.ok(f.records().length >= 43);
-// a review that came through the receiver: written by the bot, with the headings the receiver writes
-const sent = f.parseForm("### Exercise\n\ngoblet_squat\n\n### Your profession or qualification\n\nYoga teacher RYT-500\n\n### Verdict\n\nWrong\n\n### The movement\n\n```text\nx\n```\n\n### The muscles\n\n_No response_\n\n### Name to show\n\n_No response_\n\n### Where the qualification can be checked\n\n_No response_\n");
-const y = { id: "goblet_squat", title: "Goblet squat", open: [], reviews: [] }; f.acceptReview(y, sent, { number: 9, user: "flexicon-feedback[bot]" }, "2027-01-03");
-assert.deepEqual(y.reviews, [{ date: "2027-01-03", by: "person", name: "Name not given", role: "Yoga teacher RYT-500", verdict: "wrong", issue: 9 }]);
 console.log("feedback scripts: all checks passed");

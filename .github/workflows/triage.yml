@@ -1,4 +1,4 @@
-# Answers a new correction or review with the exercise it is about and what is still missing.
+# Answers a new correction or request with the exercise it is about and what is still missing.
 name: triage
 on:
   issues: { types: [opened, edited] }
