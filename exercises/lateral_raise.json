@@ -1,0 +1,66 @@
+{
+  "id": "lateral_raise",
+  "title": "Side lateral raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing, palms facing in. Both arms rise out to the sides to shoulder height, elbows slightly bent.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Side_Lateral_Raise"
+    ]
+  },
+  "view": [
+    12,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "supraspinatus",
+      "deltoid_posterior",
+      "trapezius_upper",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/dumbbell-lateral-raise/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/lateral-raise/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/lateral-raises/dumbbell-lateral-raise/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7706677"
+    }
+  ],
+  "disputed": [
+    "How the hands turn at the top: little finger higher, thumbs out, or neutral.",
+    "Whether the trunk leans forward a little or stays upright."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

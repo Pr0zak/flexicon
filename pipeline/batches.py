@@ -292,6 +292,43 @@ def add(g):
     for x in "rl": arms("hammer_curl_" + x, [.15, -1, .06], [.02, .78, .62], [-1, 0, 0], sides=x)
     arms("front_raise_low", *FRONT)
     for x in "rl": arms("front_raise_" + x, [.05, .16, 1], [-.02, .18, 1], [0, -1, 0], sides=x)
+    # ---- further standing work with two dumbbells, both arms together
+    def pair(n, draft, low, up, top, times=(.3, 1.4, 1.8, 3.2)):
+        pose(n + "_low", "bar_grip", {**LEGS, **draft}, hold=FEET, reach=["thigh"]); pose(n + "_top", n + "_low", up)
+        arms(n + "_low", *low); arms(n + "_top", *top); a, b, c, d = times
+        clip(n, [(0, n + "_low"), (a, n + "_low"), (b, n + "_top"), (c, n + "_top"), (d, n + "_low")], (b + c) / 2, BOTH, loop=True)
+    OUT = ([.23, -1, .0], [.20, -1, .10], [-1, 0, 0])  # hanging a little wider, so that the plates clear the thighs
+    SIDE = {"upper_arm": {"flexion": 2, "abduction": 4}, "forearm": {"flexion": 8}, "radius": {"supination": -85}, "hand": {"deviation": -6}}
+    pair("hammer_curl_both", SIDE, OUT, {"upper_arm": {"flexion": 8, "abduction": 5, "rotation": 6}, "forearm": {"flexion": 126}, "hand": {"deviation": 0}}, ([.15, -1, .06], [.02, .78, .62], [-1, 0, 0]))
+    pair("front_raise_both", {"upper_arm": {"flexion": 16, "abduction": 0}, "forearm": {"flexion": 10}, "radius": {"supination": -150}, "hand": {"flexion": 0}}, FRONT, {"upper_arm": {"flexion": 86, "abduction": 0}}, ([.13, .16, 1], [.06, .18, 1], [0, -1, 0]))
+    # side raise: the arms rise a little in front of the line of the shoulders, elbows slightly bent, to shoulder height
+    pair("lateral_raise", SIDE, OUT, {"upper_arm": {"flexion": 12, "abduction": 84}, "forearm": {"flexion": 14}, "radius": {"supination": -150}, "hand": {"deviation": 0}}, ([1, -.03, .20], [1, -.10, .30], [0, -1, 0]))
+    # press: from beside the shoulders, forearms upright and palms forward, to straight above the shoulders
+    pair("shoulder_press", {"upper_arm": {"flexion": 20, "abduction": 72, "rotation": 70}, "forearm": {"flexion": 118}, "radius": {"supination": -150}, "hand": {"flexion": 0}},
+         ([.78, -.58, .20], [-.06, 1, .02], [0, 0, 1]), {"upper_arm": {"flexion": 30, "abduction": 160, "rotation": 70}, "forearm": {"flexion": 6}}, ([.14, 1, .04], [.03, 1, .0], [0, 0, 1]), times=(.3, 1.5, 1.9, 3.4))
+    # shrug: only the shoulders rise
+    pair("shrug", SIDE, OUT, {"scapula": {"elevation": 23}}, OUT, times=(.3, 1.2, 1.9, 3.0))
+
+    # ---- yoga on the feet: chair pose and the standing forward fold. Feet hip-width apart and flat, the weight over them.
+    STAND = {"heel_r": [-.09, 0, 0], "heel_l": [.09, 0, 0], "ball_r": [-.10, 0, None], "ball_l": [.10, 0, None]}
+    def onfeet(n, com=.07, **more):
+        faces = {"sole_r": UP, "sole_l": UP, **more.pop("faces", {})}
+        G[n] = {"free": {**ARMS, **LEGS3B, "root": ["flexion"]}, "soles": 40, "bones": 40, "palms": 15, "spread": .04, "points": {**STAND, **more.pop("points", {})}, "faces": faces, "com": [None, com], **more}
+    IN = {"palm_face": [1, 0, 0], "palm_face_l": [-1, 0, 0]}
+    pose("stand_tall", None, {**FLAT, **LEGS, "upper_arm": {"flexion": 2, "abduction": 6}, "forearm": {"flexion": 6}, "radius": {"supination": -85}}, hold=FEET, reach=["thigh"])
+    onfeet("stand_tall", faces=IN, bone={"upper_arm_r>hand_r": [-.16, -1, .04], "upper_arm_l>hand_l": [.16, -1, .04], "spine_01>neck_01": [0, 1, 0]})
+    # chair: the knees bend until the thighs slope about 25 degrees, the trunk leans forward and the arms reach up in line with it
+    pose("chair_top", None, {**FLAT, "root": {"flexion": 26}, "neck": {"flexion": -8}, "thigh": {"flexion": 92, "abduction": 2}, "shin": {"flexion": 78}, "foot": {"dorsiflexion": 22},
+         "upper_arm": {"flexion": 165, "abduction": 5}, "forearm": {"flexion": 4}, "radius": {"supination": -85}}, hold=FEET, reach=["thigh"])
+    onfeet("chair_top", faces=IN, within={"root": 30}, bone={"spine_01>neck_01": [0, 1, .42], "thigh_r>shin_r": [0, -.45, 1], "thigh_l>shin_l": [0, -.45, 1], "upper_arm_r>hand_r": [-.10, 1, .42], "upper_arm_l>hand_l": [.10, 1, .42]})
+    between("chair_mid", "stand_tall", "chair_top", .5); onfeet("chair_mid")
+    there("chair_pose", "stand_tall", "chair_top", t=(.5, 2.4, 4.6), mid="chair_mid")
+    # forward fold: the hips fold until the trunk hangs down the front of nearly straight legs, the fingertips at the floor
+    pose("fold_top", None, {**FLAT, "root": {"flexion": 100}, **back(38), "neck": {"flexion": 18}, "thigh": {"flexion": 112, "abduction": 2}, "shin": {"flexion": 6}, "foot": {"dorsiflexion": 0},
+         "upper_arm": {"flexion": 120, "abduction": 4}, "forearm": {"flexion": 10}, "radius": {"supination": -150}}, hold=FEET, reach=["thigh"])
+    onfeet("fold_top", within={"shin": 8, "root": 30}, points={"fingertip_r": [-.16, .015, None], "fingertip_l": [.16, .015, None]}, bone={"forearm_r>hand_r": [0, -1, .05], "forearm_l>hand_l": [0, -1, .05]}, faces={"palm_face": [0, 0, -1], "palm_face_l": [0, 0, -1]})
+    between("fold_mid", "stand_tall", "fold_top", .5); onfeet("fold_mid", within={"shin": 8})
+    there("forward_fold", "stand_tall", "fold_top", t=(.5, 2.8, 5.2), mid="fold_mid")
     arms("rdl_top", [.17, -1, .02], [.15, -1, .10], [-1, 0, 0]); arms("rdl_mid", [.16, -1, .0], [.14, -1, .06], [-1, 0, 0]); arms("rdl_low", [.14, -1, -.10], [.12, -1, -.04], [-1, 0, 0])
     arms("row_palms_in_low", [.06, -1, 0], [.04, -1, .05], [-1, 0, 0]); arms("row_palms_in_top", [.30, .30, -1], [.10, -1, .12], [-1, 0, 0])
     arms("row_two_low", [.08, -1, 0], [.04, -1, .05], [0, 0, -1]); arms("row_two_top", [.36, .25, -1], [-.02, -1, .10], [-.6, 0, -.8])
@@ -337,4 +374,6 @@ def add(g):
         G[n] = {"free": {"thigh_r": ["abduction", "rotation"], **ARMS}, "within": {"thigh_r": 4}, "spread": .08, "palms": 15, "points": {"ball_r": [-.09, .07, .185], **ONRAIL(.27, 1.02, .44)}, "faces": PALMS}
     clip("calf_raise_roll", [(0, "roll_low"), (.4, "roll_low"), (1.0, "roll_mid", 1), (1.6, "roll_top"), (2.2, "roll_top"), (3.0, "roll_mid", 1), (3.8, "roll_low")], 1.9, loop=True, setup="roll")
 
-
+    # further exercises, one file per batch: more_<name>.py with add(names), which gets every name defined above
+    import glob, importlib, os
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "more_*.py"))): importlib.import_module(os.path.basename(f)[:-3]).add({**g, **locals()})

@@ -1,0 +1,67 @@
+{
+  "id": "front_raise_both",
+  "title": "Front raise with two dumbbells",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing. Both nearly straight arms rise to the front together, palms down, to about shoulder height.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Front_Two-Dumbbell_Raise"
+    ]
+  },
+  "view": [
+    25,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "deltoid_lateral",
+      "serratus_anterior",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "deltoid_posterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/dumbbell-front-raise/"
+    },
+    {
+      "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/54/front-raise/"
+    },
+    {
+      "url": "https://barbend.com/dumbbell-front-raise/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/front-raises/dumbbell-front-raise/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/alternating-dumbbell-front-raise/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819"
+    }
+  ],
+  "disputed": [
+    "Most sources stop at shoulder height; one says at least level with the floor.",
+    "An EMG study ranks the upper chest beside the front of the shoulder; the guides call it a helper or leave it out."
+  ],
+  "open": [
+    "The arms end slightly above shoulder height, the top of what the sources describe."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

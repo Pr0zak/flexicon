@@ -4,15 +4,15 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 
 | | Number |
 |---|---|
-| With a 3D view | 43 |
-| – ready, no known faults | 17 |
-| – ready, small faults listed | 25 |
+| With a 3D view | 50 |
+| – ready, no known faults | 21 |
+| – ready, small faults listed | 28 |
 | – needs redrawing | 1 |
 | Sources agree | 4 |
-| Sources agree on the movement, differ on details | 36 |
-| Not confirmed by any source | 3 |
+| Sources agree on the movement, differ on details | 41 |
+| Not confirmed by any source | 5 |
 | Reviewed by a qualified person | 0 |
-| Not made yet | 233 |
+| Not made yet | 346 |
 
 **What the checks are.** *Sources*: published pages and studies were opened and compared with the movement and the muscles. *Reviews*: an AI model looked at pictures of each figure and gave a verdict; the last verdict is shown. *Model checks*: the figure's own rules on joints, contact, feet and balance. **No trainer, physiotherapist or other qualified person has reviewed an exercise unless the table says so.** [Help by reviewing one](CONTRIBUTING.md).
 
@@ -31,9 +31,12 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Dumbbell bench press](#bench_press) | Ready | Sources agree on the movement, differ on details | AI: no fault | All passed | [1](https://www.acefitness.org/resources/everyone/exercise-library/19/chest-press/ "acefitness.org") [2](https://weighttraining.guide/exercises/dumbbell-bench-press/ "weighttraining.guide") [3](https://www.strengthlog.com/dumbbell-chest-press/ "strengthlog.com") |
 | [Dumbbell clean](#dumbbell_clean) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: joint limits | [1](https://www.crossfit.com/essentials/the-dumbbell-power-clean "crossfit.com") [2](https://www.crossfit.com/essentials/the-dumbbell-hang-clean "crossfit.com") [3](https://repfitness.com/blogs/training/how-to-dumbbell-clean "repfitness.com") [4](https://us.humankinetics.com/blogs/excerpt/dumbbell-hang-power-clean-to-push-press "us.humankinetics.com") [5](https://www.boxrox.com/dumbbell-clean-technique-benefits-variations/ "boxrox.com") |
 | [Dumbbell curl](#biceps_curl) | Ready | Sources agree on the movement, differ on details | AI: no fault | All passed | [1](https://www.strengthlog.com/dumbbell-curl/ "strengthlog.com") [2](https://weighttraining.guide/exercises/dumbbell-curl/ "weighttraining.guide") |
+| [Dumbbell shrug](#shrug) | Ready, small faults | Sources agree on the movement, differ on details | None | All passed | [1](https://www.strengthlog.com/dumbbell-shrug/ "strengthlog.com") [2](https://weighttraining.guide/exercises/dumbbell-shrug/ "weighttraining.guide") [3](https://barbend.com/dumbbell-shrug/ "barbend.com") [4](https://www.puregym.com/exercises/back/shrugs/dumbbell-shrug/ "puregym.com") |
 | [Elbows-out bent row](#row_elbows_out) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://catalystathletics.com/exercise/832/Dumbbell-Rear-Delt-Row "catalystathletics.com") [2](https://fitnessvolt.com/dumbbell-rear-delt-row/ "fitnessvolt.com") [3](https://www.strengthlog.com/dumbbell-rear-delt-row/ "strengthlog.com") [4](https://www.strengthlog.com/dumbbell-back-exercises/ "strengthlog.com") [5](https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/ "acefitness.org") |
 | [Front dumbbell raise](#front_raise) | Ready | Sources agree on the movement, differ on details | AI: objection, not upheld | All passed | [1](https://www.acefitness.org/resources/everyone/exercise-library/54/front-raise/ "acefitness.org") [2](https://weighttraining.guide/exercises/alternating-dumbbell-front-raise/ "weighttraining.guide") [3](https://www.strengthlog.com/dumbbell-front-raise/ "strengthlog.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819/ "pmc.ncbi.nlm.nih.gov") |
+| [Front raise with two dumbbells](#front_raise_both) | Ready, small faults | Sources agree on the movement, differ on details | None | All passed | [1](https://www.strengthlog.com/dumbbell-front-raise/ "strengthlog.com") [2](https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/54/front-raise/ "acefitness.org") [3](https://barbend.com/dumbbell-front-raise/ "barbend.com") [4](https://www.puregym.com/exercises/arms-and-shoulders/front-raises/dumbbell-front-raise/ "puregym.com") [5](https://weighttraining.guide/exercises/alternating-dumbbell-front-raise/ "weighttraining.guide") [6](https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819 "pmc.ncbi.nlm.nih.gov") |
 | [Goblet squat](#goblet_squat) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: joint limits, feet, balance | [1](https://www.nasm.org/resource-center/exercise-library/goblet-squat "nasm.org") [2](https://www.strengthlog.com/goblet-squat/ "strengthlog.com") |
+| [Hammer curl](#hammer_curl_both) | Ready | Sources agree on the movement, differ on details | None | All passed | [1](https://www.strengthlog.com/hammer-curl/ "strengthlog.com") [2](https://weighttraining.guide/exercises/dumbbell-hammer-curl/ "weighttraining.guide") [3](https://www.acefitness.org/resources/everyone/exercise-library/10/hammer-curl/ "acefitness.org") [4](https://barbend.com/hammer-curls/ "barbend.com") [5](https://www.puregym.com/exercises/arms-and-shoulders/bicep-curl/hammer-curls/ "puregym.com") [6](https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/ "pmc.ncbi.nlm.nih.gov") |
 | [Incline curl, wrists bent back](#flexor_incline_curl) | Ready, small faults | Not confirmed by any source | AI: objection, not upheld | Failed: balance | None |
 | [Incline dumbbell curl](#incline_curl) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: balance | [1](https://weighttraining.guide/exercises/incline-dumbbell-curl/ "weighttraining.guide") [2](https://barbend.com/incline-dumbbell-curl/ "barbend.com") [3](https://repfitness.com/blogs/training/how-to-do-incline-dumbbell-curls "repfitness.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC3737788/ "pmc.ncbi.nlm.nih.gov") |
 | [Incline dumbbell row](#incline_row) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: balance | [1](https://www.strengthlog.com/chest-supported-dumbbell-row/ "strengthlog.com") |
@@ -42,8 +45,10 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Rear-delt raise, head on bench](#rear_delt_raise) | Ready | Sources agree on the movement, differ on details | AI: no fault | All passed | [1](https://weighttraining.guide/exercises/head-supported-bent-over-dumbbell-lateral-raise/ "weighttraining.guide") [2](https://catalystathletics.com/exercise/844/Head-Supported-Rear-Delt-Fly/ "catalystathletics.com") [3](https://exercise.com/exercises/bent-over-dumbbell-rear-delt-raise-with-head-on-bench "exercise.com") [4](https://nsuworks.nova.edu/hpd_pt_facarticles/147 "nsuworks.nova.edu") [5](https://www.strengthlog.com/reverse-dumbbell-flyes/ "strengthlog.com") |
 | [Romanian deadlift](#romanian_deadlift) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.nasm.org/resource-center/exercise-library/dumbbell-romanian-deadlift "nasm.org") [2](https://www.strengthlog.com/dumbbell-romanian-deadlift/ "strengthlog.com") |
 | [Seated single-leg calf raise](#seated_calf_raise) | Ready, small faults | Sources agree | AI: no fault | All passed | [1](https://weighttraining.guide/exercises/seated-dumbbell-one-leg-calf-raise "weighttraining.guide") [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835 "pmc.ncbi.nlm.nih.gov") |
+| [Side lateral raise](#lateral_raise) | Ready | Sources agree on the movement, differ on details | None | All passed | [1](https://www.strengthlog.com/dumbbell-lateral-raise/ "strengthlog.com") [2](https://weighttraining.guide/exercises/lateral-raise/ "weighttraining.guide") [3](https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/ "acefitness.org") [4](https://www.puregym.com/exercises/arms-and-shoulders/lateral-raises/dumbbell-lateral-raise/ "puregym.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819 "pmc.ncbi.nlm.nih.gov") [6](https://pmc.ncbi.nlm.nih.gov/articles/PMC7706677 "pmc.ncbi.nlm.nih.gov") |
 | [Single-leg hip thrust (bench)](#single_leg_thrust) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | Failed: balance | [1](https://bretcontreras.com/?p=21003 "bretcontreras.com") [2](https://puregym.com/exercises/glutes/hip-thrusts/single-leg-hip-thrust "puregym.com") [3](https://catalystathletics.com/exercise/723/Single-Leg-Bench-Supported-Glute-Bridge/ "catalystathletics.com") [4](https://repfitness.com/blogs/training/barbell-hip-thrust "repfitness.com") [5](https://breakingmuscle.com/hip-thrust/ "breakingmuscle.com") [6](https://sweat.com/exercises/single-leg-hip-thrust "sweat.com") [7](https://fitnessvolt.com/barbell-one-leg-hip-thrust-glutes "fitnessvolt.com") |
 | [Standing dumbbell calf raise](#calf_raise) | Ready | Sources agree on the movement, differ on details | AI: no fault | All passed | [1](https://repfitness.com/blogs/training/dumbbell-calf-raises "repfitness.com") [2](https://weighttraining.guide/exercises/standing-dumbbell-one-leg-calf-raise "weighttraining.guide") [3](https://biolayne.com/reps/issue-3/toes-in-vs-out-how-does-this-influence-calf-growth/ "biolayne.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC4738962 "pmc.ncbi.nlm.nih.gov") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835 "pmc.ncbi.nlm.nih.gov") |
+| [Standing dumbbell press](#shoulder_press) | Ready, small faults | Sources agree on the movement, differ on details | None | All passed | [1](https://www.puregym.com/exercises/arms-and-shoulders/shoulder-press/dumbbell-shoulder-press/ "puregym.com") [2](https://www.strengthlog.com/dumbbell-shoulder-press/ "strengthlog.com") [3](https://barbend.com/dumbbell-shoulder-press/ "barbend.com") [4](https://weighttraining.guide/exercises/seated-dumbbell-overhead-press/ "weighttraining.guide") [5](https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/ "acefitness.org") [6](https://pmc.ncbi.nlm.nih.gov/articles/PMC6033506 "pmc.ncbi.nlm.nih.gov") |
 | [Straight-arm dumbbell pullover](#straight_arm_pullover) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://weighttraining.guide/exercises/dumbbell-pullover "weighttraining.guide") [2](https://www.strengthlog.com/dumbbell-pullover/ "strengthlog.com") [3](https://barbend.com/dumbbell-pullover-guide "barbend.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9362894 "pmc.ncbi.nlm.nih.gov") [5](https://scielo.br/j/motriz/a/jbfGfJrRsXbfc9BrfXgVSPy/?lang=en "scielo.br") [6](https://en.wikipedia.org/wiki/Pullover_%28exercise%29 "en.wikipedia.org") |
 
 ## Bodyweight
@@ -64,6 +69,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 |---|---|---|---|---|---|
 | [Bridge pose](#bridge) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.yogajournal.com/poses/bridge-pose "yogajournal.com") [2](https://yogauonline.com/yoga-poses/bridge-pose/ "yogauonline.com") |
 | [Cat-cow](#cat_cow) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://health.clevelandclinic.org/cat-cow-stretch "health.clevelandclinic.org") [2](https://www.acefitness.org/resources/everyone/exercise-library/15/cat-cow/ "acefitness.org") |
+| [Chair pose](#chair_pose) | Ready | Not confirmed by any source | None | All passed | None |
 | [Child's pose](#childs_pose) | Ready, small faults | Sources agree | AI: small fault | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/child-s-pose/ "yogajournal.com") [2](https://health.clevelandclinic.org/childs-pose "health.clevelandclinic.org") |
 | [Cobra pose](#cobra) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/cobra-pose-2 "yogajournal.com") [2](https://yogauonline.com/yoga-poses/cobra-pose/ "yogauonline.com") [3](https://www.healthline.com/health/fitness/benefits-of-cobra-pose "healthline.com") |
 | [Downward dog](#downward_dog) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/types/downward-facing-dog/ "yogajournal.com") [2](https://health.clevelandclinic.org/downward-dog-adho-mukha-svanasana "health.clevelandclinic.org") |
@@ -71,6 +77,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Lizard](#lizard) | Ready, small faults | Sources agree on the movement, differ on details | AI: objection, not upheld | Failed: joint limits, contact with floor and equipment, feet | [1](https://www.yogajournal.com/practice/yoga-for-hip-flexors "yogajournal.com") [2](https://www.yogajournal.com/poses/anatomy/hip-flexors/stretch-tight-hip-flexors/ "yogajournal.com") [3](https://yogainternational.com/article/view/lizard-pose-simple-ways-to-make-it-work-for-you "yogainternational.com") [4](https://www.onepeloton.com/blog/lizard-pose "onepeloton.com") [5](https://www.brettlarkin.com/lizard-pose-utthan-pristhasana/ "brettlarkin.com") [6](https://www.yogapedia.com/yoga-poses/lizard-pose/11/11804 "yogapedia.com") [7](https://jasonyoga.com/2018/03/26/lizard-pose-yoga/ "jasonyoga.com") |
 | [Reclined spinal twist](#reclined_twist) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.yogapedia.com/yoga-poses/supine-spinal-twist-pose/11/11132 "yogapedia.com") [2](https://www.artofliving.org/us-en/supine-spinal-twist-supta-matsyendrasana "artofliving.org") [3](https://www.yogajournal.com/practice/beginners/yoga-poses-you-can-practice-while-lying-on-your-back/ "yogajournal.com") [4](https://www.yogamatters.com/blogs/pose-library/supine-twist-supta-matsyendrasana "yogamatters.com") [5](https://runningmagazine.ca/?p=27828 "runningmagazine.ca") [6](https://yinyoga.com/yinsights/reclining-twist "yinyoga.com") |
 | [Seated forward bend](#seated_fold) | Ready | Sources agree | AI: small fault | All passed | [1](https://www.yogajournal.com/poses/seated-forward-bend/ "yogajournal.com") [2](https://yogauonline.com/?p=864 "yogauonline.com") |
+| [Standing forward fold](#forward_fold) | Ready | Not confirmed by any source | None | All passed | None |
 | [Thread the needle](#thread_the_needle) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: contact with floor and equipment, feet, balance | [1](https://www.yogamatters.com/blogs/pose-library/thread-the-needle-pose-parsva-balasana "yogamatters.com") [2](https://gaia.com/article/thread-needle-pose-parsva-balasana "gaia.com") [3](https://samarpanphysioclinic.com/?p=77449 "samarpanphysioclinic.com") [4](https://www.hingehealth.com/gb/en/resources/articles/thread-the-needle/ "hingehealth.com") [5](https://www.rehabhero.ca/exercise/thread-the-needle "rehabhero.ca") [6](https://us.physitrack.com/home-exercise-video/%2522thread-the-needle%2522-thoracic-rotation "us.physitrack.com") [7](https://www.yogapedia.com/definition/7344/thread-the-needle-pose "yogapedia.com") |
 | [Warrior 2](#warrior_2) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | Failed: feet | [1](https://www.yogajournal.com/poses/warrior-ii-pose/ "yogajournal.com") [2](https://www.yogajournal.com/practice/ways-to-practice-warrior-2-pose "yogajournal.com") [3](https://yogainternational.com/article/view/the-five-most-common-alignment-mistakes-in-warrior-ii "yogainternational.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC8391656 "pmc.ncbi.nlm.nih.gov") [5](https://ijspt.scholasticahq.com/article/22499-gluteal-muscle-activation-during-common-yoga-poses "ijspt.scholasticahq.com") |
 
@@ -189,6 +196,18 @@ Standing, palms facing forward. Both forearms rise while the upper arms stay bes
 
 - Sources disagree: Palms forward throughout, or palms in and turning up during the curl. Both are in use; this shows the first.
 
+<a id="shrug"></a>
+### Dumbbell shrug
+
+Standing with straight arms at the sides. The shoulders rise toward the ears and lower again.
+
+[See it](https://pr0zak.github.io/flexicon/#shrug) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Dumbbell%20shrug&exercise=shrug)
+
+- Fault: The plates press 12 mm into the thighs at the top.
+- Fault: No measured (EMG) study could be opened for this exercise.
+- Sources disagree: Straight arms or slightly bent.
+- Sources disagree: Straight up and down, or up and slightly back.
+
 <a id="row_elbows_out"></a>
 ### Elbows-out bent row
 
@@ -209,6 +228,17 @@ Standing. One straight arm rises to the front, palm down, to slightly above leve
 - Sources disagree: An EMG study found the side of the shoulder does very little.
 - Checked against pictures and measurements and not upheld; see the open points for what remains. (Answer to the objection of 2026-12-31.)
 
+<a id="front_raise_both"></a>
+### Front raise with two dumbbells
+
+Standing. Both nearly straight arms rise to the front together, palms down, to about shoulder height.
+
+[See it](https://pr0zak.github.io/flexicon/#front_raise_both) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Front%20raise%20with%20two%20dumbbells&exercise=front_raise_both)
+
+- Fault: The arms end slightly above shoulder height, the top of what the sources describe.
+- Sources disagree: Most sources stop at shoulder height; one says at least level with the floor.
+- Sources disagree: An EMG study ranks the upper chest beside the front of the shoulder; the guides call it a helper or leave it out.
+
 <a id="goblet_squat"></a>
 ### Goblet squat
 
@@ -219,6 +249,16 @@ Standing with one upright dumbbell held at the chest. The hips and knees bend in
 - Fault: The fingers do not wrap round the dumbbell and the wrists bend up to 7 degrees past the model's limit.
 - Fault: The feet slant 2 mm further inward than the limit.
 - Sources disagree: Whether the inner thighs are main or helping muscles.
+
+<a id="hammer_curl_both"></a>
+### Hammer curl
+
+Standing, palms facing in. Both forearms rise together while the upper arms stay beside the body.
+
+[See it](https://pr0zak.github.io/flexicon/#hammer_curl_both) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Hammer%20curl&exercise=hammer_curl_both)
+
+- Sources disagree: Which elbow bender does the most work: sources name the biceps, the brachioradialis or the brachialis.
+- Sources disagree: Whether the upper arms stay still or may drift slightly forward.
 
 <a id="flexor_incline_curl"></a>
 ### Incline curl, wrists bent back
@@ -303,6 +343,16 @@ Sitting on a bench with one forefoot on a low board and a dumbbell on that knee.
 
 - Fault: The hand rests on the dumbbell instead of gripping it.
 
+<a id="lateral_raise"></a>
+### Side lateral raise
+
+Standing, palms facing in. Both arms rise out to the sides to shoulder height, elbows slightly bent.
+
+[See it](https://pr0zak.github.io/flexicon/#lateral_raise) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Side%20lateral%20raise&exercise=lateral_raise)
+
+- Sources disagree: How the hands turn at the top: little finger higher, thumbs out, or neutral.
+- Sources disagree: Whether the trunk leans forward a little or stays upright.
+
 <a id="single_leg_thrust"></a>
 ### Single-leg hip thrust (bench)
 
@@ -322,6 +372,17 @@ Standing with the balls of the feet on a low board and the dumbbells at the side
 [See it](https://pr0zak.github.io/flexicon/#calf_raise) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Standing%20dumbbell%20calf%20raise&exercise=calf_raise)
 
 - Sources disagree: How much the soleus helps when the knees are straight.
+
+<a id="shoulder_press"></a>
+### Standing dumbbell press
+
+Standing, the dumbbells beside the shoulders with the palms forward. Both arms press straight up and come back down.
+
+[See it](https://pr0zak.github.io/flexicon/#shoulder_press) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Standing%20dumbbell%20press&exercise=shoulder_press)
+
+- Fault: Only one of the sources describes the standing version step by step; the others describe it seated.
+- Sources disagree: The top: straight arms above the shoulders, or pressing inward without locking the elbows.
+- Sources disagree: The elbows: out to the sides, as here, or about 45 degrees forward.
 
 <a id="straight_arm_pullover"></a>
 ### Straight-arm dumbbell pullover
@@ -423,6 +484,15 @@ On hands and knees. The back rounds with the chin in, then sinks with the head l
 - Fault: Belly and back muscles take turns, but both stay coloured all the time.
 - Sources disagree: Look up in cow, or only forward.
 
+<a id="chair_pose"></a>
+### Chair pose
+
+From standing, the knees bend, the trunk leans forward and the arms reach up in line with it.
+
+[See it](https://pr0zak.github.io/flexicon/#chair_pose) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Chair%20pose&exercise=chair_pose)
+
+- Nothing open.
+
 <a id="childs_pose"></a>
 ### Child's pose
 
@@ -495,6 +565,15 @@ Sitting with straight legs. The body folds forward from the hips and the hands r
 
 - Nothing open.
 
+<a id="forward_fold"></a>
+### Standing forward fold
+
+From standing, the hips fold until the trunk hangs down the front of nearly straight legs with the fingertips at the floor.
+
+[See it](https://pr0zak.github.io/flexicon/#forward_fold) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Standing%20forward%20fold&exercise=forward_fold)
+
+- Nothing open.
+
 <a id="thread_the_needle"></a>
 ### Thread the needle
 
@@ -524,4 +603,4 @@ Feet wide apart, arms level to the sides. The right knee bends over the ankle wh
 
 Exercises that have no 3D view, no check and no sources here yet. [Ask for one first](https://github.com/Pr0zak/flexicon/issues/new?template=request.yml), or make it.
 
-3/4 Sit-Up, Air Bike, Alternate Heel Touchers, Alternate Incline Dumbbell Curl, Alternating Deltoid Raise, Archer Push-Up, Arnold Dumbbell Press, Arnold Press, Around The Worlds, B-Stance Romanian Deadlift, Bench Dips, Bent-Knee Hip Raise, Bicycle Crunch, Bird Dog Row, Body Tricep Press, Body-Up, Bodyweight Squat, Bodyweight Walking Lunge, Bottoms Up, Bulgarian Split Squat, Butt-Ups, Chin-Up, Clock Push-Up, Close-Grip Push-Up off of a Dumbbell, Cocoons, Cossack Squat, Cross Body Hammer Curl, Cross-Body Crunch, Crunch - Hands Overhead, Crunch - Legs On Exercise Ball, Crunches, Cuban Press, Dead Bug, Decline Crunch, Decline Dumbbell Flyes, Decline Dumbbell Triceps Extension, Decline Oblique Crunch, Decline Push-Up, Decline Push-Up, Decline Reverse Crunch, Deficit Reverse Lunge, Diamond Push-Up, Dips - Triceps Version, Dumbbell Alternate Bicep Curl, Dumbbell Bench Press with Neutral Grip, Dumbbell Cuban Rotation, Dumbbell Drag Curl, Dumbbell Flyes, Dumbbell Glute Bridge, Dumbbell Hip Thrust, Dumbbell Incline Row, Dumbbell Incline Shoulder Raise, Dumbbell Lateral Lunge, Dumbbell Lunges, Dumbbell Lying One-Arm Rear Lateral Raise, Dumbbell Lying Pronation, Dumbbell Lying Rear Lateral Raise, Dumbbell Lying Supination, Dumbbell One-Arm Shoulder Press, Dumbbell One-Arm Triceps Extension, Dumbbell One-Arm Upright Row, Dumbbell Prone Incline Curl, Dumbbell Pullover, Dumbbell Push Press, Dumbbell Raise, Dumbbell Rear Lunge, Dumbbell Russian Twist, Dumbbell Scaption, Dumbbell Seated One-Leg Calf Raise, Dumbbell Shoulder Press, Dumbbell Shrug, Dumbbell Side Bend, Dumbbell Skullcrusher, Dumbbell Squat, Dumbbell Squat To A Bench, Dumbbell Step Ups, Dumbbell Step-Up, Dumbbell Sumo Squat, Dumbbell Thruster, Dumbbell Tricep Extension -Pronated Grip, Dumbbell Walking Lunge, Dumbbell Woodchopper, Elbow to Knee, External Rotation, Farmer Walk, Flat Bench Leg Pull-In, Flat Bench Lying Leg Raise, Floor Glute-Ham Raise, Floor Press, Freehand Jump Squat, Frog Sit-Ups, Front Incline Dumbbell Raise, Front Two-Dumbbell Raise, Glute March, Gorilla Chin/Crunch, Half-Pigeon Forward Fold, Hammer Curls, Hammer Grip Incline DB Bench Press, Handstand Push-Ups, Hanging Leg Raise, Hanging Pike, Hindu Push-Up, Hollow Body Hold, Hyperextensions With No Hyperextension Bench, Incline Dumbbell Bench With Palms Facing In, Incline Dumbbell Flyes, Incline Dumbbell Flyes - With A Twist, Incline Dumbbell Press, Incline Hammer Curls, Incline Inner Biceps Curl, Incline Push-Up, Incline Push-Up Close-Grip, Incline Push-Up Medium, Incline Push-Up Reverse Grip, Incline Push-Up Wide, Inverted Row, Iron Cross, Isometric Neck Exercise - Front And Back, Isometric Neck Exercise - Sides, Isometric Wipers, Jackknife Sit-Up, Janda Sit-Up, Kroc Row, Leg Pull-In, Lying Dumbbell Tricep Extension, Lying One-Arm Lateral Raise, Lying Rear Delt Raise, Lying Supine Dumbbell Curl, Middle Back Shrug, Natural Glute Ham Raise, Oblique Crunches, Oblique Crunches - On The Floor, One Arm Dumbbell Bench Press, One Arm Dumbbell Preacher Curl, One Arm Pronated Dumbbell Triceps Extension, One Arm Supinated Dumbbell Triceps Extension, One-Arm Flat Bench Dumbbell Flye, One-Arm Incline Lateral Raise, One-Arm Side Laterals, Palms-Down Dumbbell Wrist Curl Over A Bench, Palms-Up Dumbbell Wrist Curl Over A Bench, Pigeon Pose, Pike Push-Up, Pilates Hundred, Pilates Roll-Up, Pilates Swan, Pilates Swimming, Pilates Teaser, Pinwheel Curl, Plank, Plank Shoulder Taps, Plie Dumbbell Squat, Power Partials, Preacher Hammer Dumbbell Curl, Prone Manual Hamstring, Pullups, Push Up to Side Plank, Push-Up Wide, Push-Ups - Close Triceps Position, Push-Ups With Feet Elevated, Pushups, Pushups (Close and Wide Hand Positions), Renegade Row, Reverse Crunch, Reverse Flyes, Reverse Flyes With External Rotation, Rolling Like a Ball, Russian Twist, Scapular Pull-Up, Seated Arnold Press, Seated Bent-Over One-Arm Dumbbell Triceps Extension, Seated Bent-Over Rear Delt Raise, Seated Bent-Over Two-Arm Dumbbell Triceps Extension, Seated Dumbbell Curl, Seated Dumbbell French Press, Seated Dumbbell Inner Biceps Curl, Seated Dumbbell Palms-Down Wrist Curl, Seated Dumbbell Palms-Up Wrist Curl, Seated Dumbbell Press, Seated Flat Bench Leg Pull-In, Seated Leg Tucks, Seated One-Arm Dumbbell Palms-Down Wrist Curl, Seated One-Arm Dumbbell Palms-Up Wrist Curl, Seated Side Lateral Raise, Seated Triceps Press, See-Saw Press (Alternating Side Press), Side Bridge, Side Jackknife, Side Lateral Raise, Side Laterals to Front Raise, Single Dumbbell Raise, Single Leg Glute Bridge, Single-Arm Dumbbell Press, Single-Arm Floor Press, Single-Arm Push-Up, Single-Arm Romanian Deadlift, Single-Arm Skullcrusher, Single-Leg Romanian Deadlift, Sit-Up, Spell Caster, Spider Crawl, Spider Curl, Split Squat with Dumbbells, Squeeze Press, Standing Alternating Dumbbell Press, Standing Bent-Over One-Arm Dumbbell Triceps Extension, Standing Bent-Over Two-Arm Dumbbell Triceps Extension, Standing Concentration Curl, Standing Dumbbell Press, Standing Dumbbell Reverse Curl, Standing Dumbbell Straight-Arm Front Delt Raise Above Head, Standing Dumbbell Triceps Extension, Standing Dumbbell Twist, Standing Dumbbell Upright Row, Standing Forward Fold, Standing Inner-Biceps Curl, Standing One-Arm Dumbbell Curl Over Incline Bench, Standing One-Arm Dumbbell Triceps Extension, Standing Palm-In One-Arm Dumbbell Press, Standing Palms-In Dumbbell Press, Standing Towel Triceps Extension, Step-up with Knee Raise, Tate Press, Triangle Pose, Tricep Dumbbell Kickback, Tricep Kickback, Tuck Crunch, Two-Arm Dumbbell Preacher Curl, V-Bar Pullup, Wide-Grip Rear Pull-Up, Wind Sprints, Zottman Curl, Zottman Preacher Curl.
+3/4 Sit-Up, 90/90 Hamstring, Air Bike, All Fours Quad Stretch, Alternate Heel Touchers, Alternate Incline Dumbbell Curl, Alternating Deltoid Raise, Ankle Circles, Ankle On The Knee, Archer Push-Up, Arm Circles, Arnold Dumbbell Press, Around The Worlds, B-Stance Romanian Deadlift, Bench Dips, Bent-Knee Hip Raise, Bicycle Crunch, Bird Dog Row, Boat Pose, Body Tricep Press, Body-Up, Bodyweight Squat, Bodyweight Walking Lunge, Bottoms Up, Bound Angle Pose, Bow Pose, Bulgarian Split Squat, Butt-Ups, Calf Stretch Elbows Against Wall, Calf Stretch Hands Against Wall, Camel Pose, Chin To Chest Stretch, Chin-Up, Clock Push-Up, Close-Grip Push-Up off of a Dumbbell, Cocoons, Corpse Pose, Cossack Squat, Cow Face Pose, Crescent Lunge, Cross Body Hammer Curl, Cross-Body Crunch, Crow Pose, Crunch - Hands Overhead, Crunch - Legs On Exercise Ball, Crunches, Cuban Press, Dancer Pose, Dead Bug, Decline Crunch, Decline Dumbbell Flyes, Decline Dumbbell Triceps Extension, Decline Oblique Crunch, Decline Push-Up, Decline Reverse Crunch, Deficit Reverse Lunge, Diamond Push-Up, Dips - Triceps Version, Dolphin Pose, Dumbbell Alternate Bicep Curl, Dumbbell Bench Press with Neutral Grip, Dumbbell Cuban Rotation, Dumbbell Curtsy Lunge, Dumbbell Deadlift, Dumbbell Drag Curl, Dumbbell Floor Fly, Dumbbell Floor Press, Dumbbell Flyes, Dumbbell Front Squat, Dumbbell Glute Bridge, Dumbbell Good Morning, Dumbbell Hip Thrust, Dumbbell Incline Row, Dumbbell Incline Shoulder Raise, Dumbbell Lateral Lunge, Dumbbell Lunges, Dumbbell Lying One-Arm Rear Lateral Raise, Dumbbell Lying Pronation, Dumbbell Lying Rear Lateral Raise, Dumbbell Lying Supination, Dumbbell One-Arm Shoulder Press, Dumbbell One-Arm Triceps Extension, Dumbbell One-Arm Upright Row, Dumbbell Prone Incline Curl, Dumbbell Push Press, Dumbbell Raise, Dumbbell Rear Lunge, Dumbbell Russian Twist, Dumbbell Scaption, Dumbbell Seated One-Leg Calf Raise, Dumbbell Shoulder Press, Dumbbell Side Bend, Dumbbell Skullcrusher, Dumbbell Snatch, Dumbbell Squat, Dumbbell Squat To A Bench, Dumbbell Step Ups, Dumbbell Sumo Squat, Dumbbell Thruster, Dumbbell Tricep Extension -Pronated Grip, Dumbbell Turkish Get-Up, Dumbbell Walking Lunge, Dumbbell Windmill, Dumbbell Woodchopper, Dumbbell Z Press, Dynamic Back Stretch, Dynamic Chest Stretch, Eagle Pose, Easy Pose, Elbow Circles, Elbow to Knee, Elbows Back, Extended Side Angle, External Rotation, Farmer Walk, Fish Pose, Flat Bench Leg Pull-In, Flat Bench Lying Leg Raise, Floor Glute-Ham Raise, Four-Limbed Staff Pose, Freehand Jump Squat, Frog Sit-Ups, Front Incline Dumbbell Raise, Front Leg Raises, Garland Pose, Gate Pose, Glute March, Goblet Reverse Lunge, Goddess Pose, Gorilla Chin/Crunch, Groin and Back Stretch, Groiners, Half Lord of the Fishes, Half Moon Pose, Half-Pigeon Forward Fold, Hammer Grip Incline DB Bench Press, Handstand Push-Ups, Hanging Leg Raise, Hanging Pike, Head-to-Knee Forward Bend, Hero Pose, Hindu Push-Up, Hip Circles (prone), Hollow Body Hold, Hug Knees To Chest, Hyperextensions With No Hyperextension Bench, Inchworm, Incline Dumbbell Bench With Palms Facing In, Incline Dumbbell Flyes, Incline Dumbbell Flyes - With A Twist, Incline Dumbbell Press, Incline Hammer Curls, Incline Inner Biceps Curl, Incline Push-Up, Incline Push-Up Close-Grip, Incline Push-Up Medium, Incline Push-Up Reverse Grip, Incline Push-Up Wide, Inverted Row, Iron Cross, Iron Crosses (stretch), Isometric Neck Exercise - Front And Back, Isometric Neck Exercise - Sides, Isometric Wipers, Jackknife Sit-Up, Janda Sit-Up, Knee Across The Body, Knee Circles, Kneeling Forearm Stretch, Kneeling Hip Flexor, Kroc Row, Leg Pull-In, Leg-Up Hamstring Stretch, Legs Up the Wall, Locust Pose, Looking At Ceiling, Low Lunge, Lower Back Curl, Lying Dumbbell Tricep Extension, Lying One-Arm Lateral Raise, Lying Rear Delt Raise, Lying Supine Dumbbell Curl, Middle Back Shrug, Middle Back Stretch, Mountain Pose, Natural Glute Ham Raise, Oblique Crunches, Oblique Crunches - On The Floor, On Your Side Quad Stretch, One Arm Against Wall, One Arm Dumbbell Bench Press, One Arm Dumbbell Preacher Curl, One Arm Pronated Dumbbell Triceps Extension, One Arm Supinated Dumbbell Triceps Extension, One Half Locust, One Knee To Chest, One-Arm Flat Bench Dumbbell Flye, One-Arm Incline Lateral Raise, One-Arm Side Laterals, Overhead Stretch, Palms-Down Dumbbell Wrist Curl Over A Bench, Palms-Up Dumbbell Wrist Curl Over A Bench, Pelvic Tilt Into Bridge, Pigeon Pose, Pike Push-Up, Pilates Hundred, Pilates Roll-Up, Pilates Swan, Pilates Swimming, Pilates Teaser, Pinwheel Curl, Plank, Plank Pose, Plank Shoulder Taps, Plie Dumbbell Squat, Plow Pose, Power Partials, Preacher Hammer Dumbbell Curl, Prone Manual Hamstring, Pullups, Puppy Pose, Push Up to Side Plank, Push-Up Wide, Push-Ups - Close Triceps Position, Push-Ups With Feet Elevated, Pushups, Pushups (Close and Wide Hand Positions), Pyramid Pose, Rear Leg Raises, Reclined Bound Angle Pose, Reclined Hand-to-Big-Toe Pose, Renegade Row, Reverse Crunch, Reverse Flyes, Reverse Flyes With External Rotation, Reverse Lunge with Torso Rotation, Reverse Warrior, Rolling Like a Ball, Runner's Stretch, Russian Twist, Scapular Pull-Up, Scissor Kick, Seated Arnold Press, Seated Bent-Over One-Arm Dumbbell Triceps Extension, Seated Bent-Over Rear Delt Raise, Seated Bent-Over Two-Arm Dumbbell Triceps Extension, Seated Calf Stretch, Seated Dumbbell Curl, Seated Dumbbell French Press, Seated Dumbbell Inner Biceps Curl, Seated Dumbbell Palms-Down Wrist Curl, Seated Dumbbell Palms-Up Wrist Curl, Seated Dumbbell Press, Seated Flat Bench Leg Pull-In, Seated Floor Hamstring Stretch, Seated Leg Tucks, Seated One-Arm Dumbbell Palms-Down Wrist Curl, Seated One-Arm Dumbbell Palms-Up Wrist Curl, Seated Overhead Stretch, Seated Side Lateral Raise, Seated Spinal Twist, Seated Triceps Press, See-Saw Press (Alternating Side Press), Shoulder Circles, Shoulder Raise, Shoulder Stretch, Shoulderstand, Side Bridge, Side Jackknife, Side Laterals to Front Raise, Side Leg Raises, Side Lying Groin Stretch, Side Neck Stretch, Side Plank Pose, Side Wrist Pull, Side-Lying Floor Stretch, Single Dumbbell Raise, Single Leg Glute Bridge, Single-Arm Dumbbell Press, Single-Arm Floor Press, Single-Arm Push-Up, Single-Arm Romanian Deadlift, Single-Arm Skullcrusher, Single-Leg Romanian Deadlift, Sit Squats, Sit-Up, Spell Caster, Sphinx Pose, Spider Crawl, Spider Curl, Split Squat with Dumbbells, Squeeze Press, Staff Pose, Standing Alternating Dumbbell Press, Standing Bent-Over One-Arm Dumbbell Triceps Extension, Standing Bent-Over Two-Arm Dumbbell Triceps Extension, Standing Concentration Curl, Standing Dumbbell Reverse Curl, Standing Dumbbell Straight-Arm Front Delt Raise Above Head, Standing Dumbbell Triceps Extension, Standing Dumbbell Twist, Standing Dumbbell Upright Row, Standing Half Forward Bend, Standing Hip Circles, Standing Hip Flexors, Standing Inner-Biceps Curl, Standing Lateral Stretch, Standing One-Arm Dumbbell Curl Over Incline Bench, Standing One-Arm Dumbbell Triceps Extension, Standing Palm-In One-Arm Dumbbell Press, Standing Palms-In Dumbbell Press, Standing Pelvic Tilt, Standing Soleus And Achilles Stretch, Standing Toe Touches, Standing Towel Triceps Extension, Step-up with Knee Raise, Stomach Vacuum, Suitcase Carry, Superman, Tate Press, The Straddle, Toe Touchers, Tree Pose, Triangle Pose, Tricep Dumbbell Kickback, Tricep Side Stretch, Triceps Stretch, Tuck Crunch, Two-Arm Dumbbell Preacher Curl, Upper Back Stretch, Upper Back-Leg Grab, Upward Stretch, Upward-Facing Dog, V-Bar Pullup, Vertical Swing, Warrior 1, Warrior 3, Wheel Pose, Wide-Grip Rear Pull-Up, Wide-Legged Forward Bend, Wind Sprints, Windmills, World's Greatest Stretch, Wrist Circles, Zottman Curl, Zottman Preacher Curl.

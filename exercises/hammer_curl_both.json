@@ -1,0 +1,65 @@
+{
+  "id": "hammer_curl_both",
+  "title": "Hammer curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing, palms facing in. Both forearms rise together while the upper arms stay beside the body.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Hammer_Curls"
+    ]
+  },
+  "view": [
+    25,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "brachioradialis",
+      "brachialis"
+    ],
+    "assists": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/hammer-curl/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-hammer-curl/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/10/hammer-curl/"
+    },
+    {
+      "url": "https://barbend.com/hammer-curls/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/bicep-curl/hammer-curls/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/"
+    }
+  ],
+  "disputed": [
+    "Which elbow bender does the most work: sources name the biceps, the brachioradialis or the brachialis.",
+    "Whether the upper arms stay still or may drift slightly forward."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

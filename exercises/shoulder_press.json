@@ -1,0 +1,72 @@
+{
+  "id": "shoulder_press",
+  "title": "Standing dumbbell press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing, the dumbbells beside the shoulders with the palms forward. Both arms press straight up and come back down.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Dumbbell_Press"
+    ]
+  },
+  "view": [
+    12,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "pectoralis_major_clavicular",
+      "supraspinatus",
+      "serratus_anterior",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "deltoid_posterior",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/shoulder-press/dumbbell-shoulder-press/"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-shoulder-press/"
+    },
+    {
+      "url": "https://barbend.com/dumbbell-shoulder-press/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/seated-dumbbell-overhead-press/"
+    },
+    {
+      "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6033506"
+    }
+  ],
+  "disputed": [
+    "The top: straight arms above the shoulders, or pressing inward without locking the elbows.",
+    "The elbows: out to the sides, as here, or about 45 degrees forward."
+  ],
+  "open": [
+    "Only one of the sources describes the standing version step by step; the others describe it seated."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

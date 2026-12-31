@@ -1,0 +1,61 @@
+{
+  "id": "shrug",
+  "title": "Dumbbell shrug",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with straight arms at the sides. The shoulders rise toward the ears and lower again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Shrug"
+    ]
+  },
+  "view": [
+    12,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "trapezius_upper"
+    ],
+    "assists": [
+      "levator_scapulae",
+      "trapezius_middle",
+      "rhomboids"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/dumbbell-shrug/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-shrug/"
+    },
+    {
+      "url": "https://barbend.com/dumbbell-shrug/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/back/shrugs/dumbbell-shrug/"
+    }
+  ],
+  "disputed": [
+    "Straight arms or slightly bent.",
+    "Straight up and down, or up and slightly back."
+  ],
+  "open": [
+    "The plates press 12 mm into the thighs at the top.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

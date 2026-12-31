@@ -1,0 +1,29 @@
+{
+  "id": "chair_pose",
+  "title": "Chair pose",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From standing, the knees bend, the trunk leans forward and the arms reach up in line with it.",
+  "catalogs": {},
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": []
+  },
+  "sources": [],
+  "disputed": [],
+  "open": [],
+  "verification": "unconfirmed",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
