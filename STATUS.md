@@ -5,12 +5,12 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | | Number |
 |---|---|
 | With a 3D view | 50 |
-| – ready, no known faults | 20 |
-| – ready, small faults listed | 29 |
+| – ready, no known faults | 19 |
+| – ready, small faults listed | 30 |
 | – needs redrawing | 1 |
 | Sources agree | 4 |
-| Sources agree on the movement, differ on details | 41 |
-| Not confirmed by any source | 5 |
+| Sources agree on the movement, differ on details | 43 |
+| Not confirmed by any source | 3 |
 | Needs a second review (made, not reviewed by anyone yet) | 2 |
 | Reviewed by a qualified person | 0 |
 | Not made yet | 346 |
@@ -70,7 +70,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 |---|---|---|---|---|---|
 | [Bridge pose](#bridge) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.yogajournal.com/poses/bridge-pose "yogajournal.com") [2](https://yogauonline.com/yoga-poses/bridge-pose/ "yogauonline.com") |
 | [Cat-cow](#cat_cow) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://health.clevelandclinic.org/cat-cow-stretch "health.clevelandclinic.org") [2](https://www.acefitness.org/resources/everyone/exercise-library/15/cat-cow/ "acefitness.org") |
-| [Chair pose](#chair_pose) | Ready | Not confirmed by any source | Needs a second review | All passed | None |
+| [Chair pose](#chair_pose) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/chair-pose-2/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/chair-pose/ "yogauonline.com") [3](https://www.yogaeasy.com/artikel/chair-pose "yogaeasy.com") [4](https://health.clevelandclinic.org/yoga-poses-that-can-strengthen-your-core-muscles "health.clevelandclinic.org") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC8391656/ "pmc.ncbi.nlm.nih.gov") |
 | [Child's pose](#childs_pose) | Ready, small faults | Sources agree | AI: small fault | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/child-s-pose/ "yogajournal.com") [2](https://health.clevelandclinic.org/childs-pose "health.clevelandclinic.org") |
 | [Cobra pose](#cobra) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/cobra-pose-2 "yogajournal.com") [2](https://yogauonline.com/yoga-poses/cobra-pose/ "yogauonline.com") [3](https://www.healthline.com/health/fitness/benefits-of-cobra-pose "healthline.com") |
 | [Downward dog](#downward_dog) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/types/downward-facing-dog/ "yogajournal.com") [2](https://health.clevelandclinic.org/downward-dog-adho-mukha-svanasana "health.clevelandclinic.org") |
@@ -78,7 +78,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Lizard](#lizard) | Ready, small faults | Sources agree on the movement, differ on details | AI: objection, not upheld | Failed: joint limits, contact with floor and equipment, feet | [1](https://www.yogajournal.com/practice/yoga-for-hip-flexors "yogajournal.com") [2](https://www.yogajournal.com/poses/anatomy/hip-flexors/stretch-tight-hip-flexors/ "yogajournal.com") [3](https://yogainternational.com/article/view/lizard-pose-simple-ways-to-make-it-work-for-you "yogainternational.com") [4](https://www.onepeloton.com/blog/lizard-pose "onepeloton.com") [5](https://www.brettlarkin.com/lizard-pose-utthan-pristhasana/ "brettlarkin.com") [6](https://www.yogapedia.com/yoga-poses/lizard-pose/11/11804 "yogapedia.com") [7](https://jasonyoga.com/2018/03/26/lizard-pose-yoga/ "jasonyoga.com") |
 | [Reclined spinal twist](#reclined_twist) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.yogapedia.com/yoga-poses/supine-spinal-twist-pose/11/11132 "yogapedia.com") [2](https://www.artofliving.org/us-en/supine-spinal-twist-supta-matsyendrasana "artofliving.org") [3](https://www.yogajournal.com/practice/beginners/yoga-poses-you-can-practice-while-lying-on-your-back/ "yogajournal.com") [4](https://www.yogamatters.com/blogs/pose-library/supine-twist-supta-matsyendrasana "yogamatters.com") [5](https://runningmagazine.ca/?p=27828 "runningmagazine.ca") [6](https://yinyoga.com/yinsights/reclining-twist "yinyoga.com") |
 | [Seated forward bend](#seated_fold) | Ready | Sources agree | AI: small fault | All passed | [1](https://www.yogajournal.com/poses/seated-forward-bend/ "yogajournal.com") [2](https://yogauonline.com/?p=864 "yogauonline.com") |
-| [Standing forward fold](#forward_fold) | Ready | Not confirmed by any source | Needs a second review | All passed | None |
+| [Standing forward fold](#forward_fold) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/standing-forward-bend/ "yogajournal.com") [2](https://yogainternational.com/article/view/standing-forward-bend "yogainternational.com") [3](https://yogauonline.com/yoga-poses/standing-forward-bend/ "yogauonline.com") [4](https://www.yogaeasy.com/artikel/standing-forward-bend "yogaeasy.com") [5](https://health.clevelandclinic.org/yoga-for-beginners "health.clevelandclinic.org") |
 | [Thread the needle](#thread_the_needle) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: contact with floor and equipment, feet, balance | [1](https://www.yogamatters.com/blogs/pose-library/thread-the-needle-pose-parsva-balasana "yogamatters.com") [2](https://gaia.com/article/thread-needle-pose-parsva-balasana "gaia.com") [3](https://samarpanphysioclinic.com/?p=77449 "samarpanphysioclinic.com") [4](https://www.hingehealth.com/gb/en/resources/articles/thread-the-needle/ "hingehealth.com") [5](https://www.rehabhero.ca/exercise/thread-the-needle "rehabhero.ca") [6](https://us.physitrack.com/home-exercise-video/%2522thread-the-needle%2522-thoracic-rotation "us.physitrack.com") [7](https://www.yogapedia.com/definition/7344/thread-the-needle-pose "yogapedia.com") |
 | [Warrior 2](#warrior_2) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | Failed: feet | [1](https://www.yogajournal.com/poses/warrior-ii-pose/ "yogajournal.com") [2](https://www.yogajournal.com/practice/ways-to-practice-warrior-2-pose "yogajournal.com") [3](https://yogainternational.com/article/view/the-five-most-common-alignment-mistakes-in-warrior-ii "yogainternational.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC8391656 "pmc.ncbi.nlm.nih.gov") [5](https://ijspt.scholasticahq.com/article/22499-gluteal-muscle-activation-during-common-yoga-poses "ijspt.scholasticahq.com") |
 
@@ -496,7 +496,8 @@ From standing, the knees bend, the trunk leans forward and the arms reach up in 
 
 [See it](https://pr0zak.github.io/flexicon/#chair_pose) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Chair%20pose&exercise=chair_pose)
 
-- Nothing open.
+- Sources disagree: Feet together or hip-width apart, as here.
+- Sources disagree: How deep: from knees slightly bent to thighs as level as possible; here they slope about 25 degrees.
 
 <a id="childs_pose"></a>
 ### Child's pose
@@ -577,7 +578,9 @@ From standing, the hips fold until the trunk hangs down the front of nearly stra
 
 [See it](https://pr0zak.github.io/flexicon/#forward_fold) · [Report a problem](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml&title=Correction%3A%20Standing%20forward%20fold&exercise=forward_fold)
 
-- Nothing open.
+- Fault: The back rounds. The sources ask for a long spine and a fold from the hips.
+- Sources disagree: Knees straight or slightly bent.
+- Sources disagree: No opened source names the muscles that do the work; they name what is stretched.
 
 <a id="thread_the_needle"></a>
 ### Thread the needle

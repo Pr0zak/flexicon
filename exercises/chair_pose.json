@@ -12,14 +12,56 @@
     6
   ],
   "muscles": {
-    "drives": [],
-    "assists": [],
-    "holds": []
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "erector_spinae",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "soleus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "tibialis_anterior",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "serratus_anterior",
+      "trapezius_upper"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "gluteus_medius",
+      "psoas_major"
+    ]
   },
-  "sources": [],
-  "disputed": [],
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/chair-pose-2/"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/chair-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/chair-pose"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/yoga-poses-that-can-strengthen-your-core-muscles"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8391656/"
+    }
+  ],
+  "disputed": [
+    "Feet together or hip-width apart, as here.",
+    "How deep: from knees slightly bent to thighs as level as possible; here they slope about 25 degrees."
+  ],
   "open": [],
-  "verification": "unconfirmed",
+  "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
     "passed": 17,

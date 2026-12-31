@@ -13,13 +13,46 @@
   ],
   "muscles": {
     "drives": [],
-    "assists": [],
-    "holds": []
+    "assists": [
+      "rectus_abdominis"
+    ],
+    "holds": [],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus",
+      "erector_spinae"
+    ]
   },
-  "sources": [],
-  "disputed": [],
-  "open": [],
-  "verification": "unconfirmed",
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/standing-forward-bend/"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/standing-forward-bend"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/standing-forward-bend/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/standing-forward-bend"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/yoga-for-beginners"
+    }
+  ],
+  "disputed": [
+    "Knees straight or slightly bent.",
+    "No opened source names the muscles that do the work; they name what is stretched."
+  ],
+  "open": [
+    "The back rounds. The sources ask for a long spine and a fold from the hips."
+  ],
+  "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
     "passed": 17,
