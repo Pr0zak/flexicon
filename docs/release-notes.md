@@ -1,7 +1,10 @@
-A redrawn downward dog and a new viewer. Still 43 exercises.
+Seven new figures, a longer list, and an easier way to flag a fault. 50 exercises.
 
-- Downward dog now starts on hands and knees with the toes tucked. Its tucked toes press 31 mm into the floor; see STATUS.md.
-- Viewer: a time bar with marks for the start and end positions, four named views and drag to turn, a muscle list that can show one role at a time, search by muscle, a phone layout, and light and dark.
+- New, all passing the model checks: hammer curl with both arms, front raise with two dumbbells, side lateral raise, standing dumbbell press, dumbbell shrug, chair pose and standing forward fold. Each was compared with four to six opened sources. The forward fold rounds its back, which the sources do not ask for; that is listed as a fault.
+- The list of exercises not made yet grew from 233 to 346: stretches, 45 yoga poses and 12 dumbbell exercises.
+- The viewer shows every exercise from A to Z with a status and has a **Flag this exercise** panel: tick what is wrong, add a line, and it fills in the correction form with the exercise, the moment and the view.
+- A correction or review is answered by a workflow and, once a maintainer accepts it, turned into a change on a branch. See docs/feedback.md.
+- A figure nobody has reviewed yet says "Needs a second review": 2 of them.
 - 1 still needs redrawing (plank pull-through) and 3 are not confirmed by any independent source.
 - No trainer or physiotherapist has reviewed them yet.
 

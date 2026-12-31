@@ -1,6 +1,6 @@
 # Status of every exercise
 
-Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version 0.2.0.
+Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version 0.3.0.
 
 | | Number |
 |---|---|

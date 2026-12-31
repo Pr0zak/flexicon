@@ -4,6 +4,7 @@ You can help without writing code. Pick what fits:
 
 | You want to | Do this |
 |---|---|
+| Flag an exercise while you look at it | **Flag this exercise** under the exercise in the [viewer](https://pr0zak.github.io/flexicon/). It fills in the correction form with the exercise, the moment and the view. |
 | Say that a movement, muscle or text is wrong | [Open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml) |
 | Review an exercise as a trainer, physiotherapist or yoga teacher | [Open a review](https://github.com/Pr0zak/flexicon/issues/new?template=review.yml) |
 | Ask for an exercise that is missing | [Ask for an exercise](https://github.com/Pr0zak/flexicon/issues/new?template=request.yml) |
@@ -44,6 +45,15 @@ A review by a person looks like this. Use a name or handle you are happy to have
 ```json
 { "date": "2027-01-15", "by": "person", "name": "your name", "role": "physiotherapist", "verdict": "minor", "note": "Elbows a little lower." }
 ```
+
+## What happens to a correction or a review
+
+1. It arrives as an issue. A workflow answers with the exercise it is about, the faults already listed, and what is missing (for example a source).
+2. A maintainer checks it against sources. A review by a qualified person is checked once against a public register or page.
+3. The maintainer comments `/accept`. A workflow makes the change to `exercises/<id>.json` on a branch: a review is recorded with name, role and verdict; a correction is listed as a known fault in the maintainer's own sentence (`/accept The knees cave in at the bottom.`).
+4. The pull request is checked by the same tests as any other and merged. The fault stays listed until the figure or the text is fixed.
+
+How the pieces fit, and how a report can be sent without a GitHub account, is in [docs/feedback.md](docs/feedback.md).
 
 ## Licence of what you add
 

@@ -8,7 +8,7 @@ const MARK = { good: ["is-good", "m-dot"], warn: ["is-warn", "m-tri"], bad: ["is
 const VIEW_MARK = { ready: "good", faults: "warn", redraw: "bad" };
 const base = new URL((q.get("data") ?? "./").replace(/\/?$/, "/"), location.href);
 if (q.get("theme")) root.dataset.theme = q.get("theme") === "dark" ? "dark" : "light";
-let playing = !matchMedia("(prefers-reduced-motion: reduce)").matches, slow = false, t = 0, last = 0, on = null, side = 0, catalog, figure, asked = 0, clock = "", only = null, need = 2, wanted = "";   // need: frames still to draw while nothing moves
+let playing = !matchMedia("(prefers-reduced-motion: reduce)").matches, slow = false, t = 0, last = 0, on = null, side = 0, catalog, figure, asked = 0, clock = "", only = null, need = 2, wanted = "", shownX = null;   // need: frames still to draw while nothing moves
 
 const play = (v) => { playing = v; need = 2; const b = $("play"); (b.querySelector("span") ?? b).textContent = v ? "Pause" : "Play"; b.dataset.playing = v ? "1" : "0"; };
 const get = async (path, kind) => { const r = await fetch(new URL(path, base)); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r[kind](); };
@@ -33,6 +33,7 @@ function colour(role) {                     // one role only, or all of them
 }
 
 function describe(x) {
+  shownX = x; flag(false, true);
   $("name").textContent = x.title; $("group").textContent = x.group; $("movement").textContent = x.movement; document.title = `${x.title} · Flexicon`;
   $("roles").removeAttribute("data-only");
   $("roles").replaceChildren(...Object.keys(LABEL).filter((r) => x.muscle_names[r]).map((r) => {
@@ -48,10 +49,38 @@ function describe(x) {
   $("status").replaceChildren(...facts.flatMap(([k, v, kind = "info", more = ""]) => [el("dt", {}, k), el("dd", { className: MARK[kind][0] }, mark(kind), el("span", {}, v, more || ""))]));
   for (const k of ["open", "disputed"]) { $(k + "box").hidden = !x[k].length; items(k, x[k]); }
   $("disputedbox").firstElementChild.textContent = x.verification === "unconfirmed" ? "Not confirmed" : "Where sources disagree";
-  items("sources", x.sources.length ? x.sources.map((s) => link(s.url)) : ["None found"]); $("sources").toggleAttribute("data-empty", !x.sources.length);
-  $("c").removeAttribute("aria-hidden"); $("c").setAttribute("aria-label", `3D figure doing ${x.title}. Use the view buttons or drag to turn it.`); $("report").href = x.report_url;
+  items("sources", x.sources.length ? x.sources.map((s) => link(s.url)) : ["None found"]); $("sources").toggleAttribute("data-empty", !x.sources.length); $("report").hidden = true; $("flagopen").hidden = false;
+  $("c").removeAttribute("aria-hidden"); $("c").setAttribute("aria-label", `3D figure doing ${x.title}. Use the view buttons or drag to turn it.`);
   $("pick").value = x.id;
   for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + x.id; current(a, now); if (now) a.scrollIntoView({ block: "nearest" }); }
+}
+// Flagging an exercise: what is wrong, a note, and the moment and view on screen. With the project's own receiver set
+// (the feedback-endpoint meta) it is sent from here; otherwise, or as well, it fills in the form on GitHub.
+const endpoint = () => document.querySelector('meta[name="feedback-endpoint"]')?.content.trim();
+function flag(open, clear) {
+  if (embed) return; $("flag").hidden = !open; $("flagopen").setAttribute("aria-expanded", open);
+  if (clear) { $("flagnote").value = ""; $("flagsaid").textContent = ""; for (const i of $("flag").querySelectorAll("input[type=checkbox]")) i.checked = false; }
+  if (open) { const own = !!endpoint(); for (const id of ["flagsend", "flagwho", "flagwholabel"]) $(id).hidden = !own; $("flaggit").textContent = own ? "Send on GitHub instead" : "Send on GitHub"; flagged(); $("flag").scrollIntoView({ block: "nearest" }); }
+}
+function flagged() {                        // what is filled in right now, with the moment and the view
+  const x = shownX; if (!x || !on) return null;
+  const kinds = [...$("flag").querySelectorAll("input:checked")].map((i) => i.value), note = $("flagnote").value.trim(), q = encodeURIComponent;
+  const view = document.querySelector("[data-v][aria-pressed=true]")?.textContent ?? "turned by hand", at = `${t.toFixed(1)} s of ${on.duration.toFixed(1)} s, ${view.toLowerCase()}`;
+  $("flagat").textContent = `The moment and view on screen are added: ${at}.`;
+  const text = [kinds.join(", "), note, `Seen at ${at}.`].filter(Boolean).join("\n\n");
+  $("flaggit").href = `${catalog.home}/issues/new?template=correction.yml&title=${q("Correction: " + x.title)}&exercise=${q(x.id)}${kinds[0] ? "&kind=" + q(kinds[0]) : ""}&wrong=${q(text)}`;
+  return { exercise: x.id, title: x.title, kinds, note, moment: +t.toFixed(1), duration: on.duration, view, who: $("flagwho").value.trim(), website: $("flagtrap").value, version: catalog.version };
+}
+async function flagSend() {
+  const what = flagged(), said = $("flagsaid"); if (!what) return;
+  if (!what.kinds.length && !what.note) { said.textContent = "Tick what needs changing or write a line first."; return; }
+  $("flagsend").disabled = true; said.textContent = "Sending…";
+  try {
+    const r = await fetch(endpoint(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(what) });
+    if (!r.ok) throw new Error(String(r.status));
+    said.textContent = "Sent. It will be checked against sources before anything changes."; $("flagnote").value = ""; for (const i of $("flag").querySelectorAll("input[type=checkbox]")) i.checked = false;
+  } catch (e) { said.textContent = `It could not be sent (${e.message}). You can use Send on GitHub instead.`; }
+  $("flagsend").disabled = false;
 }
 // Exercises that are listed but have no figure yet: the page says so in place of the figure
 const slug = (title) => "todo-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
@@ -62,6 +91,7 @@ function absent(p) {
   const facts = [["3D view", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Qualified person", "Not reviewed yet"], ["Model checks", "None yet"]];
   $("status").replaceChildren(...facts.flatMap(([k, v]) => [el("dt", {}, k), el("dd", { className: MARK.info[0] }, mark("info"), el("span", {}, v))]));
   for (const k of ["open", "disputed"]) $(k + "box").hidden = true;
+  shownX = null; flag(false, true); $("flagopen").hidden = true; $("report").hidden = false;
   items("sources", ["None yet"]); $("sources").setAttribute("data-empty", ""); $("c").setAttribute("aria-hidden", "true"); $("report").textContent = "Ask for this exercise";
   $("report").href = `${catalog.home}/issues/new?template=request.yml&title=${encodeURIComponent("Exercise: " + p.title)}`;
   $("pick").value = p.id; for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + p.id; current(a, now); if (now) a.scrollIntoView({ block: "nearest" }); }
@@ -74,7 +104,7 @@ async function pick(id) {
   const x = catalog.exercises.find((e) => e.id === id) ?? (embed ? null : catalog.exercises[0]);
   if (!x) throw new Error("this exercise is not in the catalogue");
   if (!embed && id && x.id !== id) $("live").textContent = `No exercise has this address. Showing ${x.title}.`;
-  if (!embed) { describe(x); $("none")?.remove(); delete document.body.dataset.todo; $("report").textContent = "Report a problem"; }
+  if (!embed) { describe(x); $("none")?.remove(); delete document.body.dataset.todo; }
   const slowly = setTimeout(() => { if (mine === asked && !$("wait")) $("c").after(el("div", { id: "wait", role: "status" }, "Loading the figure…")); }, 250);   // said only when it takes a moment
   let motion; try { motion = await get(x.motion, "json"); } finally { clearTimeout(slowly); }
   if (mine !== asked) return;
@@ -126,6 +156,8 @@ function page() {                           // everything the embed does not hav
   $("credit").textContent = catalog.credit; for (const e of catalog.all) $("pick").append(new Option(e.status ? e.title : e.title + " · not made yet", e.id));
   const go = (id) => { location.hash = id; }, near = (d) => { const all = catalog.all.filter((e) => e.status), i = all.findIndex((e) => e.id === $("pick").value); go(all[(i + d + all.length) % all.length].id); };
   $("pick").onchange = (e) => go(e.target.value); $("prev").onclick = () => near(-1); $("next").onclick = () => near(1);
+  $("flagopen").onclick = () => flag($("flag").hidden); $("flag").addEventListener("input", flagged); $("flagsend").onclick = flagSend;
+  for (const ev of ["pointerdown", "focus", "click"]) $("flaggit").addEventListener(ev, flagged);   // the moment is read when the link is used
   $("find").oninput = list; $("made").onclick = () => { madeOnly = !madeOnly; $("made").setAttribute("aria-pressed", madeOnly); list(); }; list();
   const nav = $("find").closest("nav"), browse = (v) => {      // on narrow screens the search and the list open over the page
     if (v === nav.hasAttribute("data-open")) return; nav.toggleAttribute("data-open", v); document.body.toggleAttribute("data-browse", v); $("browse").setAttribute("aria-expanded", v);

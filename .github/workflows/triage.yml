@@ -1,0 +1,16 @@
+# Answers a new correction or review with the exercise it is about and what is still missing.
+name: triage
+on:
+  issues: { types: [opened, edited] }
+permissions: { contents: read, issues: write }
+concurrency: { group: "triage-${{ github.event.issue.number }}", cancel-in-progress: true }
+jobs:
+  triage:
+    if: ${{ !github.event.issue.pull_request }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - run: node .github/scripts/triage.cjs
+        env: { GH_TOKEN: "${{ github.token }}" }

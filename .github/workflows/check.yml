@@ -15,4 +15,5 @@ jobs:
         with: { node-version: 24 }
       - run: npm ci --ignore-scripts && node node_modules/esbuild/install.js
       - run: python3 tools/build.py
+      - run: node .github/scripts/test.cjs
       - run: git diff --quiet STATUS.md || echo "::warning file=STATUS.md::STATUS.md is not up to date. Run python3 tools/build.py --status-only."

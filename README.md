@@ -7,7 +7,7 @@
 
 ## What is in it
 
-43 exercises: 25 with dumbbells, 7 with body weight and 11 yoga poses and stretches. Each one has
+50 exercises: 30 with dumbbells, 7 with body weight and 13 yoga poses and stretches. Another 346 are listed as not made yet. Each one has
 
 - an animation you can turn, slow down and stop;
 - the muscles by role: main work, helping, steadying, stretched;
@@ -22,7 +22,7 @@ The figures were posed by script and compared with published sources and studies
 
 ## Found a mistake?
 
-Use **Report a problem** under the exercise in the viewer, or [open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml). You don't need to know any code. Reviews by trainers, physiotherapists and yoga teachers are what this catalogue needs most: see [CONTRIBUTING.md](CONTRIBUTING.md).
+Use **Flag this exercise** under the exercise in the viewer: tick what is wrong, add a line if you like, and send. Or [open a correction](https://github.com/Pr0zak/flexicon/issues/new?template=correction.yml). You don't need to know any code. Reviews by trainers, physiotherapists and yoga teachers are what this catalogue needs most: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Use it in your app
 
