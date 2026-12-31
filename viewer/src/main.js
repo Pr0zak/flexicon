@@ -8,9 +8,9 @@ const MARK = { good: ["is-good", "m-dot"], warn: ["is-warn", "m-tri"], bad: ["is
 const VIEW_MARK = { ready: "good", faults: "warn", redraw: "bad" };
 const base = new URL((q.get("data") ?? "./").replace(/\/?$/, "/"), location.href);
 if (q.get("theme")) root.dataset.theme = q.get("theme") === "dark" ? "dark" : "light";
-let playing = !matchMedia("(prefers-reduced-motion: reduce)").matches, slow = false, t = 0, last = 0, on = null, side = 0, catalog, figure, asked = 0, clock = "", only = null;
+let playing = !matchMedia("(prefers-reduced-motion: reduce)").matches, slow = false, t = 0, last = 0, on = null, side = 0, catalog, figure, asked = 0, clock = "", only = null, need = 2, wanted = "";   // need: frames still to draw while nothing moves
 
-const play = (v) => { playing = v; const b = $("play"); (b.querySelector("span") ?? b).textContent = v ? "Pause" : "Play"; b.dataset.playing = v ? "1" : "0"; };
+const play = (v) => { playing = v; need = 2; const b = $("play"); (b.querySelector("span") ?? b).textContent = v ? "Pause" : "Play"; b.dataset.playing = v ? "1" : "0"; };
 const get = async (path, kind) => { const r = await fetch(new URL(path, base)); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r[kind](); };
 const items = (id, texts) => $(id).replaceChildren(...texts.map((x) => el("li", {}, x)));
 const current = (a, now) => { if (now) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); };
@@ -19,16 +19,16 @@ function link(url) { const a = document.createElement("a"), u = new URL(url); a.
 const views = () => { const [a, e, ...r] = on.camera; return [on.camera, [0, 8, ...r], [a < 0 ? -90 : 90, 8, ...r], [180, 8, ...r]]; };
 
 // The player: time, the four views, the two checked positions
-function seek(x) { if (on) { play(false); t = Math.min(Math.max(x, 0), on.duration); } }
+function seek(x) { if (on) { need = 2; play(false); t = Math.min(Math.max(x, 0), on.duration); } }
 function shown() {
   const p = t / on.duration, s = $("t"), text = `${t.toFixed(1)} / ${on.duration.toFixed(1)} s`; s.value = p; s.style.setProperty("--p", p);
   if (text !== clock) { clock = text; if ($("time")) $("time").textContent = text; }
   const say = `${t.toFixed(1)} of ${on.duration.toFixed(1)} seconds`; if (!playing && s.getAttribute("aria-valuetext") !== say) s.setAttribute("aria-valuetext", say);   // not while it plays: a reader would speak every change
 }
 const pressed = (i) => { for (const b of document.querySelectorAll("[data-v]")) b.setAttribute("aria-pressed", +b.dataset.v === i); };
-function look(i) { if (on) { const v = views(); side = ((i % v.length) + v.length) % v.length; figure.view(v[side]); pressed(side); } }
+function look(i) { if (on) { const v = views(); side = ((i % v.length) + v.length) % v.length; figure.view(v[side]); pressed(side); need = 2; } }
 function colour(role) {                     // one role only, or all of them
-  only = role; figure.roles(role ? { [role]: on.use[role] } : on.use);
+  only = role; need = 2; figure.roles(role ? { [role]: on.use[role] } : on.use);
   if ($("roles")) { $("roles").toggleAttribute("data-only", !!role); for (const b of $("roles").querySelectorAll("button")) b.setAttribute("aria-pressed", b.dataset.role === role); }
 }
 
@@ -65,17 +65,20 @@ function absent(p) {
   items("sources", ["None yet"]); $("sources").setAttribute("data-empty", ""); $("c").setAttribute("aria-hidden", "true"); $("report").textContent = "Ask for this exercise";
   $("report").href = `${catalog.home}/issues/new?template=request.yml&title=${encodeURIComponent("Exercise: " + p.title)}`;
   $("pick").value = p.id; for (const a of $("list").querySelectorAll("a")) { const now = a.hash === "#" + p.id; current(a, now); if (now) a.scrollIntoView({ block: "nearest" }); }
-  play(false); document.body.dataset.todo = "1";
+  play(false); need = 2; document.body.dataset.todo = "1";
   if (!$("none")) $("c").after(el("div", { id: "none", role: "status" }, "No 3D figure yet"));
 }
 async function pick(id) {
-  const todo = embed ? null : catalog.planned.find((p) => p.id === id), mine = ++asked;
+  const todo = embed ? null : catalog.planned.find((p) => p.id === id), mine = ++asked; wanted = id;
   if (todo) { if (!on) await pick(catalog.exercises[0].id); asked = mine; absent(todo); return; }
   const x = catalog.exercises.find((e) => e.id === id) ?? (embed ? null : catalog.exercises[0]);
   if (!x) throw new Error("this exercise is not in the catalogue");
+  if (!embed && id && x.id !== id) $("live").textContent = `No exercise has this address. Showing ${x.title}.`;
   if (!embed) { describe(x); $("none")?.remove(); delete document.body.dataset.todo; $("report").textContent = "Report a problem"; }
-  const motion = await get(x.motion, "json"); if (mine !== asked) return;
-  on = { ...motion, id: x.id, use: x.muscles, camera: [...x.view, motion.reach * 1.75, ...motion.centre] }; on.view = on.camera; t = 0; side = 0; only = null; figure.open(on); pressed(0);
+  const slowly = setTimeout(() => { if (mine === asked && !$("wait")) $("c").after(el("div", { id: "wait", role: "status" }, "Loading the figure…")); }, 250);   // said only when it takes a moment
+  let motion; try { motion = await get(x.motion, "json"); } finally { clearTimeout(slowly); }
+  if (mine !== asked) return;
+  on = { ...motion, id: x.id, use: x.muscles, camera: [...x.view, motion.reach * 1.75, ...motion.centre] }; on.view = on.camera; t = 0; side = 0; only = null; figure.open(on); pressed(0); need = 2;
   const at = on.checkAt ?? []; $("marks")?.replaceChildren(...at.map((s) => { const i = document.createElement("i"); i.style.setProperty("--x", s / on.duration); return i; }));
   for (const [k, b] of [$("to0"), $("to1")].entries()) if (b) b.hidden = at[k] == null;
   $("wait")?.remove();
@@ -94,13 +97,14 @@ function list() {                           // every exercise in one list from A
   }
   $("list").replaceChildren(...(rows.length ? rows : [el("p", { className: "none" }, `No exercise matches “${$("find").value.trim()}”.`)]));
 }
-const fail = (e) => { let w = $("wait"); if (!w) { w = el("div", { id: "wait" }); $("c").after(w); } w.setAttribute("role", "alert"); w.dataset.error = "1"; w.textContent = "The 3D figure could not be shown: " + e.message; };
+const fail = (e) => { let w = $("wait"); if (!w) { w = el("div", { id: "wait" }); $("c").after(w); } w.setAttribute("role", "alert"); w.dataset.error = "1"; w.textContent = "The 3D figure could not be shown: " + e.message;
+  const again = el("button", { type: "button" }, "Try again"); again.onclick = () => { if (!figure || !catalog) return location.reload(); w.removeAttribute("data-error"); w.setAttribute("role", "status"); w.textContent = "Loading the figure…"; open(wanted); }; w.append(again); };
 const open = (id) => pick(id).catch(fail);
 
 $("play").onclick = () => play(!playing);
 $("slow").onclick = () => { slow = !slow; $("slow").setAttribute("aria-pressed", slow); };
 $("turn").onclick = () => look(side + 1);
-$("t").oninput = (e) => { if (on) { play(false); t = e.target.value * on.duration; } };
+$("t").oninput = (e) => { if (on) { need = 2; play(false); t = e.target.value * on.duration; } };
 for (const b of document.querySelectorAll("[data-v]")) b.onclick = () => look(+b.dataset.v);
 for (const [k, b] of [$("to0"), $("to1")].entries()) if (b) b.onclick = () => seek(on?.checkAt?.[k] ?? 0);
 addEventListener("keydown", (e) => {        // Space plays, the arrows step one frame; the slider steps by frames too
@@ -123,6 +127,12 @@ function page() {                           // everything the embed does not hav
   const go = (id) => { location.hash = id; }, near = (d) => { const all = catalog.all.filter((e) => e.status), i = all.findIndex((e) => e.id === $("pick").value); go(all[(i + d + all.length) % all.length].id); };
   $("pick").onchange = (e) => go(e.target.value); $("prev").onclick = () => near(-1); $("next").onclick = () => near(1);
   $("find").oninput = list; $("made").onclick = () => { madeOnly = !madeOnly; $("made").setAttribute("aria-pressed", madeOnly); list(); }; list();
+  const nav = $("find").closest("nav"), browse = (v) => {      // on narrow screens the search and the list open over the page
+    if (v === nav.hasAttribute("data-open")) return; nav.toggleAttribute("data-open", v); document.body.toggleAttribute("data-browse", v); $("browse").setAttribute("aria-expanded", v);
+    if (v) { $("find").focus(); $("list").querySelector("[aria-current]")?.scrollIntoView({ block: "center" }); } else $("browse").focus({ preventScroll: true }); };
+  $("browse").onclick = () => browse(!nav.hasAttribute("data-open"));
+  $("list").addEventListener("click", (e) => { if (e.target.closest("a") && nav.hasAttribute("data-open")) browse(false); });
+  nav.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.hasAttribute("data-open") && !(e.target === $("find") && $("find").value)) { e.preventDefault(); browse(false); } });
   $("find").closest("nav").addEventListener("keydown", (e) => {   // up and down walk the list, Enter in the box opens the first match
     const links = [...$("list").querySelectorAll("a")], i = links.indexOf(document.activeElement), box = e.target === $("find");
     if (box && e.key === "Enter" && links[0]) go(links[0].hash.slice(1));
@@ -136,7 +146,7 @@ function page() {                           // everything the embed does not hav
   const top = $("top"), far = () => { top.hidden = scrollY < 400 && $("list").scrollTop < 400; };   // back to the top of the page and of the list
   addEventListener("scroll", far, { passive: true }); $("list").addEventListener("scroll", far, { passive: true });
   top.onclick = () => { const how = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"; scrollTo({ top: 0, behavior: how }); $("list").scrollTo({ top: 0, behavior: how }); ($("find").offsetParent ? $("find") : $("pick")).focus({ preventScroll: true }); };
-  addEventListener("hashchange", () => open(location.hash.slice(1)));
+  addEventListener("hashchange", () => { browse(false); open(location.hash.slice(1)); });
 }
 
 try {
@@ -144,9 +154,12 @@ try {
   const [c, meta, glb] = await Promise.all([get("catalog.json", "json"), get("model/meta.json", "json"), get("model/figure.glb", "arrayBuffer")]);
   catalog = c; const taken = new Set(); catalog.planned = (c.planned ?? []).map((p) => { let id = slug(p.title); while (taken.has(id)) id += "_2"; taken.add(id); return { ...p, id }; });
   catalog.all = [...c.exercises, ...catalog.planned].sort((a, b) => a.title.localeCompare(b.title, "en", { numeric: true, sensitivity: "base" })); figure = new Figure($("c"), meta); await figure.load(glb);
-  new ResizeObserver(() => { const r = $("c").parentElement.getBoundingClientRect(); if (r.width && r.height) figure.size(r.width, r.height); }).observe($("c").parentElement);
+  new ResizeObserver(() => { const r = $("c").parentElement.getBoundingClientRect(); if (r.width && r.height) { figure.size(r.width, r.height); need = 2; } }).observe($("c").parentElement);
+  figure.ctl.addEventListener("change", () => { need = 2; });
   if (!embed) page();
   await pick(embed ? q.get("e") : location.hash.slice(1)); $("wait")?.remove(); play(playing); if ($("hint")) $("hint").hidden = false; document.body.dataset.ready = "1";
-  const loop = (now) => { const dt = Math.min((now - last) / 1000, .1); last = now; if (playing) t = (t + dt * (slow ? .5 : 1)) % on.duration; shown(); figure.seek(t); figure.draw(); requestAnimationFrame(loop); };
+  const loop = (now) => { const dt = Math.min((now - last) / 1000, .1); last = now; if (playing) t = (t + dt * (slow ? .5 : 1)) % on.duration;
+    if (playing || need > 0) { need--; shown(); figure.seek(t); figure.draw(); }   // nothing is drawn while nothing changes
+    requestAnimationFrame(loop); };
   requestAnimationFrame(loop);
 } catch (e) { fail(e); }
