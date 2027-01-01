@@ -1,0 +1,67 @@
+{
+  "id": "scapular_pull_up",
+  "title": "Scapular pull-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hanging from a high bar with straight arms, palms facing forward. Only the shoulder blades move: they are drawn down and back, the body rises a few centimetres, and then it sinks back into the hang.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Scapular_Pull-Up"
+    ],
+    "talktofit-3d-exercises": [
+      "scapular-pull-up"
+    ]
+  },
+  "view": [
+    160,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "trapezius_lower",
+      "latissimus_dorsi"
+    ],
+    "assists": [
+      "trapezius_middle",
+      "rhomboids",
+      "serratus_anterior",
+      "teres_major"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "infraspinatus",
+      "teres_minor"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/scap-pull-up/"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/scapulascap-pullspull-ups/"
+    },
+    {
+      "url": "https://fitnessvolt.com/scapular-pull-ups/"
+    }
+  ],
+  "disputed": [
+    "Which muscle does most of the work: the trapezius, the latissimus, or the rotator cuff and the forearm.",
+    "Grip from shoulder width to clearly wider."
+  ],
+  "open": [
+    "The bar presses up to 5.5 mm into the hands.",
+    "The hands turn up to 3 degrees on the bar."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

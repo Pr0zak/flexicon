@@ -1,0 +1,57 @@
+{
+  "id": "kettlebell_seated_press",
+  "title": "Kettlebell seated overhead press",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell",
+    "bench"
+  ],
+  "movement": "Sitting upright on a flat bench with a kettlebell in front of each shoulder. Both go up to straight arms and come back under control.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-seated-overhead-press"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainwell.net/exercises/seated-kettlebell-overhead-press"
+    },
+    {
+      "url": "https://www.strengthlog.com/seated-kettlebell-press/"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "One kettlebell or two.",
+    "The seat: a bench, a chair, or the floor with the legs spread."
+  ],
+  "open": [
+    "The trunk leans about 9 degrees forward.",
+    "The kettlebells sink up to 2 mm into the forearms.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

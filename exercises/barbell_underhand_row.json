@@ -1,0 +1,68 @@
+{
+  "id": "barbell_underhand_row",
+  "title": "Underhand barbell row",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Bent forward at the hips with a straight, still back, palms facing forward. The bar is pulled from just below the knees to the navel with the elbows close to the sides.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "underhand-barbell-row"
+    ]
+  },
+  "view": [
+    35,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle"
+    ],
+    "assists": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "deltoid_posterior",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/bent-over-barbell-row"
+    },
+    {
+      "url": "https://builtwithscience.com/fitness-tips/how-to-do-barbell-rows/"
+    },
+    {
+      "url": "https://barbend.com/barbell-row/"
+    }
+  ],
+  "disputed": [
+    "How far the trunk leans: from almost level to about 45 degrees above the floor."
+  ],
+  "open": [
+    "The hands turn up to 2 degrees off the bar.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

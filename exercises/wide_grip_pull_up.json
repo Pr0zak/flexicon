@@ -1,0 +1,80 @@
+{
+  "id": "wide_grip_pull_up",
+  "title": "Wide-grip pull-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hanging from a high bar with straight arms spread in a wide Y, palms facing forward. The elbows come down towards the sides until the chin is over the bar, then the arms straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "wide-grip-pull-up"
+    ]
+  },
+  "view": [
+    20,
+    0
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "teres_major"
+    ],
+    "assists": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "brachioradialis",
+      "deltoid_posterior",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower",
+      "infraspinatus",
+      "teres_minor",
+      "serratus_anterior",
+      "levator_scapulae"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://liftosaur.com/exercises/bodyweight-wide-pull-up"
+    },
+    {
+      "url": "https://ca.myprotein.com/blog/training/master-wide-grip-pull-up"
+    },
+    {
+      "url": "https://www.healthline.com/health/wide-grip-pull-ups"
+    },
+    {
+      "url": "https://stronglifts.com/pullup/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/"
+    }
+  ],
+  "disputed": [
+    "How wide: from slightly outside the shoulders to arms 30 to 45 degrees off the line of the body.",
+    "One source advises against a wide grip because the movement is shorter and the elbows flare."
+  ],
+  "open": [
+    "The bar presses up to 5.5 mm into the hands.",
+    "The hands slide up to 5 mm along the bar and turn up to 5 degrees on it.",
+    "The bar is straight, so the hands lean 14 degrees outwards on it."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,73 @@
+{
+  "id": "suspension_squat",
+  "title": "Suspension squat",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Standing in front of the anchor with the handles at chest height and the elbows bent. The hips go back and down until the thighs are level while the arms reach forward along the straps, then the legs push up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-squat"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://athlemove.com/exercises/trx-squat"
+    },
+    {
+      "url": "https://fitness-info.si/en/exercises/suspension-squat"
+    },
+    {
+      "url": "https://thrivept.net/exercises/suspension-trainer-squat"
+    },
+    {
+      "url": "https://dan.org/alert-diver/article/suspension-training/"
+    },
+    {
+      "url": "https://mightyfitness.app/exercises/squat-suspension"
+    }
+  ],
+  "disputed": [
+    "Whether the elbows are bent at the start, as here, or the arms are straight throughout.",
+    "Whether the feet stand at shoulder width or closer together."
+  ],
+  "open": [
+    "No source gives the angle of the trunk at the bottom. Here it is 31° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 85 mm behind the feet.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

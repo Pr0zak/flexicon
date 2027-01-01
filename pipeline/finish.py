@@ -1,4 +1,4 @@
-"""After `pipeline motion`: puts the dumbbells, the barbell, the kettlebell or the band in place frame by frame, checks them, and writes what the pages play.
+"""After `pipeline motion`: puts the dumbbells, the barbell, the kettlebell, the band or the straps in place frame by frame, checks them, and writes what the pages play.
 Run inside the rig's checkout: python finish.py <baked.json> <out.json>"""
 import json, sys
 import numpy as np
@@ -133,8 +133,42 @@ def taut(a, b, push, S, r, far):
         H.append(p)
     return np.interp(s, *zip(*H)), a + s[:, None] * u, e
 
+# ---- suspension trainer. `band` in the clip's settings: {"kind": "straps", "anchor": [x, y, z], "feet": which feet hang in a loop (without it both hands hold the handles; one letter: both straps carry that foot), "sling": where the loop passes the foot, in the foot's frame of the left side}.
+# The straps do not stretch: the poses keep the length, this only draws straight lines and says how well.
+WEB, WEBBING, SLING, YOKE, HALF = {"width": .028, "thick": .003}, {"radius": .004}, {"width": .034, "thick": .004}, .13, .0635  # the strap, the webbing of the handle, the foot loop, from the grip to where its webbing meets the strap, half the grip
+
+def straps(spec, world, at, fps, skin_at, owner):
+    """The lines of a suspension trainer (see docs/format.md) and a line about it."""
+    F = len(world); A = np.array(spec["anchor"], float); feet = spec.get("feet", ""); lines, notes = [], []
+    def near(P, Q, skip):  # the skin nearest to the lines from P to Q
+        keep = ~np.array([o.startswith(skip) for o in owner]); best = (9, "", 0)
+        for f in range(0, F, 5):
+            X = skin_at(f)[keep]; v = Q[f] - P[f]; t = np.clip((X - P[f]) @ v / (v @ v), 0, 1); d = np.linalg.norm(X - P[f] - t[:, None] * v, axis=1); i = d.argmin(); best = min(best, (d[i], owner[keep][i], f))
+        return f"{best[0]*1000:.0f} mm from {best[1]} at {best[2] / fps:.1f}s"
+    def strand(s, grip, line, gap, skip, off):
+        d = A - grip; L = np.linalg.norm(d, axis=1); d /= L[:, None]; yoke = grip + YOKE * d; w = np.array([1., 0, 0]) - d[:, :1] * d; w /= np.linalg.norm(w, axis=1)[:, None]; e = np.cross(d, w) * .0025; ends = [grip - HALF * line, grip + HALF * line]; top = np.tile(A + gap, (F, 1))
+        lines.extend([{"size": WEB, "closed": True, "finish": "rubber", "path": np.array([top + e, top - e, yoke - e, yoke + e])}, {"size": GRIP, "closed": False, "finish": "rubber", "path": np.array(ends)}, {"size": WEBBING, "closed": False, "finish": "rubber", "path": np.array([ends[0], yoke, ends[1]])}])
+        notes.append(f"{s}{off} length {L[0]*100:.1f} cm at the start, {L.min()*100:.1f} ({L.argmin() / fps:.1f}s) to {L.max()*100:.1f} ({L.argmax() / fps:.1f}s); grip {np.degrees(np.arccos(np.abs((d * line).sum(1)))).min():.0f} to {np.degrees(np.arccos(np.abs((d * line).sum(1)))).max():.0f} deg to the strap; strap {near(yoke, top, skip)}; webbing {near(ends[0], yoke, skip)}, {near(ends[1], yoke, skip)}")
+    if not feet:
+        for s, m in (("r", -1), ("l", 1)):
+            R = world[:, at["hand_" + s], :3, :3]; strand(s, world[:, at["hand_" + s], :3, 3] + R @ PALM[s], R @ np.array(ALONG[s]), np.array([.014 * m, 0, 0]), tuple(f"{j}_{i:02d}_{s}" for j in ("index", "middle", "ring", "little", "thumb") for i in (1, 2, 3)) + (f"hand_{s}",), "")
+            d = A - world[:, at["hand_" + s], :3, 3]; d /= np.linalg.norm(d, axis=1)[:, None]; a = world[:, at["hand_" + s], :3, 3] - world[:, at["forearm_" + s], :3, 3]; a /= np.linalg.norm(a, axis=1)[:, None]; q = np.degrees(np.arccos(np.clip((a * d).sum(1), -1, 1))); notes.append(f"forearm {q.min():.0f} to {q.max():.0f} deg to the strap")
+    for s in feet:
+        m = -1 if s == "r" else 1; R = world[:, at["foot_" + s], :3, :3]; o = np.array(spec.get("sling", [0, 0, .035]), float) * [m, 1, 1]; p = world[:, at["foot_" + s], :3, 3] + R @ o; own = np.array([q[-2:] == "_" + s and q.startswith(("foot", "toes", "shin")) for q in owner]); ring = []; grip = []; line = []; up = .10
+        for f in [*range(0, F, 5), *range(F)]:  # first round: how far above the foot the grip has to be
+            d = unit(A - p[f]); x = R[f][:, 0]; x = unit(x - (x @ d) * d); n = np.cross(x, d); D = skin_at(f)[own] - p[f]; D = D[(np.abs(D @ n) < SLING["width"] / 2) & (np.linalg.norm(D, axis=1) < .12)]; Q = np.stack([D @ x, D @ d], 1); c = (Q.min(0) + Q.max(0)) / 2; up = max(up, Q[:, 1].max() + .03)
+            H = outline(np.concatenate([Q, [[-HALF, up], [HALF, up]]])); E = np.roll(H, -1, 0) - H; N = np.stack([E[:, 1], -E[:, 0]], 1) / np.linalg.norm(E, axis=1)[:, None]; k = (N * H).sum(1) + .003; a0, a1 = (np.arctan2(up - c[1], q * HALF - c[0]) for q in (1, -1)); row = []
+            for a in np.linspace(a1, a0 + 2 * np.pi, 14): v = np.array([np.cos(a), np.sin(a)]); g = N @ v; q = c + v * min((k - N @ c)[g > 1e-9] / g[g > 1e-9]); row.append(p[f] + q[0] * x + q[1] * d)
+            ring.append(row); grip.append(p[f] + up * d); line.append(x)
+        ring, grip, line = (q[-F:] for q in (ring, grip, line))
+        lines.append({"size": SLING, "closed": True, "finish": "rubber", "path": np.array(ring).transpose(1, 0, 2)}); grip, line = np.array(grip), np.array(line); n = np.cross(line, A - grip); n /= np.linalg.norm(n, axis=1)[:, None]
+        for off, q in ((" first", -.017), (" second", .017)) if len(feet) == 1 else (("", 0),): strand(s, grip + q * n, line, np.array([(.014 * np.sign(q) if q else .014 * m), 0, 0]), (f"foot_{s}", f"toes_{s}"), off)
+        L = np.linalg.norm(A - p, axis=1); notes.append(f"foot {s} to the anchor {L.min()*100:.1f} to {L.max()*100:.1f} cm")
+    return lines, "straps: " + "; ".join(notes)
+
 def band(spec, world, at, fps, skin_at, owner):
     """The lines of the band (see docs/format.md) and a line about it."""
+    if spec["kind"] == "straps": return straps(spec, world, at, fps, skin_at, owner)
     F = len(world); kind = spec["kind"]; part = lambda *names: np.array([o.startswith(names) for o in owner]); soft = np.exp(-(np.arange(-4, 5) / 2.) ** 2 / 2); soft /= soft.sum()
     smooth = lambda A: np.stack([np.convolve(np.concatenate([c[-5:-1], c, c[1:5]]), soft, "valid") for c in np.asarray(A).reshape(F, -1).T], 1).reshape(np.shape(A))  # over time; the clip is a loop
     length = lambda P, closed=False: np.linalg.norm(np.diff(np.concatenate([P, P[:1]]) if closed else P, axis=0), axis=2).sum(0)
@@ -271,6 +305,7 @@ def main(src, dst):
             kept = {}; skin_at = lambda f: kept[f] if f in kept else kept.setdefault(f, pose.skin(V, J, W, pose.skin_matrices(sk, world[f])))
             if spec["band"].get("post"):  # the post that it is tied to
                 x, y, z = spec["band"]["post"]; tall = spec["band"].get("tall", y + .12); clip["props"] += [{"id": "band_post", "kind": "box", "at": [x, tall / 2, z], "size": [.08, tall, .08], "finish": "wood", "edge": .01}, {"id": "band_post_base", "kind": "box", "at": [x, .02, z], "size": [.36, .04, .36], "finish": "wood", "edge": .01}]
+            if spec["band"]["kind"] == "straps": x, y, z = next(p["at"] for p in clip["props"] if p["id"] == "anchor"); spec["band"]["anchor"] = [x, y - .015, z]  # the frame was set down with the figure
             lines, note = band(spec["band"], world, at, c["fps"], skin_at, owner); clip["bands"] = [{**b, "path": b["path"].round(4).tolist()} for b in lines]; notes.append(note)
         # joint angles a reader can check against the photo
         def ang(a, b, c2, f): u, v = world[f, at[a], :3, 3] - world[f, at[b], :3, 3], world[f, at[c2], :3, 3] - world[f, at[b], :3, 3]; return float(np.degrees(np.arccos(unit(u) @ unit(v))))
@@ -289,6 +324,8 @@ def main(src, dst):
         if deep: notes.append("  sunk in: " + ", ".join(f"{o}/{w} {v*1000:.0f}" for (o, w), v in sorted(deep.items(), key=lambda t: -t[1])[:8]) + " mm")
         S = np.concatenate([pose.skin(V[::9], J[::9], W[::9], pose.skin_matrices(sk, world[f])) for f in range(0, F, 10)])
         lo, hi = S.min(0), S.max(0); clip["centre"] = ((lo + hi) / 2).round(3).tolist(); clip["reach"] = round(float(np.linalg.norm(hi - lo)), 2)
+        if spec.get("band", {}).get("kind") == "straps":  # the anchor stays in the picture
+            Q = np.array([spec["band"]["anchor"]]); lo, hi = np.minimum(lo, Q.min(0) - [0, 0, .02]), np.maximum(hi, Q.max(0) + [0, .06, .02]); clip["centre"] = ((lo + hi) / 2).round(3).tolist(); clip["reach"] = round(float(max(hi[1] - lo[1], np.hypot(*(hi - lo)[[0, 2]]) / 1.25) * 1.2), 2)
         for b in clip.get("dumbbells", []):  # a dumbbell held high or low stays in the picture too: the viewer shows half the reach above and below the centre
             if "ball" in b["size"]:
                 z = b["size"]; clip["reach"] = max(clip["reach"], round(max(abs(e - clip["centre"][1]) for q, t in zip(b["at"], b["turn"]) for e in (q[1], q[1] - z["drop"] * (1 - 2 * (t[0] ** 2 + t[2] ** 2)))) / .45 + z["ball"] / .45, 2)); continue

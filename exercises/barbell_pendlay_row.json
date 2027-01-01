@@ -1,0 +1,75 @@
+{
+  "id": "barbell_pendlay_row",
+  "title": "Pendlay row",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Bent forward until the trunk is nearly level, palms facing back. Each row starts with the bar on the floor and ends at the lower chest; the trunk stays still.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "pendlay-row"
+    ]
+  },
+  "view": [
+    35,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle"
+    ],
+    "assists": [
+      "deltoid_posterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "trapezius_upper",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "erector_spinae",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/pendlay-row/"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/pendlay-row"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/back/rows/pendlay-row/"
+    },
+    {
+      "url": "https://www.coachweb.com/back-exercises/7785/how-to-do-the-pendlay-row"
+    }
+  ],
+  "disputed": [
+    "How far the trunk leans: three sources hold it level or nearly so, one 20 to 30 degrees above the floor.",
+    "Where the bar meets the body: the base of the chest or the navel.",
+    "Foot width: hip width or shoulder width."
+  ],
+  "open": [
+    "At the start the trunk is about 11 degrees above level.",
+    "The hands turn up to 7 degrees off the bar.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

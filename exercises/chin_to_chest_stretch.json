@@ -1,0 +1,53 @@
+{
+  "id": "chin_to_chest_stretch",
+  "title": "Chin to chest stretch",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting cross-legged with both hands behind the head and the elbows pointing forward. The chin moves to the chest; the trunk stays upright.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Chin_To_Chest_Stretch"
+    ]
+  },
+  "view": [
+    70,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "sternocleidomastoid"
+    ],
+    "stretched": [
+      "splenius",
+      "semispinalis_capitis",
+      "trapezius_upper"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/neck-flexion"
+    },
+    {
+      "url": "https://www.ummhealth.org/health-library/neck-exercises-neck-flex"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Both hands are behind the head, one hand is, or the arms hang.",
+    "The body sits on the floor or on a chair, or stands."
+  ],
+  "open": [
+    "The hands lie side by side on the back of the head and are not clasped; they overlap by up to 8 mm."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

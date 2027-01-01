@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ROLES = ("drives", "assists", "holds", "stretched")
-GROUPS = ("Dumbbell", "Barbell", "Kettlebell", "Resistance band", "Bodyweight", "Yoga and stretching")
+GROUPS = ("Dumbbell", "Barbell", "Kettlebell", "Resistance band", "Suspension trainer", "Bodyweight", "Yoga and stretching")
 VERIFICATION = ("agree", "details_differ", "unconfirmed")
 VERDICTS = ("ok", "minor", "wrong")
 FIELDS = {"id": str, "title": str, "group": str, "equipment": list, "movement": str, "catalogs": dict, "view": list, "muscles": dict,

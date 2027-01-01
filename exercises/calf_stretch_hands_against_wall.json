@@ -1,0 +1,57 @@
+{
+  "id": "calf_stretch_hands_against_wall",
+  "title": "Wall calf stretch",
+  "also_called": [
+    "Calf stretch, hands against wall"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with both palms on a wall, the right foot in front and the left behind. The right knee bends and the hips move towards the wall; the left knee stays straight and the left heel on the floor.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Calf_Stretch_Hands_Against_Wall"
+    ]
+  },
+  "view": [
+    110,
+    6
+  ],
+  "muscles": {
+    "stretched": [
+      "gastrocnemius_medial_l",
+      "gastrocnemius_lateral_l",
+      "soleus_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.ummhealth.org/health-library/heel-cord-gastrocnemius-stretch-flexibility"
+    },
+    {
+      "url": "https://www.msdmanuals.com/professional/multimedia/video/standing-gastrocnemius-stretch"
+    },
+    {
+      "url": "https://eat-move-save.extension.illinois.edu/move/exercise/wall-calf-stretch"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://synapse.koreamed.org/articles/1150845"
+    }
+  ],
+  "disputed": [
+    "The trunk leans in line with the back leg or stays more upright.",
+    "The back foot points at the wall; in a study its toes turn in."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

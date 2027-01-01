@@ -1,0 +1,72 @@
+{
+  "id": "hanging_leg_raise",
+  "title": "Hanging leg raise",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hanging from a high bar with straight arms. Both legs rise together, straight, until they are level with the floor, then go back down until they hang straight.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Hanging_Leg_Raise"
+    ],
+    "talktofit-3d-exercises": [
+      "hanging-leg-raise"
+    ]
+  },
+  "view": [
+    60,
+    0
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "tensor_fasciae_latae",
+      "sartorius",
+      "pectineus",
+      "adductor_longus",
+      "adductor_brevis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "latissimus_dorsi",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/hanging-leg-raise/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/hanging-straight-leg-raise/"
+    },
+    {
+      "url": "https://barbend.com/hanging-leg-raises/"
+    }
+  ],
+  "disputed": [
+    "How high: legs level, or as high as they go."
+  ],
+  "open": [
+    "The bar presses up to 5.5 mm into the hands.",
+    "The hands turn up to 2 degrees on the bar."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

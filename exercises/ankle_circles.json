@@ -1,0 +1,64 @@
+{
+  "id": "ankle_circles",
+  "title": "Ankle circles",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "Sitting on a bench with the right leg held out straight. Only the right foot moves: it draws two circles each way.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Ankle_Circles"
+    ],
+    "talktofit-3d-exercises": [
+      "seated-ankle-circles"
+    ]
+  },
+  "view": [
+    50,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/ankle-circles-seated"
+    },
+    {
+      "url": "https://www.ummhealth.org/health-library/foot-and-ankle-exercises-ankle-circles"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/seated-ankle-circles-rotations-rolls/"
+    },
+    {
+      "url": "https://sites.google.com/view/dancefitnessdatabase/exercise-library/ankle-circles"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "The leg is held out straight, rests on a towel, is crossed over the other, or keeps its toes on the floor; one source stands and holds a support.",
+    "The sources name only the calves."
+  ],
+  "open": [
+    "Balance: the centre of mass is up to 303 mm behind the only point the check counts as support; the figure sits on the bench.",
+    "The left thigh presses 8.5 mm into the bench; the limit is 8 mm."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "contact with floor and equipment",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

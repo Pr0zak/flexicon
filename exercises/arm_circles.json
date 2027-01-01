@@ -1,0 +1,77 @@
+{
+  "id": "arm_circles",
+  "title": "Arm circles",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with both arms straight out to the sides. The hands draw small circles from the shoulders, two forward and two backward.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Arm_Circles"
+    ],
+    "talktofit-3d-exercises": [
+      "arm-circles-front-back"
+    ]
+  },
+  "view": [
+    40,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://spotebi.com/exercise-guide/arm-circles/"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/standing-arm-circles/"
+    },
+    {
+      "url": "https://www.healthline.com/healthy/arm-circle-guide"
+    },
+    {
+      "url": "https://fitnessvolt.com/arm-circles-guide/"
+    },
+    {
+      "url": "https://eat-move-save.extension.illinois.edu/move/exercise/standingseated-arm-circles"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Some keep the circles about 30 cm wide, as here; others let them grow.",
+    "One source adds the chest to the muscles."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

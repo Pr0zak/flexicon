@@ -1,0 +1,60 @@
+{
+  "id": "hanging_knee_raise",
+  "title": "Hanging knee raise",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hanging from a high bar with straight arms. Both knees bend and rise together until the thighs are level and the knees are at a right angle, then the legs go back down until they are straight.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "hanging-knee-raises"
+    ]
+  },
+  "view": [
+    60,
+    0
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "latissimus_dorsi",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://puregym.com/exercises/abs/hanging-knee-raises"
+    },
+    {
+      "url": "https://www.strengthlog.com/hanging-knee-raise/"
+    },
+    {
+      "url": "https://www.healthline.com/health/fitness/hanging-knee-raises"
+    }
+  ],
+  "disputed": [
+    "How high: thighs level, or the knees as far towards the chest as they go.",
+    "At the bottom the knees are straight in one source and still bent in another."
+  ],
+  "open": [
+    "The bar presses up to 5.5 mm into the hands."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

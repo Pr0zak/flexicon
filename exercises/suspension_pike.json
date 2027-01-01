@@ -1,0 +1,69 @@
+{
+  "id": "suspension_pike",
+  "title": "Suspension pike",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "In a straight plank on the hands with both feet in the loops behind. The hips rise as high as they go and the feet come towards the hands while the arms and legs stay straight, then the body sinks back to the plank.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-pike"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_femoris",
+      "sartorius",
+      "tensor_fasciae_latae",
+      "pectineus",
+      "adductor_longus"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/suspended-pike/"
+    },
+    {
+      "url": "https://breakingmuscle.com/5-suspension-trainer-moves-to-build-core-strength/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7345922/"
+    }
+  ],
+  "disputed": [
+    "Whether the body rests on the hands, as here, or on the forearms."
+  ],
+  "open": [
+    "No source gives the angle of the hips at the top. Here it is 75°.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 363 mm from the hands towards the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,73 @@
+{
+  "id": "suspension_biceps_curl",
+  "title": "Suspension biceps curl",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back from the straps in one straight line, the arms straight in front of the shoulders and the palms up. Only the elbows bend: the hands come to the sides of the head and the body rises with them.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-biceps-curl"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/78/trx-reg-biceps-curl/"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/bodyweight-arm-exercises"
+    },
+    {
+      "url": "https://thrivept.net/exercises/suspension-trainer-bicep-curl"
+    },
+    {
+      "url": "https://gymbox.de/en/suspension-training-biceps/"
+    },
+    {
+      "url": "https://www.coretrainingtips.com/trx-workouts-how-to-exercise-biceps/"
+    }
+  ],
+  "disputed": [
+    "Whether the upper arms are held at the height of the chest or of the shoulders.",
+    "Whether the feet stand side by side, as here, or one in front of the other."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 30° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 404 mm behind the feet.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

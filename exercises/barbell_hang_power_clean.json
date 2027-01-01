@@ -1,0 +1,82 @@
+{
+  "id": "barbell_hang_power_clean",
+  "title": "Hang power clean",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "From just above the knees the legs and hips straighten fast and throw the bar up close to the body. The elbows turn under it, and the front of the shoulders catches it in a quarter squat; then the figure stands up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "hang-power-clean"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "trapezius_upper",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ],
+    "holds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.roguefitness.com/theindex/movement-library/movement-demo-hang-power-clean"
+    },
+    {
+      "url": "https://plt4m.com/blog/hang-clean-form/"
+    },
+    {
+      "url": "https://us.humankinetics.com/blogs/excerpt/power-exercises-power-clean-and-hang-power-clean-variation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10690512/"
+    }
+  ],
+  "disputed": [
+    "Where the bar hangs at the start: just above the knees, at mid-thigh, or higher with an upright trunk.",
+    "Feet: they stay in place, or move from hip width to shoulder width at the catch."
+  ],
+  "open": [
+    "The anchors and props check fails: when the heels come off the floor the toes slip 10.8 mm for a moment (limit 5), and the figure ends 8.7 mm from where it began (limit 1), so it jumps slightly when the movement repeats.",
+    "The feet turn up to 4 degrees while the heels rise.",
+    "The bar sinks up to 5 mm into the upper arms when it lies on the shoulders.",
+    "The hands turn up to 13 degrees off the bar while the elbows go round."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "anchors and props",
+      "anchors and props, lite"
+    ]
+  },
+  "reviews": []
+}

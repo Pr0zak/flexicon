@@ -1,0 +1,74 @@
+{
+  "id": "suspension_hamstring_curl",
+  "title": "Suspension hamstring curl",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Lying on the back with the heels in the loops under the anchor, the hips lifted and the legs straight. The knees bend and the heels come towards the hips, which stay up, then the legs straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-hamstring-curl"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "gluteus_maximus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/86/trx-reg-hamstrings-curl/"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://thrivept.net/exercises/suspension-trainer-hamstring-curl"
+    },
+    {
+      "url": "https://fitnesskar.com/en/exercises/1187-suspended-hamstring-curl"
+    },
+    {
+      "url": "https://breakingmuscle.com/5-suspension-trainer-moves-to-build-core-strength/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8385437/"
+    }
+  ],
+  "disputed": [
+    "Whether the toes are pulled towards the shins, as here, or pointed.",
+    "How long the straps are: down to mid-calf or longer.",
+    "Whether the hips are fully lifted at the start or only a little off the floor."
+  ],
+  "open": [
+    "No source gives the angle of the knees at the end. Here they bend to 91°.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 56 mm from the upper back towards the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

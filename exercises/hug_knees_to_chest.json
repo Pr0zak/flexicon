@@ -1,0 +1,53 @@
+{
+  "id": "hug_knees_to_chest",
+  "title": "Hug knees to chest",
+  "also_called": [
+    "Double knee to chest"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with bent knees. Both knees come up together, a hand takes each shin below the knee, and the arms draw the knees towards the chest.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Hug_Knees_To_Chest"
+    ]
+  },
+  "view": [
+    70,
+    14
+  ],
+  "muscles": {
+    "stretched": [
+      "erector_spinae",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.columbiadoctors.org/health-library/multimedia/double-knee-chest-stretch-1/"
+    },
+    {
+      "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/exercises-for-healthy-joints/back-pain-exercises/double-knees-to-chest/"
+    },
+    {
+      "url": "https://www.southtees.nhs.uk/?p=32072"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "The hands go on the shins, on the knees or behind the thighs; one source wants the arms under the knees, not over them.",
+    "The knees come up together or one after the other."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

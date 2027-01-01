@@ -1,0 +1,71 @@
+{
+  "id": "neutral_grip_pull_up",
+  "title": "Neutral-grip pull-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hanging with straight arms from two parallel handles, palms facing each other, hands at about shoulder width. The arms pull the body up until the chin is above the hands, then lower it until they are straight again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "neutral-grip-pull-up"
+    ]
+  },
+  "view": [
+    35,
+    0
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis"
+    ],
+    "assists": [
+      "brachioradialis",
+      "deltoid_posterior",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/pull-ups-with-a-neutral-grip/"
+    },
+    {
+      "url": "https://legionathletics.com/neutral-grip-pull-up"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The bars press up to 7.5 mm into the hands.",
+    "The hands slide up to 3 mm along the bar."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

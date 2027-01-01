@@ -1,0 +1,80 @@
+{
+  "id": "barbell_snatch_grip_deadlift",
+  "title": "Snatch-grip deadlift",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "The hands hold the bar about twice as far apart as the shoulders. Hips and knees straighten together and lift the bar from the floor to the top of the thighs, then lower it again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "snatch-grip-deadlift"
+    ]
+  },
+  "view": [
+    35,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "holds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "trapezius_upper",
+      "trapezius_middle",
+      "rhomboids",
+      "rectus_abdominis",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.catalystathletics.com/exercise/187/Snatch-Deadlift/"
+    },
+    {
+      "url": "https://barbend.com/snatch-grip-deadlift-guide/"
+    },
+    {
+      "url": "https://www.healthline.com/health/exercise-fitness/snatch-grip-deadlift"
+    },
+    {
+      "url": "https://coachweb.com/barbell-exercises/9060/how-to-do-the-snatch-grip-deadlift"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "How the grip width is found: twice the shoulder width, or the width that puts the bar at the crease of the hips.",
+    "How low the hips start: lower than in an ordinary deadlift, or almost in a full squat."
+  ],
+  "open": [
+    "The bar sinks up to 2 mm into the shins.",
+    "The plates sink 3 mm into the floor at the start.",
+    "The hands turn up to 9 degrees off the bar.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

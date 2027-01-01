@@ -1,0 +1,70 @@
+{
+  "id": "barbell_z_press",
+  "title": "Z press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Sitting on the floor with straight legs apart and an upright trunk. The bar goes from the front of the shoulders to straight arms overhead and back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "z-press"
+    ]
+  },
+  "view": [
+    35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "deltoid_posterior",
+      "trapezius_upper"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae",
+      "latissimus_dorsi",
+      "rhomboids"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/z-press/"
+    },
+    {
+      "url": "https://legionathletics.com/z-press"
+    },
+    {
+      "url": "https://www.coachweb.com/exercises/shoulder-exercises/4254/how-to-master-the-z-press"
+    },
+    {
+      "url": "https://www.catalystathletics.com/exercise/914/Z-Press"
+    }
+  ],
+  "disputed": [
+    "Legs: together, or the feet 60 to 90 cm apart.",
+    "Trunk: three sources keep it upright, one expects a slight lean back."
+  ],
+  "open": [
+    "At the start the bar is about 3 cm in front of the body instead of resting on the shoulders.",
+    "The hands turn up to 6 degrees off the bar.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

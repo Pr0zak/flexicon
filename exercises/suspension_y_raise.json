@@ -1,0 +1,77 @@
+{
+  "id": "suspension_y_raise",
+  "title": "Suspension Y raise",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back a little from the straps in one straight line, the arms straight in front. The straight arms rise up and out into a Y and lift the body towards upright, then it sinks back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-y-raise"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior",
+      "deltoid_lateral",
+      "trapezius_lower"
+    ],
+    "assists": [
+      "trapezius_middle",
+      "rhomboids",
+      "latissimus_dorsi",
+      "supraspinatus",
+      "infraspinatus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-shoulder-exercises"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/5-trx-exercises-for-a-stronger-back-2"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://thrivept.net/exercises/suspension-trainer-y-fly"
+    },
+    {
+      "url": "https://www.fitfatherproject.com/trx-y-fly-tutorial/"
+    },
+    {
+      "url": "https://lifttrackapp.com/exercises/suspension-y-fly/"
+    }
+  ],
+  "disputed": [
+    "Which muscle does most of the work: the rear shoulder in most sources, the latissimus dorsi in one.",
+    "How long the straps are: from fully shortened to down to mid-calf."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 17° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 211 mm behind the feet.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The palms face each other at the start and turn forward at the top, so that the handles stay square to the straps. Two sources keep the thumbs up or the palms facing each other."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

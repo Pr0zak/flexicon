@@ -1,0 +1,73 @@
+{
+  "id": "quadruped_thoracic_rotation",
+  "title": "Quadruped thoracic rotation",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On hands and knees with the right hand behind the head. The right elbow goes down towards the left arm, then up towards the ceiling; the upper back and the head turn with it, the hips stay.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "quadruped-thoracic-rotation"
+    ]
+  },
+  "view": [
+    -60,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "trapezius_middle_r",
+      "rhomboids_r"
+    ],
+    "assists": [
+      "erector_spinae"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "serratus_anterior_l"
+    ],
+    "stretched": [
+      "pectoralis_major_clavicular_r",
+      "pectoralis_major_sternocostal_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitandwell.com/exercise/flexibility/this-one-move-will-open-up-your-chest-and-improve-your-spinal-mobility-according-to-a-personal-trainer"
+    },
+    {
+      "url": "https://exercise.com/exercises/quadruped-extension-and-rotation"
+    },
+    {
+      "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-quadruped-thoracic-extension-rotation"
+    },
+    {
+      "url": "https://www.yourhousefitness.com/blog/how-to-perform-the-quadruped-thoracic-rotation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3418115"
+    }
+  ],
+  "disputed": [
+    "The hand is behind the head, at the ear or on the lower back.",
+    "A study that measured the rotation sat people back on their heels, on the forearms; the instructions keep the hips above the knees.",
+    "The sources name the muscles without a side; the sides shown are a reading."
+  ],
+  "open": [
+    "Balance: the centre of mass is up to 24 mm outside the left hand and the knees, to the right.",
+    "The left hand moves up to 5.7 mm on the floor; the limit is 5 mm.",
+    "The sources keep the back level; here the chest rises when the elbow goes up and sinks a little when it goes down.",
+    "The right hand stays up to 25 mm off the head at the start and with the elbow up."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "contact with floor and equipment",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

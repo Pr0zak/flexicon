@@ -1,0 +1,79 @@
+{
+  "id": "chin_up",
+  "title": "Chin-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hanging from a high bar with straight arms, palms facing the body, hands at shoulder width. The arms pull the body up until the chin is over the bar, then lower it until they are straight again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Chin-Up"
+    ],
+    "talktofit-3d-exercises": [
+      "chin-ups"
+    ]
+  },
+  "view": [
+    35,
+    0
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "teres_major"
+    ],
+    "assists": [
+      "brachioradialis",
+      "deltoid_posterior",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower",
+      "pectoralis_major_abdominal",
+      "pectoralis_major_sternocostal",
+      "pectoralis_minor",
+      "triceps_long"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/chin-up/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/chin-up/"
+    },
+    {
+      "url": "https://stronglifts.com/pullup/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/"
+    }
+  ],
+  "disputed": [
+    "Hands at shoulder width in three sources, closer together in the steps of one catalogue.",
+    "The lower back straight, or a little arched."
+  ],
+  "open": [
+    "The bar presses up to 5.5 mm into the hands.",
+    "The hands slide up to 4 mm along the bar and turn up to 2 degrees on it."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

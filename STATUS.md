@@ -1,18 +1,18 @@
 # Status of every exercise
 
-Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version 0.15.0.
+Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; change those files. Version 0.16.0.
 
 | | Number |
 |---|---|
-| With a 3D figure | 315 |
-| – ready, no known faults | 38 |
-| – ready, small faults listed | 277 |
+| With a 3D figure | 359 |
+| – ready, no known faults | 42 |
+| – ready, small faults listed | 317 |
 | – needs redrawing | 0 |
-| Sources agree | 133 |
-| Sources agree on the movement, differ on details | 177 |
+| Sources agree | 170 |
+| Sources agree on the movement, differ on details | 184 |
 | Not confirmed by any source | 5 |
-| Needs a second review (made, not reviewed by anyone yet) | 288 |
-| Not made yet | 611 |
+| Needs a second review (made, not reviewed by anyone yet) | 332 |
+| Not made yet | 567 |
 
 **What the checks are.** *Sources*: published pages and studies were opened and compared with the movement and the muscles. *Reviews*: an AI model looked at pictures of each figure and gave a verdict; the last verdict is shown. *Model checks*: the figure's own rules on joints, contact, feet and balance. [Report a mistake or help out](CONTRIBUTING.md).
 
@@ -166,8 +166,15 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Barbell thruster](#barbell_thruster) | Ready, small faults | Sources agree | Needs a second review | Failed: joint limits | [1](https://www.crossfit.com/essentials/the-thruster "crossfit.com") [2](https://www.trainheroic.com/blog/thrusters/ "trainheroic.com") [3](https://www.coachweb.com/full-body-exercises/6500/how-to-do-the-thruster "coachweb.com") [4](https://us.myprotein.com/thezone/training/barbell-thrusters "us.myprotein.com") |
 | [Barbell upright row](#barbell_upright_row) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.strengthlog.com/barbell-upright-row/ "strengthlog.com") [2](https://www.puregym.com/exercises/arms-and-shoulders/upright-rows/barbell-upright-row/ "puregym.com") [3](https://barbend.com/upright-row/ "barbend.com") [4](https://weighttraining.guide/exercises/barbell-wide-grip-upright-row/ "weighttraining.guide") [5](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:18339796&resultType=core "ebi.ac.uk") |
 | [Barbell walking lunge](#barbell_walking_lunge) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment, feet, balance | [1](https://sweat.com/exercises/barbell-walking-lunge "sweat.com") [2](https://www.liftosaur.com/exercises/barbell-lunge "liftosaur.com") [3](https://www.onepeloton.com/blog/how-to-do-walking-lunge "onepeloton.com") [4](https://barbend.com/lunge-mistakes "barbend.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC8136561/ "pmc.ncbi.nlm.nih.gov") |
+| [Hang power clean](#barbell_hang_power_clean) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: anchors and props, anchors and props, lite | [1](https://www.roguefitness.com/theindex/movement-library/movement-demo-hang-power-clean "roguefitness.com") [2](https://plt4m.com/blog/hang-clean-form/ "plt4m.com") [3](https://us.humankinetics.com/blogs/excerpt/power-exercises-power-clean-and-hang-power-clean-variation "us.humankinetics.com") [4](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC10690512/ "pmc.ncbi.nlm.nih.gov") |
+| [Pendlay row](#barbell_pendlay_row) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://barbend.com/pendlay-row/ "barbend.com") [2](https://www.garagegymreviews.com/pendlay-row "garagegymreviews.com") [3](https://www.puregym.com/exercises/back/rows/pendlay-row/ "puregym.com") [4](https://www.coachweb.com/back-exercises/7785/how-to-do-the-pendlay-row "coachweb.com") |
+| [Push jerk](#barbell_push_jerk) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: range of motion | [1](https://catalystathletics.com/exercise/405/Push-Jerk "catalystathletics.com") [2](https://www.crossfit.com/essentials/the-push-jerk "crossfit.com") [3](https://crossfit.com/essentials/foundational-movement-jerk-what-is-a-jerk "crossfit.com") [4](https://www.gymshark.com/blog/article/push-jerk "gymshark.com") [5](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
+| [Seated barbell military press](#barbell_seated_military_press) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.setforset.com/blogs/news/seated-military-press "setforset.com") [2](https://www.liftosaur.com/exercises/barbell-seated-overhead-press "liftosaur.com") [3](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
+| [Snatch-grip deadlift](#barbell_snatch_grip_deadlift) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.catalystathletics.com/exercise/187/Snatch-Deadlift/ "catalystathletics.com") [2](https://barbend.com/snatch-grip-deadlift-guide/ "barbend.com") [3](https://www.healthline.com/health/exercise-fitness/snatch-grip-deadlift "healthline.com") [4](https://coachweb.com/barbell-exercises/9060/how-to-do-the-snatch-grip-deadlift "coachweb.com") [5](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
 | [Sumo deadlift](#sumo_deadlift) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/sumo-deadlift/ "strengthlog.com") [2](https://weighttraining.guide/exercises/barbell-sumo-deadlift/ "weighttraining.guide") [3](https://www.strengthlog.com/deadlift/ "strengthlog.com") [4](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:10912892&resultType=core "ebi.ac.uk") [5](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11932579&resultType=core "ebi.ac.uk") |
+| [Underhand barbell row](#barbell_underhand_row) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") [2](https://www.onepeloton.com/blog/bent-over-barbell-row "onepeloton.com") [3](https://builtwithscience.com/fitness-tips/how-to-do-barbell-rows/ "builtwithscience.com") [4](https://barbend.com/barbell-row/ "barbend.com") |
 | [Wide-grip barbell bench press](#barbell_wide_grip_bench_press) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://tonal.com/pages/resource-hub-exercises/wide-grip-bench-press "tonal.com") [2](https://www.ritfitsports.com/blogs/article/how-to-do-wide-grip-bench-press-on-a-weight-bench "ritfitsports.com") [3](https://barbend.com/types-of-bench-press-grips/ "barbend.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC8296276/ "pmc.ncbi.nlm.nih.gov") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458411/ "pmc.ncbi.nlm.nih.gov") |
+| [Z press](#barbell_z_press) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://barbend.com/z-press/ "barbend.com") [2](https://legionathletics.com/z-press "legionathletics.com") [3](https://www.coachweb.com/exercises/shoulder-exercises/4254/how-to-master-the-z-press "coachweb.com") [4](https://www.catalystathletics.com/exercise/914/Z-Press "catalystathletics.com") |
 
 ## Kettlebell
 
@@ -182,7 +189,9 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Kettlebell halo](#kettlebell_halo) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.acefitness.org/resources/everyone/exercise-library/394/halo/ "acefitness.org") [2](https://www.strengthlog.com/kettlebell-halo/ "strengthlog.com") [3](https://kettlebellsworkouts.com/kettlebell-halo/ "kettlebellsworkouts.com") |
 | [Kettlebell hip thrust](#kettlebell_hip_thrust) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.trainwell.net/exercises/kettlebell-hip-thrust "trainwell.net") [2](https://us.humankinetics.com/blogs/excerpt/barbell-glute-hip-thrust "us.humankinetics.com") [3](https://breakingmuscle.com/hip-thrust/ "breakingmuscle.com") [4](https://barbend.com/hip-thrust/ "barbend.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC6544005/ "pmc.ncbi.nlm.nih.gov") |
 | [Kettlebell push press](#kettlebell_push_press) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/kettlebell-push-press/ "strengthlog.com") [2](https://www.strengthlog.com/best-kettlebell-exercises/ "strengthlog.com") [3](https://www.crossfit.com/essentials/double-kettlebell-push-press-and-jerk "crossfit.com") [4](https://www.acefitness.org/resources/everyone/exercise-library/384/double-push-press/ "acefitness.org") [5](https://nuffieldhealth.com/article/how-to-kettlebell-clean-and-press "nuffieldhealth.com") |
+| [Kettlebell renegade row](#kettlebell_renegade_row) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.boxrox.com/the-ultimate-guide-to-the-kettlebell-renegade-row/ "boxrox.com") [2](https://kettlebellsworkouts.com/?p=10552 "kettlebellsworkouts.com") [3](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") [4](https://barbend.com/kettlebell-renegade-row/ "barbend.com") |
 | [Kettlebell Romanian deadlift](#kettlebell_romanian_deadlift) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://sweat.com/exercises/romanian-kettlebell-deadlift.md "sweat.com") [2](https://repfitness.com/blogs/training/kettlebell-deadlift "repfitness.com") [3](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30662500&resultType=core&format=json "ebi.ac.uk") |
+| [Kettlebell seated overhead press](#kettlebell_seated_press) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.trainwell.net/exercises/seated-kettlebell-overhead-press "trainwell.net") [2](https://www.strengthlog.com/seated-kettlebell-press/ "strengthlog.com") [3](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
 | [Kettlebell suitcase carry](#kettlebell_suitcase_carry) | Ready, small faults | Sources agree | Needs a second review | Failed: contact with floor and equipment, feet, balance | [1](https://kettlebellsworkouts.com/kettlebell-suitcase-carry/ "kettlebellsworkouts.com") [2](https://www.jefit.com/my-jefit/exercises/1380/kettlebell-suitcase-carry "jefit.com") [3](https://experiencelife.lifetime.life/article/break-it-down-how-to-do-a-kettlebell-carry/ "experiencelife.lifetime.life") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11042841 "pmc.ncbi.nlm.nih.gov") |
 | [Kettlebell sumo deadlift](#kettlebell_sumo_deadlift) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://au.gymreapers.com/blogs/news/kettlebell-sumo-deadlift "au.gymreapers.com") [2](https://repfitness.com/blogs/training/kettlebell-deadlift "repfitness.com") [3](https://barbend.com/kettlebell-deadlift "barbend.com") [4](https://weighttraining.guide/exercises/kettlebell-deadlift/ "weighttraining.guide") |
 | [Kettlebell swing](#kettlebell_swing) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.acefitness.org/resources/everyone/exercise-library/391/swing/ "acefitness.org") [2](https://www.acefitness.org/education-and-resources/professional/prosource/october-2015/5635/do-it-better-ace-s-technique-series-continues-with-the-two-handed-kettlebell-swing/ "acefitness.org") [3](https://www.strengthlog.com/kettlebell-swing/ "strengthlog.com") [4](https://weighttraining.guide/exercises/kettlebell-swing/ "weighttraining.guide") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC4637916 "pmc.ncbi.nlm.nih.gov") [6](https://pmc.ncbi.nlm.nih.gov/articles/PMC6428676 "pmc.ncbi.nlm.nih.gov") |
@@ -191,6 +200,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Kettlebell windmill](#kettlebell_windmill) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: feet | [1](https://www.acefitness.org/resources/everyone/exercise-library/386/high-windmill/ "acefitness.org") [2](https://www.strengthlog.com/kettlebell-windmill/ "strengthlog.com") [3](https://www.onnit.com/blogs/the-edge/how-to-do-the-kettlebell-windmill-exercise-like-a-pro "onnit.com") [4](https://experiencelife.lifetime.life/article/the-kettlebell-windmill/ "experiencelife.lifetime.life") |
 | [Single-arm kettlebell press](#kettlebell_single_arm_press) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.acefitness.org/resources/everyone/exercise-library/395/single-arm-overhead-press/ "acefitness.org") [2](https://www.strengthlog.com/kettlebell-clean-and-press/ "strengthlog.com") [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6033506 "pmc.ncbi.nlm.nih.gov") [4](https://nuffieldhealth.com/article/how-to-kettlebell-clean-and-press "nuffieldhealth.com") [5](https://www.strengthlog.com/best-kettlebell-exercises/ "strengthlog.com") |
 | [Single-arm kettlebell row](#kettlebell_row) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/kettlebell-row/ "strengthlog.com") [2](https://www.strengthlog.com/best-kettlebell-exercises/ "strengthlog.com") [3](https://fitnessvolt.com/kettlebell-one-arm-row/ "fitnessvolt.com") [4](https://hominin.com/exercise/one-arm-kettlebell-row "hominin.com") [5](https://www.puregym.com/exercises/back/rows/gorilla-rows/ "puregym.com") |
+| [Two-arm kettlebell military press](#kettlebell_military_press) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") [2](https://repstack.pages.dev/exercises/two-arm-kettlebell-military-press/ "repstack.pages.dev") [3](https://www.strengthlog.com/kettlebell-press/ "strengthlog.com") [4](https://crossfit.com/essentials/double-kettlebell-push-press-and-jerk "crossfit.com") [5](https://acefitness.org/resources/everyone/exercise-library/384/double-push-press "acefitness.org") [6](https://www.strongfirst.com/mastering-your-press-part-ii/ "strongfirst.com") |
 
 ## Resistance band
 
@@ -217,6 +227,23 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Banded clamshell](#banded_clamshell) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.nasm.org/resource-center/blog/training/the-banded-clamshell-a-simple-move-for-stronger-glutes "nasm.org") [2](https://www.healthline.com/health/fitness-exercise/the-clamshell-exercise "healthline.com") [3](https://puregym.com/exercises/legs/inner-outer-thigh/clamshells "puregym.com") [4](https://workoutlabs.com/exercise-guide/resistance-band-clam-shells/ "workoutlabs.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC6088126 "pmc.ncbi.nlm.nih.gov") [6](https://pmc.ncbi.nlm.nih.gov/articles/PMC12372021/ "pmc.ncbi.nlm.nih.gov") |
 | [Banded monster walk](#banded_monster_walk) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment, feet, balance | [1](https://www.backfitpro.com/medical-scientific-articles/2012/%5B59%5DCambridge,E.%282012%29Progressive-hip-rehabilitation-The-effect-of-resistance-band-placement-on-gluteal-activation%5BClin.Biomech.%5D.pdf "backfitpro.com") [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12372021/ "pmc.ncbi.nlm.nih.gov") [3](https://www.physitrack.com/exercise-library/how-to-perform-the-monster-walk-with-band-exercise "physitrack.com") [4](https://www.hingehealth.com/resources/articles/monster-walk/ "hingehealth.com") [5](https://www.performancehealthacademy.com/this-is-how-to-do-a-monster-walk.html "performancehealthacademy.com") |
 
+## Suspension trainer
+
+| Exercise | 3D figure | Checked against sources | Last review | Model checks | Sources |
+|---|---|---|---|---|---|
+| [Suspension biceps curl](#suspension_biceps_curl) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.acefitness.org/resources/everyone/exercise-library/78/trx-reg-biceps-curl/ "acefitness.org") [2](https://www.trxtraining.com/blogs/news/trx-exercises "trxtraining.com") [3](https://www.trxtraining.com/blogs/news/bodyweight-arm-exercises "trxtraining.com") [4](https://thrivept.net/exercises/suspension-trainer-bicep-curl "thrivept.net") [5](https://gymbox.de/en/suspension-training-biceps/ "gymbox.de") [6](https://www.coretrainingtips.com/trx-workouts-how-to-exercise-biceps/ "coretrainingtips.com") |
+| [Suspension chest press](#suspension_chest_press) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.acefitness.org/resources/everyone/exercise-library/85/trx-reg-chest-press/ "acefitness.org") [2](https://www.trxtraining.com/blogs/news/trx-exercises "trxtraining.com") [3](https://fitnesskar.com/en/exercises/1184-suspender-chest-press "fitnesskar.com") [4](https://redefiningstrength.com/upper-body-bodyweight-moves-10-suspension-trainer-exercises/ "redefiningstrength.com") [5](https://pressbooks.cuny.edu/homefitness/chapter/suspension-trainer-workouts-at-home/ "pressbooks.cuny.edu") [6](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3916913/fullTextXML "ebi.ac.uk") |
+| [Suspension face pull](#suspension_face_pull) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.trxtraining.com/blogs/news/trx-shoulder-exercises "trxtraining.com") [2](https://www.trxtraining.com/blogs/news/bodyweight-arm-exercises "trxtraining.com") [3](https://thrivept.net/exercises/suspension-trainer-face-pull "thrivept.net") [4](https://fitnesskar.com/en/exercises/1224-suspender-face-pull "fitnesskar.com") [5](https://loadmuscle.com/exercises/suspender-face-pull "loadmuscle.com") |
+| [Suspension hamstring curl](#suspension_hamstring_curl) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.acefitness.org/resources/everyone/exercise-library/86/trx-reg-hamstrings-curl/ "acefitness.org") [2](https://www.trxtraining.com/blogs/news/trx-exercises "trxtraining.com") [3](https://thrivept.net/exercises/suspension-trainer-hamstring-curl "thrivept.net") [4](https://fitnesskar.com/en/exercises/1187-suspended-hamstring-curl "fitnesskar.com") [5](https://breakingmuscle.com/5-suspension-trainer-moves-to-build-core-strength/ "breakingmuscle.com") [6](https://pmc.ncbi.nlm.nih.gov/articles/PMC8385437/ "pmc.ncbi.nlm.nih.gov") |
+| [Suspension knee tuck](#suspension_knee_tuck) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://redefiningstrength.com/crunchless-core-exercises-10-suspension-trainer-core-exercises/ "redefiningstrength.com") [2](https://weighttraining.guide/exercises/suspended-jackknife/ "weighttraining.guide") [3](https://breakingmuscle.com/5-suspension-trainer-moves-to-build-core-strength/ "breakingmuscle.com") [4](https://www.trxtraining.com/blogs/news/trx-shoulder-exercises "trxtraining.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC7345922/ "pmc.ncbi.nlm.nih.gov") |
+| [Suspension lunge](#suspension_lunge) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.trxtraining.com/blogs/news/trx-exercises "trxtraining.com") [2](https://liftmanual.com/suspended-split-squat/ "liftmanual.com") [3](https://www.larry.to/exercises/quads/trx-split-squat "larry.to") [4](https://www.bsrphysicaltherapy.com/2018/09/16/bulgarian-split-squat-variations/ "bsrphysicaltherapy.com") [5](https://breakingmuscle.com/5-suspension-trainer-moves-to-build-core-strength/ "breakingmuscle.com") [6](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6709890/fullTextXML "ebi.ac.uk") |
+| [Suspension pike](#suspension_pike) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.trxtraining.com/blogs/news/trx-exercises "trxtraining.com") [2](https://weighttraining.guide/exercises/suspended-pike/ "weighttraining.guide") [3](https://breakingmuscle.com/5-suspension-trainer-moves-to-build-core-strength/ "breakingmuscle.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC7345922/ "pmc.ncbi.nlm.nih.gov") |
+| [Suspension row](#suspension_row) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.acefitness.org/resources/everyone/exercise-library/84/trx-reg-back-row/ "acefitness.org") [2](https://www.trxtraining.com/blogs/news/trx-exercises "trxtraining.com") [3](https://www.trxtraining.com/blogs/news/5-trx-exercises-for-a-stronger-back-2 "trxtraining.com") [4](https://fitnesskar.com/en/exercises/814-suspended-row "fitnesskar.com") [5](https://redefiningstrength.com/upper-body-bodyweight-moves-10-suspension-trainer-exercises/ "redefiningstrength.com") [6](https://pmc.ncbi.nlm.nih.gov/articles/PMC5294946/ "pmc.ncbi.nlm.nih.gov") |
+| [Suspension squat](#suspension_squat) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.trxtraining.com/blogs/news/trx-exercises "trxtraining.com") [2](https://athlemove.com/exercises/trx-squat "athlemove.com") [3](https://fitness-info.si/en/exercises/suspension-squat "fitness-info.si") [4](https://thrivept.net/exercises/suspension-trainer-squat "thrivept.net") [5](https://dan.org/alert-diver/article/suspension-training/ "dan.org") [6](https://mightyfitness.app/exercises/squat-suspension "mightyfitness.app") |
+| [Suspension standing triceps extension](#suspension_standing_triceps_extension) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.acefitness.org/resources/everyone/exercise-library/80/trx-reg-overhead-triceps-extension/ "acefitness.org") [2](https://www.trxtraining.com/blogs/news/trx-exercises "trxtraining.com") [3](https://www.trxtraining.com/blogs/news/bodyweight-arm-exercises "trxtraining.com") [4](https://thrivept.net/exercises/suspension-trainer-tricep-extension "thrivept.net") [5](https://liftmanual.com/suspender-triceps-extension/ "liftmanual.com") [6](https://lifttrackapp.com/exercises/suspension-triceps-extension/ "lifttrackapp.com") |
+| [Suspension T fly](#suspension_t_fly) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.trxtraining.com/blogs/news/trx-shoulder-exercises "trxtraining.com") [2](https://www.trxtraining.com/blogs/news/5-trx-exercises-for-a-stronger-back-2 "trxtraining.com") [3](https://redefiningstrength.com/upper-body-bodyweight-moves-10-suspension-trainer-exercises/ "redefiningstrength.com") |
+| [Suspension Y raise](#suspension_y_raise) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.trxtraining.com/blogs/news/trx-shoulder-exercises "trxtraining.com") [2](https://www.trxtraining.com/blogs/news/5-trx-exercises-for-a-stronger-back-2 "trxtraining.com") [3](https://www.trxtraining.com/blogs/news/trx-exercises "trxtraining.com") [4](https://thrivept.net/exercises/suspension-trainer-y-fly "thrivept.net") [5](https://www.fitfatherproject.com/trx-y-fly-tutorial/ "fitfatherproject.com") [6](https://lifttrackapp.com/exercises/suspension-y-fly/ "lifttrackapp.com") |
+
 ## Bodyweight
 
 | Exercise | 3D figure | Checked against sources | Last review | Model checks | Sources |
@@ -226,18 +253,21 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Archer push-up](#archer_push_up) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment | [1](https://www.nasm.org/resource-center/exercise-library/archer-push-up "nasm.org") [2](https://www.puregym.com/exercises/chest/press-up/archer-push-ups/ "puregym.com") [3](https://www.freeletics.com/en/blog/posts/freeletics-exercises-archer-pushups/ "freeletics.com") [4](https://fitnessvolt.com/archer-pushup/ "fitnessvolt.com") |
 | [Bear crawl](#bear_crawl) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: joint limits, contact with floor and equipment, balance | [1](https://barbend.com/bear-crawl/ "barbend.com") [2](https://experiencelife.lifetime.life/article/break-it-down-the-bear-crawl/ "experiencelife.lifetime.life") [3](https://www.lesmills.com/us/fit-planet/fitness/bear-crawls "lesmills.com") |
 | [Bench dip](#bench_dip) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.strengthlog.com/bench-dip/ "strengthlog.com") [2](https://www.puregym.com/exercises/arms-and-shoulders/tricep-extension/tricep-dips/ "puregym.com") [3](https://weighttraining.guide/exercises/bench-dip/ "weighttraining.guide") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/ "pmc.ncbi.nlm.nih.gov") |
+| [Bench dragon flag](#bench_dragon_flag) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.strengthlog.com/dragon-flag/ "strengthlog.com") [2](https://www.coachweb.com/abs-exercises/8420/dragon-flag "coachweb.com") [3](https://www.ritfitsports.com/blogs/article/how-to-do-dragon-flags-on-a-weight-bench "ritfitsports.com") [4](https://greatist.com/fitness/dragon-flag "greatist.com") |
 | [Bird dog](#bird_dog) | Ready | Sources agree | Needs a second review | All passed | [1](https://www.acefitness.org/resources/everyone/exercise-library/14/bird-dog/ "acefitness.org") [2](https://barbend.com/benefits-of-bird-dogs/ "barbend.com") [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC3838985 "pmc.ncbi.nlm.nih.gov") |
 | [Bodyweight box squat](#box_squat) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: balance | [1](https://www.coachweb.com/leg-exercises/6283/power-up-your-lower-limbs-with-the-box-squat "coachweb.com") [2](https://www.healthline.com/health/box-squats "healthline.com") [3](https://learn.athleanx.com/articles/legs-for-men/how-to-do-box-squats "learn.athleanx.com") |
 | [Bodyweight squat](#bodyweight_squat) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/ "acefitness.org") [2](https://www.strengthlog.com/air-squat/ "strengthlog.com") [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8783452 "pmc.ncbi.nlm.nih.gov") |
 | [Bodyweight step-up](#bodyweight_step_up) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment, balance | [1](https://www.strengthlog.com/step-up/ "strengthlog.com") [2](https://www.puregym.com/exercises/glutes/step-ups/step-up/ "puregym.com") [3](https://www.sussex.ac.uk/sport/documents/7-step-ups.pdf "sussex.ac.uk") [4](https://trainwell.net/exercises/bodyweight-step-up "trainwell.net") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033 "pmc.ncbi.nlm.nih.gov") [6](https://pmc.ncbi.nlm.nih.gov/articles/PMC7112217 "pmc.ncbi.nlm.nih.gov") |
 | [Burpee](#burpee) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment, feet, balance | [1](https://health.clevelandclinic.org/how-to-do-burpee/ "health.clevelandclinic.org") [2](https://www.crossfit.com/essentials/the-burpee "crossfit.com") [3](https://www.onepeloton.com/blog/how-to-do-a-burpee "onepeloton.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11503278/ "pmc.ncbi.nlm.nih.gov") |
 | [Butt lift (bridge)](#butt_lift) | Ready | Sources agree | AI: small fault | All passed | [1](https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/49/glute-bridge "acefitness.org") [2](https://www.sussex.ac.uk/sport/documents/glute-bridge.pdf "sussex.ac.uk") [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6350668 "pmc.ncbi.nlm.nih.gov") |
+| [Chin-up](#chin_up) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/chin-up/ "strengthlog.com") [2](https://weighttraining.guide/exercises/chin-up/ "weighttraining.guide") [3](https://stronglifts.com/pullup/ "stronglifts.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/ "pmc.ncbi.nlm.nih.gov") |
 | [Copenhagen plank](#copenhagen_plank) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: balance, contact with floor and equipment | [1](https://sweat.com/exercises/copenhagen-plank.md "sweat.com") [2](https://e3rehab.com/blog/copenhagenplanks/ "e3rehab.com") [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8486394 "pmc.ncbi.nlm.nih.gov") |
 | [Cossack squat](#cossack_squat) | Ready, small faults | Sources agree | Needs a second review | Failed: feet, balance | [1](https://barbend.com/cossack-squat/ "barbend.com") [2](https://www.strengthlog.com/cossack-squat/ "strengthlog.com") [3](https://www.garagegymreviews.com/cossack-squat "garagegymreviews.com") |
 | [Criss-cross](#criss_cross) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.pilatesanytime.com/exercise-view/5638/video/Pilates-Criss-Cross-by-Sarah-Bertucelli "pilatesanytime.com") [2](https://complete-pilates.co.uk/criss-cross-exercise/ "complete-pilates.co.uk") [3](https://onlinepilatesclasses.com/pilates-exercises/mat-exercises/mat-criss-cross/ "onlinepilatesclasses.com") [4](https://pilatesology.com/pilatesology-encyclopedia-criss-cross "pilatesology.com") [5](https://www.ideafit.com/pilates-exercise-lessons-from-the-lab "ideafit.com") |
 | [Cross-body crunch](#cross_body_crunch) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://sweat.com/exercises/cross-body-crunch "sweat.com") [2](https://fitnessvolt.com/cross-body-crunch/ "fitnessvolt.com") |
 | [Crunch](#crunch) | Ready | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/crunch/ "strengthlog.com") [2](https://weighttraining.guide/exercises/crunch/ "weighttraining.guide") [3](https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/ "acefitness.org") [4](https://pubmed.ncbi.nlm.nih.gov/21088553/ "pubmed.ncbi.nlm.nih.gov") |
 | [Dead bug](#dead_bug) | Ready | Sources agree | Needs a second review | All passed | [1](https://www.nasm.org/resource-center/exercise-library/dead-bug "nasm.org") [2](https://www.sussex.ac.uk/sport/documents/dead-bug.pdf "sussex.ac.uk") [3](https://www.healthline.com/health/exercise-fitness/dead-bug-exercise "healthline.com") [4](https://www.strengthlog.com/dead-bug/ "strengthlog.com") [5](https://pubmed.ncbi.nlm.nih.gov/11689975/ "pubmed.ncbi.nlm.nih.gov") |
+| [Dead hang](#dead_hang) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.liftosaur.com/exercises/bodyweight-dead-hang "liftosaur.com") [2](https://www.physitrack.com/exercise-library/how-to-perform-the-dead-hang-exercise "physitrack.com") [3](https://healthanswers.pfizer.com/physical-activity/strength-muscle/how-to-do-dead-hang "healthanswers.pfizer.com") [4](https://experiencelife.lifetime.life/article/the-benefits-of-the-dead-hang/ "experiencelife.lifetime.life") |
 | [Decline push-up](#decline_push_up) | Ready, small faults | Sources agree | Needs a second review | Failed: joint limits | [1](https://www.nasm.org/resource-center/exercise-library/decline-push-up "nasm.org") [2](https://www.strengthlog.com/decline-push-up/ "strengthlog.com") [3](https://weighttraining.guide/exercises/decline-push-up/ "weighttraining.guide") |
 | [Diamond push-up](#diamond_push_up) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.onepeloton.com/blog/diamond-push-ups "onepeloton.com") [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4732391 "pmc.ncbi.nlm.nih.gov") |
 | [Donkey calf raise](#donkey_calf_raise) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.strengthlog.com/donkey-calf-raises/ "strengthlog.com") [2](https://fitnessvolt.com/donkey-calf-raise/ "fitnessvolt.com") [3](https://gymnation.com/exercise-library/donkey-calf-raise "gymnation.com") |
@@ -251,10 +281,13 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Front leg raise](#front_leg_raise) | Ready | Sources agree | Needs a second review | All passed | [1](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") [2](https://www.jefit.com/exercises/1419/Front-to-Back-Leg-Swings "jefit.com") [3](https://fitnessprogramer.com/exercise/leg-swings-front-to-back/ "fitnessprogramer.com") [4](https://spotebi.com/exercise-guide/forward-leg-swings/ "spotebi.com") |
 | [Glute bridge march](#glute_march) | Ready | Sources agree | Needs a second review | All passed | [1](https://liftosaur.com/exercises/bodyweight-glute-bridge-march "liftosaur.com") [2](https://www.yourhousefitness.com/blog/how-to-do-a-glute-bridge-march "yourhousefitness.com") [3](https://www.craftsbury.com/blog/move-of-the-month-glute-bridge-marching "craftsbury.com") [4](https://gofitify.com/exercises/bodyweight/bridge-marching "gofitify.com") |
 | [Glute kickback](#glute_kickback) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/270/quadruped-bent-knee-hip-extensions/ "acefitness.org") [2](https://www.onepeloton.com/blog/donkey-kicks "onepeloton.com") [3](https://healthline.com/health/fitness-exercise/donkey-kick "healthline.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6350668 "pmc.ncbi.nlm.nih.gov") |
+| [Hanging knee raise](#hanging_knee_raise) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://puregym.com/exercises/abs/hanging-knee-raises "puregym.com") [2](https://www.strengthlog.com/hanging-knee-raise/ "strengthlog.com") [3](https://www.healthline.com/health/fitness/hanging-knee-raises "healthline.com") |
+| [Hanging leg raise](#hanging_leg_raise) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/hanging-leg-raise/ "strengthlog.com") [2](https://weighttraining.guide/exercises/hanging-straight-leg-raise/ "weighttraining.guide") [3](https://barbend.com/hanging-leg-raises/ "barbend.com") |
 | [Hindu push-up](#hindu_push_up) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment | [1](https://spotebi.com/exercise-guide/hindu-push-ups/ "spotebi.com") [2](https://workoutlabs.com/exercise-guide/hindu-judo-push-up-dive-bombers/ "workoutlabs.com") [3](https://elitefts.com/education/exercise-index/hindu-push-ups "elitefts.com") |
 | [Hollow body hold](#hollow_hold) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/hollow-hold/ "strengthlog.com") [2](https://www.hingehealth.com/gb/en/resources/articles/hollow-body-hold/ "hingehealth.com") |
 | [Inchworm](#inchworm) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: joint limits, contact with floor and equipment, balance | [1](https://www.acefitness.org/resources/everyone/exercise-library/254/inchworms/ "acefitness.org") [2](https://www.onepeloton.com/blog/inchworm-exercise "onepeloton.com") [3](https://sweat.com/exercises/inchworm.md "sweat.com") |
 | [Incline push-up](#incline_push_up) | Ready | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/incline-push-up/ "strengthlog.com") [2](https://weighttraining.guide/exercises/incline-push-up/ "weighttraining.guide") [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC9121296 "pmc.ncbi.nlm.nih.gov") |
+| [Inverted row](#inverted_row) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/inverted-row/ "strengthlog.com") [2](https://weighttraining.guide/exercises/inverted-row/ "weighttraining.guide") [3](https://www.puregym.com/exercises/back/rows/inverted-row/ "puregym.com") [4](https://www.coachweb.com/back-exercises/6907/how-to-do-the-inverted-row "coachweb.com") [5](https://www.asep.org/asep/asep/JEPonlineDecember2013_Snarr_Esco.pdf "asep.org") |
 | [Jackknife sit-up (V-up)](#jackknife_sit_up) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/jackknife-sit-up/ "strengthlog.com") [2](https://exercise.com/exercises/v-up "exercise.com") [3](https://www.webmd.com/fitness-exercise/how-to-do-v-ups "webmd.com") [4](https://www.puregym.com/exercises/abs/v-sit-ups/ "puregym.com") [5](https://pubmed.ncbi.nlm.nih.gov/21088553/ "pubmed.ncbi.nlm.nih.gov") |
 | [Jumping jack](#jumping_jack) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.nasm.org/resource-center/exercise-library/jumping-jacks "nasm.org") [2](https://www.puregym.com/exercises/cardio/jumping-jack/jumping-jacks "puregym.com") [3](https://www.healthline.com/health/fitness-exercise/jumping-jacks "healthline.com") |
 | [Knee push-up](#knee_push_up) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.acefitness.org/resources/everyone/exercise-library/13/bent-knee-push-up/ "acefitness.org") [2](https://www.strengthlog.com/kneeling-push-up/ "strengthlog.com") [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC4327800 "pmc.ncbi.nlm.nih.gov") |
@@ -262,6 +295,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Leg lift](#leg_lift) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: balance | [1](https://www.oncolink.org/support/exercise-cancer/strength-exercises/standing-hip-extension "oncolink.org") [2](https://www.hingehealth.com/gb/en/resources/articles/standing-hip-extension/ "hingehealth.com") [3](https://www.healthline.com/health/fitness-exercise/hip-extension "healthline.com") |
 | [Lying straight-leg raise](#lying_leg_raise) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/lying-leg-raise/ "strengthlog.com") [2](https://health.clevelandclinic.org/how-to-do-leg-lifts/ "health.clevelandclinic.org") [3](https://www.onepeloton.com/blog/leg-lifts "onepeloton.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC3082678 "pmc.ncbi.nlm.nih.gov") |
 | [Mountain climber](#mountain_climber) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.healthline.com/health/fitness/what-do-mountain-climbers-work "healthline.com") [2](https://sweat.com/exercises/mountain-climber "sweat.com") [3](https://koreascience.kr/article/JAKO202112354514607.page "koreascience.kr") |
+| [Neutral-grip pull-up](#neutral_grip_pull_up) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/pull-ups-with-a-neutral-grip/ "strengthlog.com") [2](https://legionathletics.com/neutral-grip-pull-up "legionathletics.com") [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/ "pmc.ncbi.nlm.nih.gov") |
 | [Pike push-up](#pike_push_up) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.puregym.com/exercises/chest/press-up/pike-push-ups/ "puregym.com") [2](https://sweat.com/exercises/pike-push-up "sweat.com") [3](https://fitnessvolt.com/pike-push-up/ "fitnessvolt.com") |
 | [Pilates hundred](#pilates_hundred) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.onepeloton.com/blog/pilates-hundred "onepeloton.com") [2](https://www.ideafit.com/wp-content/uploads/files/_archive/112005_pilatesexe.pdf "ideafit.com") [3](https://www.scielo.br/j/rbme/a/tTKbZzWhDXsXmjVMRTBTWVm/?lang=en "scielo.br") |
 | [Pilates roll-up](#pilates_roll_up) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.onepeloton.com/blog/pilates-roll-up "onepeloton.com") [2](https://complete-pilates.co.uk/pilates-roll-up/ "complete-pilates.co.uk") [3](https://www.ideafit.com/wp-content/uploads/files/_archive/112005_pilatesexe.pdf "ideafit.com") |
@@ -269,11 +303,14 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Pilates teaser](#pilates_teaser) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.physitrack.com/exercise-library/how-to-perform-the-pilates-teaser-exercise "physitrack.com") [2](https://www.ideafit.com/wp-content/uploads/files/_archive/112005_pilatesexe.pdf "ideafit.com") [3](https://www.scielo.br/j/rbme/a/tTKbZzWhDXsXmjVMRTBTWVm/?lang=en "scielo.br") |
 | [Pistol squat](#pistol_squat) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.strengthlog.com/pistol-squat/ "strengthlog.com") [2](https://barbend.com/pistol-squat/ "barbend.com") [3](https://www.onepeloton.com/blog/pistol-squat "onepeloton.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC8876880 "pmc.ncbi.nlm.nih.gov") |
 | [Plank shoulder taps](#plank_shoulder_taps) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/plank-with-shoulder-taps/ "strengthlog.com") [2](https://www.onepeloton.com/blog/shoulder-taps "onepeloton.com") [3](https://pubmed.ncbi.nlm.nih.gov/37815235/ "pubmed.ncbi.nlm.nih.gov") |
+| [Pull-up](#pull_up) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.strengthlog.com/pull-up/ "strengthlog.com") [2](https://weighttraining.guide/exercises/pull-up/ "weighttraining.guide") [3](https://stronglifts.com/pullup/ "stronglifts.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC5548150 "pmc.ncbi.nlm.nih.gov") |
 | [Push-up](#push_up) | Ready | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/push-up/ "strengthlog.com") [2](https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/ "acefitness.org") [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13029269/ "pmc.ncbi.nlm.nih.gov") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC4792988/ "pmc.ncbi.nlm.nih.gov") |
+| [Push-up plus](#push_up_plus) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://us.humankinetics.com/blogs/excerpt/push-up-with-plus-exercise "us.humankinetics.com") [2](https://www.rehabhero.ca/exercise/push-up-plus "rehabhero.ca") [3](https://www.yourhousefitness.com/blog/how-to-do-push-up-plus "yourhousefitness.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC4327800 "pmc.ncbi.nlm.nih.gov") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC4968519 "pmc.ncbi.nlm.nih.gov") |
 | [Push-up to side plank](#push_up_to_side_plank) | Ready, small faults | Sources agree | Needs a second review | Failed: contact with floor and equipment, feet, balance | [1](https://sweat.com/exercises/push-up-side-plank "sweat.com") [2](https://loadmuscle.com/exercises/push-up-to-side-plank "loadmuscle.com") |
 | [Reverse crunch](#reverse_crunch) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://weighttraining.guide/exercises/reverse-crunch/ "weighttraining.guide") [2](https://www.puregym.com/exercises/abs/reverse-crunches/ "puregym.com") [3](https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/ "acefitness.org") [4](https://pubmed.ncbi.nlm.nih.gov/16649890/ "pubmed.ncbi.nlm.nih.gov") |
 | [Reverse lunge](#reverse_lunge) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.onepeloton.com/blog/reverse-lunge "onepeloton.com") [2](https://weighttraining.guide/exercises/rear-lunge/ "weighttraining.guide") [3](https://www.mdpi.com/2076-3417/14/24/11480 "mdpi.com") |
 | [Russian twist](#russian_twist) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.onepeloton.com/blog/russian-twist "onepeloton.com") [2](https://www.nasm.org/resource-center/exercise-library/russian-twist "nasm.org") [3](https://barbend.com/russian-twists "barbend.com") |
+| [Scapular pull-up](#scapular_pull_up) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.strengthlog.com/scap-pull-up/ "strengthlog.com") [2](https://workoutlabs.com/exercise-guide/scapulascap-pullspull-ups/ "workoutlabs.com") [3](https://fitnessvolt.com/scapular-pull-ups/ "fitnessvolt.com") |
 | [Seated leg pull-in](#seated_leg_pull_in) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.jefit.com/exercises/342/seated-bench-leg-pull-in "jefit.com") [2](https://workoutlabs.com/exercise-guide/bench-leg-pull-in-knee-up/ "workoutlabs.com") [3](https://fitnessprogramer.com/exercise/seated-bench-leg-pull-in/ "fitnessprogramer.com") [4](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
 | [Single-arm push-up](#single_arm_push_up) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.vitalproteins.com/blogs/fitness/how-to-do-one-arm-push-ups "vitalproteins.com") [2](https://fitnessvolt.com/one-arm-pushup-progression/ "fitnessvolt.com") [3](https://pubmed.ncbi.nlm.nih.gov/16540847/ "pubmed.ncbi.nlm.nih.gov") |
 | [Single-leg hip thrust (floor)](#single_leg_bridge) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/145/glute-bridge-single-leg-progression "acefitness.org") [2](https://www.strengthlog.com/one-legged-glute-bridge/ "strengthlog.com") [3](https://www.sussex.ac.uk/sport/documents/single-leg-hip-bridge.pdf "sussex.ac.uk") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC5534144 "pmc.ncbi.nlm.nih.gov") |
@@ -282,9 +319,11 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Squat thrust](#squat_thrust) | Ready, small faults | Not confirmed by any source | Needs a second review | Failed: contact with floor and equipment, feet, balance | [1](https://www.coachweb.com/bodyweight-exercises/6545/how-to-do-squat-thrusts-because-you-ll-have-to-do-them-at-some-point "coachweb.com") |
 | [Superman](#superman) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.healthline.com/health/fitness/superman-exercise "healthline.com") [2](https://fitnessvolt.com/superman/ "fitnessvolt.com") [3](https://www.acefitness.org/resources/everyone/exercise-library/9/superman/ "acefitness.org") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6165989/ "pmc.ncbi.nlm.nih.gov") |
 | [Toe touchers](#toe_toucher) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.puregym.com/exercises/abs/toe-touches/ "puregym.com") [2](https://kiosk.thegymgroup.com/exercises/abs-and-core-exercises/how-to-do-toe-touches "kiosk.thegymgroup.com") [3](https://www.acefitness.org/resources/everyone/exercise-library/243/vertical-toe-touches/ "acefitness.org") |
+| [Toes-to-bar](#toes_to_bar) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://barbend.com/toes-to-bar/ "barbend.com") [2](https://breakingmuscle.com/toes-to-bar/ "breakingmuscle.com") [3](https://crossfit.com/essentials/the-strict-toes-to-bar "crossfit.com") |
 | [Walking lunge](#bodyweight_walking_lunge) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment, feet, balance | [1](https://www.puregym.com/exercises/legs/quad-exercises/lunges/walking-lunges/ "puregym.com") [2](https://www.onepeloton.com/blog/how-to-do-walking-lunge "onepeloton.com") [3](https://www.healthline.com/health/fitness-exercise/lunges-muscles-worked "healthline.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC8136561/ "pmc.ncbi.nlm.nih.gov") |
 | [Wall sit](#wall_sit) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: balance | [1](https://health.clevelandclinic.org/wall-sits "health.clevelandclinic.org") [2](https://eat-move-save.extension.illinois.edu/move/exercise/wall-sits "eat-move-save.extension.illinois.edu") |
 | [Wide push-up](#wide_push_up) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://puregym.com/exercises/chest/press-up/wide-grip-push-ups "puregym.com") [2](https://www.healthline.com/health/exercise-fitness/wide-pushups "healthline.com") [3](https://www.trainwell.net/exercises/wide-push-up "trainwell.net") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC4792988/ "pmc.ncbi.nlm.nih.gov") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13029269/ "pmc.ncbi.nlm.nih.gov") |
+| [Wide-grip pull-up](#wide_grip_pull_up) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://liftosaur.com/exercises/bodyweight-wide-pull-up "liftosaur.com") [2](https://ca.myprotein.com/blog/training/master-wide-grip-pull-up "ca.myprotein.com") [3](https://www.healthline.com/health/wide-grip-pull-ups "healthline.com") [4](https://stronglifts.com/pullup/ "stronglifts.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/ "pmc.ncbi.nlm.nih.gov") |
 
 ## Yoga and stretching
 
@@ -292,6 +331,8 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 |---|---|---|---|---|---|
 | [90/90 hip switches](#hip_switches) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: joint limits, feet, balance | [1](https://health.clevelandclinic.org/90-90-stretch/ "health.clevelandclinic.org") [2](https://www.onepeloton.com/blog/90-90-stretch "onepeloton.com") [3](https://barbend.com/90-90-stretch/ "barbend.com") [4](https://rehabhero.ca/exercise/9090-hip-switch "rehabhero.ca") |
 | [All-fours quad stretch](#all_fours_quad_stretch) | Ready, small faults | Sources agree | Needs a second review | Failed: joint limits, broad muscles lie close, feet, balance | [1](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") [2](https://www.exercise.com/exercises/quad-stretch-all-fours "exercise.com") [3](https://www.kovofitness.com/exercises/all-fours-quad-stretch "kovofitness.com") |
+| [Ankle circles](#ankle_circles) | Ready, small faults | Sources agree | Needs a second review | Failed: contact with floor and equipment, balance | [1](https://us.physitrack.com/home-exercise-video/ankle-circles-seated "us.physitrack.com") [2](https://www.ummhealth.org/health-library/foot-and-ankle-exercises-ankle-circles "ummhealth.org") [3](https://workoutlabs.com/exercise-guide/seated-ankle-circles-rotations-rolls/ "workoutlabs.com") [4](https://sites.google.com/view/dancefitnessdatabase/exercise-library/ankle-circles "sites.google.com") [5](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
+| [Arm circles](#arm_circles) | Ready | Sources agree | Needs a second review | All passed | [1](https://spotebi.com/exercise-guide/arm-circles/ "spotebi.com") [2](https://workoutlabs.com/exercise-guide/standing-arm-circles/ "workoutlabs.com") [3](https://www.healthline.com/healthy/arm-circle-guide "healthline.com") [4](https://fitnessvolt.com/arm-circles-guide/ "fitnessvolt.com") [5](https://eat-move-save.extension.illinois.edu/move/exercise/standingseated-arm-circles "eat-move-save.extension.illinois.edu") [6](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
 | [Boat pose](#boat_pose) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/full-boat-pose-2/ "yogajournal.com") [2](https://www.yogajournal.com/poses/boat-pose/ "yogajournal.com") [3](https://www.yogabasics.com/asana/upward-boat/ "yogabasics.com") [4](https://yogainternational.com/article/view/boat-pose "yogainternational.com") [5](https://yogauonline.com/yoga-poses/how-to-do-boat-pose/ "yogauonline.com") [6](https://read.qxmd.com/read/37949547/electromyographic-analysis-of-trunk-and-hip-muscles-during-yoga-poses-prescribed-for-treating-chronic-low-back-pain "read.qxmd.com") |
 | [Bound angle pose](#bound_angle) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: see-through | [1](https://www.yogajournal.com/poses/bound-angle-pose/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/bound-angle-pose-tailors-pose/ "yogauonline.com") [3](https://yogauonline.com/yoga-practice-teaching-tips/yoga-practice-tips/peak-pose-baddha-konasana/ "yogauonline.com") [4](https://www.yogabasics.com/asana/bound-angle/ "yogabasics.com") [5](https://www.yogaeasy.com/artikel/bound-angle-pose "yogaeasy.com") |
 | [Bow pose](#bow_pose) | Ready, small faults | Sources agree | Needs a second review | Failed: balance | [1](https://www.yogajournal.com/poses/bow-pose/?scope=anon "yogajournal.com") [2](https://yogauonline.com/yoga-poses/how-to-do-bow-pose-dhanurasana/ "yogauonline.com") [3](https://yogainternational.com/article/view/dhanurasana-arjunas-bow "yogainternational.com") |
@@ -300,6 +341,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Cat-cow](#cat_cow) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://health.clevelandclinic.org/cat-cow-stretch "health.clevelandclinic.org") [2](https://www.acefitness.org/resources/everyone/exercise-library/15/cat-cow/ "acefitness.org") |
 | [Chair pose](#chair_pose) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/chair-pose-2/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/chair-pose/ "yogauonline.com") [3](https://www.yogaeasy.com/artikel/chair-pose "yogaeasy.com") [4](https://health.clevelandclinic.org/yoga-poses-that-can-strengthen-your-core-muscles "health.clevelandclinic.org") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC8391656/ "pmc.ncbi.nlm.nih.gov") |
 | [Child's pose](#childs_pose) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/child-s-pose/ "yogajournal.com") [2](https://health.clevelandclinic.org/childs-pose "health.clevelandclinic.org") |
+| [Chin to chest stretch](#chin_to_chest_stretch) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.healthline.com/health/neck-flexion "healthline.com") [2](https://www.ummhealth.org/health-library/neck-exercises-neck-flex "ummhealth.org") [3](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
 | [Cobra pose](#cobra) | Ready, small faults | Sources agree on the movement, differ on details | AI: no fault | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/cobra-pose-2 "yogajournal.com") [2](https://yogauonline.com/yoga-poses/cobra-pose/ "yogauonline.com") [3](https://www.healthline.com/health/fitness/benefits-of-cobra-pose "healthline.com") |
 | [Corpse pose](#corpse_pose) | Ready, small faults | Sources agree | Needs a second review | Failed: feet | [1](https://www.yogajournal.com/poses/corpse-pose/?scope=anon "yogajournal.com") [2](https://yogainternational.com/article/view/corpse-pose "yogainternational.com") [3](https://webmd.com/fitness-exercise/how-to-corpse-yoga-pose "webmd.com") |
 | [Crescent lunge](#crescent_lunge) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/high-lunge-variation/?scope=anon "yogajournal.com") [2](https://yogainternational.com/article/view/crescent-lunge/ "yogainternational.com") [3](https://www.yogaeasy.com/artikel/crescent-pose-high-lunge "yogaeasy.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC3557154/ "pmc.ncbi.nlm.nih.gov") |
@@ -322,11 +364,14 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Happy baby](#happy_baby) | Ready | Sources agree on the movement, differ on details | AI: small fault | All passed | [1](https://www.yogajournal.com/poses/happy-baby-pose "yogajournal.com") [2](https://yogauonline.com/yoga-poses/happy-baby-pose/ "yogauonline.com") |
 | [Head-to-knee forward bend](#head_to_knee) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: balance, contact with floor and equipment | [1](https://www.yogajournal.com/poses/head-to-knee-forward-bend/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/head-to-knee-pose/ "yogauonline.com") [3](https://www.yogabasics.com/asana/seated-head-to-knee/ "yogabasics.com") [4](https://www.yogaeasy.com/artikel/head-to-knee-pose "yogaeasy.com") |
 | [Hero pose](#hero_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/hero-pose/?scope=anon "yogajournal.com") [2](https://www.yogajournal.com/practice/virasana-pose-explainer/?scope=anon "yogajournal.com") [3](https://yogauonline.com/yoga-poses/hero-pose "yogauonline.com") [4](https://www.yogaeasy.com/artikel/hero-pose "yogaeasy.com") [5](https://www.yogabasics.com/asana/hero/ "yogabasics.com") |
+| [Hug knees to chest](#hug_knees_to_chest) | Ready | Sources agree | Needs a second review | All passed | [1](https://www.columbiadoctors.org/health-library/multimedia/double-knee-chest-stretch-1/ "columbiadoctors.org") [2](https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/exercises-for-healthy-joints/back-pain-exercises/double-knees-to-chest/ "arthritis-uk.org") [3](https://www.southtees.nhs.uk/?p=32072 "southtees.nhs.uk") [4](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
+| [Legs up the wall](#legs_up_the_wall) | Ready, small faults | Sources agree | Needs a second review | Failed: feet, balance | [1](https://www.healthline.com/health/exercise-fitness/legs-up-the-wall "healthline.com") [2](https://www.onepeloton.com/blog/legs-up-the-wall-pose "onepeloton.com") [3](https://health.clevelandclinic.org/benefits-of-legs-up-the-wall "health.clevelandclinic.org") [4](https://gaia.com/article/viparita-karani-legs-wall-pose "gaia.com") |
 | [Lizard](#lizard) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: joint limits, contact with floor and equipment, feet | [1](https://www.yogajournal.com/practice/yoga-for-hip-flexors "yogajournal.com") [2](https://www.yogajournal.com/poses/anatomy/hip-flexors/stretch-tight-hip-flexors/ "yogajournal.com") [3](https://yogainternational.com/article/view/lizard-pose-simple-ways-to-make-it-work-for-you "yogainternational.com") [4](https://www.onepeloton.com/blog/lizard-pose "onepeloton.com") [5](https://www.brettlarkin.com/lizard-pose-utthan-pristhasana/ "brettlarkin.com") [6](https://www.yogapedia.com/yoga-poses/lizard-pose/11/11804 "yogapedia.com") [7](https://jasonyoga.com/2018/03/26/lizard-pose-yoga/ "jasonyoga.com") |
 | [Locust pose](#locust) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: balance | [1](https://www.yogajournal.com/poses/locust-pose/ "yogajournal.com") [2](https://www.yogabasics.com/asana/locust/ "yogabasics.com") [3](https://www.yogaeasy.com/artikel/locust-pose "yogaeasy.com") [4](https://yogauonline.com/yoga-poses/locust-pose/ "yogauonline.com") |
 | [Low lunge](#low_lunge) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: contact with floor and equipment | [1](https://www.yogajournal.com/poses/low-lunge/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/low-lunge-pose/ "yogauonline.com") |
 | [Lying figure-four stretch](#figure_four_stretch) | Ready, small faults | Sources agree | Needs a second review | Failed: joint limits, deformation | [1](https://www.hingehealth.com/gb/en/resources/articles/figure-four/ "hingehealth.com") [2](https://www.thehealthy.com/exercise/figure-4-stretch/ "thehealthy.com") [3](https://www.onepeloton.com/blog/figure-4-stretch "onepeloton.com") [4](https://courses.ecampus.oregonstate.edu/hhs241/seven/flex/Exercises_Flexibility.txt "courses.ecampus.oregonstate.edu") [5](https://us.physitrack.com/home-exercise-video/piriformis-stretch-against-wall "us.physitrack.com") |
 | [Mountain pose](#mountain_pose) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/mountain-pose/ "yogajournal.com") [2](https://health.clevelandclinic.org/mountain-pose "health.clevelandclinic.org") [3](https://www.yogabasics.com/asana/mountain/ "yogabasics.com") [4](https://yogauonline.com/yoga-poses/mountain-pose/ "yogauonline.com") |
+| [One knee to chest](#one_knee_to_chest) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.abw9961 "healthy.kaiserpermanente.org") [2](https://www.columbiadoctors.org/health-library/multimedia/single-knee-chest-stretch-other-leg-straight/ "columbiadoctors.org") [3](https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/exercises-for-healthy-joints/back-pain-exercises/knee-to-chest-single/ "arthritis-uk.org") [4](https://www.southtees.nhs.uk/?p=32072 "southtees.nhs.uk") [5](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
 | [Open book rotation](#open_book) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: joint limits, balance, contact with floor and equipment | [1](https://au.physitrack.com/home-exercise-video/thoracic-rotation-in-side-lying "au.physitrack.com") [2](https://www.physitrack.com/exercise-library/how-to-perform-the-side-lying-thoracic-rotation-exercise "physitrack.com") [3](https://complete-pilates.co.uk/book-openings/ "complete-pilates.co.uk") |
 | [Overhead triceps stretch](#triceps_stretch) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/174/overhead-triceps-stretch "acefitness.org") [2](https://www.healthline.com/health/exercise-fitness/tricep-stretches "healthline.com") [3](https://www.onepeloton.com/blog/tricep-stretches "onepeloton.com") [4](https://medlineplus.gov/ency/imagepages/19488.htm "medlineplus.gov") [5](https://courses.ecampus.oregonstate.edu/hhs241/seven/flex/Exercises_Flexibility.txt "courses.ecampus.oregonstate.edu") [6](https://github.com/yuhonas/free-exercise-db "github.com") |
 | [Pigeon pose](#pigeon_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: deformation, contact with floor and equipment | [1](https://www.yogajournal.com/poses/pigeon-pose/?scope=anon "yogajournal.com") [2](https://yogauonline.com/yoga-poses/pigeon-pose/ "yogauonline.com") [3](https://www.yogabasics.com/asana/one-legged-king-pigeon-version-a/ "yogabasics.com") [4](https://www.yogaeasy.com/artikel/pose-of-the-week-pigeon-pose-or-eka-pada-rajakapotasana "yogaeasy.com") [5](https://health.clevelandclinic.org/hip-opening-stretches "health.clevelandclinic.org") |
@@ -334,6 +379,7 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Plow pose](#plow_pose) | Ready, small faults | Sources agree | Needs a second review | Failed: balance, contact with floor and equipment | [1](https://www.yogajournal.com/poses/plow-pose/?scope=anon "yogajournal.com") [2](https://www.yogabasics.com/asana/plow/ "yogabasics.com") [3](https://www.yogaeasy.com/artikel/plough-pose "yogaeasy.com") [4](https://yogainternational.com/article/view/the-mythology-behind-halasana-plow-pose/ "yogainternational.com") |
 | [Puppy pose](#puppy_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/extended-puppy-pose/ "yogajournal.com") [2](https://yogauonline.com/yoga-practice-teaching-tips/yoga-practice-tips/create-mobility-in-the-upper-body-with-puppy-pose-yoga-2-0 "yogauonline.com") [3](https://yogainternational.com/article/view/puppy-power/ "yogainternational.com") [4](https://yogainternational.com/article/view/three-alternatives-to-downward-facing-dog/ "yogainternational.com") |
 | [Pyramid pose](#pyramid_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: feet | [1](https://www.yogajournal.com/poses/intense-side-stretch-pose/?scope=anon "yogajournal.com") [2](https://yogauonline.com/yoga-poses/intense-side-stretch-pyramid-pose/ "yogauonline.com") [3](https://www.yogaeasy.com/artikel/intense-side-stretch-pose "yogaeasy.com") [4](https://www.yogabasics.com/asana/pyramid/ "yogabasics.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC3557154/ "pmc.ncbi.nlm.nih.gov") |
+| [Quadruped thoracic rotation](#quadruped_thoracic_rotation) | Ready, small faults | Sources agree | Needs a second review | Failed: contact with floor and equipment, balance | [1](https://fitandwell.com/exercise/flexibility/this-one-move-will-open-up-your-chest-and-improve-your-spinal-mobility-according-to-a-personal-trainer "fitandwell.com") [2](https://exercise.com/exercises/quadruped-extension-and-rotation "exercise.com") [3](https://www.physitrack.com/exercise-library/how-to-perform-the-quadruped-thoracic-extension-rotation "physitrack.com") [4](https://www.yourhousefitness.com/blog/how-to-perform-the-quadruped-thoracic-rotation "yourhousefitness.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC3418115 "pmc.ncbi.nlm.nih.gov") |
 | [Raised arms pose](#arms_overhead) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/upward-salute/ "yogajournal.com") [2](https://rte.ie/lifestyle/living/2017/1024/914795-yoga-pose-of-the-month-urdhva-hastasana "rte.ie") [3](https://yogauonline.com/pose-library/yoga-pose-primer-upward-hands-pose-urdvha-hastasana "yogauonline.com") [4](https://www.prathamyoga.com/blog/urdhva-hastasana "prathamyoga.com") [5](https://yogauonline.com/yoga-practice-teaching-tips/yoga-anatomy/dr-ray-long-stabilizing-the-shoulders-in-downward-dog-and-upward-hands-pose/ "yogauonline.com") |
 | [Reclined bound angle pose](#reclined_bound_angle) | Ready, small faults | Sources agree | Needs a second review | Failed: feet | [1](https://www.yogajournal.com/poses/reclining-bound-angle-pose/?scope=anon "yogajournal.com") [2](https://yogauonline.com/yoga-poses/reclining-bound-angle-pose/ "yogauonline.com") |
 | [Reclined hand-to-big-toe pose](#hand_to_big_toe) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/reclining-big-toe-pose/?scope=anon "yogajournal.com") [2](https://www.yogajournal.com/practice/beginners/how-to/for-beginners-supta-padangusthasana/?scope=anon "yogajournal.com") [3](https://yogauonline.com/yoga-poses/reclining-hand-to-toe-pose/ "yogauonline.com") |
@@ -349,11 +395,14 @@ Made by `tools/build.py` from the files in `exercises/`. Do not edit this page; 
 | [Staff pose](#staff_pose) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/staff-pose/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/staff-pose/ "yogauonline.com") [3](https://yogainternational.com/article/view/dandasana-the-staff-pose "yogainternational.com") [4](https://www.yogabasics.com/asana/staff/ "yogabasics.com") [5](https://www.yogaeasy.com/artikel/staff-pose "yogaeasy.com") [6](https://health.clevelandclinic.org/yoga-poses-improve-flexibility "health.clevelandclinic.org") |
 | [Standing forward fold](#forward_fold) | Ready | Sources agree | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/standing-forward-bend/ "yogajournal.com") [2](https://www.yogabasics.com/asana/standing-forward-fold/ "yogabasics.com") [3](https://yogainternational.com/article/view/standing-forward-bend "yogainternational.com") [4](https://yogauonline.com/yoga-poses/standing-forward-bend/ "yogauonline.com") [5](https://www.yogaeasy.com/artikel/standing-forward-bend "yogaeasy.com") [6](https://health.clevelandclinic.org/yoga-for-beginners "health.clevelandclinic.org") |
 | [Standing half forward bend](#half_forward_bend) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/standing-half-forward-bend/ "yogajournal.com") [2](https://www.yogaeasy.com/artikel/half-standing-forward-bend "yogaeasy.com") [3](https://yogainternational.com/article/view/standing-forward-bend/ "yogainternational.com") [4](https://www.yogabasics.com/asana/half-forward-fold/ "yogabasics.com") |
+| [Standing lateral stretch](#standing_lateral_stretch) | Ready | Sources agree | Needs a second review | All passed | [1](https://eat-move-save.extension.illinois.edu/move/exercise/standing-side-stretch "eat-move-save.extension.illinois.edu") [2](https://www.hingehealth.com/resources/articles/side-bend/ "hingehealth.com") [3](https://www.ummhealth.org/health-library/back-exercises-side-bend-stretch "ummhealth.org") [4](https://www.topendsports.com/medicine/stretches/trunk-side.htm "topendsports.com") [5](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
 | [Sun salutation A](#sun_salutation_a) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Made from checked poses | [1](https://www.onepeloton.com/blog/sun-salutations "onepeloton.com") [2](https://practicingashtanga.com/surya-namaskara-a/ "practicingashtanga.com") [3](https://rajyogarishikesh.com/sun-salutation-a-surya-namaskara-a.html "rajyogarishikesh.com") [4](https://pranayoga.co.in/asana/surya-namaskar-a-ashtanga-yoga/ "pranayoga.co.in") [5](https://downunderyoga.com/blog-voices/learning-to-count-ashtanga-led-primary "downunderyoga.com") [6](https://www.yogajournal.com/practice/sun-salutation-surya-namaskar/ "yogajournal.com") |
 | [Thread the needle](#thread_the_needle) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogamatters.com/blogs/pose-library/thread-the-needle-pose-parsva-balasana "yogamatters.com") [2](https://gaia.com/article/thread-needle-pose-parsva-balasana "gaia.com") [3](https://samarpanphysioclinic.com/?p=77449 "samarpanphysioclinic.com") [4](https://www.hingehealth.com/gb/en/resources/articles/thread-the-needle/ "hingehealth.com") [5](https://www.rehabhero.ca/exercise/thread-the-needle "rehabhero.ca") [6](https://us.physitrack.com/home-exercise-video/%2522thread-the-needle%2522-thoracic-rotation "us.physitrack.com") [7](https://www.yogapedia.com/definition/7344/thread-the-needle-pose "yogapedia.com") |
 | [Tree pose](#tree_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/tree-pose-2/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/tree-pose/ "yogauonline.com") |
 | [Triangle pose](#triangle_pose) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: feet | [1](https://www.yogajournal.com/poses/extended-triangle-pose/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/triangle-pose/ "yogauonline.com") [3](https://www.yogaeasy.com/artikel/triangle-pose "yogaeasy.com") [4](https://www.yogabasics.com/asana/triangle/ "yogabasics.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC6134746/ "pmc.ncbi.nlm.nih.gov") |
+| [Upper back stretch](#upper_back_stretch) | Ready, small faults | Sources agree | Needs a second review | All passed | [1](https://www.columbiadoctors.org/health-library/multimedia/lower-neck-upper-back-rhomboid-stretch/ "columbiadoctors.org") [2](https://spotebi.com/exercise-guide/upper-back-stretch/ "spotebi.com") [3](https://patient.info/video/standing-upper-back-stretch "patient.info") [4](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") |
 | [Upward-facing dog](#upward_dog) | Ready | Sources agree on the movement, differ on details | Needs a second review | All passed | [1](https://www.yogajournal.com/poses/upward-facing-dog/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/upward-facing-dog-pose/ "yogauonline.com") |
+| [Wall calf stretch](#calf_stretch_hands_against_wall) | Ready | Sources agree | Needs a second review | All passed | [1](https://www.ummhealth.org/health-library/heel-cord-gastrocnemius-stretch-flexibility "ummhealth.org") [2](https://www.msdmanuals.com/professional/multimedia/video/standing-gastrocnemius-stretch "msdmanuals.com") [3](https://eat-move-save.extension.illinois.edu/move/exercise/wall-calf-stretch "eat-move-save.extension.illinois.edu") [4](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json "raw.githubusercontent.com") [5](https://synapse.koreamed.org/articles/1150845 "synapse.koreamed.org") |
 | [Warrior 1](#warrior_1) | Ready, small faults | Sources agree on the movement, differ on details | Needs a second review | Failed: feet | [1](https://www.yogajournal.com/poses/warrior-i-pose/ "yogajournal.com") [2](https://yogauonline.com/yoga-poses/warrior-i-pose/ "yogauonline.com") [3](https://www.yogaeasy.com/artikel/warrior-1-pose "yogaeasy.com") [4](https://www.yogabasics.com/asana/warrior-i/ "yogabasics.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC8391656/ "pmc.ncbi.nlm.nih.gov") [6](https://pmc.ncbi.nlm.nih.gov/articles/PMC12068463/ "pmc.ncbi.nlm.nih.gov") |
 | [Warrior 2](#warrior_2) | Ready, small faults | Sources agree on the movement, differ on details | AI: small fault | Failed: feet | [1](https://www.yogajournal.com/poses/warrior-ii-pose/ "yogajournal.com") [2](https://www.yogajournal.com/practice/ways-to-practice-warrior-2-pose "yogajournal.com") [3](https://yogainternational.com/article/view/the-five-most-common-alignment-mistakes-in-warrior-ii "yogainternational.com") [4](https://pmc.ncbi.nlm.nih.gov/articles/PMC8391656 "pmc.ncbi.nlm.nih.gov") [5](https://ijspt.scholasticahq.com/article/22499-gluteal-muscle-activation-during-common-yoga-poses "ijspt.scholasticahq.com") |
 | [Warrior 3](#warrior_3) | Ready, small faults | Sources agree | Needs a second review | Failed: feet | [1](https://www.yogajournal.com/poses/warrior-iii-pose/?scope=anon "yogajournal.com") [2](https://yogauonline.com/yoga-poses/warrior-iii-pose/ "yogauonline.com") [3](https://www.yogabasics.com/asana/warrior-iii/ "yogabasics.com") [4](https://www.yogaeasy.com/artikel/warrior-3 "yogaeasy.com") [5](https://pmc.ncbi.nlm.nih.gov/articles/PMC8168988/ "pmc.ncbi.nlm.nih.gov") |
@@ -2119,6 +2168,75 @@ With the bar on the upper back, the figure steps into a lunge with the right foo
 - Sources disagree: Whether the trunk stays upright or leans forward by 10 to 20 degrees.
 - Sources disagree: Whether the feet stand hip width or shoulder width apart at the start.
 
+<a id="barbell_hang_power_clean"></a>
+### Hang power clean
+
+From just above the knees the legs and hips straighten fast and throw the bar up close to the body. The elbows turn under it, and the front of the shoulders catches it in a quarter squat; then the figure stands up.
+
+[See it](https://pr0zak.github.io/flexicon/#barbell_hang_power_clean) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#barbell_hang_power_clean)
+
+- Fault: The anchors and props check fails: when the heels come off the floor the toes slip 10.8 mm for a moment (limit 5), and the figure ends 8.7 mm from where it began (limit 1), so it jumps slightly when the movement repeats.
+- Fault: The feet turn up to 4 degrees while the heels rise.
+- Fault: The bar sinks up to 5 mm into the upper arms when it lies on the shoulders.
+- Fault: The hands turn up to 13 degrees off the bar while the elbows go round.
+- Sources disagree: Where the bar hangs at the start: just above the knees, at mid-thigh, or higher with an upright trunk.
+- Sources disagree: Feet: they stay in place, or move from hip width to shoulder width at the catch.
+
+<a id="barbell_pendlay_row"></a>
+### Pendlay row
+
+Bent forward until the trunk is nearly level, palms facing back. Each row starts with the bar on the floor and ends at the lower chest; the trunk stays still.
+
+[See it](https://pr0zak.github.io/flexicon/#barbell_pendlay_row) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#barbell_pendlay_row)
+
+- Fault: At the start the trunk is about 11 degrees above level.
+- Fault: The hands turn up to 7 degrees off the bar.
+- Fault: No measured (EMG) study is cited for this exercise.
+- Sources disagree: How far the trunk leans: three sources hold it level or nearly so, one 20 to 30 degrees above the floor.
+- Sources disagree: Where the bar meets the body: the base of the chest or the navel.
+- Sources disagree: Foot width: hip width or shoulder width.
+
+<a id="barbell_push_jerk"></a>
+### Push jerk
+
+From the front of the shoulders, a short dip and a hard drive of the legs send the bar up. The body drops under it into a partial squat with straight arms, then stands up.
+
+[See it](https://pr0zak.github.io/flexicon/#barbell_push_jerk) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#barbell_push_jerk)
+
+- Fault: The range of motion check fails: on the way down the forearms turn 1.7 degrees past their range.
+- Fault: The feet turn about 7 degrees on the toes while the heels are up.
+- Fault: At the start the bar is in front of the body instead of resting on the shoulders.
+- Fault: The hands turn up to 13 degrees off the bar.
+- Fault: No measured (EMG) study is cited for this exercise.
+- Sources disagree: Feet: two sources keep them in place, three let them move wider at the catch.
+- Sources disagree: The dip: about a tenth of the body height, or a shallow quarter squat.
+
+<a id="barbell_seated_military_press"></a>
+### Seated barbell military press
+
+Sitting with the back against an upright pad. The bar goes from the top of the chest to straight arms overhead and back.
+
+[See it](https://pr0zak.github.io/flexicon/#barbell_seated_military_press) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#barbell_seated_military_press)
+
+- Fault: At the start the bar is about 3 cm in front of the body instead of resting on the chest.
+- Fault: No measured (EMG) study is cited for this exercise.
+- Sources disagree: Where the bar starts: two sources lower it to the collarbones, one takes it from a rack behind the head first.
+- Sources disagree: Elbows at the top: arms straight, or elbows not locked.
+
+<a id="barbell_snatch_grip_deadlift"></a>
+### Snatch-grip deadlift
+
+The hands hold the bar about twice as far apart as the shoulders. Hips and knees straighten together and lift the bar from the floor to the top of the thighs, then lower it again.
+
+[See it](https://pr0zak.github.io/flexicon/#barbell_snatch_grip_deadlift) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#barbell_snatch_grip_deadlift)
+
+- Fault: The bar sinks up to 2 mm into the shins.
+- Fault: The plates sink 3 mm into the floor at the start.
+- Fault: The hands turn up to 9 degrees off the bar.
+- Fault: No measured (EMG) study is cited for this exercise.
+- Sources disagree: How the grip width is found: twice the shoulder width, or the width that puts the bar at the crease of the hips.
+- Sources disagree: How low the hips start: lower than in an ordinary deadlift, or almost in a full squat.
+
 <a id="sumo_deadlift"></a>
 ### Sumo deadlift
 
@@ -2132,6 +2250,17 @@ The feet stand wide and turned out, and the hands hold the bar between the knees
 - Fault: The hands are 42 cm apart and the feet turn out 35 degrees; lifters in a study averaged 47 cm and 42 degrees.
 - Sources disagree: How wide the feet stand: one guide allows anything up to toes near the plates.
 
+<a id="barbell_underhand_row"></a>
+### Underhand barbell row
+
+Bent forward at the hips with a straight, still back, palms facing forward. The bar is pulled from just below the knees to the navel with the elbows close to the sides.
+
+[See it](https://pr0zak.github.io/flexicon/#barbell_underhand_row) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#barbell_underhand_row)
+
+- Fault: The hands turn up to 2 degrees off the bar.
+- Fault: No measured (EMG) study is cited for this exercise.
+- Sources disagree: How far the trunk leans: from almost level to about 45 degrees above the floor.
+
 <a id="barbell_wide_grip_bench_press"></a>
 ### Wide-grip barbell bench press
 
@@ -2144,6 +2273,19 @@ Lying on a flat bench with the hands 81 cm apart, the figure lowers the bar to t
 - Fault: At the top the elbows stop at 165 degrees and the hands turn up to 13 degrees off the bar.
 - Sources disagree: Where the bar touches: the middle, the upper or the lower chest.
 - Sources disagree: How wide the grip is: from about 5 cm outside the usual grip to 81 cm between the hands.
+
+<a id="barbell_z_press"></a>
+### Z press
+
+Sitting on the floor with straight legs apart and an upright trunk. The bar goes from the front of the shoulders to straight arms overhead and back.
+
+[See it](https://pr0zak.github.io/flexicon/#barbell_z_press) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#barbell_z_press)
+
+- Fault: At the start the bar is about 3 cm in front of the body instead of resting on the shoulders.
+- Fault: The hands turn up to 6 degrees off the bar.
+- Fault: No measured (EMG) study is cited for this exercise.
+- Sources disagree: Legs: together, or the feet 60 to 90 cm apart.
+- Sources disagree: Trunk: three sources keep it upright, one expects a slight lean back.
 
 <a id="kettlebell_clean_and_press"></a>
 ### Double kettlebell clean and press
@@ -2261,6 +2403,18 @@ The kettlebell rests at the right shoulder. The knees and hips bend a little wit
 - Sources disagree: One kettlebell in one source, two in others.
 - Sources disagree: The muscles are named by one site only.
 
+<a id="kettlebell_renegade_row"></a>
+### Kettlebell renegade row
+
+A high plank with a hand on each of two kettlebells and the feet wide. One hand pulls its kettlebell to the side of the trunk and sets it down, then the other; hips and trunk stay square to the floor.
+
+[See it](https://pr0zak.github.io/flexicon/#kettlebell_renegade_row) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#kettlebell_renegade_row)
+
+- Fault: The balance check fails because it does not count the hands on the kettlebells as support. The centre of mass is 675 mm in front of the feet.
+- Fault: The kettlebells sink 2 mm into the floor.
+- Fault: No measured (EMG) study is cited for this exercise.
+- Sources disagree: Foot width: slightly wider than the hips, or wide.
+
 <a id="kettlebell_romanian_deadlift"></a>
 ### Kettlebell Romanian deadlift
 
@@ -2272,6 +2426,19 @@ From standing, the hips go back while the knees keep a slight bend. The kettlebe
 - Fault: The trunk goes down to 10 degrees above level; the sources give no angle.
 - Fault: The ball stays 2 to 5 cm in front of the legs.
 - Fault: The measured (EMG) study used a barbell.
+
+<a id="kettlebell_seated_press"></a>
+### Kettlebell seated overhead press
+
+Sitting upright on a flat bench with a kettlebell in front of each shoulder. Both go up to straight arms and come back under control.
+
+[See it](https://pr0zak.github.io/flexicon/#kettlebell_seated_press) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#kettlebell_seated_press)
+
+- Fault: The trunk leans about 9 degrees forward.
+- Fault: The kettlebells sink up to 2 mm into the forearms.
+- Fault: No measured (EMG) study is cited for this exercise.
+- Sources disagree: One kettlebell or two.
+- Sources disagree: The seat: a bench, a chair, or the floor with the legs spread.
 
 <a id="kettlebell_suitcase_carry"></a>
 ### Kettlebell suitcase carry
@@ -2376,6 +2543,18 @@ Bent forward at the hips with the left hand on the left thigh, the right hand pu
 - Sources disagree: Support for the free hand: a bench, the thigh, or none.
 - Sources disagree: Whether the pull goes to the stomach or to the ribs.
 - Sources disagree: Feet side by side, or one foot ahead.
+
+<a id="kettlebell_military_press"></a>
+### Two-arm kettlebell military press
+
+Standing with a kettlebell in front of each shoulder. Both are pressed to straight arms without help from the legs, the palms turning forward on the way, and come back.
+
+[See it](https://pr0zak.github.io/flexicon/#kettlebell_military_press) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#kettlebell_military_press)
+
+- Fault: The kettlebells sink up to 1 mm into the forearms.
+- Fault: No measured (EMG) study is cited for this exercise.
+- Sources disagree: Foot width: about shoulder width or slightly wider.
+- Sources disagree: Trunk: one source leans into the weights as they pass the head, others keep it upright.
 
 <a id="band_curl"></a>
 ### Band curl
@@ -2630,6 +2809,172 @@ In a half squat with a mini loop band just above the ankles. Short steps forward
 - Sources disagree: Some pages use the name for a walk to the side.
 - Sources disagree: The band is just above the ankles, at the knees or round the feet.
 
+<a id="suspension_biceps_curl"></a>
+### Suspension biceps curl
+
+Leaning back from the straps in one straight line, the arms straight in front of the shoulders and the palms up. Only the elbows bend: the hands come to the sides of the head and the body rises with them.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_biceps_curl) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_biceps_curl)
+
+- Fault: No source gives the angle of the body in degrees. Here it starts 30° from upright.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 404 mm behind the feet.
+- Fault: No measured (EMG) study of this exercise was opened.
+- Sources disagree: Whether the upper arms are held at the height of the chest or of the shoulders.
+- Sources disagree: Whether the feet stand side by side, as here, or one in front of the other.
+
+<a id="suspension_chest_press"></a>
+### Suspension chest press
+
+Leaning forward with the anchor behind, in one straight line on the balls of the feet, the arms straight in front of the chest. The elbows bend until the chest is between the hands, then the arms press the body away.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_chest_press) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_chest_press)
+
+- Fault: No source gives the angle of the body in degrees. Here it starts 27° from upright.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 400 mm in front of the feet.
+- Fault: The webbing of the handles passes the forearms with only 1 mm between them.
+- Fault: The measured (EMG) study that was opened is about a level push-up with the hands in the straps, not this leaning press.
+- Sources disagree: Whether the palms face the floor, as here, or each other.
+- Sources disagree: How far the elbows go out to the sides.
+- Sources disagree: Whether the feet are together, side by side or one in front of the other.
+- Sources disagree: How long the straps are: fully lengthened, half length or down to mid-calf.
+
+<a id="suspension_face_pull"></a>
+### Suspension face pull
+
+Leaning back from the straps in one straight line, the arms straight and the palms down. The hands pull towards the face with the elbows high and wide until they are beside the head, then the arms straighten again.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_face_pull) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_face_pull)
+
+- Fault: No source gives the angle of the body in degrees. Here it starts 28° from upright.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 365 mm behind the feet.
+- Fault: No measured (EMG) study of this exercise was opened.
+- Sources disagree: How long the straps are: fully lengthened, half length or fully shortened.
+
+<a id="suspension_hamstring_curl"></a>
+### Suspension hamstring curl
+
+Lying on the back with the heels in the loops under the anchor, the hips lifted and the legs straight. The knees bend and the heels come towards the hips, which stay up, then the legs straighten again.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_hamstring_curl) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_hamstring_curl)
+
+- Fault: No source gives the angle of the knees at the end. Here they bend to 91°.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 56 mm from the upper back towards the feet.
+- Sources disagree: Whether the toes are pulled towards the shins, as here, or pointed.
+- Sources disagree: How long the straps are: down to mid-calf or longer.
+- Sources disagree: Whether the hips are fully lifted at the start or only a little off the floor.
+
+<a id="suspension_knee_tuck"></a>
+### Suspension knee tuck
+
+In a straight plank on the hands with both feet in the loops behind. Both knees come in towards the chest, then the legs straighten again.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_knee_tuck) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_knee_tuck)
+
+- Fault: No source gives the angle of the knees at the end. Here they bend to 55°.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 359 mm from the hands towards the feet.
+
+<a id="suspension_lunge"></a>
+### Suspension lunge
+
+Standing on the right leg with the left foot behind in the loop, the anchor behind the body. The right knee and hip bend until the left knee is just above the floor, then the right leg pushes up again.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_lunge) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_lunge)
+
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 106 mm behind the front foot.
+- Sources disagree: How high the loop hangs: from the middle of the calf to 60% of the length of the leg.
+- Sources disagree: Whether the rear knee is straight or bent at the start.
+- Sources disagree: Whether the trunk is upright or leans a little forward.
+
+<a id="suspension_pike"></a>
+### Suspension pike
+
+In a straight plank on the hands with both feet in the loops behind. The hips rise as high as they go and the feet come towards the hands while the arms and legs stay straight, then the body sinks back to the plank.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_pike) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_pike)
+
+- Fault: No source gives the angle of the hips at the top. Here it is 75°.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 363 mm from the hands towards the feet.
+- Sources disagree: Whether the body rests on the hands, as here, or on the forearms.
+
+<a id="suspension_row"></a>
+### Suspension row
+
+Leaning back from the straps in one straight line, the arms straight and the palms facing each other. The elbows bend close to the body and the chest comes up to the handles, then the arms straighten again.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_row) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_row)
+
+- Fault: No source gives the angle of the body in degrees. Here it starts 36° from upright.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 475 mm behind the feet.
+- Sources disagree: How long the straps are: fully shortened or half length.
+- Sources disagree: Whether the feet stand side by side, as here, or one in front of the other.
+
+<a id="suspension_squat"></a>
+### Suspension squat
+
+Standing in front of the anchor with the handles at chest height and the elbows bent. The hips go back and down until the thighs are level while the arms reach forward along the straps, then the legs push up again.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_squat) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_squat)
+
+- Fault: No source gives the angle of the trunk at the bottom. Here it is 31° from upright.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 85 mm behind the feet.
+- Fault: No measured (EMG) study of this exercise was opened.
+- Sources disagree: Whether the elbows are bent at the start, as here, or the arms are straight throughout.
+- Sources disagree: Whether the feet stand at shoulder width or closer together.
+
+<a id="suspension_standing_triceps_extension"></a>
+### Suspension standing triceps extension
+
+Leaning forward with the anchor behind, in one straight line, the arms straight and above the head. Only the elbows bend: the head comes between the hands. Then the arms straighten and push the body back up.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_standing_triceps_extension) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_standing_triceps_extension)
+
+- Fault: No source gives the angle of the body in degrees. Here it starts 22° from upright.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 397 mm in front of the feet.
+- Fault: No measured (EMG) study of this exercise was opened.
+- Sources disagree: How high the arms are: above the head, as here, or straight forward at the height of the eyes.
+- Sources disagree: Whether the palms face the floor, as here, or each other.
+
+<a id="suspension_t_fly"></a>
+### Suspension T fly
+
+Leaning back from the straps in one straight line, the arms straight in front and the hands together. The arms open out to the sides into a T and lift the body towards upright, then they close again.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_t_fly) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_t_fly)
+
+- Fault: No source gives the angle of the body in degrees. Here it starts 32° from upright.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 424 mm behind the feet.
+- Fault: No measured (EMG) study of this exercise was opened.
+- Fault: Only two publishers describe this exercise.
+- Fault: The palms turn from down to forward as the arms open. One source says overhand; the others do not give the turn.
+- Sources disagree: Whether the elbows are slightly bent, as here, or straight.
+- Sources disagree: How long the straps are: half length or down to mid-calf.
+
+<a id="suspension_y_raise"></a>
+### Suspension Y raise
+
+Leaning back a little from the straps in one straight line, the arms straight in front. The straight arms rise up and out into a Y and lift the body towards upright, then it sinks back.
+
+[See it](https://pr0zak.github.io/flexicon/#suspension_y_raise) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#suspension_y_raise)
+
+- Fault: No source gives the angle of the body in degrees. Here it starts 17° from upright.
+- Fault: The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.
+- Fault: The balance check fails: it does not count the straps as support and finds the weight up to 211 mm behind the feet.
+- Fault: No measured (EMG) study of this exercise was opened.
+- Fault: The palms face each other at the start and turn forward at the top, so that the handles stay square to the straps. Two sources keep the thumbs up or the palms facing each other.
+- Sources disagree: Which muscle does most of the work: the rear shoulder in most sources, the latissimus dorsi in one.
+- Sources disagree: How long the straps are: from fully shortened to down to mid-calf.
+
 <a id="three_quarter_sit_up"></a>
 ### 3/4 sit-up
 
@@ -2694,6 +3039,19 @@ The hands rest on the front edge of a bench behind the body, the legs reach forw
 - Fault: The little fingers sink 9 mm into the bench.
 - Sources disagree: How deep to go: upper arms level, elbows at about 90 degrees, or as far as is comfortable.
 - Sources disagree: Hands at shoulder width or just outside the hips.
+
+<a id="bench_dragon_flag"></a>
+### Bench dragon flag
+
+On the back on a bench, the hands holding its edge behind the head. The body is one straight line on the shoulders, legs nearly upright, and sinks slowly until it is just above the bench, then rises again.
+
+[See it](https://pr0zak.github.io/flexicon/#bench_dragon_flag) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#bench_dragon_flag)
+
+- Fault: The balance check fails: it puts the weight 341 mm off the support, for it does not count the pull of the hands on the end of the bench.
+- Fault: The bench presses up to 4 mm into the upper back and the hands.
+- Fault: The hands slide up to 3 mm on the end of the bench.
+- Fault: At the top the body rises to about 62 degrees, not nearly upright, and the upper back is rounded there.
+- Sources disagree: Where the hands hold: behind the head, the sides of the bench by the ears, or a post.
 
 <a id="bird_dog"></a>
 ### Bird dog
@@ -2771,6 +3129,18 @@ Lying on the back with the feet flat. The hips rise until knees, hips and should
 
 - Nothing open.
 
+<a id="chin_up"></a>
+### Chin-up
+
+Hanging from a high bar with straight arms, palms facing the body, hands at shoulder width. The arms pull the body up until the chin is over the bar, then lower it until they are straight again.
+
+[See it](https://pr0zak.github.io/flexicon/#chin_up) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#chin_up)
+
+- Fault: The bar presses up to 5.5 mm into the hands.
+- Fault: The hands slide up to 4 mm along the bar and turn up to 2 degrees on it.
+- Sources disagree: Hands at shoulder width in three sources, closer together in the steps of one catalogue.
+- Sources disagree: The lower back straight, or a little arched.
+
 <a id="copenhagen_plank"></a>
 ### Copenhagen plank
 
@@ -2840,6 +3210,17 @@ Lying on the back with the arms straight up and the knees bent over the hips. On
 [See it](https://pr0zak.github.io/flexicon/#dead_bug) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#dead_bug)
 
 - Nothing open.
+
+<a id="dead_hang"></a>
+### Dead hang
+
+Hanging still from a high bar with straight arms, palms facing forward, hands at shoulder width, feet clear of the floor. The shoulders start up by the ears, are drawn down a little, and stay there.
+
+[See it](https://pr0zak.github.io/flexicon/#dead_hang) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#dead_hang)
+
+- Fault: The bar presses up to 5.5 mm into the hands.
+- Sources disagree: Shoulders drawn slightly down in the sources used here; a fully relaxed hang is also done.
+- Sources disagree: The lists of muscles differ widely.
 
 <a id="decline_push_up"></a>
 ### Decline push-up
@@ -2979,6 +3360,28 @@ On hands and knees. One bent leg lifts behind until the thigh is level, then the
 
 - Sources disagree: Change legs every repetition, or finish one side first.
 
+<a id="hanging_knee_raise"></a>
+### Hanging knee raise
+
+Hanging from a high bar with straight arms. Both knees bend and rise together until the thighs are level and the knees are at a right angle, then the legs go back down until they are straight.
+
+[See it](https://pr0zak.github.io/flexicon/#hanging_knee_raise) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#hanging_knee_raise)
+
+- Fault: The bar presses up to 5.5 mm into the hands.
+- Sources disagree: How high: thighs level, or the knees as far towards the chest as they go.
+- Sources disagree: At the bottom the knees are straight in one source and still bent in another.
+
+<a id="hanging_leg_raise"></a>
+### Hanging leg raise
+
+Hanging from a high bar with straight arms. Both legs rise together, straight, until they are level with the floor, then go back down until they hang straight.
+
+[See it](https://pr0zak.github.io/flexicon/#hanging_leg_raise) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#hanging_leg_raise)
+
+- Fault: The bar presses up to 5.5 mm into the hands.
+- Fault: The hands turn up to 2 degrees on the bar.
+- Sources disagree: How high: legs level, or as high as they go.
+
 <a id="hindu_push_up"></a>
 ### Hindu push-up
 
@@ -3025,6 +3428,20 @@ The hands are on a bench a little wider than the shoulders, the feet on the floo
 [See it](https://pr0zak.github.io/flexicon/#incline_push_up) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#incline_push_up)
 
 - Nothing open.
+
+<a id="inverted_row"></a>
+### Inverted row
+
+Face up under a bar at hip height, heels on the floor, body in one straight line, palms facing the feet. The arms pull the chest to the bar, then straighten.
+
+[See it](https://pr0zak.github.io/flexicon/#inverted_row) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#inverted_row)
+
+- Fault: The bar presses up to 5.7 mm into the hands.
+- Fault: The hands slide up to 6 mm along the bar.
+- Fault: The heels move up to 4 mm on the floor.
+- Fault: At the top the bar meets the lower part of the chest.
+- Sources disagree: How high the bar is: from just out of reach when lying down to waist height.
+- Sources disagree: Legs straight, or knees bent with flat feet as the easier version.
 
 <a id="jackknife_sit_up"></a>
 ### Jackknife sit-up (V-up)
@@ -3105,6 +3522,16 @@ A plank on straight arms. One knee drives towards the chest and the leg goes bac
 - Sources disagree: Slow single steps or a running switch of both legs: the sources describe both.
 - Sources disagree: One source names only the abdominal muscles; another adds shoulders, chest, hips and legs.
 
+<a id="neutral_grip_pull_up"></a>
+### Neutral-grip pull-up
+
+Hanging with straight arms from two parallel handles, palms facing each other, hands at about shoulder width. The arms pull the body up until the chin is above the hands, then lower it until they are straight again.
+
+[See it](https://pr0zak.github.io/flexicon/#neutral_grip_pull_up) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#neutral_grip_pull_up)
+
+- Fault: The bars press up to 7.5 mm into the hands.
+- Fault: The hands slide up to 3 mm along the bar.
+
 <a id="pike_push_up"></a>
 ### Pike push-up
 
@@ -3178,6 +3605,19 @@ A plank on straight arms. One hand leaves the floor, touches the front of the op
 - Fault: The feet are about 34 cm apart; the sources give no distance.
 - Sources disagree: One source names only the abdominal muscles; another adds shoulders, triceps, thighs and glutes.
 
+<a id="pull_up"></a>
+### Pull-up
+
+Hanging from a high bar with straight arms, palms facing forward, hands a little wider than the shoulders. The arms pull the body up until the chin is over the bar, then lower it until they are straight again.
+
+[See it](https://pr0zak.github.io/flexicon/#pull_up) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#pull_up)
+
+- Fault: The bar presses up to 5.7 mm into the hands.
+- Fault: The hands slide up to 7 mm along the bar and turn up to 3 degrees on it.
+- Sources disagree: How far the trunk leans back: from a straight, upright line to about 30 degrees with an arched lower back in the steps of one catalogue.
+- Sources disagree: Grip from about shoulder width to clearly wider.
+- Sources disagree: The top: chin over the bar, or the upper chest to the bar.
+
 <a id="push_up"></a>
 ### Push-up
 
@@ -3187,6 +3627,18 @@ Face down on the hands and the balls of the feet, body straight. The elbows bend
 
 - Sources disagree: Hands at shoulder width in two sources, slightly wider in a third.
 - Sources disagree: One source lets the elbows flare outward; tucked elbows are described as a variation for the triceps.
+
+<a id="push_up_plus"></a>
+### Push-up plus
+
+A push-up with one more part at the top: with the arms straight the shoulder blades slide apart and the upper body rises a little more, then sinks back before the next push-up.
+
+[See it](https://pr0zak.github.io/flexicon/#push_up_plus) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#push_up_plus)
+
+- Fault: The hands slide up to 9 mm and turn up to 4 degrees on the floor.
+- Fault: The chest presses up to 6 mm into the floor at the bottom.
+- Sources disagree: The upper back stays flat in two sources and rounds a little in one study.
+- Sources disagree: Hands from under the shoulders to one and a half times shoulder width.
 
 <a id="push_up_to_side_plank"></a>
 ### Push-up to side plank
@@ -3240,6 +3692,18 @@ Sitting on the floor, leaning back, knees bent and feet on the floor, the hands 
 - Fault: No measured (EMG) study of the version without a weight was found.
 - Sources disagree: Feet on the floor, or lifted for a harder version.
 - Sources disagree: Knees bent, or legs extended.
+
+<a id="scapular_pull_up"></a>
+### Scapular pull-up
+
+Hanging from a high bar with straight arms, palms facing forward. Only the shoulder blades move: they are drawn down and back, the body rises a few centimetres, and then it sinks back into the hang.
+
+[See it](https://pr0zak.github.io/flexicon/#scapular_pull_up) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#scapular_pull_up)
+
+- Fault: The bar presses up to 5.5 mm into the hands.
+- Fault: The hands turn up to 3 degrees on the bar.
+- Sources disagree: Which muscle does most of the work: the trapezius, the latissimus, or the rotator cuff and the forearm.
+- Sources disagree: Grip from shoulder width to clearly wider.
 
 <a id="seated_leg_pull_in"></a>
 ### Seated leg pull-in
@@ -3335,6 +3799,19 @@ Lying on the back with the legs straight up. Head, shoulders and upper back come
 - Sources disagree: Where the arms start: overhead, pointing up beside the legs (as here), or with the hands on the thighs.
 - Sources disagree: How long the top is held: a short pause, or 5 to 10 seconds.
 
+<a id="toes_to_bar"></a>
+### Toes-to-bar
+
+Hanging from a high bar with straight arms, without swinging. The straight legs rise together, the hips fold and the lower back rounds until the toes touch the bar between the hands, then the legs go back down.
+
+[See it](https://pr0zak.github.io/flexicon/#toes_to_bar) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#toes_to_bar)
+
+- Fault: The bar presses up to 5.5 mm into the hands.
+- Fault: The hands slide up to 3 mm along the bar.
+- Fault: Only the strict version, without swinging, is shown.
+- Sources disagree: Knees straight, or slightly bent.
+- Sources disagree: Two of the sources mostly describe the version with a swing; the figure does the one without.
+
 <a id="bodyweight_walking_lunge"></a>
 ### Walking lunge
 
@@ -3374,6 +3851,19 @@ A push-up with the hands clearly wider than the shoulders. The elbows bend out t
 - Sources disagree: One source straightens the arms at the top, another keeps a slight bend.
 - Sources disagree: One source stops when the chest is just below elbow height, two go to the floor or nearly.
 
+<a id="wide_grip_pull_up"></a>
+### Wide-grip pull-up
+
+Hanging from a high bar with straight arms spread in a wide Y, palms facing forward. The elbows come down towards the sides until the chin is over the bar, then the arms straighten again.
+
+[See it](https://pr0zak.github.io/flexicon/#wide_grip_pull_up) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#wide_grip_pull_up)
+
+- Fault: The bar presses up to 5.5 mm into the hands.
+- Fault: The hands slide up to 5 mm along the bar and turn up to 5 degrees on it.
+- Fault: The bar is straight, so the hands lean 14 degrees outwards on it.
+- Sources disagree: How wide: from slightly outside the shoulders to arms 30 to 45 degrees off the line of the body.
+- Sources disagree: One source advises against a wide grip because the movement is shorter and the elbows flare.
+
 <a id="hip_switches"></a>
 ### 90/90 hip switches
 
@@ -3401,6 +3891,28 @@ On hands and knees, the right foot lifts and the right hand takes the ankle behi
 - Fault: The right chest muscle lies 8.0% on its neighbours at one moment; the limit is 7%.
 - Fault: The right hand is up to 6 mm from the ankle it holds at the start of the hold, and on it at the deepest point.
 - Sources disagree: The sources do not say plainly whether the right knee stays on the floor; in the figure it is lifted.
+
+<a id="ankle_circles"></a>
+### Ankle circles
+
+Sitting on a bench with the right leg held out straight. Only the right foot moves: it draws two circles each way.
+
+[See it](https://pr0zak.github.io/flexicon/#ankle_circles) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#ankle_circles)
+
+- Fault: Balance: the centre of mass is up to 303 mm behind the only point the check counts as support; the figure sits on the bench.
+- Fault: The left thigh presses 8.5 mm into the bench; the limit is 8 mm.
+- Sources disagree: The leg is held out straight, rests on a towel, is crossed over the other, or keeps its toes on the floor; one source stands and holds a support.
+- Sources disagree: The sources name only the calves.
+
+<a id="arm_circles"></a>
+### Arm circles
+
+Standing with both arms straight out to the sides. The hands draw small circles from the shoulders, two forward and two backward.
+
+[See it](https://pr0zak.github.io/flexicon/#arm_circles) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#arm_circles)
+
+- Sources disagree: Some keep the circles about 30 cm wide, as here; others let them grow.
+- Sources disagree: One source adds the chest to the muscles.
 
 <a id="boat_pose"></a>
 ### Boat pose
@@ -3489,6 +4001,17 @@ From hands and knees the hips sink back to the heels, forehead down, arms forwar
 [See it](https://pr0zak.github.io/flexicon/#childs_pose) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#childs_pose)
 
 - Fault: The hips sit slightly above the heels.
+
+<a id="chin_to_chest_stretch"></a>
+### Chin to chest stretch
+
+Sitting cross-legged with both hands behind the head and the elbows pointing forward. The chin moves to the chest; the trunk stays upright.
+
+[See it](https://pr0zak.github.io/flexicon/#chin_to_chest_stretch) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#chin_to_chest_stretch)
+
+- Fault: The hands lie side by side on the back of the head and are not clasped; they overlap by up to 8 mm.
+- Sources disagree: Both hands are behind the head, one hand is, or the arms hang.
+- Sources disagree: The body sits on the floor or on a chair, or stands.
 
 <a id="cobra"></a>
 ### Cobra pose
@@ -3754,6 +4277,31 @@ From kneeling tall with the knees together and the feet apart, the hips sink bet
 - Sources disagree: One source points the toes straight back, one angles the big toes slightly in.
 - Sources disagree: One source sits back onto the heels; the others sit between the feet.
 
+<a id="hug_knees_to_chest"></a>
+### Hug knees to chest
+
+Lying on the back with bent knees. Both knees come up together, a hand takes each shin below the knee, and the arms draw the knees towards the chest.
+
+[See it](https://pr0zak.github.io/flexicon/#hug_knees_to_chest) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#hug_knees_to_chest)
+
+- Sources disagree: The hands go on the shins, on the knees or behind the thighs; one source wants the arms under the knees, not over them.
+- Sources disagree: The knees come up together or one after the other.
+
+<a id="legs_up_the_wall"></a>
+### Legs up the wall
+
+Sitting with one side close to a wall, then turning onto the back while the legs swing up. The back lies flat and the legs rest against the wall.
+
+[See it](https://pr0zak.github.io/flexicon/#legs_up_the_wall) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#legs_up_the_wall)
+
+- Fault: Balance: the check finds the centre of mass up to 207 mm outside the contact points while the figure turns; it does not count the back and arms on the floor.
+- Fault: In the sitting start the right foot stands 65 mm further out than the check allows for its support; the limit is 50 mm.
+- Fault: The left hand turns about 6 degrees as it comes to rest on the floor.
+- Fault: The hips stay a little away from the wall, so the legs lean against it at the heels only.
+- Sources disagree: The hips touch the wall or stay a few inches away from it.
+- Sources disagree: Some put a blanket or bolster under the hips; others lie flat, as here.
+- Sources disagree: Only one source names the muscles that are stretched.
+
 <a id="lizard"></a>
 ### Lizard
 
@@ -3814,6 +4362,19 @@ Standing with the feet hip-width apart. The shoulders draw back and down, the ar
 
 - Sources disagree: Feet together, or hip-width apart as here.
 - Sources disagree: Whether the tailbone is tucked slightly or left as it is.
+
+<a id="one_knee_to_chest"></a>
+### One knee to chest
+
+Lying on the back with the left leg straight. The right knee comes up, both hands take the thigh from behind, just above the knee, and draw it towards the chest.
+
+[See it](https://pr0zak.github.io/flexicon/#one_knee_to_chest) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#one_knee_to_chest)
+
+- Fault: The fingers of the left hand press up to 13 mm into the thigh.
+- Fault: The hands lie side by side behind the thigh and are not clasped.
+- Sources disagree: The other leg is straight on the floor, as here, or bent with the foot flat.
+- Sources disagree: One source draws the knee up with one hand.
+- Sources disagree: One source also lists the hamstrings.
 
 <a id="open_book"></a>
 ### Open book rotation
@@ -3910,6 +4471,21 @@ The right foot is in front, the left behind and turned out, both legs almost str
 - Sources disagree: How far apart the feet stand: from about 60 cm to 120 cm.
 - Sources disagree: How far the back foot turns out: one source gives 30 to 45 degrees, another has the toes point forward.
 - Sources disagree: Whether the back stays long or rounds until the forehead meets the leg.
+
+<a id="quadruped_thoracic_rotation"></a>
+### Quadruped thoracic rotation
+
+On hands and knees with the right hand behind the head. The right elbow goes down towards the left arm, then up towards the ceiling; the upper back and the head turn with it, the hips stay.
+
+[See it](https://pr0zak.github.io/flexicon/#quadruped_thoracic_rotation) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#quadruped_thoracic_rotation)
+
+- Fault: Balance: the centre of mass is up to 24 mm outside the left hand and the knees, to the right.
+- Fault: The left hand moves up to 5.7 mm on the floor; the limit is 5 mm.
+- Fault: The sources keep the back level; here the chest rises when the elbow goes up and sinks a little when it goes down.
+- Fault: The right hand stays up to 25 mm off the head at the start and with the elbow up.
+- Sources disagree: The hand is behind the head, at the ear or on the lower back.
+- Sources disagree: A study that measured the rotation sat people back on their heels, on the forearms; the instructions keep the hips above the knees.
+- Sources disagree: The sources name the muscles without a side; the sides shown are a reading.
 
 <a id="arms_overhead"></a>
 ### Raised arms pose
@@ -4084,6 +4660,15 @@ From the standing forward fold, the trunk lifts until it is level with a long ba
 - Fault: The palms stay about 3 cm off the shins.
 - Sources disagree: Where the hands go: the floor or blocks beside the feet, the shins as here, or the thighs.
 
+<a id="standing_lateral_stretch"></a>
+### Standing lateral stretch
+
+Standing with the left hand on the hip and the right arm overhead. The trunk bends straight to the left; hips and feet stay.
+
+[See it](https://pr0zak.github.io/flexicon/#standing_lateral_stretch) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#standing_lateral_stretch)
+
+- Sources disagree: The raised arm is straight, has its hand behind the head or is held by the other hand; in one version both hands slide down the legs.
+
 <a id="sun_salutation_a"></a>
 ### Sun salutation A
 
@@ -4136,6 +4721,17 @@ Feet wide apart, both legs straight. The trunk tips sideways over the right leg,
 - Sources disagree: How far the back foot turns in: from slightly to 45 degrees.
 - Sources disagree: Whether the hips stay square to the side or the back hip rolls forward.
 
+<a id="upper_back_stretch"></a>
+### Upper back stretch
+
+Standing with one hand laid over the other. The arms reach straight forward at shoulder height, the shoulder blades part, the upper back rounds and the head drops.
+
+[See it](https://pr0zak.github.io/flexicon/#upper_back_stretch) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#upper_back_stretch)
+
+- Fault: One hand lies over the other; the fingers are not clasped.
+- Sources disagree: Two sources drop the head; the others do not mention it.
+- Sources disagree: One source keeps the back straight while the shoulders round.
+
 <a id="upward_dog"></a>
 ### Upward-facing dog
 
@@ -4145,6 +4741,16 @@ Lying face down with the hands beside the lower ribs. The arms straighten and th
 
 - Sources disagree: One source lists the buttocks as working, the other wants them released. They are shown as steadying.
 - Sources disagree: One source builds the pose in stages with blocks under the hands; the figure goes straight up.
+
+<a id="calf_stretch_hands_against_wall"></a>
+### Wall calf stretch
+
+Standing with both palms on a wall, the right foot in front and the left behind. The right knee bends and the hips move towards the wall; the left knee stays straight and the left heel on the floor.
+
+[See it](https://pr0zak.github.io/flexicon/#calf_stretch_hands_against_wall) · [Give feedback](https://pr0zak.github.io/flexicon/?flag=1#calf_stretch_hands_against_wall)
+
+- Sources disagree: The trunk leans in line with the back leg or stays more upright.
+- Sources disagree: The back foot points at the wall; in a study its toes turn in.
 
 <a id="warrior_1"></a>
 ### Warrior 1
@@ -4221,4 +4827,4 @@ A long lunge with the right foot outside the right hand and the left leg straigh
 
 Exercises that have no 3D figure, no check and no sources here yet. [Ask for one first](https://github.com/Pr0zak/flexicon/issues/new?template=request.yml), or make it.
 
-2-to-1 Landing, 90/90 Hamstring, Abdominals Stretch Variation Four, Abdominals Stretch Variation One, Abdominals Stretch Variation Three, Abdominals Stretch Variation Two, Alternating Barbell Forward Lunges, Alternating Deltoid Raise, Ankle Circles, Anti Gravity Press, Arc Trainer, Arm Circles, Assault Bike, Assisted Pistol Squat, B-stance Back Extension, B-Stance Hip Thrust, Back Extension, Backpack Curls, Backpack Row, Backstroke Swim, Band Assisted Pull-Up, Band Internal Rotation Endurance Test, Band Seated Pulldown, Band Shoulder Dislocates, Band Single Arm Lateral Raise, Banded Ankle Dorsiflexion Mobilization, Banded Eccentric Tibialis Raise, Barbell Banded Back Squat, Barbell Behind The Back 30 Degree Shrug, Barbell Box Squats, Barbell Clean and Jerk, Barbell Clean And Press, Barbell Front Rack Step Up Knee Drive, Barbell Hack Squat, Barbell High Incline Bench Press, Barbell Muscle Snatch, Barbell Power Snatch, Barbell Rear Delt Row, Barbell Snatch, Barbell Spinal Jefferson Curl, Barbell Step Up Knee Drive, Barbell Wrist Curl, Battle Ropes, Bayesian Curl, Behind-the-Neck Press, Belt Squat, Bench Dragon Flag, Bent Knee Soleus Raise, Bent-Knee Hip Raise, Body Saw, Body Tricep Press, Body-Up, Bodyweight Alternating Reverse Lunges, Bodyweight Deadlift, Bodyweight Hip Abduction, Bodyweight Spinal Jefferson Curl, Bodyweight Squat to Stand, Bottoms Up, Bounds, Box Jump, Bradford Press, Breaststroke Swim, Broad Jump, Broomstick Pass Throughs, Butt-Ups, Butterfly Swim, Cable 30 Degree Shrug, Cable Bar Curl, Cable Bar Face Pull, Cable Bar Pushdown, Cable Bar Reverse Grip Curl, Cable Bench Chest Fly, Cable Bench Press, Cable Bench Straight Leg Kickback, Cable Chest Press, Cable Crossover Rear Delt Fly, Cable Decline Bench Press, Cable External Rotation, Cable Front Raise, Cable High-to-Low Fly, Cable Hip Abduction, Cable Incline Bench Press, Cable Kickback, Cable Low Single Arm Lateral Raise, Cable Low-to-High Fly, Cable Overhead Press, Cable Overhead Straight Bar Extensions, Cable Overhead Tricep Press, Cable Pallof Press, Cable Pec Fly, Cable Pull Through, Cable Rope Face Pulls, Cable Rope Hammer Curl, Cable Rope Kneeling Face Pull, Cable Rope Overhead Tricep Extension, Cable Rope Pullover, Cable Rope Pushdown, Cable Rope Upright Row, Cable Row Bar Standing Row, Cable Seated Rope Face Pull, Cable Seated Single Arm Row, Cable Side Bend, Cable Single Arm High Row Bench Supported, Cable Single Arm Neutral Grip Row, Cable Single Arm Rear Delt Row, Cable Single Arm Rope Pushdown, Cable Single Arm Underhand Grip Row, Cable Single Leg Laying Leg Curl, Cable Standing Low To High Wood Chopper, Cable Standing Single Arm Chest Press, Cable Supinating Row, Cable Tricep Kickback, Cable Upright Row, Cable Wood Chopper, Cable Wrist Curl, Calf Press, Calf Stretch Elbows Against Wall, Calf Stretch Hands Against Wall, Captain's Chair Knee Raise, Chest-Supported T-Bar Row, Chin To Chest Stretch, Chin-Up, Clock Push-Up, Close-Grip Barbell Curl, Close-Grip Push-Up off of a Dumbbell, Cocoons, Controlled Forearm Pronation Supination, Cow Face Pose, Cross Body Cable Tricep Extension, Crunch - Hands Overhead, Crunch - Legs On Exercise Ball, Cuban Press, Dead Bug Weighted, Dead Hang, Decline Barbell Bench Press, Decline Crunch, Decline Machine Chest Press, Decline Oblique Crunch, Decline Reverse Crunch, Decline Sit-Up, Deficit Barbell Romanian Deadlift, Deficit Deadlift, Deficit Dumbbell Romanian Deadlift, Deficit Reverse Lunge, Devil Press, Dip Bar Knee Raise, Dips - Triceps Version, Dumbbell Alternate Bicep Curl, Dumbbell Back Extension, Dumbbell Bench Press with Neutral Grip, Dumbbell Cross Body Romanian Deadlift, Dumbbell Decline Crunch Behind Head, Dumbbell Feet Elevated Glute Bridge, Dumbbell Figure Four Heels Elevated Hip Thrust, Dumbbell Front Squat (Tempo), Dumbbell Goblet Bulgarian Split Squat, Dumbbell Heels Elevated Hip Thrust, Dumbbell Incline Row, Dumbbell Lying One-Arm Rear Lateral Raise, Dumbbell Lying Pronation, Dumbbell Lying Supination, Dumbbell Prone Incline Curl, Dumbbell Raise, Dumbbell Rear Lunge, Dumbbell Seated Full Lateral Raise, Dumbbell Seated One-Leg Calf Raise, Dumbbell Shoulder Press, Dumbbell Skullcrusher, Dumbbell Spinal Jefferson Curl, Dumbbell Squat To A Bench, Dumbbell Standing Single Arm Hammer Curl, Dumbbell Superman, Dumbbell Tricep Extension -Pronated Grip, Dynamic Back Stretch, Dynamic Chest Stretch, Eccentric Calf Lowers, Eccentric Nordic Assisted, Elbow Circles, Elbows Back, Elliptical, External Rotation, EZ Bar Curl, EZ Bar Preacher Curl, EZ Bar Reverse Preacher Curl, EZ Bar Skullcrusher, EZ Bar Upright Row, Farmer Walk, Flat Bench Leg Pull-In, Flat Bench Lying Leg Raise, Floor Glute-Ham Raise, Foot Assisted Pull-Up, Freehand Jump Squat, Freestyle Swim, Frog Rock Backs, Frog Sit-Ups, Front Incline Dumbbell Raise, Front Raise and Pullover, Front-Foot-Elevated Split Squat, Glute Kickback Machine, Goblet Squat Prying Hold, Gorilla Chin/Crunch, Groin and Back Stretch, Groiners, Half Kneeling Hip Flexor Rock, Hammer Grip Incline DB Bench Press, Hammer Strength High Row, Hammer Strength Iso-Lateral Row, Hammer Strength Single Arm High Row, Hammer Strength Single Arm Iso Lateral Row, Hamstring Curl, Handstand Push-Ups, Hang Clean, Hang Power Clean, Hang Snatch, Hanging Knee Raises, Hanging Leg Raise, Hanging Pike, Heel and Toe Walks, Heel Elevated Dumbbell Front Squat, High Knees Running, Hiking, Hip Circles (prone), Hip Hinge Drill, Hip Hinge Speed Romanian Deadlift, Hug Knees To Chest, Hyperextensions With No Hyperextension Bench, Incline Dumbbell Bench With Palms Facing In, Incline Dumbbell Flyes - With A Twist, Incline Hammer Curls, Incline Inner Biceps Curl, Incline Machine Chest Press, Incline Push-Up Close-Grip, Incline Push-Up Depth Jump, Incline Push-Up Medium, Incline Push-Up Reverse Grip, Incline Push-Up Wide, Incline Treadmill Walk, Indoor Cycling (Spin Bike), Inverted Row, Iron Cross, Iron Crosses (stretch), Isometric Neck Exercise - Front And Back, Isometric Neck Exercise - Sides, Isometric Wipers, Janda Sit-Up, JM Press, Jump Rope, Kettlebell Alternating Curtsy Lunge, Kettlebell Assisted Bulgarian Split Squat, Kettlebell Bench Press, Kettlebell Calf Raise, Kettlebell Front Raise, Kettlebell Goblet Curl, Kettlebell Incline Bench Press, Kettlebell Renegade Rows, Kettlebell Row, Kettlebell Row (Single), Kettlebell Seated Overhead Press, Kettlebell Shrug, Kettlebell Spinal Jefferson Curl, Kettlebell Walking Lunges, Knee Across The Body, Knee Circles, Knee Flexion Extension Range of Motion, Knee to Wall Ankle Dorsiflexion Test, Kneeling Cable Crunch, Kneeling Forearm Stretch, Kneeling Hip Flexor, Kroc Row, L-Sit Hold Parallel Bars, L-Sit Pull-Up, Landmine Press, Landmine T Bar Rows, Lat Pulldown, Leaning Cable Lateral Raise, Leg Pull-In, Leg Swings (Front to Back), Leg-Up Hamstring Stretch, Legs Up the Wall, Lever Incline Single Arm Chest Press, Lever Lateral Wide Pulldown, Lever Lying Chest Press Plate Loaded, Lever Romanian Deadlift Plate Loaded, Loaded Wrist Extensor Eccentric, Loaded Wrist Flexor Eccentric, Looking At Ceiling, Lower Back Curl, Lunge Sprint, Lying Cambered Barbell Row, Lying Leg Curl, Lying One-Arm Lateral Raise, Lying Rear Delt Raise, Lying Supine Dumbbell Curl, Machine 45 Degree Back Extension, Machine 45 Degree Single Leg Press, Machine Assisted Pull Up, Machine Back Extension, Machine Cable V Bar Push Downs, Machine Chest Press, Machine Crunch, Machine Dips, Machine Goblet Sissy Squat, Machine Hack Squat, Machine Hip Abduction, Machine Hip Adduction, Machine Hip Thrust, Machine Horizontal Leg Press, Machine Lat Pullover, Machine Lateral Raise, Machine Leg Extension, Machine Leg Press, Machine Neutral Row, Machine Pec Fly, Machine Plate Loaded Front Military Press, Machine Plate Loaded Leg Extension, Machine Plate Loaded T Bar Row, Machine Preacher Curl, Machine Pulldown, Machine Seated Cable Row, Machine Seated Calf Raise, Machine Single Leg Extension, Machine Tricep Extension, Machine Underhand Row, Meadows Row, Medicine Ball Throw, Middle Back Shrug, Middle Back Stretch, Muscle Up, Narrow Pulldown, Natural Glute Ham Raise, Neck Curl, Neck Extension, Neutral-Grip Lat Pulldown, Neutral-Grip Pull-Up, Oblique Crunches, Oblique Crunches - On The Floor, One Arm Against Wall, One Arm Dumbbell Preacher Curl, One Arm Pronated Dumbbell Triceps Extension, One Arm Supinated Dumbbell Triceps Extension, One Half Locust, One Knee To Chest, One-Arm Incline Lateral Raise, One-Arm Side Laterals, Overhead Hold with Load, Overhead Stretch, Pallof Press, Palms-Down Dumbbell Wrist Curl Over A Bench, Palms-Up Dumbbell Wrist Curl Over A Bench, Parallel Bar Support Hold, Pause Squat, Pelvic Tilt Into Bridge, Pendlay Row, Pendulum Squat / V-Squat, Pilates Mermaid, Pilates Swan, Pinwheel Curl, Plate Forward Lunge, Plate Front Raise, Plate Pinch, Plie Dumbbell Squat, Plyometric Kettlebell Push-Up, Plyometric Push-Up Test, Pogo Hops, Power Clean - no overhead press, Power Partials, Preacher Hammer Dumbbell Curl, Press Sit-Up, Prone Manual Hamstring, Prone Y T Raises, Prying Goblet Squat, Pullups, Push Jerk, Push-Up Plus, Push-Ups - Close Triceps Position, Push-Ups With Feet Elevated, Pushups (Close and Wide Hand Positions), Quadruped Thoracic Rotation, Rear Leg Raises, Reverse Flyes, Reverse Flyes With External Rotation, Reverse Hack Squat, Reverse Hyperextension, Reverse Lunge with Torso Rotation, Reverse Pec Deck, Reverse-Grip Barbell Bench Press, Reverse-Grip Tricep Pushdown, RKC Plank, Rolling Like a Ball, Roman Chair 45 Degree Side Bend, Romanian Deadlift Hamstring Sweeps, Scapular Pull-Up, Scissor Kick, Seal Row, Seated Arnold Press, Seated Barbell Military Press, Seated Bent-Over One-Arm Dumbbell Triceps Extension, Seated Bent-Over Two-Arm Dumbbell Triceps Extension, Seated Calf Stretch, Seated Chin Tuck Neck Retraction, Seated Dumbbell French Press, Seated Dumbbell Inner Biceps Curl, Seated Floor Hamstring Stretch, Seated Hip Rotation Range Test, Seated Lateral Neck Flexion Hold, Seated Leg Curl, Seated Leg Tucks, Seated One-Arm Dumbbell Palms-Down Wrist Curl, Seated One-Arm Dumbbell Palms-Up Wrist Curl, Seated Overhead Stretch, Seated Pelvic Tilt Anterior Posterior, Seated Shoulder Rolls Scapular Retraction, Seated Single Leg Curl, Seated Spinal Twist, Seated Thoracic Extension Chest Opener, Seated Wrist Extensor Stretch, Seated Wrist Flexor Stretch, See-Saw Press (Alternating Side Press), Selectorized Overhead Press Machine, Selectorized Torso Rotation Machine, Shadow Boxing, Shoulder Circles, Shoulder Raise, Side Jackknife, Side Laterals to Front Raise, Side Leg Raises, Side Lying Groin Stretch, Side Plank Lateral Raise, Side Wrist Pull, Side-Lying Floor Stretch, Single Dumbbell Raise, Single Leg Balance, Single Leg Balance Reach, Single Leg Bound, Single Leg Glute Bridge, Single Leg Hop, Single Legged Romanian Deadlifts, Single-Arm Cable Fly, Single-Arm Dumbbell Press, Single-Arm Landmine Press, Single-Arm Landmine Row, Single-Arm Lat Pulldown, Single-Arm Overhead Cable Extension, Single-Arm Romanian Deadlift, Single-Arm Skullcrusher, Single-Leg Barbell Squat (Low Box), Single-Leg Dumbbell Romanian Deadlift (Deficit), Single-Leg Hip Thrust, Single-Leg Press, Single-Leg Slider Leg Curl, Single-Leg Standing Calf Raise, Single-Leg Step-Down, Sissy Squat, Sit Squats, Skater Bound, Ski Erg, Sled Pull, Sled Push/Pull, Slider Adductor Slide, Smith Machine Bench Press, Smith Machine Bent-Over Row, Smith Machine Bulgarian Split Squat, Smith Machine Calf Raise, Smith Machine Close Grip Bench Press, Smith Machine Decline Bench Press, Smith Machine Front Squat, Smith Machine Incline Bench Press, Smith Machine Seated Overhead Press, Smith Machine Single Arm Shoulder Press Seated Side On, Smith Machine Squat, Smith Machine Standing Shrugs, Smith Machine Sumo Romanian Deadlift, Snap Down Landing, Snatch Pull, Snatch-Grip Deadlift, Snatch-Grip High Pull, Spell Caster, Spider Crawl, Split Jerk, Split Squat Isometric Hold, Split Squat with Dumbbells, Squat to Calf Raise, Stability Ball Feet Elevated Push-Up, Stability Ball Leg Curl, Stair Climber, Standing Alternating Dumbbell Press, Standing Bent-Over One-Arm Dumbbell Triceps Extension, Standing Bent-Over Two-Arm Dumbbell Triceps Extension, Standing Cable Hip Abduction, Standing Calf Raise (Machine), Standing Calf Raise Machine Shrug, Standing Concentration Curl, Standing Dumbbell Straight-Arm Front Delt Raise Above Head, Standing Dumbbell Twist, Standing High-to-Low Cable Chop, Standing Hip Circles, Standing Hip Flexors, Standing Inner-Biceps Curl, Standing Lateral Stretch, Standing One-Arm Dumbbell Curl Over Incline Bench, Standing One-Arm Dumbbell Triceps Extension, Standing Palm-In One-Arm Dumbbell Press, Standing Pelvic Tilt, Standing Soleus And Achilles Stretch, Standing Toe Touches, Standing Towel Triceps Extension, Standing Wall Shoulder Opening Stretch, Steady-State Rowing Machine, Step-up with Knee Raise, Stomach Vacuum, Straight Bar Bench Mid Row, Straight-Arm Lat Pulldown, Suitcase Carry, Supine Overhead Shoulder Flexion Test, Suspension Assisted Hip Hinge, Suspension Assisted Jump Squat, Suspension Assisted Lateral Lunge, Suspension Assisted Reverse Lunge, Suspension Assisted Single Leg Hinge, Suspension Assisted Single Leg Squat, Suspension Atomic Push-Up, Suspension Biceps Curl, Suspension Body Saw, Suspension Burpee, Suspension Chest Fly, Suspension Chest Press, Suspension Chest Stretch, Suspension Clock Press, Suspension Crossing Balance Lunge, Suspension Face Pull, Suspension Feet Elevated Push-Up, Suspension Half Kneeling Hip Flexor Stretch, Suspension Hamstring Curl, Suspension Hamstring Stretch, Suspension High Plank, Suspension Hip Press, Suspension I Raise, Suspension Inverted Biceps Curl, Suspension Inverted Row, Suspension Inverted Shoulder Press, Suspension Knee Tuck, Suspension Kneeling Rollout, Suspension Kneeling Triceps Extension, Suspension Lunge, Suspension Mountain Climber, Suspension Pike, Suspension Power Pull, Suspension Resisted Rotation, Suspension Reverse Biceps Curl, Suspension Row, Suspension Shoulder Scarecrow, Suspension Side Plank, Suspension Single Arm Biceps Curl, Suspension Single Arm Chest Press, Suspension Single Arm Row, Suspension Single Leg Chest Press, Suspension Split Fly, Suspension Sprinter Start, Suspension Squat, Suspension Squat Row, Suspension Standing Triceps Extension, Suspension T Fly, Suspension W Fly, Suspension Y Raise, Swim Kick Drill, Swim Pull Drill, The Straddle, Thomas Test Hip Extension, Thoracic Extension over Foam Roller, Tibialis Raise, Timed Side Hop Test, Toes-to-Bar, Towel Doorframe Row, Towel Hang, Towel Isometric Curls, Towel Slide Leg Curl, Trap Bar Carry, Trap Bar Deadlift, Trap Bar Shrug, Treadmill Run, Tricep Side Stretch, Tuck Crunch, Tuck Jump, Two Arm Kettlebell Military Press, Underhand Barbell Row, Upper Back Stretch, Upper Back-Leg Grab, Upright Stationary Bike, Upward Stretch, V-Bar Pullup, VersaClimber, Vertical Jump, Vertical Swing, Walking Knee Hugs, Walking Lunge with Twist, Wall Ball, Weighted Parallel Bar Straight Leg Raise, Weighted Pull Ups, Wide-Grip Barbell Curl, Wide-Grip Lat Pulldown, Wide-Grip Pull-Up, Wide-Grip Rear Pull-Up, Wide-Grip Seated Cable Row, Wind Sprints, Windmills, Wrist Circles, Wrist Roller, Yates Row, Z Press, Zercher Squat, Zottman Preacher Curl.
+2-to-1 Landing, 90/90 Hamstring, Abdominals Stretch Variation Four, Abdominals Stretch Variation One, Abdominals Stretch Variation Three, Abdominals Stretch Variation Two, Alternating Barbell Forward Lunges, Alternating Deltoid Raise, Anti Gravity Press, Arc Trainer, Assault Bike, Assisted Pistol Squat, B-stance Back Extension, B-Stance Hip Thrust, Back Extension, Backpack Curls, Backpack Row, Backstroke Swim, Band Assisted Pull-Up, Band Internal Rotation Endurance Test, Band Seated Pulldown, Band Shoulder Dislocates, Band Single Arm Lateral Raise, Banded Ankle Dorsiflexion Mobilization, Banded Eccentric Tibialis Raise, Barbell Banded Back Squat, Barbell Behind The Back 30 Degree Shrug, Barbell Box Squats, Barbell Clean and Jerk, Barbell Clean And Press, Barbell Front Rack Step Up Knee Drive, Barbell Hack Squat, Barbell High Incline Bench Press, Barbell Muscle Snatch, Barbell Power Snatch, Barbell Rear Delt Row, Barbell Snatch, Barbell Spinal Jefferson Curl, Barbell Step Up Knee Drive, Barbell Wrist Curl, Battle Ropes, Bayesian Curl, Behind-the-Neck Press, Belt Squat, Bent Knee Soleus Raise, Bent-Knee Hip Raise, Body Saw, Body Tricep Press, Body-Up, Bodyweight Alternating Reverse Lunges, Bodyweight Deadlift, Bodyweight Hip Abduction, Bodyweight Spinal Jefferson Curl, Bodyweight Squat to Stand, Bottoms Up, Bounds, Box Jump, Bradford Press, Breaststroke Swim, Broad Jump, Broomstick Pass Throughs, Butt-Ups, Butterfly Swim, Cable 30 Degree Shrug, Cable Bar Curl, Cable Bar Face Pull, Cable Bar Pushdown, Cable Bar Reverse Grip Curl, Cable Bench Chest Fly, Cable Bench Press, Cable Bench Straight Leg Kickback, Cable Chest Press, Cable Crossover Rear Delt Fly, Cable Decline Bench Press, Cable External Rotation, Cable Front Raise, Cable High-to-Low Fly, Cable Hip Abduction, Cable Incline Bench Press, Cable Kickback, Cable Low Single Arm Lateral Raise, Cable Low-to-High Fly, Cable Overhead Press, Cable Overhead Straight Bar Extensions, Cable Overhead Tricep Press, Cable Pallof Press, Cable Pec Fly, Cable Pull Through, Cable Rope Face Pulls, Cable Rope Hammer Curl, Cable Rope Kneeling Face Pull, Cable Rope Overhead Tricep Extension, Cable Rope Pullover, Cable Rope Pushdown, Cable Rope Upright Row, Cable Row Bar Standing Row, Cable Seated Rope Face Pull, Cable Seated Single Arm Row, Cable Side Bend, Cable Single Arm High Row Bench Supported, Cable Single Arm Neutral Grip Row, Cable Single Arm Rear Delt Row, Cable Single Arm Rope Pushdown, Cable Single Arm Underhand Grip Row, Cable Single Leg Laying Leg Curl, Cable Standing Low To High Wood Chopper, Cable Standing Single Arm Chest Press, Cable Supinating Row, Cable Tricep Kickback, Cable Upright Row, Cable Wood Chopper, Cable Wrist Curl, Calf Press, Calf Stretch Elbows Against Wall, Captain's Chair Knee Raise, Chest-Supported T-Bar Row, Clock Push-Up, Close-Grip Barbell Curl, Close-Grip Push-Up off of a Dumbbell, Cocoons, Controlled Forearm Pronation Supination, Cow Face Pose, Cross Body Cable Tricep Extension, Crunch - Hands Overhead, Crunch - Legs On Exercise Ball, Cuban Press, Dead Bug Weighted, Decline Barbell Bench Press, Decline Crunch, Decline Machine Chest Press, Decline Oblique Crunch, Decline Reverse Crunch, Decline Sit-Up, Deficit Barbell Romanian Deadlift, Deficit Deadlift, Deficit Dumbbell Romanian Deadlift, Deficit Reverse Lunge, Devil Press, Dip Bar Knee Raise, Dips - Triceps Version, Dumbbell Alternate Bicep Curl, Dumbbell Back Extension, Dumbbell Bench Press with Neutral Grip, Dumbbell Cross Body Romanian Deadlift, Dumbbell Decline Crunch Behind Head, Dumbbell Feet Elevated Glute Bridge, Dumbbell Figure Four Heels Elevated Hip Thrust, Dumbbell Front Squat (Tempo), Dumbbell Goblet Bulgarian Split Squat, Dumbbell Heels Elevated Hip Thrust, Dumbbell Incline Row, Dumbbell Lying One-Arm Rear Lateral Raise, Dumbbell Lying Pronation, Dumbbell Lying Supination, Dumbbell Prone Incline Curl, Dumbbell Raise, Dumbbell Rear Lunge, Dumbbell Seated Full Lateral Raise, Dumbbell Seated One-Leg Calf Raise, Dumbbell Shoulder Press, Dumbbell Skullcrusher, Dumbbell Spinal Jefferson Curl, Dumbbell Squat To A Bench, Dumbbell Standing Single Arm Hammer Curl, Dumbbell Superman, Dumbbell Tricep Extension -Pronated Grip, Dynamic Back Stretch, Dynamic Chest Stretch, Eccentric Calf Lowers, Eccentric Nordic Assisted, Elbow Circles, Elbows Back, Elliptical, External Rotation, EZ Bar Curl, EZ Bar Preacher Curl, EZ Bar Reverse Preacher Curl, EZ Bar Skullcrusher, EZ Bar Upright Row, Farmer Walk, Flat Bench Leg Pull-In, Flat Bench Lying Leg Raise, Floor Glute-Ham Raise, Foot Assisted Pull-Up, Freehand Jump Squat, Freestyle Swim, Frog Rock Backs, Frog Sit-Ups, Front Incline Dumbbell Raise, Front Raise and Pullover, Front-Foot-Elevated Split Squat, Glute Kickback Machine, Goblet Squat Prying Hold, Gorilla Chin/Crunch, Groin and Back Stretch, Groiners, Half Kneeling Hip Flexor Rock, Hammer Grip Incline DB Bench Press, Hammer Strength High Row, Hammer Strength Iso-Lateral Row, Hammer Strength Single Arm High Row, Hammer Strength Single Arm Iso Lateral Row, Hamstring Curl, Handstand Push-Ups, Hang Clean, Hang Snatch, Hanging Pike, Heel and Toe Walks, Heel Elevated Dumbbell Front Squat, High Knees Running, Hiking, Hip Circles (prone), Hip Hinge Drill, Hip Hinge Speed Romanian Deadlift, Hyperextensions With No Hyperextension Bench, Incline Dumbbell Bench With Palms Facing In, Incline Dumbbell Flyes - With A Twist, Incline Hammer Curls, Incline Inner Biceps Curl, Incline Machine Chest Press, Incline Push-Up Close-Grip, Incline Push-Up Depth Jump, Incline Push-Up Medium, Incline Push-Up Reverse Grip, Incline Push-Up Wide, Incline Treadmill Walk, Indoor Cycling (Spin Bike), Iron Cross, Iron Crosses (stretch), Isometric Neck Exercise - Front And Back, Isometric Neck Exercise - Sides, Isometric Wipers, Janda Sit-Up, JM Press, Jump Rope, Kettlebell Alternating Curtsy Lunge, Kettlebell Assisted Bulgarian Split Squat, Kettlebell Bench Press, Kettlebell Calf Raise, Kettlebell Front Raise, Kettlebell Goblet Curl, Kettlebell Incline Bench Press, Kettlebell Row, Kettlebell Row (Single), Kettlebell Shrug, Kettlebell Spinal Jefferson Curl, Kettlebell Walking Lunges, Knee Across The Body, Knee Circles, Knee Flexion Extension Range of Motion, Knee to Wall Ankle Dorsiflexion Test, Kneeling Cable Crunch, Kneeling Forearm Stretch, Kneeling Hip Flexor, Kroc Row, L-Sit Hold Parallel Bars, L-Sit Pull-Up, Landmine Press, Landmine T Bar Rows, Lat Pulldown, Leaning Cable Lateral Raise, Leg Pull-In, Leg Swings (Front to Back), Leg-Up Hamstring Stretch, Lever Incline Single Arm Chest Press, Lever Lateral Wide Pulldown, Lever Lying Chest Press Plate Loaded, Lever Romanian Deadlift Plate Loaded, Loaded Wrist Extensor Eccentric, Loaded Wrist Flexor Eccentric, Looking At Ceiling, Lower Back Curl, Lunge Sprint, Lying Cambered Barbell Row, Lying Leg Curl, Lying One-Arm Lateral Raise, Lying Rear Delt Raise, Lying Supine Dumbbell Curl, Machine 45 Degree Back Extension, Machine 45 Degree Single Leg Press, Machine Assisted Pull Up, Machine Back Extension, Machine Cable V Bar Push Downs, Machine Chest Press, Machine Crunch, Machine Dips, Machine Goblet Sissy Squat, Machine Hack Squat, Machine Hip Abduction, Machine Hip Adduction, Machine Hip Thrust, Machine Horizontal Leg Press, Machine Lat Pullover, Machine Lateral Raise, Machine Leg Extension, Machine Leg Press, Machine Neutral Row, Machine Pec Fly, Machine Plate Loaded Front Military Press, Machine Plate Loaded Leg Extension, Machine Plate Loaded T Bar Row, Machine Preacher Curl, Machine Pulldown, Machine Seated Cable Row, Machine Seated Calf Raise, Machine Single Leg Extension, Machine Tricep Extension, Machine Underhand Row, Meadows Row, Medicine Ball Throw, Middle Back Shrug, Middle Back Stretch, Muscle Up, Narrow Pulldown, Natural Glute Ham Raise, Neck Curl, Neck Extension, Neutral-Grip Lat Pulldown, Oblique Crunches, Oblique Crunches - On The Floor, One Arm Against Wall, One Arm Dumbbell Preacher Curl, One Arm Pronated Dumbbell Triceps Extension, One Arm Supinated Dumbbell Triceps Extension, One Half Locust, One-Arm Incline Lateral Raise, One-Arm Side Laterals, Overhead Hold with Load, Overhead Stretch, Pallof Press, Palms-Down Dumbbell Wrist Curl Over A Bench, Palms-Up Dumbbell Wrist Curl Over A Bench, Parallel Bar Support Hold, Pause Squat, Pelvic Tilt Into Bridge, Pendulum Squat / V-Squat, Pilates Mermaid, Pilates Swan, Pinwheel Curl, Plate Forward Lunge, Plate Front Raise, Plate Pinch, Plie Dumbbell Squat, Plyometric Kettlebell Push-Up, Plyometric Push-Up Test, Pogo Hops, Power Clean - no overhead press, Power Partials, Preacher Hammer Dumbbell Curl, Press Sit-Up, Prone Manual Hamstring, Prone Y T Raises, Prying Goblet Squat, Push-Ups - Close Triceps Position, Push-Ups With Feet Elevated, Pushups (Close and Wide Hand Positions), Rear Leg Raises, Reverse Flyes, Reverse Flyes With External Rotation, Reverse Hack Squat, Reverse Hyperextension, Reverse Lunge with Torso Rotation, Reverse Pec Deck, Reverse-Grip Barbell Bench Press, Reverse-Grip Tricep Pushdown, RKC Plank, Rolling Like a Ball, Roman Chair 45 Degree Side Bend, Romanian Deadlift Hamstring Sweeps, Scissor Kick, Seal Row, Seated Arnold Press, Seated Bent-Over One-Arm Dumbbell Triceps Extension, Seated Bent-Over Two-Arm Dumbbell Triceps Extension, Seated Calf Stretch, Seated Chin Tuck Neck Retraction, Seated Dumbbell French Press, Seated Dumbbell Inner Biceps Curl, Seated Floor Hamstring Stretch, Seated Hip Rotation Range Test, Seated Lateral Neck Flexion Hold, Seated Leg Curl, Seated Leg Tucks, Seated One-Arm Dumbbell Palms-Down Wrist Curl, Seated One-Arm Dumbbell Palms-Up Wrist Curl, Seated Overhead Stretch, Seated Pelvic Tilt Anterior Posterior, Seated Shoulder Rolls Scapular Retraction, Seated Single Leg Curl, Seated Spinal Twist, Seated Thoracic Extension Chest Opener, Seated Wrist Extensor Stretch, Seated Wrist Flexor Stretch, See-Saw Press (Alternating Side Press), Selectorized Overhead Press Machine, Selectorized Torso Rotation Machine, Shadow Boxing, Shoulder Circles, Shoulder Raise, Side Jackknife, Side Laterals to Front Raise, Side Leg Raises, Side Lying Groin Stretch, Side Plank Lateral Raise, Side Wrist Pull, Side-Lying Floor Stretch, Single Dumbbell Raise, Single Leg Balance, Single Leg Balance Reach, Single Leg Bound, Single Leg Glute Bridge, Single Leg Hop, Single Legged Romanian Deadlifts, Single-Arm Cable Fly, Single-Arm Dumbbell Press, Single-Arm Landmine Press, Single-Arm Landmine Row, Single-Arm Lat Pulldown, Single-Arm Overhead Cable Extension, Single-Arm Romanian Deadlift, Single-Arm Skullcrusher, Single-Leg Barbell Squat (Low Box), Single-Leg Dumbbell Romanian Deadlift (Deficit), Single-Leg Hip Thrust, Single-Leg Press, Single-Leg Slider Leg Curl, Single-Leg Standing Calf Raise, Single-Leg Step-Down, Sissy Squat, Sit Squats, Skater Bound, Ski Erg, Sled Pull, Sled Push/Pull, Slider Adductor Slide, Smith Machine Bench Press, Smith Machine Bent-Over Row, Smith Machine Bulgarian Split Squat, Smith Machine Calf Raise, Smith Machine Close Grip Bench Press, Smith Machine Decline Bench Press, Smith Machine Front Squat, Smith Machine Incline Bench Press, Smith Machine Seated Overhead Press, Smith Machine Single Arm Shoulder Press Seated Side On, Smith Machine Squat, Smith Machine Standing Shrugs, Smith Machine Sumo Romanian Deadlift, Snap Down Landing, Snatch Pull, Snatch-Grip High Pull, Spell Caster, Spider Crawl, Split Jerk, Split Squat Isometric Hold, Split Squat with Dumbbells, Squat to Calf Raise, Stability Ball Feet Elevated Push-Up, Stability Ball Leg Curl, Stair Climber, Standing Alternating Dumbbell Press, Standing Bent-Over One-Arm Dumbbell Triceps Extension, Standing Bent-Over Two-Arm Dumbbell Triceps Extension, Standing Cable Hip Abduction, Standing Calf Raise (Machine), Standing Calf Raise Machine Shrug, Standing Concentration Curl, Standing Dumbbell Straight-Arm Front Delt Raise Above Head, Standing Dumbbell Twist, Standing High-to-Low Cable Chop, Standing Hip Circles, Standing Hip Flexors, Standing Inner-Biceps Curl, Standing One-Arm Dumbbell Curl Over Incline Bench, Standing One-Arm Dumbbell Triceps Extension, Standing Palm-In One-Arm Dumbbell Press, Standing Pelvic Tilt, Standing Soleus And Achilles Stretch, Standing Toe Touches, Standing Towel Triceps Extension, Standing Wall Shoulder Opening Stretch, Steady-State Rowing Machine, Step-up with Knee Raise, Stomach Vacuum, Straight Bar Bench Mid Row, Straight-Arm Lat Pulldown, Suitcase Carry, Supine Overhead Shoulder Flexion Test, Suspension Assisted Hip Hinge, Suspension Assisted Jump Squat, Suspension Assisted Lateral Lunge, Suspension Assisted Reverse Lunge, Suspension Assisted Single Leg Hinge, Suspension Assisted Single Leg Squat, Suspension Atomic Push-Up, Suspension Body Saw, Suspension Burpee, Suspension Chest Fly, Suspension Chest Stretch, Suspension Clock Press, Suspension Crossing Balance Lunge, Suspension Feet Elevated Push-Up, Suspension Half Kneeling Hip Flexor Stretch, Suspension Hamstring Stretch, Suspension High Plank, Suspension Hip Press, Suspension I Raise, Suspension Inverted Biceps Curl, Suspension Inverted Row, Suspension Inverted Shoulder Press, Suspension Kneeling Rollout, Suspension Kneeling Triceps Extension, Suspension Mountain Climber, Suspension Power Pull, Suspension Resisted Rotation, Suspension Reverse Biceps Curl, Suspension Shoulder Scarecrow, Suspension Side Plank, Suspension Single Arm Biceps Curl, Suspension Single Arm Chest Press, Suspension Single Arm Row, Suspension Single Leg Chest Press, Suspension Split Fly, Suspension Sprinter Start, Suspension Squat Row, Suspension W Fly, Swim Kick Drill, Swim Pull Drill, The Straddle, Thomas Test Hip Extension, Thoracic Extension over Foam Roller, Tibialis Raise, Timed Side Hop Test, Towel Doorframe Row, Towel Hang, Towel Isometric Curls, Towel Slide Leg Curl, Trap Bar Carry, Trap Bar Deadlift, Trap Bar Shrug, Treadmill Run, Tricep Side Stretch, Tuck Crunch, Tuck Jump, Upper Back-Leg Grab, Upright Stationary Bike, Upward Stretch, V-Bar Pullup, VersaClimber, Vertical Jump, Vertical Swing, Walking Knee Hugs, Walking Lunge with Twist, Wall Ball, Weighted Parallel Bar Straight Leg Raise, Weighted Pull Ups, Wide-Grip Barbell Curl, Wide-Grip Lat Pulldown, Wide-Grip Rear Pull-Up, Wide-Grip Seated Cable Row, Wind Sprints, Windmills, Wrist Circles, Wrist Roller, Yates Row, Zercher Squat, Zottman Preacher Curl.

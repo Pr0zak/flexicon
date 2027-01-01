@@ -1,0 +1,67 @@
+{
+  "id": "suspension_face_pull",
+  "title": "Suspension face pull",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back from the straps in one straight line, the arms straight and the palms down. The hands pull towards the face with the elbows high and wide until they are beside the head, then the arms straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-face-pull"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior",
+      "trapezius_middle",
+      "rhomboids"
+    ],
+    "assists": [
+      "infraspinatus",
+      "teres_minor",
+      "trapezius_lower",
+      "brachialis",
+      "brachioradialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-shoulder-exercises"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/bodyweight-arm-exercises"
+    },
+    {
+      "url": "https://thrivept.net/exercises/suspension-trainer-face-pull"
+    },
+    {
+      "url": "https://fitnesskar.com/en/exercises/1224-suspender-face-pull"
+    },
+    {
+      "url": "https://loadmuscle.com/exercises/suspender-face-pull"
+    }
+  ],
+  "disputed": [
+    "How long the straps are: fully lengthened, half length or fully shortened."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 28° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 365 mm behind the feet.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,71 @@
+{
+  "id": "bench_dragon_flag",
+  "title": "Bench dragon flag",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "On the back on a bench, the hands holding its edge behind the head. The body is one straight line on the shoulders, legs nearly upright, and sinks slowly until it is just above the bench, then rises again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bench-dragon-flag"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "iliacus",
+      "psoas_major",
+      "latissimus_dorsi"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "erector_spinae",
+      "gluteus_maximus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/dragon-flag/"
+    },
+    {
+      "url": "https://www.coachweb.com/abs-exercises/8420/dragon-flag"
+    },
+    {
+      "url": "https://www.ritfitsports.com/blogs/article/how-to-do-dragon-flags-on-a-weight-bench"
+    },
+    {
+      "url": "https://greatist.com/fitness/dragon-flag"
+    }
+  ],
+  "disputed": [
+    "Where the hands hold: behind the head, the sides of the bench by the ears, or a post."
+  ],
+  "open": [
+    "The balance check fails: it puts the weight 341 mm off the support, for it does not count the pull of the hands on the end of the bench.",
+    "The bench presses up to 4 mm into the upper back and the hands.",
+    "The hands slide up to 3 mm on the end of the bench.",
+    "At the top the body rises to about 62 degrees, not nearly upright, and the upper back is rounded there."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

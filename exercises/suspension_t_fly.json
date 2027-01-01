@@ -1,0 +1,67 @@
+{
+  "id": "suspension_t_fly",
+  "title": "Suspension T fly",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back from the straps in one straight line, the arms straight in front and the hands together. The arms open out to the sides into a T and lift the body towards upright, then they close again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-t-fly"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior",
+      "rhomboids",
+      "trapezius_middle"
+    ],
+    "assists": [
+      "trapezius_lower",
+      "latissimus_dorsi"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-shoulder-exercises"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/5-trx-exercises-for-a-stronger-back-2"
+    },
+    {
+      "url": "https://redefiningstrength.com/upper-body-bodyweight-moves-10-suspension-trainer-exercises/"
+    }
+  ],
+  "disputed": [
+    "Whether the elbows are slightly bent, as here, or straight.",
+    "How long the straps are: half length or down to mid-calf."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 32° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 424 mm behind the feet.",
+    "No measured (EMG) study of this exercise was opened.",
+    "Only two publishers describe this exercise.",
+    "The palms turn from down to forward as the arms open. One source says overhand; the others do not give the turn."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

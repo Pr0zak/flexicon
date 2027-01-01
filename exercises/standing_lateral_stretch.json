@@ -1,0 +1,59 @@
+{
+  "id": "standing_lateral_stretch",
+  "title": "Standing lateral stretch",
+  "also_called": [
+    "Standing side stretch"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with the left hand on the hip and the right arm overhead. The trunk bends straight to the left; hips and feet stay.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Lateral_Stretch"
+    ]
+  },
+  "view": [
+    0,
+    6
+  ],
+  "muscles": {
+    "stretched": [
+      "external_oblique_r",
+      "internal_oblique_r",
+      "quadratus_lumborum_r",
+      "erector_spinae_r",
+      "intercostals_r",
+      "rectus_abdominis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://eat-move-save.extension.illinois.edu/move/exercise/standing-side-stretch"
+    },
+    {
+      "url": "https://www.hingehealth.com/resources/articles/side-bend/"
+    },
+    {
+      "url": "https://www.ummhealth.org/health-library/back-exercises-side-bend-stretch"
+    },
+    {
+      "url": "https://www.topendsports.com/medicine/stretches/trunk-side.htm"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "The raised arm is straight, has its hand behind the head or is held by the other hand; in one version both hands slide down the legs."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

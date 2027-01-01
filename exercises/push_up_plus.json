@@ -1,0 +1,73 @@
+{
+  "id": "push_up_plus",
+  "title": "Push-up plus",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A push-up with one more part at the top: with the arms straight the shoulder blades slide apart and the upper body rises a little more, then sinks back before the next push-up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "push-up-plus"
+    ]
+  },
+  "view": [
+    60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "serratus_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://us.humankinetics.com/blogs/excerpt/push-up-with-plus-exercise"
+    },
+    {
+      "url": "https://www.rehabhero.ca/exercise/push-up-plus"
+    },
+    {
+      "url": "https://www.yourhousefitness.com/blog/how-to-do-push-up-plus"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327800"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968519"
+    }
+  ],
+  "disputed": [
+    "The upper back stays flat in two sources and rounds a little in one study.",
+    "Hands from under the shoulders to one and a half times shoulder width."
+  ],
+  "open": [
+    "The hands slide up to 9 mm and turn up to 4 degrees on the floor.",
+    "The chest presses up to 6 mm into the floor at the bottom."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

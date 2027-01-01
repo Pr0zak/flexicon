@@ -1,0 +1,64 @@
+{
+  "id": "toes_to_bar",
+  "title": "Toes-to-bar",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hanging from a high bar with straight arms, without swinging. The straight legs rise together, the hips fold and the lower back rounds until the toes touch the bar between the hands, then the legs go back down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "toes-to-bar"
+    ]
+  },
+  "view": [
+    60,
+    0
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major",
+      "latissimus_dorsi"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "external_oblique",
+      "internal_oblique",
+      "deltoid_posterior",
+      "pectoralis_major_abdominal"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/toes-to-bar/"
+    },
+    {
+      "url": "https://breakingmuscle.com/toes-to-bar/"
+    },
+    {
+      "url": "https://crossfit.com/essentials/the-strict-toes-to-bar"
+    }
+  ],
+  "disputed": [
+    "Knees straight, or slightly bent.",
+    "Two of the sources mostly describe the version with a swing; the figure does the one without."
+  ],
+  "open": [
+    "The bar presses up to 5.5 mm into the hands.",
+    "The hands slide up to 3 mm along the bar.",
+    "Only the strict version, without swinging, is shown."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

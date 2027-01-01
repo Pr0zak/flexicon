@@ -1,0 +1,79 @@
+{
+  "id": "pull_up",
+  "title": "Pull-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hanging from a high bar with straight arms, palms facing forward, hands a little wider than the shoulders. The arms pull the body up until the chin is over the bar, then lower it until they are straight again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Pullups"
+    ],
+    "talktofit-3d-exercises": [
+      "pull-ups"
+    ]
+  },
+  "view": [
+    35,
+    0
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "teres_major",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis"
+    ],
+    "assists": [
+      "brachioradialis",
+      "deltoid_posterior",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "pectoralis_minor",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/pull-up/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/pull-up/"
+    },
+    {
+      "url": "https://stronglifts.com/pullup/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5548150"
+    }
+  ],
+  "disputed": [
+    "How far the trunk leans back: from a straight, upright line to about 30 degrees with an arched lower back in the steps of one catalogue.",
+    "Grip from about shoulder width to clearly wider.",
+    "The top: chin over the bar, or the upper chest to the bar."
+  ],
+  "open": [
+    "The bar presses up to 5.7 mm into the hands.",
+    "The hands slide up to 7 mm along the bar and turn up to 3 degrees on it."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,79 @@
+{
+  "id": "suspension_lunge",
+  "title": "Suspension lunge",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Standing on the right leg with the left foot behind in the loop, the anchor behind the body. The right knee and hip bend until the left knee is just above the floor, then the right leg pushes up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-lunge"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "adductor_magnus_r",
+      "adductor_longus_r"
+    ],
+    "holds": [
+      "gluteus_medius_r",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://liftmanual.com/suspended-split-squat/"
+    },
+    {
+      "url": "https://www.larry.to/exercises/quads/trx-split-squat"
+    },
+    {
+      "url": "https://www.bsrphysicaltherapy.com/2018/09/16/bulgarian-split-squat-variations/"
+    },
+    {
+      "url": "https://breakingmuscle.com/5-suspension-trainer-moves-to-build-core-strength/"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6709890/fullTextXML"
+    }
+  ],
+  "disputed": [
+    "How high the loop hangs: from the middle of the calf to 60% of the length of the leg.",
+    "Whether the rear knee is straight or bent at the start.",
+    "Whether the trunk is upright or leans a little forward."
+  ],
+  "open": [
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 106 mm behind the front foot."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

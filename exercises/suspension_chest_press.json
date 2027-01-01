@@ -1,0 +1,77 @@
+{
+  "id": "suspension_chest_press",
+  "title": "Suspension chest press",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning forward with the anchor behind, in one straight line on the balls of the feet, the arms straight in front of the chest. The elbows bend until the chest is between the hands, then the arms press the body away.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-chest-press"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/85/trx-reg-chest-press/"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://fitnesskar.com/en/exercises/1184-suspender-chest-press"
+    },
+    {
+      "url": "https://redefiningstrength.com/upper-body-bodyweight-moves-10-suspension-trainer-exercises/"
+    },
+    {
+      "url": "https://pressbooks.cuny.edu/homefitness/chapter/suspension-trainer-workouts-at-home/"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3916913/fullTextXML"
+    }
+  ],
+  "disputed": [
+    "Whether the palms face the floor, as here, or each other.",
+    "How far the elbows go out to the sides.",
+    "Whether the feet are together, side by side or one in front of the other.",
+    "How long the straps are: fully lengthened, half length or down to mid-calf."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 27° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 400 mm in front of the feet.",
+    "The webbing of the handles passes the forearms with only 1 mm between them.",
+    "The measured (EMG) study that was opened is about a level push-up with the hands in the straps, not this leaning press."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "kettlebell_renegade_row",
+  "title": "Kettlebell renegade row",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "A high plank with a hand on each of two kettlebells and the feet wide. One hand pulls its kettlebell to the side of the trunk and sets it down, then the other; hips and trunk stay square to the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-renegade-rows"
+    ]
+  },
+  "view": [
+    60,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle"
+    ],
+    "assists": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "deltoid_posterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae",
+      "gluteus_maximus",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.boxrox.com/the-ultimate-guide-to-the-kettlebell-renegade-row/"
+    },
+    {
+      "url": "https://kettlebellsworkouts.com/?p=10552"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://barbend.com/kettlebell-renegade-row/"
+    }
+  ],
+  "disputed": [
+    "Foot width: slightly wider than the hips, or wide."
+  ],
+  "open": [
+    "The balance check fails because it does not count the hands on the kettlebells as support. The centre of mass is 675 mm in front of the feet.",
+    "The kettlebells sink 2 mm into the floor.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

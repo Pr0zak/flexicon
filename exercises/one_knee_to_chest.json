@@ -1,0 +1,62 @@
+{
+  "id": "one_knee_to_chest",
+  "title": "One knee to chest",
+  "also_called": [
+    "Single knee to chest"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the left leg straight. The right knee comes up, both hands take the thigh from behind, just above the knee, and draw it towards the chest.",
+  "catalogs": {
+    "free-exercise-db": [
+      "One_Knee_To_Chest"
+    ]
+  },
+  "view": [
+    70,
+    14
+  ],
+  "muscles": {
+    "stretched": [
+      "gluteus_maximus_r",
+      "erector_spinae",
+      "iliacus_l",
+      "psoas_major_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.abw9961"
+    },
+    {
+      "url": "https://www.columbiadoctors.org/health-library/multimedia/single-knee-chest-stretch-other-leg-straight/"
+    },
+    {
+      "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/exercises-for-healthy-joints/back-pain-exercises/knee-to-chest-single/"
+    },
+    {
+      "url": "https://www.southtees.nhs.uk/?p=32072"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "The other leg is straight on the floor, as here, or bent with the foot flat.",
+    "One source draws the knee up with one hand.",
+    "One source also lists the hamstrings."
+  ],
+  "open": [
+    "The fingers of the left hand press up to 13 mm into the thigh.",
+    "The hands lie side by side behind the thigh and are not clasped."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

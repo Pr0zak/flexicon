@@ -1,0 +1,84 @@
+{
+  "id": "barbell_push_jerk",
+  "title": "Push jerk",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "From the front of the shoulders, a short dip and a hard drive of the legs send the bar up. The body drops under it into a partial squat with straight arms, then stands up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "push-jerk"
+    ]
+  },
+  "view": [
+    35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "trapezius_upper"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "erector_spinae",
+      "latissimus_dorsi"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://catalystathletics.com/exercise/405/Push-Jerk"
+    },
+    {
+      "url": "https://www.crossfit.com/essentials/the-push-jerk"
+    },
+    {
+      "url": "https://crossfit.com/essentials/foundational-movement-jerk-what-is-a-jerk"
+    },
+    {
+      "url": "https://www.gymshark.com/blog/article/push-jerk"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Feet: two sources keep them in place, three let them move wider at the catch.",
+    "The dip: about a tenth of the body height, or a shallow quarter squat."
+  ],
+  "open": [
+    "The range of motion check fails: on the way down the forearms turn 1.7 degrees past their range.",
+    "The feet turn about 7 degrees on the toes while the heels are up.",
+    "At the start the bar is in front of the body instead of resting on the shoulders.",
+    "The hands turn up to 13 degrees off the bar.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "range of motion"
+    ]
+  },
+  "reviews": []
+}

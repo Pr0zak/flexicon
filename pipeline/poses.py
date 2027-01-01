@@ -200,6 +200,7 @@ def pinned(hold):
     return {k: ({"pin": True} if k.split("_r")[0].split("_l")[0] in ("heel", "ball", "knee") else v) for k, v in hold.items()}
 
 MOVES = {"row_low": "row_bench", "thrust_low": "thrust_bench", "heel_low": "seat_block", "lift_low": "rail"}  # setups drawn where the solver put the figure
+MOVES |= {c["keys"][0][1]: c["setup"] for c in C.values() if (c.get("setup") or "").startswith("b16sus_")}  # the frame of the suspension trainer, with the place its straps are drawn from
 
 def write(path, only=()):
     if list(only) == ["cat_cow"]:

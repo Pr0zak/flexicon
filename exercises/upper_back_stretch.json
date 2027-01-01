@@ -1,0 +1,54 @@
+{
+  "id": "upper_back_stretch",
+  "title": "Upper back stretch",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with one hand laid over the other. The arms reach straight forward at shoulder height, the shoulder blades part, the upper back rounds and the head drops.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Upper_Back_Stretch"
+    ]
+  },
+  "view": [
+    70,
+    6
+  ],
+  "muscles": {
+    "stretched": [
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower",
+      "deltoid_posterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.columbiadoctors.org/health-library/multimedia/lower-neck-upper-back-rhomboid-stretch/"
+    },
+    {
+      "url": "https://spotebi.com/exercise-guide/upper-back-stretch/"
+    },
+    {
+      "url": "https://patient.info/video/standing-upper-back-stretch"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Two sources drop the head; the others do not mention it.",
+    "One source keeps the back straight while the shoulders round."
+  ],
+  "open": [
+    "One hand lies over the other; the fingers are not clasped."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

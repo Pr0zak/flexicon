@@ -1,0 +1,61 @@
+{
+  "id": "legs_up_the_wall",
+  "title": "Legs up the wall",
+  "also_called": [
+    "Viparita Karani"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting with one side close to a wall, then turning onto the back while the legs swing up. The back lies flat and the legs rest against the wall.",
+  "catalogs": {},
+  "view": [
+    120,
+    14
+  ],
+  "muscles": {
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/exercise-fitness/legs-up-the-wall"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/legs-up-the-wall-pose"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/benefits-of-legs-up-the-wall"
+    },
+    {
+      "url": "https://gaia.com/article/viparita-karani-legs-wall-pose"
+    }
+  ],
+  "disputed": [
+    "The hips touch the wall or stay a few inches away from it.",
+    "Some put a blanket or bolster under the hips; others lie flat, as here.",
+    "Only one source names the muscles that are stretched."
+  ],
+  "open": [
+    "Balance: the check finds the centre of mass up to 207 mm outside the contact points while the figure turns; it does not count the back and arms on the floor.",
+    "In the sitting start the right foot stands 65 mm further out than the check allows for its support; the limit is 50 mm.",
+    "The left hand turns about 6 degrees as it comes to rest on the floor.",
+    "The hips stay a little away from the wall, so the legs lean against it at the heels only."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

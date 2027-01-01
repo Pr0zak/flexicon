@@ -1,0 +1,68 @@
+{
+  "id": "suspension_standing_triceps_extension",
+  "title": "Suspension standing triceps extension",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning forward with the anchor behind, in one straight line, the arms straight and above the head. Only the elbows bend: the head comes between the hands. Then the arms straighten and push the body back up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-standing-triceps-extension"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/80/trx-reg-overhead-triceps-extension/"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/bodyweight-arm-exercises"
+    },
+    {
+      "url": "https://thrivept.net/exercises/suspension-trainer-tricep-extension"
+    },
+    {
+      "url": "https://liftmanual.com/suspender-triceps-extension/"
+    },
+    {
+      "url": "https://lifttrackapp.com/exercises/suspension-triceps-extension/"
+    }
+  ],
+  "disputed": [
+    "How high the arms are: above the head, as here, or straight forward at the height of the eyes.",
+    "Whether the palms face the floor, as here, or each other."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 22° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 397 mm in front of the feet.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

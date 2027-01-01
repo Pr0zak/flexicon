@@ -18,8 +18,8 @@ Each entry of `exercises`:
 | `id` | Never changes |
 | `title`, `movement` | The name, and what the figure does |
 | `also_called` | Other names, for example the Sanskrit name of a yoga pose. Not every exercise has it |
-| `group` | `Dumbbell`, `Barbell`, `Kettlebell`, `Resistance band`, `Bodyweight` or `Yoga and stretching` |
-| `equipment` | A list of `dumbbell`, `barbell`, `kettlebell`, `band`, `bench`, `bodyweight` |
+| `group` | `Dumbbell`, `Barbell`, `Kettlebell`, `Resistance band`, `Suspension trainer`, `Bodyweight` or `Yoga and stretching` |
+| `equipment` | A list of `dumbbell`, `barbell`, `kettlebell`, `band`, `suspension_trainer`, `bench`, `bodyweight` |
 | `muscles` | Lists of muscle ids: `drives`, `assists`, `holds`, `stretched`. `_l` or `_r` at the end means one side only |
 | `catalogs` | Ids of the same exercise in other catalogues, by catalogue name. Two exercises can have the same one when they are versions of one exercise. |
 | `motion` | Path of the motion file |
@@ -41,7 +41,7 @@ Each entry of `exercises`:
 | `rootTranslation` | Place of the `root` joint for every frame, metres, Y up |
 | `props` | Boxes: `size`, `at` (middle), `tilt` (degrees about X, turned by the negative), `edge` (rounding), `finish` (`rubber`, `steel`, `wood`, `iron`, `textile` or `mat`) |
 | `dumbbells` | `size` (`length`, `plate` thickness, and radius of `handle` and `head`, in metres), and place `at` and rotation `turn` for every frame. The handle lies along Z. A barbell is in the same list: its `size` also has `sleeve`, how far the bar sticks out beyond the plates. A kettlebell is in the same list too, and is the one whose `size` has `ball`: see below |
-| `bands` | Only in an exercise with a resistance band: see below |
+| `bands` | Only in an exercise with a resistance band or a suspension trainer: see below |
 | `checkAt` | Times of the start and the end position |
 | `steps` | Only in a sequence: for each step its start `time` in seconds, the id of its `exercise`, and `breath` (`in` or `out`) where the sources name one. The muscles of a step are those of its exercise; the sequence's own `muscles` lists are empty |
 | `centre`, `reach` | Where to point the camera, and the size of the figure with its equipment |
@@ -72,6 +72,8 @@ An entry of `dumbbells` with `ball` in its `size` is a kettlebell. All sizes are
 | `finish` | `rubber` for the grip of a handle. Without it, it is the band |
 
 The places are in the room, not on a joint, because a band that lies against a leg slides over the skin. A tube with handles has five entries: the tube, and for each hand the grip (two points) and the strap from the grip's ends to the tube. A long loop is one closed path through both hands and under the feet, so both of its strands are drawn. A mini loop is one flat closed strip. A band that is tied to something has a post in `props`; a tube also has its knot round the post as one more entry.
+
+The straps of a suspension trainer are drawn with the same key, all with `finish` `rubber`: for each strap a narrow closed flat strip from the anchor to above the handle, the grip (two points) and the webbing from the grip's ends to the strap. A foot loop is one closed flat strip round the foot and up to the ends of the grip. The straps keep their length to within 1 cm.
 
 ## Drawing it
 

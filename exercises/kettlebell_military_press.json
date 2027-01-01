@@ -1,0 +1,79 @@
+{
+  "id": "kettlebell_military_press",
+  "title": "Two-arm kettlebell military press",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Standing with a kettlebell in front of each shoulder. Both are pressed to straight arms without help from the legs, the palms turning forward on the way, and come back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "two-arm-kettlebell-military-press"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "latissimus_dorsi",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://repstack.pages.dev/exercises/two-arm-kettlebell-military-press/"
+    },
+    {
+      "url": "https://www.strengthlog.com/kettlebell-press/"
+    },
+    {
+      "url": "https://crossfit.com/essentials/double-kettlebell-push-press-and-jerk"
+    },
+    {
+      "url": "https://acefitness.org/resources/everyone/exercise-library/384/double-push-press"
+    },
+    {
+      "url": "https://www.strongfirst.com/mastering-your-press-part-ii/"
+    }
+  ],
+  "disputed": [
+    "Foot width: about shoulder width or slightly wider.",
+    "Trunk: one source leans into the weights as they pass the head, others keep it upright."
+  ],
+  "open": [
+    "The kettlebells sink up to 1 mm into the forearms.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

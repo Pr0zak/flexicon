@@ -1,0 +1,65 @@
+{
+  "id": "dead_hang",
+  "title": "Dead hang",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hanging still from a high bar with straight arms, palms facing forward, hands at shoulder width, feet clear of the floor. The shoulders start up by the ears, are drawn down a little, and stay there.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dead-hang"
+    ]
+  },
+  "view": [
+    30,
+    0
+  ],
+  "muscles": {
+    "drives": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ],
+    "holds": [
+      "latissimus_dorsi",
+      "teres_major",
+      "trapezius_lower",
+      "trapezius_middle",
+      "rhomboids",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.liftosaur.com/exercises/bodyweight-dead-hang"
+    },
+    {
+      "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-dead-hang-exercise"
+    },
+    {
+      "url": "https://healthanswers.pfizer.com/physical-activity/strength-muscle/how-to-do-dead-hang"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/the-benefits-of-the-dead-hang/"
+    }
+  ],
+  "disputed": [
+    "Shoulders drawn slightly down in the sources used here; a fully relaxed hang is also done.",
+    "The lists of muscles differ widely."
+  ],
+  "open": [
+    "The bar presses up to 5.5 mm into the hands."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

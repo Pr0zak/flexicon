@@ -1,0 +1,61 @@
+{
+  "id": "barbell_seated_military_press",
+  "title": "Seated barbell military press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Sitting with the back against an upright pad. The bar goes from the top of the chest to straight arms overhead and back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "seated-barbell-military-press"
+    ]
+  },
+  "view": [
+    35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "serratus_anterior",
+      "trapezius_lower",
+      "trapezius_middle",
+      "trapezius_upper"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.setforset.com/blogs/news/seated-military-press"
+    },
+    {
+      "url": "https://www.liftosaur.com/exercises/barbell-seated-overhead-press"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Where the bar starts: two sources lower it to the collarbones, one takes it from a rack behind the head first.",
+    "Elbows at the top: arms straight, or elbows not locked."
+  ],
+  "open": [
+    "At the start the bar is about 3 cm in front of the body instead of resting on the chest.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

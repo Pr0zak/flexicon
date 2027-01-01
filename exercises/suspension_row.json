@@ -1,0 +1,73 @@
+{
+  "id": "suspension_row",
+  "title": "Suspension row",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back from the straps in one straight line, the arms straight and the palms facing each other. The elbows bend close to the body and the chest comes up to the handles, then the arms straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-row"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "deltoid_posterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/84/trx-reg-back-row/"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/5-trx-exercises-for-a-stronger-back-2"
+    },
+    {
+      "url": "https://fitnesskar.com/en/exercises/814-suspended-row"
+    },
+    {
+      "url": "https://redefiningstrength.com/upper-body-bodyweight-moves-10-suspension-trainer-exercises/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5294946/"
+    }
+  ],
+  "disputed": [
+    "How long the straps are: fully shortened or half length.",
+    "Whether the feet stand side by side, as here, or one in front of the other."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 36° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 475 mm behind the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

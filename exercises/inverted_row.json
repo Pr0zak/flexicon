@@ -1,0 +1,79 @@
+{
+  "id": "inverted_row",
+  "title": "Inverted row",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Face up under a bar at hip height, heels on the floor, body in one straight line, palms facing the feet. The arms pull the chest to the bar, then straighten.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Inverted_Row"
+    ],
+    "talktofit-3d-exercises": [
+      "inverted-row"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "trapezius_middle",
+      "rhomboids",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "trapezius_lower",
+      "teres_major",
+      "teres_minor",
+      "infraspinatus",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "brachioradialis",
+      "pectoralis_major_abdominal"
+    ],
+    "holds": [
+      "triceps_long",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/inverted-row/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/inverted-row/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/back/rows/inverted-row/"
+    },
+    {
+      "url": "https://www.coachweb.com/back-exercises/6907/how-to-do-the-inverted-row"
+    },
+    {
+      "url": "https://www.asep.org/asep/asep/JEPonlineDecember2013_Snarr_Esco.pdf"
+    }
+  ],
+  "disputed": [
+    "How high the bar is: from just out of reach when lying down to waist height.",
+    "Legs straight, or knees bent with flat feet as the easier version."
+  ],
+  "open": [
+    "The bar presses up to 5.7 mm into the hands.",
+    "The hands slide up to 6 mm along the bar.",
+    "The heels move up to 4 mm on the floor.",
+    "At the top the bar meets the lower part of the chest."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
