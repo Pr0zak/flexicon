@@ -1,4 +1,4 @@
-"""After `pipeline motion`: puts the dumbbells in the hands frame by frame, checks them, and writes what the pages play.
+"""After `pipeline motion`: puts the dumbbells, the barbell or the kettlebell in the hands frame by frame, checks them, and writes what the pages play.
 Run inside the rig's checkout: python finish.py <baked.json> <out.json>"""
 import json, sys
 import numpy as np
@@ -6,6 +6,8 @@ from pipeline import model, pose
 
 BELL = {"handle": 0.014, "head": 0.058, "plate": 0.055, "length": 0.27}
 BIG = {"handle": 0.014, "head": 0.075, "plate": 0.065, "length": 0.32}
+BAR = {"handle": 0.014, "head": 0.225, "plate": 0.05, "length": 2.2, "sleeve": 0.365}  # a barbell: one plate a side, `sleeve` metres of the bar stick out beyond it
+KETTLE = {"handle": 0.015, "width": 0.2, "drop": 0.165, "ball": 0.095, "base": 0.085}  # a kettlebell: radius of the handle and its outside width, from the middle of the handle to the middle of the ball, radius of the ball, from its middle to the flat base
 import os
 META = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "holds.json")))
 HOLDS = {n: m.get("bells", []) for n, m in META.items()}
@@ -20,10 +22,14 @@ def z_to(a, up):
     z = unit(a); x = np.cross(up, z); x = unit(x if np.linalg.norm(x) > 1e-3 else np.cross([1, 0, 0], z)); y = np.cross(z, x)
     return np.asarray(pose.mat_quat(np.stack([x, y, z], 1)))
 
+def pose_z(q):
+    """The direction of the handle for a rotation (x, y, z, w)."""
+    x, y, z, w = q; return np.array([2 * (x * z + w * y), 2 * (y * z - w * x), 1 - 2 * (x * x + y * y)])
+
 def inside(P, at, axis, size):
     """How far each point lies inside the dumbbell (metres; negative outside): (handle, heads)."""
-    d = P - at; s = d @ axis; r = np.linalg.norm(d - s[:, None] * axis, axis=1); half = size["length"] / 2
-    heads = np.minimum(size["head"] - r, np.minimum(np.abs(s) - (half - size["plate"]), half - np.abs(s)))
+    d = P - at; s = d @ axis; r = np.linalg.norm(d - s[:, None] * axis, axis=1); half = size["length"] / 2; end = half - size.get("sleeve", 0)
+    heads = np.minimum(size["head"] - r, np.minimum(np.abs(s) - (end - size["plate"]), end - np.abs(s)))
     handle = np.minimum(size["handle"] - r, half - np.abs(s))
     return handle, heads
 
@@ -43,8 +49,63 @@ def box_gap(P, prop):
 
 def rim(at, axis, size):
     u = unit(np.cross(axis, [0.3, 1, 0.2])); v = np.cross(axis, u); t = np.linspace(0, 2 * np.pi, 24, endpoint=False)
-    ring = size["head"] * (np.cos(t)[:, None] * u + np.sin(t)[:, None] * v); half = size["length"] / 2
+    ring = size["head"] * (np.cos(t)[:, None] * u + np.sin(t)[:, None] * v); half = size["length"] / 2 - size.get("sleeve", 0)
     return np.concatenate([at + s * axis + ring for s in (half, half - size["plate"], -half, size["plate"] - half)])
+
+# ---- kettlebell. Its own frame: the grip along z, the ball below it along -y. `bells` says which hands: kettle_r, kettle_l, kettle_both (side by side on the grip) or kettle_horns (a hand on each side of the handle).
+# The ball can only swing round the line of the grip. `ball` in the clip's settings says where it is, one word or [[second, word], ...] (between two entries it swings from one to the other by the shorter way):
+#   arm      it goes on in the line of the forearm, away from the elbow (a hanging arm, a swing)
+#   down     it hangs straight down
+#   forearm  it lies on the back of the forearm: turned from there until it just touches the skin, one angle for the whole clip (the rack, overhead)
+# On the horns the ball is on the thumbs' side of the hands, or with `ball`: "under" on the side of the little fingers.
+def handle_line(size):
+    """The middle line of the handle, from ball to ball: also drawn so in viewer/src/figure.js."""
+    w, d = size["width"] / 2 - size["handle"], size["drop"]
+    return np.array([[0, y * d, z * w] for y, z in ((-.70, -.82), (-.36, -1), (-.12, -.94), (0, -.65), (0, .65), (-.12, .94), (-.36, 1), (-.70, .82))])
+
+def in_kettle(P, at, T, size):
+    """How far each point lies inside the kettlebell (metres; negative outside): (handle, ball). T: its axes as columns."""
+    X = (P - at) @ T; c = X + [0, size["drop"], 0]; L = handle_line(size); far = np.full(len(X), 9.)
+    for a, b in zip(L, L[1:]): far = np.minimum(far, np.linalg.norm(X - a - np.clip((X - a) @ (b - a) / ((b - a) @ (b - a)), 0, 1)[:, None] * (b - a), axis=1))
+    return size["handle"] - far, np.minimum(size["ball"] - np.linalg.norm(c, axis=1), c[:, 1] + size["base"])
+
+def kettle_shell(at, T, size):
+    i = np.arange(300) + .5; y = 1 - 2 * i / 300; a = i * 2.399963; c = size["ball"] * np.stack([np.sqrt(1 - y * y) * np.cos(a), y, np.sqrt(1 - y * y) * np.sin(a)], 1)
+    c[:, 1] = np.maximum(c[:, 1], -size["base"]); L = handle_line(size)
+    return at + np.concatenate([c - [0, size["drop"], 0], *(L + o for o in size["handle"] * np.array([[0, 1, 0], [1, 0, 0], [-1, 0, 0]]))]) @ T.T
+
+def kettle(which, spec, world, at, fps, skin_at, owner):
+    """Place and axes of the kettlebell in every frame, and a line about it."""
+    size = KETTLE; hands = {"both": "rl", "horns": "rl"}.get(which, which); F = len(world); said = spec.get("ball", "arm"); plan = said if isinstance(said, list) else [[0, said]]; rest = None
+    def frame(f):
+        R = {s: world[f, at["hand_" + s], :3, :3] for s in hands}; H = {s: world[f, at["hand_" + s], :3, 3] for s in hands}; grip = {s: H[s] + R[s] @ PALM[s] for s in hands}
+        pos = sum(grip.values()) / len(hands); z = unit(grip["l"] - grip["r"]) if len(hands) == 2 else unit(R[which] @ ALONG[which]); flat = lambda v: unit(v - (v @ z) * z)
+        elbow = flat(sum(unit(world[f, at["forearm_" + s], :3, 3] - H[s]) for s in hands)); back = flat(-sum(R[s] @ OUT[s] for s in hands)); side = np.cross(z, elbow); side = side * np.sign(side @ back)
+        return R, pos, z, elbow, side
+    def axes(f, deg):  # deg: round the grip from the elbow's side, 90 = the back of the hand
+        _, pos, z, e, b = frame(f); a = np.radians(deg); up = -(np.cos(a) * e + np.sin(a) * b); return pos, np.stack([np.cross(up, z), up, z], 1)
+    if any(w == "forearm" for _, w in plan):
+        on = [t for t, w in plan if w == "forearm"]; frames = [f for f in range(0, F, 15) if len(plan) == 1 or min(on) <= f / fps <= max(on)] or [int(on[0] * fps)]; rest = 30
+        for f in frames:
+            P = skin_at(f)[np.isin(owner, [f"{j}_{which}" for j in ("radius", "forearm")])]; deep = {d: max(q.max() for q in in_kettle(P, *axes(f, d), size)) for d in range(30, 151, 2)}
+            rest = max(rest, next((d for d in deep if deep[d] < .002), min(deep, key=deep.get)))
+    def angle(f, w):
+        if w != "down": return {"arm": 180, "forearm": rest}[w]
+        _, _, _, e, b = frame(f); return float(np.degrees(np.arctan2(-b[1], -e[1])))
+    out = []
+    for f in range(F):
+        if which == "horns":
+            R, pos, z, _, _ = frame(f); d = sum(R[s] @ ALONG[s] for s in "rl") * (1 if said == "under" else -1); up = -unit(d - (d @ z) * z); out.append((pos + up * .36 * size["drop"], np.stack([np.cross(up, z), up, z], 1))); continue
+        t = f / fps; i = max([k for k, (a, _) in enumerate(plan) if a <= t], default=0); a = angle(f, plan[i][1])
+        if i + 1 < len(plan) and t > plan[i][0]:
+            u = (t - plan[i][0]) / (plan[i + 1][0] - plan[i][0]); a += ((angle(f, plan[i + 1][1]) - a + 180) % 360 - 180) * u * u * (3 - 2 * u)
+        out.append(axes(f, a))
+    note = f"grip up to {max(np.degrees(np.arcsin(min(1, abs(T[1, 2])))) for _, T in out):.0f} deg off level"
+    if len(hands) == 2:
+        turn = [float(np.degrees(np.arccos(min(1, abs(unit(frame(f)[0][s] @ ALONG[s]) @ out[f][1][:, 1 if which == "horns" else 2]))))) for f in range(F) for s in "rl"]
+        gaps = [float(np.linalg.norm(np.subtract(*(world[f, at["hand_" + s], :3, 3] + world[f, at["hand_" + s], :3, :3] @ PALM[s] for s in "rl")))) for f in range(F)]; note += f"; hands up to {max(turn):.0f} deg off the handle, {min(gaps)*1000:.0f} ({np.argmin(gaps) / fps:.1f}s) to {max(gaps)*1000:.0f} mm ({np.argmax(gaps) / fps:.1f}s) apart"
+    if rest: note += f"; on the forearm at {rest} deg"
+    return out, note
 
 def main(src, dst):
     m = model.build(); sk = m.skeleton; names = list(sk.names); at = {n: i for i, n in enumerate(names)}
@@ -76,7 +137,18 @@ def main(src, dst):
             clip["props"].append({"id": f"roller_post_{i}", "kind": "box", "at": [0, c0[1] / 2, c0[2]], "size": [.04, c0[1], .04], "finish": "steel", "edge": .005})
         bells, notes = [], []
         for side in spec.get("bells", []):
-            size = {**BIG, "length": spec.get("size", BIG["length"])} if side == "both" else BELL; ats, turns, worst, low, gap = [], [], (0, ""), 9, 9
+            if isinstance(side, str) and side.startswith("kettle_"):
+                skin_at = lambda f: pose.skin(V, J, W, pose.skin_matrices(sk, world[f])); places, note = kettle(side[7:], spec, world, at, c["fps"], skin_at, owner); fist = np.array([o.startswith(("hand", "index", "middle", "ring", "little", "thumb")) for o in owner])
+                E = [kettle_shell(*q, KETTLE) for q in places]; low = min((e[:, 1].min(), f) for f, e in enumerate(E)); gap = min((box_gap(e, p).min() for e in E for p in clip["props"]), default=float("nan")); worst = {"ball": (0, ""), "handle": (0, "")}
+                for f in range(0, F, 5):
+                    X = skin_at(f); handle, ball = in_kettle(X, *places[f], KETTLE)
+                    for what, d in (("ball", ball), ("handle", np.where(fist, -1, handle))):
+                        if d.max() > worst[what][0]: worst[what] = (float(d.max()), f" into {owner[d.argmax()]} at {f / c['fps']:.1f}s")
+                turns = [np.asarray(pose.mat_quat(T)) for _, T in places]
+                for f in range(1, F): turns[f] = turns[f] * (-1 if turns[f - 1] @ turns[f] < 0 else 1)
+                bells.append({"size": KETTLE, "at": [q.round(4).tolist() for q, _ in places], "turn": [q.round(5).tolist() for q in turns]})
+                notes.append(f"{side}: " + "; ".join(f"{k} deepest {v*1000:.0f} mm{where}" for k, (v, where) in worst.items()) + f"; lowest {low[0]*100:.1f} cm over the floor at {low[1] / c['fps']:.1f}s; nearest bench {gap*100:.1f} cm; {note}"); continue
+            size = {**BIG, "length": spec.get("size", BIG["length"])} if side == "both" else {**BAR, "head": spec.get("plates", BAR["head"])} if side == "bar" else BELL; slant = 0; ats, turns, worst, low, gap = [], [], (0, ""), 9, 9
             for f in range(F):
                 R = lambda s: world[f, at["hand_" + s], :3, :3]
                 H = lambda s, o: world[f, at["hand_" + s], :3, 3] + R(s) @ np.array(o)
@@ -85,6 +157,9 @@ def main(src, dst):
                 elif side == "both":
                     top = (H("r", FLAT["r"]) + H("l", FLAT["l"])) / 2; n = unit(R("r") @ OUT["r"] + R("l") @ OUT["l"])
                     axis = unit(n + np.array([0, .8, 0])); pos = top - axis * (size["length"] / 2 - size["plate"])
+                elif side == "bar":  # through both hands; `slant`: how far a hand is turned away from the bar
+                    r, l = H("r", PALM["r"]), H("l", PALM["l"]); pos, axis = (r + l) / 2, unit(l - r)
+                    slant = max(slant, *(float(np.degrees(np.arccos(min(1, abs(unit(R(s) @ ALONG[s]) @ axis))))) for s in "rl"))
                 else: pos, axis = H(side, PALM[side]), unit(R(side) @ ALONG[side])
                 if isinstance(spec.get("ground"), list):  # it lies on the floor and moves only while a hand has it: [side, from, to]
                     t = f / c["fps"]; h, a0, b0 = next((g for g in spec["ground"] if t <= g[2]), spec["ground"][-1]); k = int(round(min(max(t, a0), b0) * c["fps"]))
@@ -103,7 +178,7 @@ def main(src, dst):
             for f in range(1, F):
                 if np.dot(turns[f - 1], turns[f]) < 0: turns[f] = [-x for x in turns[f]]
             bells.append({"size": size, "at": ats, "turn": turns})
-            notes.append(f"{side if isinstance(side, str) else side['joint']}: deepest {worst[0]*1000:.0f} mm {worst[1]}; lowest over floor {low*100:.1f} cm; nearest bench {gap*100 if gap < 9 else float('nan'):.1f} cm")
+            notes.append(f"{side if isinstance(side, str) else side['joint']}: deepest {worst[0]*1000:.0f} mm {worst[1]}; lowest over floor {low*100:.1f} cm; nearest bench {gap*100 if gap < 9 else float('nan'):.1f} cm" + (f"; hands up to {slant:.0f} deg off the bar; bar tilts up to {max(np.degrees(np.arcsin(abs(pose_z(t)[1]))) for t in turns):.1f} deg" if side == "bar" else ""))
         clip["dumbbells"] = bells
         # joint angles a reader can check against the photo
         def ang(a, b, c2, f): u, v = world[f, at[a], :3, 3] - world[f, at[b], :3, 3], world[f, at[c2], :3, 3] - world[f, at[b], :3, 3]; return float(np.degrees(np.arccos(unit(u) @ unit(v))))
@@ -123,7 +198,10 @@ def main(src, dst):
         S = np.concatenate([pose.skin(V[::9], J[::9], W[::9], pose.skin_matrices(sk, world[f])) for f in range(0, F, 10)])
         lo, hi = S.min(0), S.max(0); clip["centre"] = ((lo + hi) / 2).round(3).tolist(); clip["reach"] = round(float(np.linalg.norm(hi - lo)), 2)
         for b in clip.get("dumbbells", []):  # a dumbbell held high or low stays in the picture too: the viewer shows half the reach above and below the centre
-            far = max(abs(q[1] - clip["centre"][1]) for q in b["at"]) + b["size"]["length"] / 2
+            if "ball" in b["size"]:
+                z = b["size"]; clip["reach"] = max(clip["reach"], round(max(abs(e - clip["centre"][1]) for q, t in zip(b["at"], b["turn"]) for e in (q[1], q[1] - z["drop"] * (1 - 2 * (t[0] ** 2 + t[2] ** 2)))) / .45 + z["ball"] / .45, 2)); continue
+            bar = "sleeve" in b["size"]; far = max(abs(q[1] - clip["centre"][1]) for q in b["at"]) + b["size"]["head" if bar else "length"] / (1 if bar else 2)
+            if bar: clip["reach"] = max(clip["reach"], round(b["size"]["length"] / 2 / .55, 2))  # a barbell lies across the picture: both ends stay in it
             clip["reach"] = max(clip["reach"], round(far / .45, 2))
         clip["notes"] = notes; out[name] = clip
         print(name, *notes, sep="\n  ")

@@ -1,0 +1,65 @@
+{
+  "id": "incline_shoulder_raise",
+  "title": "Incline dumbbell shoulder raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying back on a sloped bench, straight arms upright over the shoulders, palms forward. Only the shoulders move: they push the dumbbells a little higher, then sink back to the pad.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Incline_Shoulder_Raise"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "serratus_anterior"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Incline_Shoulder_Raise.json"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/incline-dumbbell-shoulder-raise/"
+    },
+    {
+      "url": "https://www.rehabhero.ca/exercise/incline-serratus-punch"
+    }
+  ],
+  "disputed": [
+    "Two sources name the serratus anterior as the main muscle; one names the shoulders.",
+    "The slope of the bench is 45 or 60 degrees in one source and not given in the others; the figure has 43."
+  ],
+  "open": [
+    "No measured (EMG) study could be opened for this exercise.",
+    "The balance check fails by 70 mm because it does not count the sloped backrest as support.",
+    "The seat presses 10 mm into the thighs.",
+    "The dumbbells rise about 6 cm, as far as the shoulder blades of the model move."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

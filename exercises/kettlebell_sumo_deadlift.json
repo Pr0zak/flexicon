@@ -1,0 +1,79 @@
+{
+  "id": "kettlebell_sumo_deadlift",
+  "title": "Kettlebell sumo deadlift",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "The feet stand wide and turned out with the kettlebell on the floor between them. Both hands lift it straight up between the legs until the body stands upright, then lower it the same way.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-sumo-deadlift"
+    ]
+  },
+  "view": [
+    35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "adductor_magnus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_longus",
+      "gracilis",
+      "soleus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://au.gymreapers.com/blogs/news/kettlebell-sumo-deadlift"
+    },
+    {
+      "url": "https://repfitness.com/blogs/training/kettlebell-deadlift"
+    },
+    {
+      "url": "https://barbend.com/kettlebell-deadlift"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/kettlebell-deadlift/"
+    }
+  ],
+  "disputed": [
+    "How wide the feet stand: at shoulder width, or wider.",
+    "How upright the trunk is at the start."
+  ],
+  "open": [
+    "The trunk starts 35 degrees above level; the sources give no angle.",
+    "The kettlebell moves about 15 cm forward on its way up, to clear the thighs; the sources describe a straight vertical line.",
+    "No study of the kettlebell version was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

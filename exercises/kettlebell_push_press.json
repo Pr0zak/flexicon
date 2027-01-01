@@ -1,0 +1,67 @@
+{
+  "id": "kettlebell_push_press",
+  "title": "Kettlebell push press",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "The kettlebell rests at the right shoulder. The knees and hips bend a little with the trunk upright, the legs straighten fast, and the right arm presses the kettlebell overhead. It comes back to the shoulder.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-push-press"
+    ]
+  },
+  "view": [
+    -28,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "deltoid_anterior_r"
+    ],
+    "assists": [
+      "deltoid_lateral_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "holds": [],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/kettlebell-push-press/"
+    },
+    {
+      "url": "https://www.strengthlog.com/best-kettlebell-exercises/"
+    },
+    {
+      "url": "https://www.crossfit.com/essentials/double-kettlebell-push-press-and-jerk"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/384/double-push-press/"
+    },
+    {
+      "url": "https://nuffieldhealth.com/article/how-to-kettlebell-clean-and-press"
+    }
+  ],
+  "disputed": [
+    "One kettlebell in one source, two in others.",
+    "The muscles are named by one site only."
+  ],
+  "open": [
+    "The figure uses one kettlebell; two of the sources use one in each hand."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

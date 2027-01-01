@@ -1,0 +1,71 @@
+{
+  "id": "barbell_bench_press",
+  "title": "Barbell bench press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench, both hands lower the bar from above the shoulders to the lower chest and press it back up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-bench-press"
+    ]
+  },
+  "view": [
+    40,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "serratus_anterior",
+      "pectoralis_minor"
+    ],
+    "holds": [
+      "latissimus_dorsi",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/bench-press/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/bench-press/"
+    },
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/barbell-bench-press"
+    },
+    {
+      "url": "https://www.onepeloton.com/en-GB/blog/bench-press"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8296276/"
+    }
+  ],
+  "disputed": [
+    "Whether the bar touches the chest or stops just above it.",
+    "How far the elbows point away from the trunk."
+  ],
+  "open": [
+    "The hands slide up to 13 mm along the bar between the poses.",
+    "There is no rack; the bar starts in the hands above the shoulders."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

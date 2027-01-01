@@ -1,0 +1,61 @@
+{
+  "id": "barbell_front_raise",
+  "title": "Barbell front raise",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing, the bar in front of the thighs, palms to the body. Both straight arms lift the bar forward and up to shoulder height and lower it again; the body stays still.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-front-raise"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "pectoralis_major_clavicular",
+      "serratus_anterior",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "trapezius_upper"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/barbell-front-raise/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-front-raise/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/front-raises/barbell-front-raise/"
+    },
+    {
+      "url": "https://www.mdpi.com/1660-4601/17/17/6015"
+    }
+  ],
+  "disputed": [
+    "How high the bar goes: to shoulder height or a little above."
+  ],
+  "open": [
+    "At the start the bar is about 3 cm in front of the thighs.",
+    "The measured study was done sitting and does not name the weight used."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

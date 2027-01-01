@@ -1,0 +1,99 @@
+{
+  "id": "kettlebell_clean_and_press",
+  "title": "Double kettlebell clean and press",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Both kettlebells swing from the floor back between the legs. The hips straighten, the kettlebells come up close to the body and turn over onto the forearms at the shoulders. After a pause both arms press them overhead, and they go back the same way.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "double-kettlebell-clean-and-press"
+    ]
+  },
+  "view": [
+    35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "deltoid_posterior",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/kettlebell-clean-and-press/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/pros/expert-articles/5386/advanced-kettlebell-workout-for-increased-strength-and-conditioning/"
+    },
+    {
+      "url": "https://www.crossfit.com/essentials/double-kettlebell-push-press-and-jerk"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/384/double-push-press/"
+    },
+    {
+      "url": "https://breakingmuscle.com/how-to-do-the-perfect-kettlebell-clean/"
+    },
+    {
+      "url": "https://www.strengthlog.com/kettlebell-clean-and-press/"
+    }
+  ],
+  "disputed": [
+    "The kettlebells are caught standing, or in a squat.",
+    "At the shoulders the elbows rest on the hips, or stay at the ribs."
+  ],
+  "open": [
+    "Between the legs the forearms press up to 21 mm into the thighs.",
+    "As the kettlebells pass the knees, a handle goes up to 10 mm into the lower leg.",
+    "The two kettlebells pass each other with 7 mm between them.",
+    "The figure catches the kettlebells standing; one way in the sources is to catch them in a squat.",
+    "The figure makes one repetition and sets the kettlebells down."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "joint limits"
+    ]
+  },
+  "reviews": []
+}

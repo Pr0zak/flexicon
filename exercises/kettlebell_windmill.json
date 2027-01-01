@@ -1,0 +1,96 @@
+{
+  "id": "kettlebell_windmill",
+  "title": "Kettlebell windmill",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "The right arm holds the kettlebell straight up. The hips go back and to the right, the trunk tips to the left, and the left hand slides down the left leg to the shin. The kettlebell stays above the shoulder all the time.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-windmill"
+    ]
+  },
+  "view": [
+    0,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ],
+    "holds": [
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "deltoid_posterior_r",
+      "supraspinatus_r",
+      "infraspinatus_r",
+      "teres_minor_r",
+      "subscapularis_r",
+      "trapezius_upper_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r",
+      "rhomboids_r",
+      "latissimus_dorsi_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r",
+      "flexor_digitorum_superficialis_r",
+      "flexor_digitorum_profundus_r",
+      "flexor_pollicis_longus_r",
+      "flexor_carpi_radialis_r",
+      "flexor_carpi_ulnaris_r",
+      "rectus_abdominis",
+      "erector_spinae",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/386/high-windmill/"
+    },
+    {
+      "url": "https://www.strengthlog.com/kettlebell-windmill/"
+    },
+    {
+      "url": "https://www.onnit.com/blogs/the-edge/how-to-do-the-kettlebell-windmill-exercise-like-a-pro"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/the-kettlebell-windmill/"
+    }
+  ],
+  "disputed": [
+    "How wide the feet stand: from hip width to more than shoulder width.",
+    "Whether the left knee bends or both knees stay straight.",
+    "Only some sources say how far the feet turn out."
+  ],
+  "open": [
+    "The left knee falls 110 mm to the inside of the foot on the way down (limit 100).",
+    "The right foot turns 12 degrees away from the kettlebell and the left foot 38; the sources that give an angle turn both about 45.",
+    "The head does not turn up to the kettlebell: at the bottom it points 63 degrees away from it; the sources keep the eyes on it.",
+    "At the bottom the weight is about 2 cm to the left of the middle; one source puts 70 to 80 percent of it on the right leg.",
+    "The fingertips stop about 30 cm above the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

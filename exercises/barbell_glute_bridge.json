@@ -1,0 +1,64 @@
+{
+  "id": "barbell_glute_bridge",
+  "title": "Barbell glute bridge",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Lying on the back with bent knees, feet flat and the bar across the front of the hips, held with both hands. The hips rise until shoulders, hips and knees form a line, then go back down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-glute-bridge"
+    ]
+  },
+  "view": [
+    35,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "biceps_femoris_short",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_medius"
+    ],
+    "holds": [
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-glute-bridge/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/glutes/glute-bridge/barbell-glute-bridges/"
+    },
+    {
+      "url": "https://www.strengthlog.com/glute-bridge/"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35586943&resultType=core"
+    }
+  ],
+  "disputed": [
+    "How much the thighs and the lower back help: one source names only the glutes."
+  ],
+  "open": [
+    "The knees are bent to about 70 degrees between thigh and shin; no source gives an angle."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

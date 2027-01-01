@@ -1,0 +1,75 @@
+{
+  "id": "barbell_hip_thrust",
+  "title": "Barbell hip thrust",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "The upper back rests on the edge of a bench, both feet stand flat and the bar lies in the crease of the hips. The hips rise until the body is level from the shoulders to the knees, then go back down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-hip-thrust"
+    ]
+  },
+  "view": [
+    35,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "gluteus_medius",
+      "biceps_femoris_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/hip-thrust/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-hip-thrust/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/glutes/hip-thrusts/barbell-hip-thrust/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6544005/"
+    }
+  ],
+  "disputed": [
+    "Feet at hip width or at shoulder width.",
+    "How much of the work the front and the back of the thighs do."
+  ],
+  "open": [
+    "The balance check fails because it does not count the bench as support. The centre of mass is 504 mm behind the feet, towards the bench.",
+    "The bar lies on the lower belly, about 11 cm above the hip joints; the sources put it in the crease of the hips.",
+    "There is no pad between the bar and the hips.",
+    "The hands slide up to 5 mm along the bar between the poses."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

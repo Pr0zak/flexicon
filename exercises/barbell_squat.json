@@ -1,0 +1,69 @@
+{
+  "id": "barbell_squat",
+  "title": "Barbell back squat",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing with the bar on the top of the back (high bar). Hips and knees bend together until the thighs are about level, then straighten again; the heels stay down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-squat"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "assists": [
+      "soleus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "adductor_longus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "deep_spinal_muscles"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/squat/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-squat/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/11/back-squat/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7831128/"
+    }
+  ],
+  "disputed": [
+    "Depth: knees bent at least 90 degrees, hips below the knees, or as deep as possible.",
+    "Feet shoulder-width apart or a little wider.",
+    "Whether the hamstrings do meaningful work; they are left out here."
+  ],
+  "open": [
+    "At the bottom the hips are level with the knees; two of the sources go lower.",
+    "At the bottom the trunk leans about 40 degrees forward.",
+    "The wrists are bent back about 100 degrees to reach the bar."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

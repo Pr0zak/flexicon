@@ -1,0 +1,70 @@
+{
+  "id": "barbell_incline_press",
+  "title": "Barbell incline press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "On a bench with a sloping back, both hands lower the bar from above the shoulders to the upper chest and press it back up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-incline-bench-press"
+    ]
+  },
+  "view": [
+    40,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "pectoralis_major_sternocostal"
+    ],
+    "holds": [
+      "biceps_brachii_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/incline-bench-press/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/incline-barbell-bench-press/"
+    },
+    {
+      "url": "https://barbend.com/incline-bench-press-vs-flat-bench-press/"
+    },
+    {
+      "url": "https://barbend.com/upper-chest-pressing-wrong-angle/"
+    },
+    {
+      "url": "https://www.mdpi.com/1660-4601/17/19/7339"
+    }
+  ],
+  "disputed": [
+    "The slope of the bench: 30 or 45 degrees.",
+    "How wide the grip is and how close the elbows stay to the trunk."
+  ],
+  "open": [
+    "The balance check fails because it does not count the bench as support. The centre of mass is 74 mm behind the feet and seat.",
+    "The back of the bench presses 13 mm into the upper back, and the seat 10 mm into the thighs.",
+    "The hands slide up to 13 mm along the bar between the poses.",
+    "There is no rack; the bar starts in the hands above the shoulders."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

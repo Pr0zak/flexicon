@@ -1,0 +1,51 @@
+{
+  "id": "seated_lateral_raise",
+  "title": "Seated side lateral raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting upright at the end of a flat bench, a dumbbell hanging on each side, palms to the body. Both arms rise out to the sides to shoulder height, elbows slightly bent.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_Side_Lateral_Raise"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-seated-lateral-raises"
+    ]
+  },
+  "view": [
+    25,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "supraspinatus",
+      "trapezius_upper"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.repcountapp.com/exercises/seated-dumbbell-lateral-raise"
+    },
+    {
+      "url": "https://www.powrpersonaltraining.com/guides/seated-lateral-raise/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

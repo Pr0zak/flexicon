@@ -21,7 +21,7 @@ VERDICT = {"ok": "no fault", "minor": "small fault", "wrong": "objection"}
 
 
 def load():
-    order = {"Dumbbell": 0, "Bodyweight": 1, "Yoga and stretching": 2}
+    order = {"Dumbbell": 0, "Barbell": 1, "Kettlebell": 2, "Bodyweight": 3, "Yoga and stretching": 4}
     records = [json.loads(p.read_text()) for p in (ROOT / "exercises").glob("*.json")]
     return sorted(records, key=lambda x: (order[x["group"]], x["title"].lower()))
 
@@ -84,9 +84,9 @@ def report(e):
 
 def readme(entries, planned):
     """The numbers in README.md, between <!-- name --> and <!-- /name -->, so that they never go stale."""
-    groups = {g: sum(e["group"] == g for e in entries) for g in ("Dumbbell", "Bodyweight", "Yoga and stretching")}
-    blocks = {"counts": "\n\n| With dumbbells | With body weight | Yoga and stretching | 3D figures made | Planned |\n|:-:|:-:|:-:|:-:|:-:|\n"
-                        f"| {groups['Dumbbell']} | {groups['Bodyweight']} | {groups['Yoga and stretching']} | **{len(entries)}** | {len(planned)} |\n\n"}
+    groups = {g: sum(e["group"] == g for e in entries) for g in ("Dumbbell", "Barbell", "Kettlebell", "Bodyweight", "Yoga and stretching")}
+    blocks = {"counts": "\n\n| With dumbbells | With a barbell | With a kettlebell | With body weight | Yoga and stretching | 3D figures made | Planned |\n|:-:|:-:|:-:|:-:|:-:|:-:|:-:|\n"
+                        f"| {groups['Dumbbell']} | {groups['Barbell']} | {groups['Kettlebell']} | {groups['Bodyweight']} | {groups['Yoga and stretching']} | **{len(entries)}** | {len(planned)} |\n\n"}
     path = ROOT / "README.md"; text = path.read_text()
     for name, new in blocks.items():
         text, n = re.subn(rf"(<!-- {name} -->).*?(<!-- /{name} -->)", lambda m: m[1] + new + m[2], text, flags=re.S)

@@ -1,0 +1,78 @@
+{
+  "id": "barbell_shrug",
+  "title": "Barbell shrug",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing, the bar in front of the thighs on straight arms. Only the shoulders rise straight up towards the ears, stay there a moment and sink again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-shrug"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "trapezius_upper",
+      "levator_scapulae"
+    ],
+    "assists": [
+      "trapezius_middle",
+      "rhomboids"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/barbell-shrug/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-shrug/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/72/shrug/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/back/shrugs/barbell-shrug/"
+    },
+    {
+      "url": "https://barbend.com/shrugs/"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24342452&resultType=core"
+    }
+  ],
+  "disputed": [
+    "Elbows straight or slightly bent.",
+    "Head upright, or dropped slightly forward."
+  ],
+  "open": [
+    "The bar rises only about 4 cm.",
+    "The bar moves from 1 cm to 2 cm in front of the body on the way.",
+    "The hands slide up to 1.2 cm on the bar in all during the movement."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

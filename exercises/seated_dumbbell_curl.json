@@ -1,0 +1,56 @@
+{
+  "id": "seated_dumbbell_curl",
+  "title": "Seated dumbbell curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting upright at the end of a flat bench, arms hanging, palms to the body. Both elbows bend and the palms turn up once the dumbbells have passed the thighs, until the dumbbells are in front of the shoulders.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_Dumbbell_Curl"
+    ],
+    "talktofit-3d-exercises": [
+      "seated-dumbbell-curl"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://getascend.club/exercises/seated-dumbbell-curl"
+    },
+    {
+      "url": "https://www.gymstreak.com/exercises/seated-dumbbell-curl"
+    },
+    {
+      "url": "https://stigaa.com/exercise/seated-dumbbell-curl"
+    }
+  ],
+  "disputed": [
+    "The palms turn up on the way in two sources; in the third they face forward all the way.",
+    "A flat bench, or a bench with the back pad upright."
+  ],
+  "open": [
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

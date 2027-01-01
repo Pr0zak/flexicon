@@ -1,0 +1,71 @@
+{
+  "id": "kettlebell_single_arm_press",
+  "title": "Single-arm kettlebell press",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Standing with the right foot a little ahead and the kettlebell at the right shoulder, elbow near the ribs. The right arm presses it straight up without help from the legs and lowers it the same way.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "single-arm-kettlebell-military-press-to-side"
+    ]
+  },
+  "view": [
+    -28,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular_r",
+      "pectoralis_major_sternocostal_r"
+    ],
+    "holds": [
+      "gluteus_maximus",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "trapezius_upper_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/395/single-arm-overhead-press/"
+    },
+    {
+      "url": "https://www.strengthlog.com/kettlebell-clean-and-press/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6033506"
+    },
+    {
+      "url": "https://nuffieldhealth.com/article/how-to-kettlebell-clean-and-press"
+    },
+    {
+      "url": "https://www.strengthlog.com/best-kettlebell-exercises/"
+    }
+  ],
+  "disputed": [
+    "The start: the elbow in front at the ribs, or the upper arm out to the side at shoulder height."
+  ],
+  "open": [
+    "The catalogue calls this exercise a press \"to side\"; no opened source describes that version, and the figure presses straight up."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

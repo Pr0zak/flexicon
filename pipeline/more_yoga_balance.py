@@ -11,6 +11,7 @@ def add(L):
     ATSIDE = {"upper_arm": {"flexion": 2, "abduction": 6}, "forearm": {"flexion": 6}, "radius": {"supination": -85}}
 
     # ---- wide-legged forward bend: the feet wide apart and parallel, the hips fold until the hands are on the floor under the shoulders
+    AHEAD = {"hand_r>middle_01_r": [-.21, .05, 1], "hand_l>middle_01_l": [.21, .05, 1]}  # the fingers keep one direction while the hands are set down
     WIDE = {**side("heel", .44, 0, 0), **side("ball", .45, 0, .138)}
     def wide(n, root, thigh, abd, bow, com, arm, **goal):
         pose(n, None, {**FLAT, "root": {"flexion": root}, **back(bow), "neck": {"flexion": 4 if bow else 0}, "thigh": {"flexion": thigh, "abduction": abd}, "shin": {"flexion": 3 + root / 18}, "foot": {"dorsiflexion": 0, "inversion": -20}, **arm}, hold=FEET)
@@ -18,10 +19,11 @@ def add(L):
     wide("wide_low", 2, 4, 25, 0, .06, ATSIDE, faces=IN, bone={**hang(.16), "spine_01>neck_01": UP})
     wide("wide_mid", 62, 64, 25, 4, .05, {"upper_arm": {"flexion": 60, "abduction": 4}, "forearm": {"flexion": 10}, "radius": {"supination": -115}}, bone={**hang(.06, .08), "spine_01>neck_01": [0, .42, 1]})
     wide("wide_q1", 32, 34, 25, 2, .06, {"upper_arm": {"flexion": 32, "abduction": 5}, "forearm": {"flexion": 8}, "radius": {"supination": -100}}, bone={**hang(.11, .06), "spine_01>neck_01": [0, 1, .6]})
-    wide("wide_q3", 92, 94, 25, 8, .08, {"upper_arm": {"flexion": 82, "abduction": 4, "rotation": -5}, "forearm": {"flexion": 25}, "radius": {"supination": -130}, "hand": {"flexion": -62}}, faces={"palm_face": [0, -1, -.35], "palm_face_l": [0, -1, -.35]}, points=side("flat_palm", .19, .13, .15), bone={"spine_01>neck_01": [0, -.12, 1]})
+    wide("wide_q3", 92, 94, 25, 8, .08, {"upper_arm": {"flexion": 82, "abduction": 4, "rotation": -5}, "forearm": {"flexion": 25}, "radius": {"supination": -130}, "hand": {"flexion": -62}, "thigh": {"flexion": 108, "abduction": 25, "rotation": -20}, "foot": {"dorsiflexion": 0, "inversion": 28}}, bone={**hang(.05, .08), "spine_01>neck_01": [0, -.12, 1]})
     wide("wide_top", 124, 126, 25, 12, .07, {"upper_arm": {"flexion": 100, "abduction": 8, "rotation": -10}, "forearm": {"flexion": 60}, "radius": {"supination": -140}, "hand": {"flexion": -75}}, faces={"palm_face": DOWN, "palm_face_l": DOWN},
-         points=side("flat_palm", .19, .008, .14), bone={"spine_01>neck_01": [0, -.72, .69]})
-    clip("wide_fold", [(0, "wide_low"), (.5, "wide_low"), (1.1, "wide_q1", 1), (1.7, "wide_mid", 1), (2.3, "wide_q3", 1), (3.0, "wide_top"), (5.4, "wide_top")], 4.2)
+         points=side("flat_palm", .19, .008, .14), bone={"spine_01>neck_01": [0, -.72, .69], **AHEAD})
+    P["wide_near"] = dict(P["wide_top"]); G["wide_near"] = {**G["wide_top"], "points": {**G["wide_top"]["points"], **side("flat_palm", .19, .04, .14)}}  # just above the floor, the hands already turned as they will lie
+    clip("wide_fold", [(0, "wide_low"), (.5, "wide_low"), (1.1, "wide_q1", 1), (1.7, "wide_mid", 1), (2.3, "wide_q3", 1), (2.75, "wide_near", 1), (3.15, "wide_top"), (5.5, "wide_top")], 4.2)
 
     # ---- pyramid: the right foot in front, the left behind and turned out, both legs straight; the trunk folds over the front leg
     STEP = {"heel_r": [-.12, 0, .35], "ball_r": [-.125, 0, .488], "heel_l": [.12, 0, -.34], "ball_l": [.195, 0, -.223]}

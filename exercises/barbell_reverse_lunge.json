@@ -1,0 +1,80 @@
+{
+  "id": "barbell_reverse_lunge",
+  "title": "Barbell reverse lunge",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing with the bar on the top of the back. The left foot steps straight back onto the ball of the foot and both knees bend to about a right angle, then the right leg pushes up and the left foot returns.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-reverse-lunge"
+    ]
+  },
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r",
+      "adductor_magnus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "adductor_longus_r",
+      "gracilis_r",
+      "soleus_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "rectus_femoris_l",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l",
+      "gluteus_maximus_l"
+    ],
+    "holds": [
+      "gluteus_medius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/reverse-barbell-lunge/"
+    },
+    {
+      "url": "https://barbend.com/reverse-lunge/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/legs/quad-exercises/lunges/reverse-lunges/"
+    },
+    {
+      "url": "https://www.mdpi.com/2076-3417/14/24/11480"
+    }
+  ],
+  "disputed": [
+    "How much the leg that steps back works; its muscles here rest on a study without a weight."
+  ],
+  "open": [
+    "The balance check fails by 237 mm: just before the rear foot lands, the weight is already behind the front foot.",
+    "At the bottom the front knee is at 104 degrees and the rear knee at 82 degrees.",
+    "The rear knee stops 10 cm above the floor.",
+    "Only the left leg steps back.",
+    "The wrists are bent back about 100 degrees to reach the bar."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "barbell_good_morning",
+  "title": "Barbell good morning",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing with the bar on the top of the back. The hips go back with the knees slightly bent and the trunk tips forward until it is nearly level, then the hips come forward again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "good-mornings"
+    ]
+  },
+  "view": [
+    35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "biceps_femoris_short"
+    ],
+    "holds": [
+      "erector_spinae",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/good-morning/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-good-morning/"
+    },
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/good-mornings"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4304869/"
+    }
+  ],
+  "disputed": [
+    "How far the trunk tips forward, and how much the knees bend.",
+    "Whether the hamstrings or the lower back do most of the work."
+  ],
+  "open": [
+    "The trunk stops about 13 degrees above level.",
+    "The wrists are bent back about 100 degrees to reach the bar."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

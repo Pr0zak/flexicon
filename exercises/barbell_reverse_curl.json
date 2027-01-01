@@ -1,0 +1,68 @@
+{
+  "id": "barbell_reverse_curl",
+  "title": "Barbell reverse curl",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing, the bar held overhand in front of the thighs, hands about shoulder-width apart. Only the elbows bend: the bar travels in an arc to in front of the shoulders and back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "reverse-grip-barbell-curl"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "brachioradialis",
+      "brachialis",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/reverse-barbell-curl/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-reverse-curl/"
+    },
+    {
+      "url": "https://barbend.com/reverse-biceps-curl/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/"
+    }
+  ],
+  "disputed": [
+    "Which muscle leads: one source says the biceps, the others the two muscles beside and under it."
+  ],
+  "open": [
+    "At the top the forearms still lean about 36 degrees from upright; one source asks for nearly upright.",
+    "The hands slide up to 1.3 cm on the bar in all during the movement.",
+    "The measured (EMG) study used a cable with a short bar, not a barbell."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

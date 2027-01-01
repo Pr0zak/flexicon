@@ -1,0 +1,63 @@
+{
+  "id": "barbell_curl",
+  "title": "Barbell curl",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing, palms forward, hands about shoulder-width apart. Only the elbows bend: the bar travels in an arc from the thighs to in front of the upper chest and back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-curl"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis"
+    ],
+    "assists": [
+      "brachioradialis"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/barbell-curl/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-curl/"
+    },
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/barbell-bicep-curl"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/"
+    }
+  ],
+  "disputed": [
+    "Grip: most sources say shoulder-width, one slightly wider.",
+    "At the bottom one source stops just short of a straight elbow; the others straighten it."
+  ],
+  "open": [
+    "The hands slide up to 1.6 cm on the bar in all during the movement."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -77,21 +77,23 @@ def add(L):
     clip(i, [(round(t, 2), f"{i}_{k}", *w) for t, k, *w in keys], round(m, 2), loop=True, nopin=True)
 
     # ---- archer push-up: the hands wide apart; the chest goes down to one hand while the other arm stays straight, then to the other
-    i = "archer_push_up"; X, FX, YAW = .44, .15, 40; top = f"{i}_top"; c, s = cos(radians(YAW)), sin(radians(YAW))
+    i = "archer_push_up"; X, FX, YAW = .44, .15, 39; top = f"{i}_top"; c, s = cos(radians(YAW)), sin(radians(YAW))
     FINGERS = two("hand", "middle_01", s, .04, c); TURN = {"root": ["flexion", "side_bend", "rotation"]}
+    HANDTIPS = {f"{k}_{x}": [f"{j}_{x}", [0, 0, 0]] for k, j in (("tip", "middle_01"), ("end", "middle_03")) for x in "rl"}  # a second place on each hand, the same in every key, so that a hand on the floor does not turn
     def archer(n, root, chest, right, left, bone, feet, straight):
-        pose(f"{i}_{n}", None, S({**FLAT, "root": {"flexion": root}, "neck": {"flexion": -6}, "thigh": {"flexion": 0, "abduction": 5, "rotation": -18}, "shin": {"flexion": 2}, "toes": {"extension": 60}, "foot": {"dorsiflexion": feet},
+        pose(f"{i}_{n}", None, S({**FLAT, "root": {"flexion": root}, "neck": {"flexion": -6}, "thigh": {"flexion": 0, "abduction": 5, "rotation": -26}, "shin": {"flexion": 2}, "toes": {"extension": 60}, "foot": {"dorsiflexion": feet, "inversion": 20},
              **{f"{j}_{x}": v for x, (a, abd, rot, e, sup) in (("r", right), ("l", left)) for j, v in {"upper_arm": {"flexion": a, "abduction": abd, "rotation": rot}, "forearm": {"flexion": e}, "radius": {"supination": sup}, "hand": {"flexion": -75}}.items()}}), hold={"flat_palm": fl, "ball": fl})
-        G[f"{i}_{n}"] = {"free": {**ARMS, "hand": ["flexion", "deviation"], "scapula": ["protraction", "upward"], **TURN, "thigh": ["flexion", "abduction"], "foot": ["dorsiflexion", "inversion"], "toes": ["extension"]}, "spread": .04, "palms": 50, "soles": 40, "bones": 30, "faces": {**PALMS, "toes_r": UP, "toes_l": UP}, "floor": .5, "limits": 3, "margin": 4 if n in ("top", "r") else 8, "sink": 4,
-            "spots": {"chest": ["spine_05", [0, -.108, .172]], "middle": ["pelvis", [0, 0, 0]]}, "within": {"root": 14, "toes": 25, "thigh": 14, "scapula": 12, **{f"forearm_{x}": 5 if x in straight else 40 for x in "rl"}}, "bone": {**FINGERS, **bone},
-            **({"even": True, "points": {**side("flat_palm", X, .006, 0), **side("ball", FX, .002, None)}} if n == "top" else {"like": [top, ["ball_r", "ball_l"]], "points": {**side("flat_palm", X, .006, 0), "chest": chest}})}
-    archer("top", 68, None, (68, 20, -30, 4, -120), (68, 20, -30, 4, -120), two("upper_arm", "hand", .46, -1, 0), 14, "rl")
-    archer("r_mid", 78, [-.10, .235, None], (40, 40, -30, 50, -120), (70, 45, -30, 4, -120), {"upper_arm_r>forearm_r": [-.45, -.6, -.8]}, 20, "l")
-    archer("r_low", 82, [-.15, .16, None], (22, 40, -30, 74, -120), (73, 58, -30, 4, -120), {"upper_arm_r>forearm_r": [-.42, -.18, -.9]}, 23, "l")
-    archer("r", 85, [-.19, .09, None], (5, 40, -30, 95, -120), (75, 70, -30, 4, -120), {"upper_arm_r>forearm_r": [-.35, .2, -1]}, 25, "l")
-    for k in ("r_mid", "r_low", "r"): other(f"{i}_{k}", f"{i}_{k.replace('r', 'l', 1)}")
+        G[f"{i}_{n}"] = {"free": {**ARMS, "hand": ["flexion", "deviation"], "scapula": ["protraction", "upward"], **TURN, "thigh": ["flexion", "abduction", "rotation"], "foot": ["dorsiflexion", "inversion"], "toes": ["extension"]}, "spread": .04, "palms": 50, "soles": 40, "bones": 30, "faces": {**PALMS, "toes_r": UP, "toes_l": UP}, "floor": 1, "limits": 3, "margin": 4 if n in ("top", "r") else 8, "sink": 4,
+            "spots": {"chest": ["spine_05", [0, -.108, .172]], "middle": ["pelvis", [0, 0, 0]], **HANDTIPS}, "within": {"root": 14, "toes": 25, "foot": 18, "thigh": 22, "scapula": 12,  **{f"forearm_{x}": 5 if x in straight else 40 for x in "rl"}}, "bone": {**FINGERS, **bone},
+            **({"even": True, "points": {**side("flat_palm", X, .006, 0), **side("ball", FX, .002, None), **side("tip", None, .027, None), **side("end", None, .015, None)}} if n == "top" else {"like": [top, ["ball_r", "ball_l", "flat_palm_r", "flat_palm_l", *HANDTIPS]], "points": {"chest": chest}})}
+    archer("top", 68, None, (68, 20, -30, 4, -120), (68, 20, -30, 4, -120), {**two("upper_arm", "hand", .46, -1, .17), "spine_01>neck_01": [0, .14, 1]}, 14, "rl")
+    archer("r_hi", 74, [-.045, .32, None], (52, 30, -10, 32, -130), (70, 35, -24, 4, -115), {"upper_arm_r>forearm_r": [-.3, -.85, -.5]}, 17, "l")
+    archer("r_mid", 78, [-.09, .24, None], (40, 40, -30, 50, -120), (70, 45, -30, 4, -120), {"upper_arm_r>forearm_r": [-.18, -.6, -.8]}, 20, "l")
+    archer("r_low", 82, [-.13, .175, None], (22, 40, -30, 74, -120), (73, 58, -30, 4, -120), {"upper_arm_r>forearm_r": [-.12, -.18, -.9]}, 23, "l")
+    archer("r", 85, [-.155, .11, None], (5, 40, -30, 95, -120), (75, 70, -30, 4, -120), {"upper_arm_r>forearm_r": [-.06, .2, -1]}, 25, "l")
+    for k in ("r_hi", "r_mid", "r_low", "r"): other(f"{i}_{k}", f"{i}_{k.replace('r', 'l', 1)}")
     for k in [k for k in P if k.startswith(f"{i}_")]: P[k] |= {"hold": {"flat_palm_r": PIN, "flat_palm_l": PIN, "ball": fl}}  # the hands stay where the first key put them
-    half = lambda x, t: [(t + .65, f"{i}_{x}_mid", 1), (t + .95, f"{i}_{x}_low", 1), (t + 1.4, f"{i}_{x}"), (t + 1.65, f"{i}_{x}"), (t + 2.0, f"{i}_{x}_low", 1), (t + 2.35, f"{i}_{x}_mid", 1), (t + 3.0, top)]
+    half = lambda x, t: [(t + .35, f"{i}_{x}_hi", 1), (t + .65, f"{i}_{x}_mid", 1), (t + .95, f"{i}_{x}_low", 1), (t + 1.4, f"{i}_{x}"), (t + 1.65, f"{i}_{x}"), (t + 2.0, f"{i}_{x}_low", 1), (t + 2.35, f"{i}_{x}_mid", 1), (t + 2.65, f"{i}_{x}_hi", 1), (t + 3.0, top)]
     clip(i, [(0, top), (.2, top), *half("r", .2), (3.4, top), *half("l", 3.4)], 1.72, loop=True)
 
     # ---- what the burpee needs besides

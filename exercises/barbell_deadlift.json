@@ -1,0 +1,95 @@
+{
+  "id": "barbell_deadlift",
+  "title": "Barbell deadlift",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "The bar lies on the floor close to the shins, the hands just outside the knees. Legs and hips straighten and the bar rises close to the legs until the body stands upright, then it goes back to the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-deadlift"
+    ]
+  },
+  "view": [
+    35,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "erector_spinae",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "soleus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral"
+    ],
+    "holds": [
+      "trapezius_upper",
+      "trapezius_middle",
+      "rhomboids",
+      "levator_scapulae",
+      "latissimus_dorsi",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "deep_spinal_muscles",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/deadlift/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-deadlift/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/6/deadlift/"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0229507"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12225233/"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:10912892&resultType=core"
+    }
+  ],
+  "disputed": [
+    "Feet at hip width or at shoulder width.",
+    "Both palms back, or one hand turned round for heavy loads.",
+    "How far the trunk leans forward at the start: one guide calls it upright, another says it leans well forward."
+  ],
+  "open": [
+    "On the way down the bar cuts up to 9 mm into the shins just below the knees.",
+    "At the start the bar lies 11 mm in front of the shins; the sources put it near or against them.",
+    "The bar moves about 8 cm forward and back on its way; the sources describe a nearly vertical line.",
+    "The hands slide up to 11 mm along the bar between the poses."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

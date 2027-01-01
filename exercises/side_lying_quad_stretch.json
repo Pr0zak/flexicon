@@ -1,0 +1,62 @@
+{
+  "id": "side_lying_quad_stretch",
+  "title": "Side-lying quad stretch",
+  "also_called": [
+    "On your side quad stretch"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the left side with the head on the left arm and the left leg bent in front. The right hand takes the right ankle behind the body, and the right thigh moves back until the hip is straight.",
+  "catalogs": {
+    "free-exercise-db": [
+      "On_Your_Side_Quad_Stretch"
+    ]
+  },
+  "view": [
+    25,
+    30
+  ],
+  "muscles": {
+    "stretched": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "iliacus_r",
+      "psoas_major_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.aci4883"
+    },
+    {
+      "url": "https://www.topendsports.com/medicine/stretches/quads-lying.htm"
+    },
+    {
+      "url": "https://courses.ecampus.oregonstate.edu/hhs241/seven/flex/Exercises_Flexibility.txt"
+    },
+    {
+      "url": "https://github.com/yuhonas/free-exercise-db"
+    }
+  ],
+  "disputed": [
+    "The lower leg is bent in front in one source, bent in another, and in line with the thighs together in a third. This shows it bent in front.",
+    "Only one source, an exercise library, names the hip flexors in its text."
+  ],
+  "open": [
+    "The balance check fails by 49 mm: the body would tip backward. The figure rests on the left thigh, lower leg and arm, and the side of the trunk stays 4 to 5 cm above the floor.",
+    "The fingertips of the right hand go up to 8 mm into the ankle."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

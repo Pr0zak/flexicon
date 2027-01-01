@@ -1,0 +1,69 @@
+{
+  "id": "barbell_pullover",
+  "title": "Barbell pullover",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Lying along a flat bench with the bar above the chest and the elbows slightly bent. The bar goes in an arc back behind the head to about the height of the bench and returns the same way.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-pullover"
+    ]
+  },
+  "view": [
+    42,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "latissimus_dorsi"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "teres_major",
+      "triceps_long",
+      "deltoid_posterior",
+      "rhomboids",
+      "pectoralis_minor",
+      "levator_scapulae",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "triceps_lateral",
+      "triceps_medial"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/barbell-pullover/"
+    },
+    {
+      "url": "https://scielo.br/j/motriz/a/jbfGfJrRsXbfc9BrfXgVSPy/?lang=en"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-pullover/"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-pullover/"
+    }
+  ],
+  "disputed": [
+    "Whether the chest or the broad back muscle does most of the work.",
+    "Lying along the bench or across it.",
+    "How far back the bar goes and how much the elbows bend."
+  ],
+  "open": [
+    "At the lowest point the bar is about 4 cm above the top of the bench; the measured study went to just below bench height.",
+    "Two of the sources describe the dumbbell version."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

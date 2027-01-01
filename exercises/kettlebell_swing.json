@@ -1,0 +1,104 @@
+{
+  "id": "kettlebell_swing",
+  "title": "Kettlebell swing",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "The kettlebell stands on the floor in front of the feet. Both hands swing it back between the legs, then the hips and knees straighten and it flies up to chest height on straight arms. It falls back between the legs and is set down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-swing"
+    ]
+  },
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "adductor_longus",
+      "gracilis",
+      "gluteus_medius",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "pectoralis_major_clavicular",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "erector_spinae",
+      "deep_spinal_muscles",
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "latissimus_dorsi",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachioradialis",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/391/swing/"
+    },
+    {
+      "url": "https://www.acefitness.org/education-and-resources/professional/prosource/october-2015/5635/do-it-better-ace-s-technique-series-continues-with-the-two-handed-kettlebell-swing/"
+    },
+    {
+      "url": "https://www.strengthlog.com/kettlebell-swing/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/kettlebell-swing/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637916"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428676"
+    }
+  ],
+  "disputed": [
+    "How high the kettlebell goes: to the chest, to the shoulders or overhead.",
+    "Feet at shoulder width or wider.",
+    "Where the kettlebell starts: between the feet, or 30 to 60 cm in front of them."
+  ],
+  "open": [
+    "The figure makes one swing and sets the kettlebell down; the sources repeat the swing without a stop.",
+    "At the back of the swing the knees are bent to 123 degrees; no opened source gives a knee angle.",
+    "At the back of the swing the ball is 25 cm above the floor, about 15 cm behind the ankles, and the forearms do not touch the thighs; one study says that the arms touch the legs there."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

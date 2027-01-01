@@ -1,0 +1,53 @@
+{
+  "id": "side_neck_stretch",
+  "title": "Side neck stretch",
+  "also_called": [
+    "Head tilt"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with the arms hanging. The face stays forward while the left ear moves towards the left shoulder. The right shoulder stays down.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Side_Neck_Stretch"
+    ]
+  },
+  "view": [
+    0,
+    6
+  ],
+  "muscles": {
+    "stretched": [
+      "trapezius_upper_r",
+      "sternocleidomastoid_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://plr.cht.nhs.uk/download/1076/Soft%20tissue%20stretches%20A4"
+    },
+    {
+      "url": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/"
+    },
+    {
+      "url": "https://www.ummhealth.org/health-library/head-tilt-upper-trapezius-stretch"
+    }
+  ],
+  "disputed": [
+    "Some sources add a light pull with the left hand on the head. This shows the stretch without it.",
+    "One source tips the chin down and another turns the head as well. This shows a plain side bend.",
+    "Only one source names the sternocleidomastoid, for its version with a turn."
+  ],
+  "open": [
+    "No source gives the angle; the head tilts about 36 degrees."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

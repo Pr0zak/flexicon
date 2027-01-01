@@ -1,0 +1,100 @@
+{
+  "id": "kettlebell_farmers_carry",
+  "title": "Kettlebell farmer's carry",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Walking forward with a kettlebell in each hand, arms straight at the sides and the trunk upright. Four steps; the last one brings the feet together.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-farmers-carry"
+    ]
+  },
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "assists": [],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "latissimus_dorsi",
+      "erector_spinae",
+      "deep_spinal_muscles",
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.onepeloton.com/blog/farmers-carry"
+    },
+    {
+      "url": "https://www.gymshark.com/blog/article/guide-to-the-farmers-carry"
+    },
+    {
+      "url": "https://www.healthline.com/nutrition/farmers-walk-benefits"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11042841"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The figure takes four steps and ends 1.49 m ahead of where it began; when the animation repeats it jumps back.",
+    "At the end the feet are 2 mm above the floor; during the steps a foot goes up to 7 mm into it.",
+    "The feet check counts a foot that is just leaving the floor as standing on it, and finds it sliding by up to 24 mm and tilting by 3.5 degrees.",
+    "Near the start, as each foot leaves the floor, the left foot turns by 15 degrees and the right foot by 11.",
+    "In the middle of a step the weight is up to 197 mm behind the foot that carries it.",
+    "The sources carry the kettlebells for a distance or a time; the figure shows only a few steps.",
+    "The figure begins with the kettlebells already in the hands; picking them up from the floor is not shown."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

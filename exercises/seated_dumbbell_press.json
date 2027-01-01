@@ -1,0 +1,63 @@
+{
+  "id": "seated_dumbbell_press",
+  "title": "Seated dumbbell press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting with the back against an upright pad, a dumbbell beside each ear, palms forward. Both arms press up until they are straight above the shoulders and come down again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_Dumbbell_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-seated-overhead-press"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "deltoid_posterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/seated-dumbbell-shoulder-press/"
+    },
+    {
+      "url": "https://gymadapt.com/exercises/dumbbell-shoulder-press/"
+    },
+    {
+      "url": "https://breakingmuscle.com/the-overhead-press-the-difference-between-seated-standing-dumbbell-and-barbell/"
+    }
+  ],
+  "disputed": [
+    "The pad is at 80 to 90 degrees in one source and at 75 in another; the figure has 80.",
+    "Lowering to the ears or chin, or down to the shoulders."
+  ],
+  "open": [
+    "The measured study was read in a published summary; the paper itself could not be opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

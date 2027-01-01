@@ -1,0 +1,68 @@
+{
+  "id": "figure_four_stretch",
+  "title": "Lying figure-four stretch",
+  "also_called": [
+    "Ankle on the knee",
+    "Supine piriformis stretch"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the back with bent knees. The right ankle goes onto the left thigh above the knee. The left foot leaves the floor and both hands draw the left thigh towards the chest, the right arm between the legs.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Ankle_On_The_Knee"
+    ]
+  },
+  "view": [
+    60,
+    25
+  ],
+  "muscles": {
+    "stretched": [
+      "gluteus_maximus_r",
+      "gluteus_medius_r",
+      "piriformis_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.hingehealth.com/gb/en/resources/articles/figure-four/"
+    },
+    {
+      "url": "https://www.thehealthy.com/exercise/figure-4-stretch/"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/figure-4-stretch"
+    },
+    {
+      "url": "https://courses.ecampus.oregonstate.edu/hhs241/seven/flex/Exercises_Flexibility.txt"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/piriformis-stretch-against-wall"
+    }
+  ],
+  "disputed": [
+    "The hands hold the back of the thigh, or the front of the knee. This shows the thigh.",
+    "Only one source names the inner thighs."
+  ],
+  "open": [
+    "On the way between the legs the fingertips of the right hand brush through the right shin (13 mm) and the left thigh (11 mm).",
+    "One small muscle deep in the right hip (adductor brevis) is squeezed to 0.18 of its volume; the check allows 0.3.",
+    "The hands lie on both sides of the left thigh, one higher than the other, and are not clasped. The left hand stays about 10 mm off the thigh, the right thumb goes 4 mm into it."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "joint limits",
+      "deformation"
+    ]
+  },
+  "reviews": []
+}

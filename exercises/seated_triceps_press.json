@@ -1,0 +1,74 @@
+{
+  "id": "seated_triceps_press",
+  "title": "Seated triceps press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting against an upright pad, one dumbbell held overhead in both hands. The elbows bend and lower it behind the head, then straighten again; the upper arms stay beside the head.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_Triceps_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-seated-overhead-tricep-extension"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "anconeus"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Triceps_Press.json"
+    },
+    {
+      "url": "https://www.dmoose.com/blogs/triceps/seated-overhead-dumbbell-extension"
+    },
+    {
+      "url": "https://fitnessvolt.com/seated-dumbbell-overhead-tricep-extension-triceps/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/seated-two-arm-overhead-dumbbell-triceps-extension/"
+    }
+  ],
+  "disputed": [
+    "Lowering until the forearms touch the upper arms, or until the forearms are level or a little lower.",
+    "One source uses two dumbbells."
+  ],
+  "open": [
+    "No measured (EMG) study could be opened for this exercise.",
+    "The hands lie open against the sides of the top plate; the fingers do not wrap round the dumbbell.",
+    "The top plate touches the hands by 3 mm on the way."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

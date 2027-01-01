@@ -1,0 +1,67 @@
+{
+  "id": "kettlebell_romanian_deadlift",
+  "title": "Kettlebell Romanian deadlift",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "From standing, the hips go back while the knees keep a slight bend. The kettlebell goes down close to the legs to the middle of the shins with a flat back, then the hips come forward again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-romanian-deadlift"
+    ]
+  },
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "rectus_femoris"
+    ],
+    "holds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/romanian-kettlebell-deadlift.md"
+    },
+    {
+      "url": "https://repfitness.com/blogs/training/kettlebell-deadlift"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30662500&resultType=core&format=json"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The knees bend from about 18 to 28 degrees on the way down; the sources keep the same slight bend and give no angle.",
+    "The trunk goes down to 10 degrees above level; the sources give no angle.",
+    "The ball stays 2 to 5 cm in front of the legs.",
+    "The measured (EMG) study used a barbell."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

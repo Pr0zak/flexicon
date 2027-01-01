@@ -9,11 +9,25 @@ export const ROLE = { drives: [232, 92, 10], assists: [246, 182, 84], holds: [24
 const FINISH = { textile: [0x7a5c8e, .95, 0], wood: [0xb98a55, .7, 0], rubber: [0x24272c, .85, 0], steel: [0xaeb4bb, .35, .7], iron: [0x34383e, .5, .4], mat: [0x33566b, .95, 0] };
 export const mat = (n) => { const [color, roughness, metalness] = FINISH[n]; return new THREE.MeshStandardMaterial({ color, roughness, metalness }); };
 
-export function dumbbell(size) {           // lies along +Z, the middle of the handle at the origin
+export function dumbbell(size) {           // lies along +Z, the middle of the handle at the origin; with `sleeve` it is a barbell: the plates sit that far in from the ends
   const g = new THREE.Group(), add = (r, l, z, m, seg = 32) => {
     const o = new THREE.Mesh(new THREE.CylinderGeometry(r, r, l, seg), mat(m)); o.rotation.x = Math.PI / 2; o.position.z = z; o.castShadow = true; g.add(o); };
   add(size.handle, size.length - 0.01, 0, "steel");
-  for (const s of [-1, 1]) add(size.head, size.plate, s * (size.length - size.plate) / 2, "iron", 6 * 6);
+  const sleeve = size.sleeve ?? 0;
+  for (const s of [-1, 1]) {
+    add(size.head, size.plate, s * ((size.length - size.plate) / 2 - sleeve), "iron", sleeve ? 72 : 36);
+    if (sleeve) { add(.025, sleeve + size.plate, s * (size.length - sleeve - size.plate) / 2, "steel"); add(.04, .03, s * (size.length / 2 - sleeve - size.plate - .015), "steel"); }
+  }
+  return g;
+}
+
+export function kettlebell(size) {         // the grip lies along +Z with its middle at the origin, the ball below it along -Y
+  const g = new THREE.Group(), add = (geometry, m) => { const o = new THREE.Mesh(geometry, mat(m)); o.castShadow = true; g.add(o); return o; };
+  const w = size.width / 2 - size.handle, d = size.drop, low = Math.acos(-size.base / size.ball);   // the ball is cut off flat at the base
+  const line = [[-.70, -.82], [-.36, -1], [-.12, -.94], [0, -.65], [0, 0], [0, .65], [-.12, .94], [-.36, 1], [-.70, .82]].map(([y, z]) => new THREE.Vector3(0, y * d, z * w));
+  add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(line), 64, size.handle, 16), "steel");
+  add(new THREE.SphereGeometry(size.ball, 48, 32, 0, 2 * Math.PI, 0, low), "iron").position.y = -d;
+  const foot = add(new THREE.CircleGeometry(size.ball * Math.sin(low), 48), "iron"); foot.rotation.x = Math.PI / 2; foot.position.y = -d - size.base;
   return g;
 }
 
@@ -60,7 +74,7 @@ export class Figure {
     this.ex = ex; this.props.clear(); this.bells = [];
     for (const p of ex.props ?? []) {
       const s = p.size, o = new THREE.Mesh(new RoundedBoxGeometry(s[0], s[1], s[2], 4, Math.min(p.edge ?? .005, Math.min(...s) / 2.01)), mat(p.finish)); o.position.set(...p.at); o.rotation.x = -(p.tilt ?? 0) * Math.PI / 180; o.castShadow = o.receiveShadow = true; this.props.add(o); }
-    for (const b of ex.dumbbells ?? []) { const o = dumbbell(b.size); this.props.add(o); this.bells.push([o, b]); }
+    for (const b of ex.dumbbells ?? []) { const o = b.size.ball ? kettlebell(b.size) : dumbbell(b.size); this.props.add(o); this.bells.push([o, b]); }
     for (const [n, b] of Object.entries(this.bones)) if (n !== "root") b.quaternion.identity();
     this.root.quaternion.identity();
     this.roles(ex.use); this.view(ex.view);

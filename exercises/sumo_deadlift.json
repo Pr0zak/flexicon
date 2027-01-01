@@ -1,0 +1,88 @@
+{
+  "id": "sumo_deadlift",
+  "title": "Sumo deadlift",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "The feet stand wide and turned out, and the hands hold the bar between the knees. Legs and hips straighten and lift the bar from the floor until the body stands upright, then it goes back down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "sumo-deadlift"
+    ]
+  },
+  "view": [
+    30,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "erector_spinae"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "soleus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "tibialis_anterior"
+    ],
+    "holds": [
+      "trapezius_upper",
+      "trapezius_middle",
+      "rhomboids",
+      "levator_scapulae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/sumo-deadlift/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-sumo-deadlift/"
+    },
+    {
+      "url": "https://www.strengthlog.com/deadlift/"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:10912892&resultType=core"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11932579&resultType=core"
+    }
+  ],
+  "disputed": [
+    "How wide the feet stand: one guide allows anything up to toes near the plates."
+  ],
+  "open": [
+    "On the way down the bar cuts up to 7 mm into the legs at the knees.",
+    "The bar moves about 6 cm forward and back on its way; the sources describe a vertical line.",
+    "The hands slide up to 7 mm along the bar between the poses.",
+    "The hands are 42 cm apart and the feet turn out 35 degrees; lifters in a study averaged 47 cm and 42 degrees."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

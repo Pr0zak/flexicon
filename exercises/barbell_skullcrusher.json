@@ -1,0 +1,58 @@
+{
+  "id": "barbell_skullcrusher",
+  "title": "Barbell skullcrusher",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with the bar held above the forehead on straight arms. Only the elbows bend, until the bar is behind the head, then they straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-skullcrusher"
+    ]
+  },
+  "view": [
+    42,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "deltoid_posterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/lying-barbell-triceps-extension/"
+    },
+    {
+      "url": "https://barbend.com/skull-crushers/"
+    },
+    {
+      "url": "https://www.strengthlog.com/lying-triceps-extension/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/tricep-extension/skull-crushers/"
+    }
+  ],
+  "disputed": [
+    "Where the bar goes: to the forehead or behind the head.",
+    "One source keeps the name skull crusher for a stricter variation of the lying triceps extension.",
+    "Two sources use another weight: one a bent bar, one dumbbells."
+  ],
+  "open": [
+    "No measured (EMG) study of this version on a flat bench with a straight bar was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

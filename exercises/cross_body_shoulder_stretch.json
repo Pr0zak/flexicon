@@ -1,0 +1,63 @@
+{
+  "id": "cross_body_shoulder_stretch",
+  "title": "Cross-body shoulder stretch",
+  "also_called": [
+    "Shoulder stretch",
+    "Posterior shoulder stretch"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing. The nearly straight right arm comes across the chest at shoulder height. The left hand holds it at the elbow and draws it towards the chest.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Shoulder_Stretch"
+    ]
+  },
+  "view": [
+    15,
+    8
+  ],
+  "muscles": {
+    "stretched": [
+      "deltoid_posterior_r",
+      "deltoid_lateral_r",
+      "supraspinatus_r",
+      "infraspinatus_r",
+      "teres_minor_r",
+      "subscapularis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.topendsports.com/medicine/stretches/shoulder-posterior.htm"
+    },
+    {
+      "url": "https://www.columbiadoctors.org/health-library/multimedia/shoulder-stretch-posterior/"
+    },
+    {
+      "url": "https://www.onepeloton.com/en-GB/blog/shoulder-stretches"
+    },
+    {
+      "url": "https://www.healthline.com/health/exercise-fitness/tricep-stretches"
+    },
+    {
+      "url": "https://www.hingehealth.com/resources/articles/deltoid-stretch"
+    }
+  ],
+  "disputed": [
+    "The elbow is straight in some sources and slightly bent in one.",
+    "The four rotator cuff muscles come from one source, which names them only as a group."
+  ],
+  "open": [
+    "The left hand stays about 7 mm off the right elbow."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,86 @@
+{
+  "id": "barbell_row",
+  "title": "Barbell bent-over row",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Bent far forward at the hips with a straight, still back, palms facing back. The bar is pulled from knee height to the belly and lowered until the arms are straight.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-bent-over-row-overhand",
+      "barbell-bent-over-row"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "teres_major",
+      "teres_minor",
+      "infraspinatus",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "brachioradialis",
+      "trapezius_upper",
+      "pectoralis_major_abdominal"
+    ],
+    "holds": [
+      "erector_spinae",
+      "triceps_long",
+      "supraspinatus",
+      "subscapularis",
+      "rectus_abdominis",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/barbell-row/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/bent-over-barbell-row/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/12/bent-over-row/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/pros/expert-articles/3802/ace-total-body-barbell-workout/"
+    },
+    {
+      "url": "https://www.acefitness.org/continuing-education/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19197209&resultType=core"
+    }
+  ],
+  "disputed": [
+    "How far the trunk leans: from halfway to nearly level.",
+    "Where the bar meets the body: waist, belly, ribs or breastbone."
+  ],
+  "open": [
+    "The bar sinks about 3 mm into the belly at the top.",
+    "The hands slide up to 1.3 cm on the bar in all during the movement."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

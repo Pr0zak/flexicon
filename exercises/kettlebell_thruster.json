@@ -1,0 +1,79 @@
+{
+  "id": "kettlebell_thruster",
+  "title": "Kettlebell thruster",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "A squat with the kettlebell at the right shoulder. On the way up the legs carry straight on into a press of the right arm overhead.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-thruster"
+    ]
+  },
+  "view": [
+    -28,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "deltoid_anterior_r"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "deltoid_lateral_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/kettlebell-thrusters/"
+    },
+    {
+      "url": "https://dragogym.club/en/blog/kettlebell-thruster-single-arm"
+    },
+    {
+      "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-kettlebell-thruster-exercise"
+    },
+    {
+      "url": "https://www.fitmetrics.ch/en/exercise/6733d7251c885-single-arm-kettlebell-thruster"
+    }
+  ],
+  "disputed": [
+    "How deep the squat goes: thighs level with the floor, or a full squat.",
+    "One kettlebell or two."
+  ],
+  "open": [
+    "The figure uses one kettlebell, in the right hand; the exercise is also done with two."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

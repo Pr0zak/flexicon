@@ -1,0 +1,63 @@
+{
+  "id": "triceps_stretch",
+  "title": "Overhead triceps stretch",
+  "also_called": [
+    "Triceps stretch"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing. The right arm rises, the elbow bends and the hand drops behind the head to the upper back. The left hand takes the right elbow from above and draws it towards the head.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Triceps_Stretch"
+    ]
+  },
+  "view": [
+    200,
+    8
+  ],
+  "muscles": {
+    "stretched": [
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r",
+      "latissimus_dorsi_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/174/overhead-triceps-stretch"
+    },
+    {
+      "url": "https://www.healthline.com/health/exercise-fitness/tricep-stretches"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/tricep-stretches"
+    },
+    {
+      "url": "https://medlineplus.gov/ency/imagepages/19488.htm"
+    },
+    {
+      "url": "https://courses.ecampus.oregonstate.edu/hhs241/seven/flex/Exercises_Flexibility.txt"
+    },
+    {
+      "url": "https://github.com/yuhonas/free-exercise-db"
+    }
+  ],
+  "disputed": [
+    "The sources push the elbow towards the head, across or down. This shows towards the head.",
+    "Only one source, an exercise library, adds the latissimus to the triceps."
+  ],
+  "open": [
+    "The left hand stays about 6 mm above the right elbow; the right hand is 4 mm off the back."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,62 @@
+{
+  "id": "barbell_close_grip_press",
+  "title": "Barbell close-grip bench press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with the hands about shoulder-width apart. The bar comes down to the lower end of the breastbone with the elbows close to the trunk, and goes back up to straight arms.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-close-grip-bench-press"
+    ]
+  },
+  "view": [
+    42,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "biceps_brachii_short",
+      "teres_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/close-grip-bench-press/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/close-grip-barbell-bench-press/"
+    },
+    {
+      "url": "https://barbend.com/close-grip-bench-press/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8296276/"
+    }
+  ],
+  "disputed": [
+    "How narrow the grip is: at shoulder width or inside it."
+  ],
+  "open": [
+    "The hands slide up to 1.4 cm on the bar in all during the movement."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

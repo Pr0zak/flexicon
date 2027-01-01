@@ -1,0 +1,76 @@
+{
+  "id": "barbell_front_squat",
+  "title": "Barbell front squat",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing with the bar across the front of the shoulders, elbows forward. Hips and knees bend until the thighs are about level, then straighten again; the heels stay down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "front-squat"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "soleus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "gluteus_medius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/front-squat/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-front-squat/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/legs/quad-exercises/squats/front-squat/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/pros/expert-articles/3802/ace-total-body-barbell-workout/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7831128/"
+    }
+  ],
+  "disputed": [
+    "Depth: knees bent at least 90 degrees, thighs level, or as deep as good form allows.",
+    "Hamstrings: two sources list them, one does not."
+  ],
+  "open": [
+    "The elbows are too low: the upper arms slope about 22 degrees below level when standing and about 50 degrees at the bottom; one source asks for level.",
+    "At the bottom the trunk leans about 34 degrees forward; the sources ask for an upright trunk.",
+    "At the bottom the bar is about 5 cm in front of the balls of the feet.",
+    "The wrists are bent back about 110 degrees, with closed fists; the sources let the bar lie on the fingers.",
+    "The bar sinks up to 5 mm into the front of the shoulders."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

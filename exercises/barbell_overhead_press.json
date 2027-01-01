@@ -1,0 +1,70 @@
+{
+  "id": "barbell_overhead_press",
+  "title": "Barbell overhead press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing. The bar goes from the front of the shoulders up past the face to straight above the shoulders and comes back the same way; the legs stay still.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-overhead-press"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "pectoralis_major_clavicular",
+      "serratus_anterior",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "trapezius_upper",
+      "rectus_abdominis",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/overhead-press/"
+    },
+    {
+      "url": "https://barbend.com/overhead-press/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/standing-wide-grip-barbell-overhead-press/"
+    }
+  ],
+  "disputed": [
+    "Feet hip-width or shoulder-width apart.",
+    "How far the trunk may lean back.",
+    "One source, on the wide-grip version, adds a shrug at the top."
+  ],
+  "open": [
+    "At the start the bar is 2.7 cm in front of the body instead of resting on the shoulders.",
+    "The hands slide up to 3.4 cm on the bar in all during the movement.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

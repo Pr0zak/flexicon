@@ -7,7 +7,7 @@ The movements are written as key poses, fitted by a solver and checked by [human
 | `poses.py`, `batches.py` | The key poses, timing, contacts and equipment of every exercise |
 | `flow.py` | Joins finished poses into a sequence: `python3 pipeline/flow.py sun_salutation_a` (needs only numpy) |
 | `solve.py` | Moves the joints of a drafted pose until hands, feet and weight are where they should be |
-| `finish.py` | Puts the dumbbells in the hands, frame by frame, and measures overlaps |
+| `finish.py` | Puts the dumbbells, barbell or kettlebell in the hands, frame by frame, and measures overlaps |
 | `export.py` | Writes `motion/<id>.json` |
 | `pose.sh` | Runs all of it |
 

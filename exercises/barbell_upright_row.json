@@ -1,0 +1,74 @@
+{
+  "id": "barbell_upright_row",
+  "title": "Barbell upright row",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing, the bar held overhand in front of the thighs. The elbows lead out to the sides up to shoulder height and the bar rises close to the trunk to the middle of the chest, then sinks again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-upright-row"
+    ]
+  },
+  "view": [
+    35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral",
+      "trapezius_upper"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "deltoid_posterior",
+      "trapezius_middle",
+      "trapezius_lower",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "brachioradialis",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "serratus_anterior",
+      "rhomboids"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/barbell-upright-row/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/upright-rows/barbell-upright-row/"
+    },
+    {
+      "url": "https://barbend.com/upright-row/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-wide-grip-upright-row/"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:18339796&resultType=core"
+    }
+  ],
+  "disputed": [
+    "How high the bar goes: from the middle of the chest to the chin.",
+    "Whether the side of the shoulder or the trapezius does most of the work.",
+    "Only one source names the back of the shoulder."
+  ],
+  "open": [
+    "The bar stops at the middle of the chest, the lower end of what most of the sources describe.",
+    "The bar stays up to 2 cm in front of the body on the way.",
+    "The hands slide up to 0.6 cm on the bar in all during the movement.",
+    "The measured (EMG) study does not say which equipment was used."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

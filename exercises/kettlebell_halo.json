@@ -1,0 +1,76 @@
+{
+  "id": "kettlebell_halo",
+  "title": "Kettlebell halo",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Both hands hold the kettlebell upside down by the sides of the handle. It goes from the chest up to the face, once round the head by the right side and once by the left. Behind the head the ball hangs down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-halo"
+    ]
+  },
+  "view": [
+    30,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/394/halo/"
+    },
+    {
+      "url": "https://www.strengthlog.com/kettlebell-halo/"
+    },
+    {
+      "url": "https://kettlebellsworkouts.com/kettlebell-halo/"
+    }
+  ],
+  "disputed": [
+    "The sources differ only in what they stress: strength, or the range of the shoulders."
+  ],
+  "open": [
+    "In front of the face the ball is 9 cm from the head, at the sides up to 14 cm, and behind the head 1 to 2 cm; the sources say close to the head.",
+    "The sources do not say how the ball turns behind the head; the figure lets it tip over and hang down.",
+    "No measured (EMG) study was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,72 @@
+{
+  "id": "barbell_stiff_leg_deadlift",
+  "title": "Barbell stiff-leg deadlift",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing with the bar in front of the thighs on straight arms. The hips go back with the knees almost straight, the bar travels down in front of the legs until the plates are at the floor, then up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-stiff-leg-deadlifts"
+    ]
+  },
+  "view": [
+    35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "biceps_femoris_short",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ],
+    "holds": [
+      "erector_spinae",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/stiff-legged-deadlift/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-straight-back-stiff-leg-deadlift/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835508/"
+    }
+  ],
+  "disputed": [
+    "Knees fully straight or slightly bent.",
+    "Whether the bar goes down to the floor or only until the hamstrings are stretched.",
+    "Whether the glutes or the hamstrings are the main muscle."
+  ],
+  "open": [
+    "At the bottom the shoulders are a little lower than the hips: the trunk is about 8 degrees past level.",
+    "The bar is up to 4 cm in front of the legs on the way and 3 cm in front of the shins at the bottom.",
+    "The hands slide up to 1 cm on the bar in all during the movement.",
+    "The movement starts standing; two of the sources start with the bar on the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

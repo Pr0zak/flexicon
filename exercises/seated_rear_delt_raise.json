@@ -1,0 +1,61 @@
+{
+  "id": "seated_rear_delt_raise",
+  "title": "Seated bent-over rear-delt raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting at the end of a flat bench, bent far forward, the dumbbells hanging beside the lower legs, palms facing each other. Both arms rise straight out to the sides until they are level, elbows slightly bent.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_Bent-Over_Rear_Delt_Raise"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-seated-rear-delt-fly"
+    ]
+  },
+  "view": [
+    40,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "rhomboids",
+      "trapezius_middle",
+      "infraspinatus",
+      "teres_minor",
+      "trapezius_lower",
+      "trapezius_upper",
+      "deltoid_lateral"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://workoutlabs.com/exercise-guide/seated-bent-over-rear-delt-raises/"
+    },
+    {
+      "url": "https://www.hercules-gym.com/exercises/seated-bent-over-rear-delt-raise"
+    },
+    {
+      "url": "https://atletiq.com/en/exercises/226"
+    }
+  ],
+  "disputed": [
+    "The dumbbells start below the chest in one source and behind the calves in another."
+  ],
+  "open": [
+    "No measured (EMG) study could be opened for this exercise.",
+    "The trunk leans 27 degrees over level; one source has it nearly level."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

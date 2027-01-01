@@ -1,0 +1,45 @@
+{
+  "id": "corpse_pose",
+  "title": "Corpse pose",
+  "also_called": [
+    "Savasana",
+    "Shavasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the back with straight legs a little apart. The feet fall further outward, the arms slide away from the sides and the palms turn up.",
+  "catalogs": {},
+  "view": [
+    35,
+    30
+  ],
+  "muscles": {},
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/corpse-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/corpse-pose"
+    },
+    {
+      "url": "https://webmd.com/fitness-exercise/how-to-corpse-yoga-pose"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "As the legs roll open the heels slide 11 mm on the floor (the check allows 5).",
+    "The hands lie on the floor while the palms turn up, so they also turn about 7 degrees sideways.",
+    "No muscle is coloured: the sources name none as working or stretched."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

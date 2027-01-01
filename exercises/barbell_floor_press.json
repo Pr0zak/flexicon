@@ -1,0 +1,57 @@
+{
+  "id": "barbell_floor_press",
+  "title": "Barbell floor press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Lying on the floor with bent knees. The bar comes down until the backs of the upper arms lie on the floor, then the arms straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-floor-press"
+    ]
+  },
+  "view": [
+    42,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rhomboids"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/floor-press/"
+    },
+    {
+      "url": "https://barbend.com/floor-press"
+    }
+  ],
+  "disputed": [
+    "Whether the front of the shoulder is a main muscle or a helper.",
+    "Legs bent or straight: one source allows both."
+  ],
+  "open": [
+    "The hands slide up to 1.9 cm on the bar in all during the movement.",
+    "At the lowest point the upper arms stop about 1 cm above the floor instead of resting on it.",
+    "No measured (EMG) study was found for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

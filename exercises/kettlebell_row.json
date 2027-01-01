@@ -1,0 +1,79 @@
+{
+  "id": "kettlebell_row",
+  "title": "Single-arm kettlebell row",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Bent forward at the hips with the left hand on the left thigh, the right hand pulls the kettlebell from a straight arm to the lower ribs. The elbow goes back close to the side.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-single-arm-row"
+    ]
+  },
+  "view": [
+    -50,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi_r",
+      "rhomboids_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r",
+      "deltoid_posterior_r"
+    ],
+    "assists": [
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r",
+      "brachialis_r",
+      "teres_major_r",
+      "trapezius_upper_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "transversus_abdominis",
+      "flexor_digitorum_superficialis_r",
+      "flexor_digitorum_profundus_r",
+      "flexor_pollicis_longus_r",
+      "flexor_carpi_radialis_r",
+      "flexor_carpi_ulnaris_r",
+      "supraspinatus_r",
+      "infraspinatus_r",
+      "teres_minor_r",
+      "subscapularis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/kettlebell-row/"
+    },
+    {
+      "url": "https://www.strengthlog.com/best-kettlebell-exercises/"
+    },
+    {
+      "url": "https://fitnessvolt.com/kettlebell-one-arm-row/"
+    },
+    {
+      "url": "https://hominin.com/exercise/one-arm-kettlebell-row"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/back/rows/gorilla-rows/"
+    }
+  ],
+  "disputed": [
+    "Support for the free hand: a bench, the thigh, or none.",
+    "Whether the pull goes to the stomach or to the ribs.",
+    "Feet side by side, or one foot ahead."
+  ],
+  "open": [
+    "The trunk is 16 degrees above level; the sources say nearly parallel to the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

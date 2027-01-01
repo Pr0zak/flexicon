@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ROLES = ("drives", "assists", "holds", "stretched")
-GROUPS = ("Dumbbell", "Bodyweight", "Yoga and stretching")
+GROUPS = ("Dumbbell", "Barbell", "Kettlebell", "Bodyweight", "Yoga and stretching")
 VERIFICATION = ("agree", "details_differ", "unconfirmed")
 VERDICTS = ("ok", "minor", "wrong")
 FIELDS = {"id": str, "title": str, "group": str, "equipment": list, "movement": str, "catalogs": dict, "view": list, "muscles": dict,
@@ -86,6 +86,9 @@ def check_motion(path, bones):
     for b in m["dumbbells"]:
         if len(b["at"]) != n or len(b["turn"]) != n or not all(numbers(v, 3) for v in b["at"]) or not all(unit(q) for q in b["turn"]):
             bad.append("a dumbbell needs a place and a rotation for every frame")
+        size = b.get("size", {})
+        if not all(isinstance(size.get(k), (int, float)) and size[k] > 0 for k in (("handle", "width", "drop", "ball", "base") if "ball" in size else ("handle", "head", "plate", "length"))):
+            bad.append("a dumbbell needs size: handle, head, plate and length; a kettlebell: handle, width, drop, ball and base")
     for p in m["props"]:
         if not numbers(p["size"], 3) or not numbers(p["at"], 3) or p["finish"] not in ("textile", "wood", "rubber", "steel", "iron", "mat"):
             bad.append(f"prop {p.get('id')} is not valid")

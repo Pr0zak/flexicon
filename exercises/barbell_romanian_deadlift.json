@@ -1,0 +1,80 @@
+{
+  "id": "barbell_romanian_deadlift",
+  "title": "Barbell Romanian deadlift",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "From standing, the hips go back while the knees keep a slight bend. The bar slides down close to the legs to below the knees with a flat back, then the hips come forward again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-romanian-deadlift"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "biceps_femoris_short"
+    ],
+    "holds": [
+      "erector_spinae",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "soleus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/romanian-deadlift/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-romanian-deadlift/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/317/romanian-deadlift/"
+    },
+    {
+      "url": "https://www.mdpi.com/1660-4601/19/3/1903"
+    }
+  ],
+  "disputed": [
+    "Feet at hip width or at shoulder width.",
+    "How low the bar goes: as far as the back stays flat, or until the plates touch the floor.",
+    "Only one page gives the front of the thighs a part."
+  ],
+  "open": [
+    "The knees bend from about 11 to 28 degrees on the way down; the sources keep the same slight bend.",
+    "The trunk goes down to 7 degrees above level; the sources give no angle.",
+    "The bar moves about 8 cm back and forward on its way, and lies up to 2 cm in front of the thighs half way.",
+    "The hands slide up to 9 mm along the bar between the poses."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

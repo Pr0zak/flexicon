@@ -1,0 +1,80 @@
+{
+  "id": "barbell_split_squat",
+  "title": "Barbell split squat",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "The bar on the top of the back, the right foot ahead and the left behind on the ball of the foot. The feet stay in place while the hips go straight down until the rear knee is near the floor and rise again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-split-squat"
+    ]
+  },
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r",
+      "rectus_femoris_l",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l"
+    ],
+    "assists": [
+      "adductor_magnus_r",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "soleus_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r"
+    ],
+    "holds": [
+      "gluteus_medius",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/barbell-split-squat/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/legs/quad-exercises/squats/split-squats/"
+    },
+    {
+      "url": "https://barbend.com/split-squat/"
+    },
+    {
+      "url": "https://www.mdpi.com/2411-5142/9/2/68"
+    }
+  ],
+  "disputed": [
+    "How much the rear leg works: two guides say mostly the front leg, a measured study found high values in the rear thigh."
+  ],
+  "open": [
+    "At the bottom the front knee is at 91 degrees and the rear knee at 76 degrees.",
+    "The rear knee stops about 7 cm above the floor.",
+    "The bar tilts up to 0.7 degrees during the movement.",
+    "Only the version with the right foot ahead is shown.",
+    "No source says on which side the calves and hamstrings work; here they are given to the front leg.",
+    "Two of the sources describe the exercise with dumbbells.",
+    "The wrists are bent back about 100 degrees to reach the bar."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
