@@ -1,0 +1,61 @@
+{
+  "id": "dumbbell_russian_twist",
+  "title": "Dumbbell Russian twist",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Sitting on the floor, leaning back, knees bent and feet off the floor, one dumbbell in both hands. The trunk turns to one side and then to the other, and the dumbbell goes beside each hip.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-russian-twist"
+    ]
+  },
+  "view": [
+    35,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "assists": [
+      "rectus_abdominis"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "iliacus",
+      "psoas_major",
+      "erector_spinae",
+      "latissimus_dorsi"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/russian-twist"
+    },
+    {
+      "url": "https://www.trainwell.net/exercises/dumbbell-russian-twist"
+    },
+    {
+      "url": "https://www.strengthlog.com/russian-twist/"
+    }
+  ],
+  "disputed": [
+    "Feet off the floor for the whole set, or down for an easier version.",
+    "Arms bent with the dumbbell at the chest, or reaching out."
+  ],
+  "open": [
+    "No measured (EMG) study was found for this exercise.",
+    "No source says which part of the dumbbell is held; the figure holds it upright, the palms under the upper plate.",
+    "The dumbbell stops about 17 cm above the floor; two sources let it touch the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

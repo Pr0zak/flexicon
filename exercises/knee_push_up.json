@@ -1,0 +1,63 @@
+{
+  "id": "knee_push_up",
+  "title": "Knee push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A push-up on hands and knees with the body in one line from the head to the knees. The chest lowers close to the floor, then the arms straighten.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bodyweight-knee-push-ups"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_lateral"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "serratus_anterior",
+      "trapezius_upper",
+      "trapezius_lower",
+      "infraspinatus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/13/bent-knee-push-up/"
+    },
+    {
+      "url": "https://www.strengthlog.com/kneeling-push-up/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327800"
+    }
+  ],
+  "disputed": [
+    "Hands at shoulder width in one source, slightly wider in another.",
+    "One source lowers until the chest or chin reaches the floor, another as far as is comfortable."
+  ],
+  "open": [
+    "At the bottom the chest stops about 3 cm above the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

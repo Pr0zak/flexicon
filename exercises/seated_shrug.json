@@ -1,0 +1,58 @@
+{
+  "id": "seated_shrug",
+  "title": "Seated dumbbell shrug",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting upright at the end of a flat bench, straight arms hanging beside it. The shoulders rise toward the ears and lower again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-seated-shrug"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "trapezius_upper"
+    ],
+    "assists": [
+      "trapezius_middle"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://smartworkout.app/en/exercise-library/back/seated-dumbbell-shrugs"
+    },
+    {
+      "url": "https://www.drfitology.com/exercises/traps/seated-dumbbell-shrug"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-shrug/"
+    }
+  ],
+  "disputed": [
+    "Straight arms or slightly bent."
+  ],
+  "open": [
+    "No measured (EMG) study could be opened for this exercise.",
+    "The shoulders rise only as far as the model allows (23 degrees at the shoulder blade), less than a full shrug."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,62 @@
+{
+  "id": "wall_sit",
+  "title": "Wall sit",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with the back flat against a wall and the feet in front of it. The back slides down the wall until the knees are bent to about a right angle above the ankles, and the position is held.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "wall-sit"
+    ]
+  },
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://health.clevelandclinic.org/wall-sits"
+    },
+    {
+      "url": "https://eat-move-save.extension.illinois.edu/move/exercise/wall-sits"
+    }
+  ],
+  "disputed": [
+    "How deep to sit: knees in an L shape above the ankles, or thighs at about 45 degrees to begin with."
+  ],
+  "open": [
+    "The balance check fails by 300 mm because it does not count the wall as support.",
+    "Only two pages were opened, and no measured (EMG) study.",
+    "The sources do not describe the arms; the figure lets them hang."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

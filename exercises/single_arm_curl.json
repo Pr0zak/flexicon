@@ -1,0 +1,55 @@
+{
+  "id": "single_arm_curl",
+  "title": "Single-arm dumbbell curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with one dumbbell in the right hand, palm forward. The right elbow bends and brings the dumbbell up in front of the shoulder, then straightens; the left arm hangs.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-standing-single-arm-curl"
+    ]
+  },
+  "view": [
+    -30,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "assists": [
+      "brachialis_r",
+      "brachioradialis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/bicep-curl/dumbbell-bicep-curls/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-curl/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/"
+    }
+  ],
+  "disputed": [
+    "Palm forward all the way in one source, turning upwards during the curl in another.",
+    "The elbow stays still in one source and moves slightly forward at the top in another."
+  ],
+  "open": [
+    "No opened source shows the curl with only one dumbbell; they hold two and curl one arm at a time.",
+    "At the top the dumbbell is tilted, its outer end higher.",
+    "At the start the inner plates overlap the thigh by 1 mm."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

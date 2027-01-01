@@ -1,0 +1,85 @@
+{
+  "id": "dumbbell_push_press",
+  "title": "Dumbbell push press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the dumbbells at the shoulders, palms facing each other. The knees dip a little with the trunk upright, the legs straighten, and the arms finish the press overhead.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-push-press"
+    ]
+  },
+  "view": [
+    40,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "pectoralis_major_clavicular",
+      "serratus_anterior",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae",
+      "rhomboids",
+      "latissimus_dorsi",
+      "deltoid_posterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainwell.net/exercises/dumbbell-push-press"
+    },
+    {
+      "url": "https://www.liftosaur.com/exercises/dumbbell-push-press"
+    },
+    {
+      "url": "https://www.crossfit.com/essentials/the-push-press"
+    },
+    {
+      "url": "https://www.catalystathletics.com/exercise/87/Push-Press/"
+    }
+  ],
+  "disputed": [
+    "Palms facing each other in one source, forward in another.",
+    "The dip bends only the knees in one source, knees and hips in another.",
+    "Two of the sources describe the barbell version."
+  ],
+  "open": [
+    "At the start the ends of the dumbbells are 2 to 3 cm above the shoulders.",
+    "No measured (EMG) study was found for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

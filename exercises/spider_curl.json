@@ -1,0 +1,57 @@
+{
+  "id": "spider_curl",
+  "title": "Dumbbell spider curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Chest and stomach on a bench sloped at 45 degrees, the arms hanging straight down, palms forward. Both elbows bend and bring the dumbbells up to the shoulders while the upper arms stay still.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "spider-curl"
+    ]
+  },
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/spider-curl/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/bicep-curl/spider-curls/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The balance check fails by 524 mm because it does not count the bench as support.",
+    "No measured (EMG) study was found for this exercise.",
+    "The sources do not describe the feet; the figure stands on its toes.",
+    "At the top the palms are 16° off, and the forearms flare out a little to clear the bench."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

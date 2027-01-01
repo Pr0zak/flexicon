@@ -1,0 +1,77 @@
+{
+  "id": "goblet_split_squat",
+  "title": "Goblet split squat",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "The right foot stays ahead and the left behind on the ball of the foot, one upright dumbbell at the chest. The hips go straight down until the rear knee is near the floor and rise again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-goblet-split-squat"
+    ]
+  },
+  "view": [
+    65,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "soleus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "gluteus_medius",
+      "adductor_longus",
+      "gracilis",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "pectoralis_major_clavicular",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-goblet-split-squat/"
+    },
+    {
+      "url": "https://www.sussex.ac.uk/sport/documents/2-goblet-split-squat.pdf"
+    },
+    {
+      "url": "https://barbend.com/split-squat-variations/"
+    }
+  ],
+  "disputed": [
+    "Rear knee: to the floor in one source, just above it in another."
+  ],
+  "open": [
+    "At the bottom the front knee is at 95 degrees and the rear knee at 79 degrees.",
+    "The rear knee stops 9 cm above the floor.",
+    "Only the version with the right foot ahead is shown.",
+    "The fingers do not wrap round the dumbbell.",
+    "No measured (EMG) study of the goblet version was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "bird_dog",
+  "title": "Bird dog",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On hands and knees. The right arm reaches forward and the left leg straightens back until both are about level with the trunk, then they return.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bird-dog"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_l",
+      "erector_spinae"
+    ],
+    "assists": [
+      "biceps_femoris_long_l",
+      "semitendinosus_l",
+      "semimembranosus_l"
+    ],
+    "holds": [
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "deep_spinal_muscles",
+      "deltoid_anterior",
+      "serratus_anterior",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/14/bird-dog/"
+    },
+    {
+      "url": "https://barbend.com/benefits-of-bird-dogs/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3838985"
+    }
+  ],
+  "disputed": [
+    "The sources place the toes differently: pointed towards the body, or resting on the floor."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

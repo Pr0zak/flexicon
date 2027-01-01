@@ -122,6 +122,9 @@ def main(src, dst):
         if deep: notes.append("  sunk in: " + ", ".join(f"{o}/{w} {v*1000:.0f}" for (o, w), v in sorted(deep.items(), key=lambda t: -t[1])[:8]) + " mm")
         S = np.concatenate([pose.skin(V[::9], J[::9], W[::9], pose.skin_matrices(sk, world[f])) for f in range(0, F, 10)])
         lo, hi = S.min(0), S.max(0); clip["centre"] = ((lo + hi) / 2).round(3).tolist(); clip["reach"] = round(float(np.linalg.norm(hi - lo)), 2)
+        for b in clip.get("dumbbells", []):  # a dumbbell held high or low stays in the picture too: the viewer shows half the reach above and below the centre
+            far = max(abs(q[1] - clip["centre"][1]) for q in b["at"]) + b["size"]["length"] / 2
+            clip["reach"] = max(clip["reach"], round(far / .45, 2))
         clip["notes"] = notes; out[name] = clip
         print(name, *notes, sep="\n  ")
     json.dump(out, open(dst, "w"), separators=(",", ":"))

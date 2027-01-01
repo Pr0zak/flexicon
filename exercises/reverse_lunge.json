@@ -1,0 +1,78 @@
+{
+  "id": "reverse_lunge",
+  "title": "Reverse lunge",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing. The left foot steps straight back onto the ball of the foot and both knees bend to about a right angle, then the right leg pushes up and the left foot returns.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bodyweight-reverse-lunge"
+    ]
+  },
+  "view": [
+    65,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_r",
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r"
+    ],
+    "assists": [
+      "adductor_magnus_r",
+      "soleus_r",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "rectus_femoris_l",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial"
+    ],
+    "holds": [
+      "gluteus_medius",
+      "gluteus_maximus_l",
+      "biceps_femoris_long_l",
+      "rectus_abdominis"
+    ],
+    "stretched": [
+      "iliacus_l",
+      "psoas_major_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.onepeloton.com/blog/reverse-lunge"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/rear-lunge/"
+    },
+    {
+      "url": "https://www.mdpi.com/2076-3417/14/24/11480"
+    }
+  ],
+  "disputed": [
+    "Length of the step: about 60 cm in one source, one leg length in another."
+  ],
+  "open": [
+    "The balance check fails by 230 mm: just before the rear foot lands, the weight is already behind the front foot.",
+    "At the bottom the front knee is at 104 degrees and the rear knee at 82 degrees.",
+    "The rear knee stops 10 cm above the floor.",
+    "Only the left leg steps back.",
+    "The arms hang at the sides; two of the sources put the hands on the hips."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

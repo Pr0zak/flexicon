@@ -1,0 +1,77 @@
+{
+  "id": "dumbbell_lateral_lunge",
+  "title": "Dumbbell lateral lunge",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell in each hand. The right foot takes a large step to the side, the hips go back and the right knee bends while the left leg stays straight, then the right leg pushes back to standing.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-lateral-lunge"
+    ]
+  },
+  "view": [
+    15,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r"
+    ],
+    "assists": [
+      "gluteus_maximus_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gastrocnemius_lateral_r",
+      "gastrocnemius_medial_r",
+      "erector_spinae",
+      "gluteus_medius_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-side-lunge/"
+    },
+    {
+      "url": "https://www.nike.com/a/the-perfect-lateral-lunge"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/50/side-lunge/"
+    }
+  ],
+  "disputed": [
+    "Dumbbells: hanging on either side of the bent leg, at the sides, or one held at the chest.",
+    "Trunk: upright in one source, leaning slightly forward in two."
+  ],
+  "open": [
+    "The balance check fails by 365 mm: just before the right foot lands, the weight is already outside the left foot.",
+    "The feet check fails: the straight left leg slopes, so its knee is 225 mm inside the foot (the limit is 100 mm).",
+    "The dumbbells stop about 43 cm above the floor; one source brings them to just above it.",
+    "At the bottom the bent knee is at 114 degrees and stays 7 cm inside the heel.",
+    "The right foot is turned out about 17 degrees; the sources keep both feet pointing forward.",
+    "Only the right leg steps.",
+    "No measured (EMG) study of the lateral lunge was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 14,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

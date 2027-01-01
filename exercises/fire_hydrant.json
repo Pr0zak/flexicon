@@ -1,0 +1,51 @@
+{
+  "id": "fire_hydrant",
+  "title": "Fire hydrant",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On hands and knees. The bent right leg lifts out to the side with the knee at a right angle, then comes down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "fire-hydrants"
+    ]
+  },
+  "view": [
+    -30,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_r",
+      "gluteus_medius_r",
+      "gluteus_minimus_r"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/exercise-fitness/fire-hydrant-exercise"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/glute-exercises"
+    },
+    {
+      "url": "https://www.strengthlog.com/fire-hydrant/"
+    }
+  ],
+  "disputed": [
+    "One source names the gluteus maximus as the main muscle, another the gluteus medius and minimus.",
+    "The leg rises to about 45 degrees in one source and as high as the glutes can take it in another."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

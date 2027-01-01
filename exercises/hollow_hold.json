@@ -1,0 +1,62 @@
+{
+  "id": "hollow_hold",
+  "title": "Hollow body hold",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the arms overhead. The straight legs, the head and the shoulders lift together, stay up with the low back on the floor, then come down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "hollow-body-hold"
+    ]
+  },
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "iliacus",
+      "psoas_major"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "gluteus_medius",
+      "gluteus_minimus",
+      "quadratus_lumborum",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/hollow-hold/"
+    },
+    {
+      "url": "https://www.hingehealth.com/gb/en/resources/articles/hollow-body-hold/"
+    }
+  ],
+  "disputed": [
+    "One source starts with straight legs, the other with bent knees and the feet flat."
+  ],
+  "open": [
+    "Before the lift and after it the hands are about 3 cm above the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

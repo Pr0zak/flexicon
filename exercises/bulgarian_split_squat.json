@@ -1,0 +1,72 @@
+{
+  "id": "bulgarian_split_squat",
+  "title": "Dumbbell Bulgarian split squat",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "The top of the left foot rests on a bench behind, a dumbbell hangs in each hand. The hips go down until the left knee is near the floor, and the right leg pushes back up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-bulgarian-split-squat"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "soleus",
+      "biceps_femoris_long"
+    ],
+    "holds": [
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/bulgarian-split-squat/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-bulgarian-split-squat/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12408075"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382192"
+    }
+  ],
+  "disputed": [
+    "The guides keep the trunk upright; one study also tested a lean of about 40 degrees.",
+    "How deep to go: the rear knee almost at the floor, the front thigh level, or the rear knee bent 100 to 110 degrees.",
+    "How far the front foot stands from the bench."
+  ],
+  "open": [
+    "The balance check fails by 204 mm because it does not count the bench as support.",
+    "The rear knee stops about 6 cm above the floor.",
+    "No source says which way the palms face; the figure holds them facing the body.",
+    "The working muscles are coloured on both legs, though the sources mean the front leg.",
+    "At the bottom the rear toes are just under 2 cm above the bench; the instep rests on it."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

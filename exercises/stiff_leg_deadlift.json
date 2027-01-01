@@ -1,0 +1,68 @@
+{
+  "id": "stiff_leg_deadlift",
+  "title": "Dumbbell stiff-leg deadlift",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the dumbbells in front of the thighs, palms towards the legs. The hips go back with the knees almost straight, and the dumbbells travel down in front of the shins, then up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-stiff-leg-deadlift"
+    ]
+  },
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "deltoid_posterior",
+      "infraspinatus",
+      "teres_major",
+      "teres_minor",
+      "flexor_digitorum_superficialis",
+      "biceps_femoris_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://legionathletics.com/stiff-leg-deadlift/"
+    },
+    {
+      "url": "https://barbend.com/dumbbell-stiff-leg-deadlift/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835508/"
+    }
+  ],
+  "disputed": [
+    "Knees: kept straight in one source, a slight bend in the others.",
+    "One source starts and ends every repetition on the floor; another lets the hamstrings set the depth.",
+    "The sources disagree on whether the range is longer or shorter than in the Romanian deadlift.",
+    "The measured (EMG) study and one set of steps use a barbell."
+  ],
+  "open": [
+    "No opened source gives the palm direction for dumbbells; palms towards the legs is taken from the barbell version.",
+    "The dumbbells stop about 19 cm above the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

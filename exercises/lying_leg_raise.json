@@ -1,0 +1,63 @@
+{
+  "id": "lying_leg_raise",
+  "title": "Lying straight-leg raise",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the arms beside the body. Both straight legs rise from just above the floor until they point straight up, then lower slowly.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "lying-straight-leg-raise"
+    ]
+  },
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "iliacus",
+      "psoas_major",
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "adductor_longus",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "erector_spinae",
+      "pelvic_floor"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/lying-leg-raise/"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/how-to-do-leg-lifts/"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/leg-lifts"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3082678"
+    }
+  ],
+  "disputed": [
+    "The hands lie beside the body, or under the buttocks as an easier form."
+  ],
+  "open": [
+    "The palms are about 16 mm above the floor; the forearms rest on it."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

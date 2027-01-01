@@ -1,0 +1,77 @@
+{
+  "id": "dumbbell_thruster",
+  "title": "Dumbbell thruster",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "A squat with the dumbbells at the shoulders runs straight into a press overhead, palms facing each other. The dumbbells return to the shoulders.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-thruster"
+    ]
+  },
+  "view": [
+    40,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "pectoralis_major_clavicular",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae",
+      "latissimus_dorsi"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.onepeloton.com/blog/thrusters-exercise"
+    },
+    {
+      "url": "https://www.puregym.com/blog/the-best-dumbbell-exercises-for-a-women-s-workout/"
+    },
+    {
+      "url": "https://barbend.com/Dumbbell-Thruster"
+    }
+  ],
+  "disputed": [
+    "One source keeps the elbows by the sides at the shoulders; front squat guides want them higher.",
+    "One source leaves the wrist angle to the lifter."
+  ],
+  "open": [
+    "At the shoulders the ends of the dumbbells stay 2 to 3 cm above them.",
+    "At the bottom the trunk leans about 30 degrees forward.",
+    "No measured (EMG) study was found for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
