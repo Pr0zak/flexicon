@@ -46,33 +46,15 @@
     "Trunk upright, or leaning slightly forward."
   ],
   "open": [
-    "The standing foot turns 18.5 mm (limit 5).",
-    "The balance check fails because it does not count the bench or rail as support."
+    "The balance check fails because it does not count the rail as support."
   ],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
-    "passed": 14,
+    "passed": 16,
     "failed": [
-      "feet",
       "balance"
     ]
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "wrong",
-      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
-    }
-  ]
+  "reviews": []
 }

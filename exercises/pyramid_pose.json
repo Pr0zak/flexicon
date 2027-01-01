@@ -1,0 +1,71 @@
+{
+  "id": "pyramid_pose",
+  "title": "Pyramid pose",
+  "also_called": [
+    "Parsvottanasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "The right foot is in front, the left behind and turned out, both legs almost straight. The trunk folds from the hips over the front leg until the fingertips rest on the floor beside the front foot.",
+  "catalogs": {},
+  "view": [
+    -70,
+    8
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "rectus_abdominis",
+      "gluteus_maximus_l",
+      "gluteus_medius"
+    ],
+    "stretched": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gluteus_maximus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/intense-side-stretch-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/intense-side-stretch-pyramid-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/intense-side-stretch-pose"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/pyramid/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557154/"
+    }
+  ],
+  "disputed": [
+    "How far apart the feet stand: from about 60 cm to 120 cm.",
+    "How far the back foot turns out: one source gives 30 to 45 degrees, another has the toes point forward.",
+    "Whether the back stays long or rounds until the forehead meets the leg."
+  ],
+  "open": [
+    "The back leg slants inward from its foot by 126 mm (the model's rule allows 100)."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

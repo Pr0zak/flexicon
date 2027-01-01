@@ -9,6 +9,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Glute_Kickback"
+    ],
+    "talktofit-3d-exercises": [
+      "quadruped-bent-knee-hip-extension"
     ]
   },
   "view": [

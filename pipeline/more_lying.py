@@ -12,7 +12,7 @@ def add(L):
     pose("fly_low", "fly_top", {"upper_arm": {"flexion": 64, "abduction": 85, "rotation": -72}, "forearm": {"flexion": 20}, "radius": {"supination": 5}, "scapula": {"protraction": -8}})
     between("fly_mid", "fly_top", "fly_low", .5)
     W = {"within": {"hand": 12}}
-    arms("fly_top", [.24, 1, .0], [-.22, 1, .0], [-1, -.22, 0], **W); arms("fly_mid", [.75, .66, .0], [.42, .9, .0], [-.9, .42, 0], **W); arms("fly_low", [1, -.12, .0], [.9, .40, .0], [-.40, .9, 0], **W)
+    arms("fly_top", [.24, 1, .0], [-.22, 1, .0], [-1, -.22, 0], **W); arms("fly_mid", [.75, .66, .0], [.386, .923, .0], [-.923, .386, 0], **W); arms("fly_low", [1, -.12, .0], [.944, .329, .0], [-.329, .944, 0], **W)
     there("dumbbell_fly", "fly_top", "fly_low", t=(.3, 1.8, 2.2), mid="fly_mid", bells=BOTH, setup="long_bench")
 
     # ---- floor press: on the back on the floor, knees bent and feet flat. The upper arms come down to the floor, then the arms straighten above the chest
@@ -24,10 +24,10 @@ def add(L):
     there("floor_press", "floorpress_low", "floorpress_top", bells=BOTH)
 
     # ---- incline press: on the sloped bench of the incline curl. From beside the upper chest to straight arms above the shoulders
-    pose("inclinepress_low", "bar_grip", {**{k: v for k, v in P["incline_low"]["angles"].items() if k in ("neck", "shin", "foot")}, "root": {"flexion": -50}, "thigh": {"flexion": 42, "abduction": 14, "rotation": 8}, "upper_arm": {"flexion": 30, "abduction": 58}, "forearm": {"flexion": 92}, "radius": {"supination": -150}, "scapula": {"protraction": -8}}, setup="seat", hold=SIT, reach=["thigh"])
+    pose("inclinepress_low", "bar_grip", {**{k: v for k, v in P["incline_low"]["angles"].items() if k in ("neck", "shin", "foot")}, "root": {"flexion": -57}, "thigh": {"flexion": 35, "abduction": 14, "rotation": 8}, "upper_arm": {"flexion": 30, "abduction": 58}, "forearm": {"flexion": 92}, "radius": {"supination": -150}, "scapula": {"protraction": -8}}, setup="seat", hold=SIT, reach=["thigh"])
     pose("inclinepress_top", "inclinepress_low", {"upper_arm": {"flexion": 140, "abduction": -7}, "forearm": {"flexion": 7}, "scapula": {"protraction": 4}})
-    arms("inclinepress_low", [.72, -.52, .16], [.0, 1, .0], [0, 0, 1]); arms("inclinepress_top", [.10, 1, .0], [-.06, 1, .0], [0, 0, 1])
-    there("incline_press", "inclinepress_low", "inclinepress_top", bells=BOTH, setup="seat", slopes=[{**LEAN[0], "tilt": -40}])
+    arms("inclinepress_low", [.66, -.68, .14], [.0, 1, .0], [0, 0, 1]); arms("inclinepress_top", [.10, 1, .0], [-.06, 1, .0], [0, 0, 1])
+    there("incline_press", "inclinepress_low", "inclinepress_top", bells=BOTH, setup="seat", slopes=[{**LEAN[0], "tilt": -43}])
 
     # ---- lying triceps extension: on the flat bench. The upper arms stay upright, the elbows bend until the dumbbells are beside the head
     pose("skull_top", "bar_grip", {**LIE, "upper_arm": {"flexion": 94, "abduction": -4}, "forearm": {"flexion": 5}, "radius": {"supination": -85}}, setup="long_bench", hold=ONBENCH, reach=["thigh"])

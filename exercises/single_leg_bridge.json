@@ -48,25 +48,12 @@
     "The free leg may point up, be drawn in, or stay in line with the body.",
     "An EMG study found the hamstrings working harder than the buttocks."
   ],
-  "open": [
-    "The pelvis sinks 17 mm into the floor at the start."
-  ],
+  "open": [],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
-    "passed": 15,
-    "failed": [
-      "contact with floor and equipment"
-    ]
+    "passed": 17,
+    "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "wrong",
-      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
-    }
-  ]
+  "reviews": []
 }

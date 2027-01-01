@@ -58,29 +58,14 @@
     "Feet wide or together."
   ],
   "open": [
-    "The reaching upper arm cuts up to 62 mm into the chest as it passes under.",
-    "The body dips 11.6 mm into the floor and a holding hand 20.8 mm.",
-    "The balance is 1.6 mm outside the limit area for a moment."
+    "The reaching upper arm presses up to 11 mm into the trunk as it passes under (limit 36).",
+    "The dumbbell overlaps the left middle finger by 10 mm as the hand lets go."
   ],
   "verification": "details_differ",
-  "redraw": true,
   "checks": {
     "date": "2026-12-31",
-    "passed": 12,
-    "failed": [
-      "joint limits",
-      "arms and legs clear of the trunk",
-      "contact with floor and equipment",
-      "balance"
-    ]
+    "passed": 17,
+    "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "minor"
-    }
-  ]
+  "reviews": []
 }

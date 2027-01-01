@@ -1,0 +1,93 @@
+{
+  "id": "warrior_3",
+  "title": "Warrior 3",
+  "also_called": [
+    "Virabhadrasana III"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing on the right leg, the trunk tips forward from the hip while the left leg lifts behind, until both are level. The arms reach forward beside the ears.",
+  "catalogs": {},
+  "view": [
+    -75,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "gluteus_medius",
+      "erector_spinae"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "trapezius_lower",
+      "trapezius_middle",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_minimus_r",
+      "tensor_fasciae_latae_r",
+      "adductor_magnus_r",
+      "gastrocnemius_lateral_r",
+      "gastrocnemius_medial_r",
+      "soleus_r",
+      "fibularis_longus_r",
+      "biceps_femoris_long_l",
+      "biceps_femoris_short_l",
+      "semitendinosus_l",
+      "semimembranosus_l",
+      "rectus_abdominis",
+      "external_oblique",
+      "transversus_abdominis",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "stretched": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/warrior-iii-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/warrior-iii-pose/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/warrior-iii/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/warrior-3"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8168988/"
+    }
+  ],
+  "disputed": [
+    "Whether the standing knee is straight or slightly bent.",
+    "Where the arms go: forward, out to the sides, along the body or palms together at the chest."
+  ],
+  "open": [
+    "The left foot slides 30 mm along the floor as it leaves it (limit 5)."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

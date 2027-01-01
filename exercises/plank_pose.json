@@ -9,7 +9,11 @@
     "bodyweight"
   ],
   "movement": "From hands and knees one leg after the other steps back. The body is held in one straight line from head to heels over straight arms.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "hand-plank"
+    ]
+  },
   "view": [
     75,
     8
@@ -54,17 +58,16 @@
     "The sources say shoulders, core and legs without naming every muscle; the muscles shown are a reading of those words."
   ],
   "open": [
-    "The tucked toes press 33 mm into the floor at the start (limit 15).",
-    "At the start the heels point inward instead of straight back.",
-    "The left foot slides 5.5 mm as it leaves the floor (limit 5)."
+    "The toes sink up to 12 mm into the floor in the held plank and as the left foot lands (limit 8).",
+    "At the start the toes lie about 19 degrees off flat.",
+    "The left knee shifts 5.0 mm as the right foot lifts (limit 5)."
   ],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
-    "passed": 13,
+    "passed": 14,
     "failed": [
-      "contact with floor and equipment",
-      "feet"
+      "contact with floor and equipment"
     ]
   },
   "reviews": []

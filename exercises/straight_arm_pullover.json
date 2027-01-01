@@ -10,6 +10,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Straight-Arm_Dumbbell_Pullover"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-pullover"
     ]
   },
   "view": [
@@ -57,7 +60,7 @@
     "Most sources call the chest the main muscle; one calls the back (latissimus) the main muscle."
   ],
   "open": [
-    "One plate overlaps a hand by 10 mm."
+    "The fingers do not wrap round the dumbbell, and one plate overlaps a hand by 3 mm."
   ],
   "verification": "details_differ",
   "checks": {
@@ -65,20 +68,5 @@
     "passed": 17,
     "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "minor"
-    }
-  ]
+  "reviews": []
 }

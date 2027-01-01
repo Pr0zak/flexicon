@@ -1,0 +1,77 @@
+{
+  "id": "crescent_lunge",
+  "title": "Crescent lunge",
+  "also_called": [
+    "High lunge"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "One foot is ahead and the other stands behind on the ball of the foot with the heel up. The front knee bends while the trunk stays upright and the arms rise overhead.",
+  "catalogs": {},
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ],
+    "holds": [
+      "gluteus_medius",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis"
+    ],
+    "stretched": [
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/high-lunge-variation/?scope=anon"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/crescent-lunge/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/crescent-pose-high-lunge"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557154/"
+    }
+  ],
+  "disputed": [
+    "The back knee is straight in one source; two others keep it slightly bent at first and straighten it later.",
+    "One source keeps the fingertips on the floor and the chest forward; the figure raises the trunk and the arms, as the other two do.",
+    "One source says the hamstrings lengthen; the measured study shows them working in the front leg. They are listed as holding."
+  ],
+  "open": [
+    "The step into the stance is not drawn: the clip starts with the feet already apart."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

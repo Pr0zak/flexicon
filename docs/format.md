@@ -9,7 +9,7 @@ What each file and field means. [use.md](use.md) shows how to get the files and 
 | `format`, `name`, `version`, `home` | Number of the file format, name, version and address of the catalogue |
 | `credit` | The text an app has to show |
 | `exercises` | The exercises that have a figure |
-| `planned` | Exercises without a figure: `title` and `catalogs` |
+| `planned` | Exercises without a figure: `title` and `catalogs`. `catalogs` holds the ids of the same exercise in other collections: `free-exercise-db` and `talktofit-3d-exercises`. Not every entry has both |
 
 Each entry of `exercises`:
 

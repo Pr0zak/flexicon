@@ -1,0 +1,69 @@
+{
+  "id": "half_lord",
+  "title": "Half lord of the fishes",
+  "also_called": [
+    "Ardha Matsyendrasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting with one leg straight and the other foot flat outside it, knee up. The trunk turns toward the raised knee; the opposite hand holds the knee and the other hand goes to the floor behind.",
+  "catalogs": {},
+  "view": [
+    20,
+    12
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [
+      "erector_spinae",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "soleus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial"
+    ],
+    "stretched": [
+      "gluteus_medius",
+      "gluteus_maximus",
+      "piriformis",
+      "deep_hip_rotators",
+      "tensor_fasciae_latae",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/half-lord-of-the-fishes-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/half-lord-of-the-fishes-pose/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/half-lord-of-the-fishes-version-a/"
+    }
+  ],
+  "disputed": [
+    "Two sources fold the lower leg with the foot beside the opposite hip; one keeps it straight, as the figure does.",
+    "One source keeps both sit bones down and the hips still; another lets the pelvis turn with the trunk. The figure's pelvis stays still."
+  ],
+  "open": [
+    "The raised knee leans 100 mm outside the line of its foot (limit 50), because the foot stands across the other leg.",
+    "The trunk leans back 5 to 9 degrees; the sources keep it upright over the hips.",
+    "The foot is set down already at the start; stepping over the other leg is not drawn."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

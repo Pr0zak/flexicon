@@ -58,7 +58,7 @@
     "Most sources describe only a slight elbow bend."
   ],
   "open": [
-    "The fingers do not wrap round the dumbbell, and one plate overlaps a hand by 9 mm."
+    "The fingers do not wrap round the dumbbell."
   ],
   "verification": "details_differ",
   "checks": {
@@ -66,20 +66,5 @@
     "passed": 17,
     "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "minor"
-    }
-  ]
+  "reviews": []
 }

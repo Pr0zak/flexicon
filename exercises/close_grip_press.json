@@ -47,7 +47,8 @@
     "Outside sources use this name for two dumbbells pressed close together. None of the pages opened describes this one-dumbbell version."
   ],
   "open": [
-    "The plates overlap a forearm by 21 mm at the bottom."
+    "The fingers do not wrap round the dumbbell, and at the bottom the palms are tilted about 33 degrees against the plate they carry.",
+    "The elbows bend only to 92 degrees at the bottom."
   ],
   "verification": "unconfirmed",
   "checks": {
@@ -55,20 +56,5 @@
     "passed": 17,
     "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "minor"
-    }
-  ]
+  "reviews": []
 }

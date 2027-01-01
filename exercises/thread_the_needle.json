@@ -51,28 +51,13 @@
     "No source names the infraspinatus or says which side stretches most."
   ],
   "open": [
-    "The body dips up to 16 mm into the floor.",
-    "One foot slides 6.6 mm (limit 5).",
-    "The balance is 1.5 mm outside the limit area for a moment.",
     "Only one side is shown."
   ],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
-    "passed": 12,
-    "failed": [
-      "contact with floor and equipment",
-      "feet",
-      "balance"
-    ]
+    "passed": 17,
+    "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "ok"
-    }
-  ]
+  "reviews": []
 }

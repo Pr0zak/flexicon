@@ -6,7 +6,11 @@
     "dumbbell"
   ],
   "movement": "Standing with one upright dumbbell held at the chest. The hips and knees bend into a deep squat and straighten again.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-goblet-squat"
+    ]
+  },
   "view": [
     0,
     4
@@ -42,33 +46,13 @@
     "Whether the inner thighs are main or helping muscles."
   ],
   "open": [
-    "The fingers do not wrap round the dumbbell and the wrists bend up to 7 degrees past the model's limit.",
-    "The feet slant 2 mm further inward than the limit."
+    "The fingers do not wrap round the dumbbell."
   ],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
-    "passed": 13,
-    "failed": [
-      "joint limits",
-      "feet",
-      "balance"
-    ]
+    "passed": 17,
+    "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "ok"
-    }
-  ]
+  "reviews": []
 }

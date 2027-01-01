@@ -10,6 +10,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Flyes"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-chest-fly"
     ]
   },
   "view": [
@@ -51,9 +54,7 @@
     "One source's steps say almost straight arms; the others keep the elbows bent, about 150 to 160 degrees in the EMG study.",
     "Whether the front of the shoulder helps the movement or only steadies it."
   ],
-  "open": [
-    "The elbow angle changes from 154 degrees at the top to 149 at the bottom; the sources keep it fixed."
-  ],
+  "open": [],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",

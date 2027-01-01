@@ -7,7 +7,11 @@
     "bench"
   ],
   "movement": "Chest on a sloped bench, arms hanging. Both elbows go up and back close to the body.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-incline-row-elbows-in"
+    ]
+  },
   "view": [
     60,
     6

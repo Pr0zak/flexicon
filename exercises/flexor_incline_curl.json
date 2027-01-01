@@ -47,21 +47,5 @@
       "balance"
     ]
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "wrong",
-      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
-    }
-  ]
+  "reviews": []
 }

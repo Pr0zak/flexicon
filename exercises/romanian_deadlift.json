@@ -46,7 +46,7 @@
     "Whether the lower back is a main or a helping muscle."
   ],
   "open": [
-    "The plates overlap the thighs by up to 25 mm on the way down."
+    "The dumbbells stop at about knee height."
   ],
   "verification": "details_differ",
   "checks": {
@@ -54,20 +54,5 @@
     "passed": 17,
     "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "minor"
-    }
-  ]
+  "reviews": []
 }

@@ -9,6 +9,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Floor_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "floor-press"
     ]
   },
   "view": [

@@ -1,11 +1,11 @@
 {
   "id": "dumbbell_lunge",
-  "title": "Dumbbell lunge, feet in place",
+  "title": "Dumbbell lunge",
   "group": "Dumbbell",
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing in a split stance, one foot in front and the other on its ball behind, a dumbbell at each side. Both knees bend to about a right angle, the back knee just above the floor, then straighten. This is the lunge without the step: the feet stay where they are.",
+  "movement": "Standing with a dumbbell at each side. The right foot takes a large step forward and both knees bend until the rear knee is near the floor, then the front leg pushes back to standing.",
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Lunges"
@@ -49,14 +49,15 @@
     }
   ],
   "disputed": [
-    "The pages on the dumbbell lunge step forward and push back each time; the figure keeps the feet in place, which the other two pages describe and call a split squat.",
+    "Two of the pages step forward and push back each time, as the figure does; the other two keep the feet in place and call it a split squat.",
     "Trunk: one source keeps it upright, another leans it slightly forward.",
     "Back knee: just above the floor, or lightly touching it."
   ],
   "open": [
-    "The figure does not step: with a stepping foot the model turned freely on the back foot between the positions.",
-    "The balance check fails by 305 mm: it counts only the front foot as support, because the back foot on its toes could not be given to the model as a contact without the figure tipping sideways.",
-    "The front foot stands under the middle of the body, narrower than the hip width one source asks for.",
+    "The balance check fails by 322 mm: just before the front foot lands, the weight is already ahead of the rear foot, as in any large step.",
+    "Only the right leg steps; one of the sources changes legs each time.",
+    "The rear knee stops 10 cm above the floor.",
+    "At the bottom the front knee is at 116 degrees, wider than a right angle, and the rear knee at 72 degrees.",
     "No measured (EMG) study was opened for this exercise."
   ],
   "verification": "details_differ",

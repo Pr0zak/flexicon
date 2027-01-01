@@ -10,6 +10,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Decline_Dumbbell_Bench_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-decline-bench-press"
     ]
   },
   "view": [
@@ -48,7 +51,8 @@
   ],
   "open": [
     "The balance check fails because it does not count the bench or rail as support.",
-    "The pads sink into the thighs by up to 43 mm."
+    "The roller behind the knees presses up to 11 mm into the thighs and 8 mm into the calves.",
+    "The sloped pad presses up to 20 mm into the back."
   ],
   "verification": "details_differ",
   "checks": {
@@ -58,21 +62,5 @@
       "balance"
     ]
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "wrong",
-      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
-    }
-  ]
+  "reviews": []
 }

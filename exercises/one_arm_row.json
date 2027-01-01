@@ -10,6 +10,9 @@
   "catalogs": {
     "free-exercise-db": [
       "One-Arm_Dumbbell_Row"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-single-arm-row"
     ]
   },
   "view": [

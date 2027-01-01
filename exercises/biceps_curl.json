@@ -9,6 +9,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Bicep_Curl"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-curl"
     ]
   },
   "view": [

@@ -1,0 +1,76 @@
+{
+  "id": "eagle_pose",
+  "title": "Eagle pose",
+  "also_called": [
+    "Garudasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From standing, one thigh crosses high over the other and the standing knee bends, with the toes of the crossed leg on the floor outside the standing foot. The arms cross at the elbows with the forearms upright.",
+  "catalogs": {},
+  "view": [
+    25,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "holds": [
+      "gluteus_maximus",
+      "gluteus_medius",
+      "tensor_fasciae_latae",
+      "erector_spinae",
+      "quadratus_lumborum",
+      "soleus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial"
+    ],
+    "stretched": [
+      "rhomboids",
+      "trapezius_middle"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/eagle-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/eagle-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/eagle-pose"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/eagle-pose-step-by-step/"
+    }
+  ],
+  "disputed": [
+    "The sources hook the foot behind the standing calf and give the toes on the floor or a block as the simpler form. The figure shows the simpler form.",
+    "The sources wrap the forearms so that the palms or the backs of the hands meet. The figure only crosses the arms at the elbows, and the hands do not meet.",
+    "One source lets the trunk bow until the elbows touch the knee; the others keep it upright, as the figure does."
+  ],
+  "open": [
+    "The hands are about 20 cm apart in height, because the upper arms lie one over the other without wrapping.",
+    "While the leg comes down, the centre of mass passes 3 mm outside the standing foot."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

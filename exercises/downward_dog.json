@@ -48,32 +48,14 @@
     "The front of the thighs is named as working and is coloured; the upper trapezius is disputed."
   ],
   "open": [
-    "The tucked toes press 31 mm into the floor at the start, and the feet slip 13 mm as the knees lift.",
-    "At the start the heels point inward instead of straight back.",
+    "At the start the toes lie about 16 degrees off flat.",
     "The shoulders do not open into a fully straight line, and the heels stay 35 mm above the floor."
   ],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
-    "passed": 15,
-    "failed": [
-      "contact with floor and equipment"
-    ]
+    "passed": 17,
+    "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "minor"
-    }
-  ]
+  "reviews": []
 }

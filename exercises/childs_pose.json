@@ -35,24 +35,13 @@
   ],
   "disputed": [],
   "open": [
-    "The toes press up to 14 mm into the floor.",
     "The hips sit slightly above the heels."
   ],
   "verification": "agree",
   "checks": {
     "date": "2026-12-31",
-    "passed": 15,
-    "failed": [
-      "contact with floor and equipment"
-    ]
+    "passed": 17,
+    "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "minor"
-    }
-  ]
+  "reviews": []
 }

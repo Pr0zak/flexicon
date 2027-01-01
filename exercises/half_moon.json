@@ -1,0 +1,68 @@
+{
+  "id": "half_moon",
+  "title": "Half moon pose",
+  "also_called": [
+    "Ardha Chandrasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "With the right knee bent and the right fingertips on the floor ahead of the foot, the weight moves onto the right foot and hand. The right leg straightens while the left leg lifts until it is level, and the left arm points to the ceiling.",
+  "catalogs": {},
+  "view": [
+    4,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "gluteus_medius"
+    ],
+    "assists": [],
+    "holds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "erector_spinae",
+      "rectus_abdominis"
+    ],
+    "stretched": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/half-moon-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/half-moon-pose/"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/half-moon/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8168988/"
+    }
+  ],
+  "disputed": [
+    "Where to look: the floor, straight ahead or up to the raised hand."
+  ],
+  "open": [
+    "The right foot rolls 4 degrees as the left leg starts to lift (limit 3).",
+    "The way from standing down to the floor is not shown: the animation starts with the fingertips on the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

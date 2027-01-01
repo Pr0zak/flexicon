@@ -6,7 +6,11 @@
     "bodyweight"
   ],
   "movement": "On the back with the hands behind the head and both legs up. The trunk turns towards one bent knee while the other leg stretches, then swaps.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bicycle-crunches"
+    ]
+  },
   "view": [
     70,
     14

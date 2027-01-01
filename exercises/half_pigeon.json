@@ -1,0 +1,61 @@
+{
+  "id": "half_pigeon",
+  "title": "Half pigeon forward fold",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "One shin is folded on the floor in front of the pelvis and the other leg lies straight back. From an upright trunk the hands walk forward and the chest sinks over the front shin, the forehead toward the floor.",
+  "catalogs": {},
+  "view": [
+    55,
+    14
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [],
+    "stretched": [
+      "gluteus_maximus",
+      "piriformis",
+      "deep_hip_rotators",
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/pigeon-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/pigeon-pose/"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/hip-opening-stretches"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/pose-of-the-week-pigeon-pose-or-eka-pada-rajakapotasana"
+    }
+  ],
+  "disputed": [
+    "One source accepts any angle of the front shin, one works toward a shin parallel to the front of the mat, and one asks for the leg across the chest. The figure's shin is on a diagonal.",
+    "One source rests on the elbows as a stronger step; two walk the hands forward and lower the trunk, as the figure does."
+  ],
+  "open": [
+    "The pelvis is not level: it sinks 8 degrees and turns 15 degrees toward the side of the front leg. The sources keep both hip bones level and facing forward.",
+    "The hips stay about 6 cm above the floor with no support drawn; the sources put a folded blanket or block there.",
+    "One small inner-thigh muscle of the front leg is squeezed to 0.24 of its volume (limit 0.3).",
+    "Part of the body presses 10 mm into the floor on the lighter model (limit 8)."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "deformation",
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

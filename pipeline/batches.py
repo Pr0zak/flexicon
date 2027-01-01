@@ -82,8 +82,8 @@ def add(g):
     there("bench_press", "press_low", "press_top", bells=BOTH, setup="long_bench")
     # decline: the same on a pad that falls towards the head, the shins over its raised end
     pose("decline_low", "bar_grip", {**LIE, "root": {"flexion": -108}, "thigh": {"flexion": 5, "abduction": 8, "rotation": 5}, "shin": {"flexion": 82}, "foot": {"dorsiflexion": 5}, **DOWN, "upper_arm": {"flexion": -8, "abduction": 58, "rotation": -16}}); pose("decline_top", "decline_low", {**PUSH, "upper_arm": {"flexion": 74, "abduction": -7, "rotation": 0}})
-    there("decline_press", "decline_low", "decline_top", bells=BOTH, lowest=.34, slopes=[{"tilt": 18, "size": [.28, .07, 1.08], "on": ["pelvis", "spine_01", "spine_02", "spine_03", "spine_04", "spine_05"], "along": -.02}])
-    M["decline_press"]["pads"] = [["shin", [0, -.33, .10]], ["shin", [0, -.05, -.11]]]
+    there("decline_press", "decline_low", "decline_top", bells=BOTH, lowest=.34, slopes=[{"tilt": 18, "size": [.28, .07, 1.08], "on": ["pelvis", "spine_01", "spine_02", "spine_03", "spine_04", "spine_05"], "along": -.035}])
+    M["decline_press"]["pads"] = [["shin", [0, -.33, .085]], ["shin", [0, -.10, -.135]]]
     # close-grip press: across the bench, one dumbbell on both palms
     T = {k: dict(v) for k, v in P["straight_top"]["angles"].items()}
     pose("close_top", None, T, setup="cross_bench", hold=P["pullover_top"]["hold"], reach=["thigh"]); G["close_top"] = G["straight_top"]
@@ -99,14 +99,14 @@ def add(g):
     pose("thrust_mid", "thrust_top", {"root": {"flexion": -52}, "neck": {"flexion": 2}, "thigh_r": {"flexion": 68, "abduction": -5}, "shin_r": {"flexion": 97}, "foot_r": {"dorsiflexion": -23}, "thigh_l": {"flexion": 38, "abduction": 0}})
     for n, y in (("thrust_top", .395), ("thrust_mid", .45)):  # held by the foot alone; the angles put the shoulder blades on the bench
         P[n]["hold"] = {"heel_r": fl, "ball_r": fl}; P[n]["reach"] = []
-        G[n] = {"free": {**ARMS, "thigh_r": ["flexion"], "shin_r": ["flexion"], "foot_r": ["dorsiflexion", "inversion"]}, "spread": .02, "spots": {"bell_r": ["pelvis", [-.17, .05, .215]], "bell_l": ["pelvis", [.17, .05, .215]]}, "meet": {f"flat_palm_{x}>bell_{x}": [0, 0, 0] for x in "rl"}, "faces": {"sole_r": UP}, "points": {"back_spot": [0, y, -.87], "heel_r": [None, 0, None], "ball_r": [None, 0, .09]}}
+        G[n] = {"free": {**ARMS, "thigh_r": ["flexion"], "shin_r": ["flexion"], "foot_r": ["dorsiflexion", "inversion"]}, "spread": .02, "spots": {"bell_r": ["pelvis", [-.19, .10, .238]], "bell_l": ["pelvis", [.19, .10, .238]]}, "meet": {f"flat_palm_{x}>bell_{x}": [0, 0, 0] for x in "rl"}, "faces": {"sole_r": UP}, "points": {"back_spot": [0, y, -.87], "heel_r": [None, 0, None], "ball_r": [None, 0, .13]}}
     # the start: sitting on the floor, the shoulder blades against the front edge of the bench
     pose("thrust_low", "thrust_top", {"root": {"flexion": -22}, "neck": {"flexion": 2}, "thigh_r": {"flexion": 112, "abduction": -5}, "shin_r": {"flexion": 100}, "foot_r": {"dorsiflexion": 0}, "thigh_l": {"flexion": 71, "abduction": 2}, "shin_l": {"flexion": 2}}, hold={"heel_r": fl, "ball_r": fl})
-    G["thrust_low"] = {**G["thrust_mid"], "free": {**G["thrust_mid"]["free"], "root": ["flexion"]}, "within": {"root": 14}, "points": {**G["thrust_mid"]["points"], "back_spot": [0, .39, -.725], "seat_r": [None, .012, None]}}
+    G["thrust_low"] = {**G["thrust_mid"], "free": {**G["thrust_mid"]["free"], "root": ["flexion"]}, "within": {"root": 14}, "points": {**G["thrust_mid"]["points"], "back_spot": [0, .39, -.725], "seat_r": [None, .04, None]}}
     G["thrust_mid"]["points"] = {**G["thrust_mid"]["points"], "back_spot": [0, .455, -.80]}; P["thrust_mid"]["angles"]["root"] = {"flexion": -56}
     P["thrust_low"]["setup"] = "thrust_bench"; P["thrust_top"].pop("setup")
     P["thrust_mid"] = {"base": "bar_grip", "angles": {**P["thrust_top"]["angles"], **P["thrust_mid"]["angles"]}, "hold": P["thrust_mid"]["hold"], "reach": []}
-    there("single_leg_thrust", "thrust_low", "thrust_top", t=(.3, 1.9, 2.3), mid="thrust_mid", bells=[{"joint": "pelvis", "at": [0, .05, .18], "axis": [1, 0, 0]}], setup="thrust_bench")
+    there("single_leg_thrust", "thrust_low", "thrust_top", t=(.3, 1.9, 2.3), mid="thrust_mid", bells=[{"joint": "pelvis", "at": [0, .10, .203], "axis": [1, 0, 0]}], setup="thrust_bench")
 
     # seated: on a short pad, leaning on a sloped one
     bench("seat", -.40, .36, .42, .34); bench("seat_front", .36, .40, .42, .30); bench("seat_calf", 0, .36, .42, .34)
@@ -114,17 +114,17 @@ def add(g):
     pose("incline_low", "bar_grip", {"root": {"flexion": -42}, "neck": {"flexion": 6}, "thigh": {"flexion": 50, "abduction": 14, "rotation": 8}, "shin": {"flexion": 98}, "foot": {"dorsiflexion": 0}, "upper_arm": {"flexion": -40, "abduction": 8}, "forearm": {"flexion": 6}, "radius": {"supination": -15}, "scapula": {"protraction": -6}}, setup="seat", hold=SIT, reach=["thigh"])
     pose("incline_top", "incline_low", {"forearm": {"flexion": 108}, "upper_arm": {"flexion": -38, "abduction": 16, "rotation": 14}})
     LEAN = [{"tilt": -48, "size": [.28, .07, .74], "on": ["pelvis", *BACK], "along": -.02}]
-    there("incline_curl", "incline_low", "incline_top", bells=BOTH, setup="seat", slopes=LEAN)
+    there("incline_curl", "incline_low", "incline_top", bells=BOTH, setup="seat", slopes=[{**LEAN[0], "tilt": -58}])
     pose("flexor_low", "incline_low", {"hand": {"flexion": -30}}); pose("flexor_top", "incline_low", {**P["incline_top"]["angles"], "hand": {"flexion": -38}})
-    there("flexor_incline_curl", "flexor_low", "flexor_top", bells=BOTH, setup="seat", slopes=LEAN)
+    there("flexor_incline_curl", "flexor_low", "flexor_top", bells=BOTH, setup="seat", slopes=[{**LEAN[0], "tilt": -58}])
     # concentration curl: the elbow against the inside of the thigh
     bench("seat_conc", .57, .46, .42, .50, x=0)
-    CONC = {**g["fingers"]("r", g["GRIP"]), "root": {"flexion": 36}, "spine": {"flexion": 6}, "neck": {"flexion": 6}, "thigh": {"flexion": 122, "abduction": 30, "rotation": 14}, "shin": {"flexion": 88}, "foot": {"dorsiflexion": 2},
+    CONC = {**g["fingers"]("r", g["GRIP"]), "root": {"flexion": 27}, "spine": {"flexion": 6}, "neck": {"flexion": 6}, "thigh": {"flexion": 113, "abduction": 30, "rotation": 14}, "shin": {"flexion": 88}, "foot": {"dorsiflexion": 2},
         "upper_arm_r": {"flexion": 62, "abduction": 10, "rotation": 5}, "forearm_r": {"flexion": 10}, "radius_r": {"supination": -15}, "upper_arm_l": {"flexion": 42, "abduction": 24, "rotation": -30}, "forearm_l": {"flexion": 62}, "radius_l": {"supination": -140}}
     for n, bend in (("low", 10), ("top", 124)):
         pose("concentration_" + n, None, {**CONC, "forearm_r": {"flexion": bend}, "radius_r": {"supination": -85 if n == "low" else -30}}, setup="seat_conc", hold=SIT, reach=["thigh"])
-        G["concentration_" + n] = {"free": {"root": ["flexion"], "spine": ["side_bend", "rotation"], "thigh": ["flexion"], "shin": ["flexion"], "foot": ["dorsiflexion", "inversion"], "upper_arm_r": ["flexion", "abduction"], "upper_arm_l": ["flexion", "abduction", "rotation"], "forearm_l": ["flexion"], "radius_l": ["supination"], "hand_l": ["flexion"]}, "spread": .03, "within": {"root": 25, "hand_l": 45, **{f"spine_0{i}": v for i, v in zip(range(1, 6), (1.8, 2.4, 3.6, 5, 4))}}, "palms": 6, "points": {"seat_r": [-.07, .42, 0], "seat_l": [None, .42, 0], **{f"{k}_{x}": [None, 0, None] for k in ("heel", "ball") for x in "rl"}},
-            "spots": {"elbow_r": ["forearm_r", [0, 0, 0]], "inner_r": ["thigh_r", [.105, -.29, .0]], "rest_l": ["thigh_l", [.0, -.27, .085]]}, "meet": {"elbow_r>inner_r": [0, 0, 0], "flat_palm_l>rest_l": [0, 0, 0]}, "faces": {"palm_face_l": [0, -1, 0]}}
+        G["concentration_" + n] = {"free": {"root": ["flexion"], "spine": ["side_bend", "rotation"], "thigh": ["flexion"], "shin": ["flexion"], "foot": ["dorsiflexion", "inversion"], "upper_arm_r": ["flexion", "abduction"], "upper_arm_l": ["flexion", "abduction", "rotation"], "forearm_l": ["flexion"], "radius_l": ["supination"], "hand_l": ["flexion"]}, "spread": .03, "within": {"root": 14, "hand_l": 45, **{f"spine_0{i}": v for i, v in zip(range(1, 6), (1.8, 2.4, 3.6, 5, 4))}}, "palms": 6, "points": {"seat_r": [-.07, .462, 0], "seat_l": [None, .462, 0], "heel_r": [None, 0, .36], "heel_l": [None, 0, .36], "ball_r": [None, 0, .42], "ball_l": [None, 0, .42]},
+            "spots": {"elbow_r": ["forearm_r", [0, 0, 0]], "inner_r": ["thigh_r", [.105, -.29, .0]], "rest_l": ["thigh_l", [.0, -.27, .085]]}, "meet": {"elbow_r>inner_r": [0, 0, 0], "flat_palm_l>rest_l": [0, 0, 0]}, "faces": {"palm_face_l": [0, -1, 0]}, "bones": 20, "bone": {"upper_arm_l>forearm_l": [.85, -.40, -.35]}}
     there("concentration_curl", "concentration_low", "concentration_top", bells=["r"], setup="seat_conc")
     # seated calf raise on one leg: the ball of the foot on a block, a dumbbell upright on the knee
     SETUPS["seat_block"] = {"props": SETUPS["seat_calf"]["props"] + [{"id": "block", "kind": "box", "at": [-.20, .025, .607], "size": [.22, .05, .13], "finish": "wood", "edge": .005}]}
@@ -171,7 +171,11 @@ def add(g):
             f"upper_arm_{near}": {"flexion": 62, "abduction": 8}, f"forearm_{near}": {"flexion": 22}, f"upper_arm_{far}": {"flexion": 62, "abduction": -6, "rotation": -30}, f"forearm_{far}": {"flexion": 42}, "radius": {"supination": -110}}, hold={"body": fl})
         side = 1 if near == "l" else -1
         G[n] = {"free": {**ARMS, "scapula": ["protraction"], f"thigh_{near}": ["flexion"], f"shin_{near}": ["flexion"]}, "within": {"scapula": 14, f"thigh_{near}": 14, f"shin_{near}": 14}, "palms": 14, "spots": {f"low_{near}": [f"shin_{near}", [side * .05, -.27, .0]]}, "meet": {f"flat_palm_{near}>low_{near}": [side * .015, .0, .0], f"flat_palm_{far}>knee_{near}": [0, .02, 0]}, "faces": {("palm_face" if near == "r" else "palm_face_l"): [-side, -.3, 0], ("palm_face_l" if near == "r" else "palm_face"): DOWNWARD}}
-    clip("single_leg_stretch", [(0, "stretch_r"), (.3, "stretch_r"), (1.3, "stretch_l"), (1.6, "stretch_l"), (2.6, "stretch_r")], 1.45, loop=True)
+        G[n] |= {"limits": .6}
+    # while the legs change over the hands let go and wait beside the knees
+    pose("stretch_swap", None, {"root": {"flexion": -95}, **back(48), **NOD(8), "thigh": {"flexion": 74}, "shin": {"flexion": 78}, "foot": {"dorsiflexion": -30}, "upper_arm": {"flexion": 62, "abduction": 14, "rotation": -10}, "forearm": {"flexion": 45}, "radius": {"supination": -110}}, hold={"body": fl})
+    G["stretch_swap"] = {"free": ARMS, "palms": 10, "points": {"flat_palm_r": [-.23, .44, None], "flat_palm_l": [.23, .44, None]}, "faces": {"palm_face": [1, -.3, 0], "palm_face_l": [-1, -.3, 0]}, "limits": .6, "even": True}
+    clip("single_leg_stretch", [(0, "stretch_r"), (.3, "stretch_r"), (.85, "stretch_swap", 1), (1.4, "stretch_l"), (1.7, "stretch_l"), (2.25, "stretch_swap", 1), (2.8, "stretch_r")], 1.55, loop=True)
     # leg lift: standing, one leg straight back, a hand on a post
     SETUPS["post"] = {"props": [{"id": "upright", "kind": "box", "at": [-.31, .557, .56], "size": [.05, 1.114, .05], "finish": "steel", "edge": .005}, {"id": "base", "kind": "box", "at": [-.33, .02, .56], "size": [.20, .04, .24], "finish": "steel", "edge": .005}]}
     RAIL = lambda name, y, z, half, more=[]: SETUPS.__setitem__(name, {"props": [{"id": "upright", "kind": "box", "at": [0, y - .02, z], "size": [2 * half, .04, .05], "finish": "steel", "edge": .015}, *[{"id": f"leg_{k}", "kind": "box", "at": [x, y / 2 - .02, z], "size": [.05, y - .04, .05], "finish": "steel", "edge": .005} for k, x in (("a", -half), ("b", half))], *[{"id": f"foot_{k}", "kind": "box", "at": [x, .02, z], "size": [.07, .04, .40], "finish": "steel", "edge": .005} for k, x in (("a", -half), ("b", half))], *more]})
@@ -182,7 +186,15 @@ def add(g):
         pose(n, None, {**STAND(lean), **HOLDON(32 + lean * .45), **l, "neck": {"flexion": -lean / 3}, "upper_arm": {"flexion": 40, "abduction": 2, "rotation": -20}, "forearm": {"flexion": 25}, "radius": {"supination": -140}, "hand": {"flexion": -50}}, setup="rail", hold={"heel_r": fl, "ball_r": fl}, reach=["thigh_r"])
         for j in ("upper_arm_r", "forearm_r", "radius_r", "upper_arm_l", "forearm_l", "radius_l"): P[n]["angles"].pop(j, None)
         G[n] = {"free": ARMS, "spread": .06, "palms": 15, "points": {"heel_r": [None, 0, 0], **ONRAIL(.12, 1.02, .42)}, "faces": PALMS}
-    there("leg_lift", "lift_low", "lift_top", mid="lift_mid", setup="rail")
+    # the leg goes back nearly straight: the foot comes straight up off the floor first, then travels behind the body
+    LEGL = {"thigh_l": ["flexion", "abduction"], "shin_l": ["flexion"], "foot_l": ["dorsiflexion"]}
+    for n, heel, ball in (("lift_low", [None, 0, 0], [None, 0, .135]), ("lift_peel", [None, .05, -.01], [None, .035, .122]), ("lift_mid", [None, .10, None], [None, .05, None])):
+        if n not in P: P[n] = {**P["lift_low"], "angles": {**P["lift_low"]["angles"], "shin_l": {"flexion": 20}}}; G[n] = {**G["lift_low"]}
+        G[n] = {**G[n], "free": {**ARMS, **LEGL}, "points": {**G[n]["points"], "heel_l": heel, "ball_l": ball}, "within": {"shin_l": 22, "thigh_l": 22}}; G[n]["free"]["thigh_l"] = ["flexion"]
+    q = G["lift_peel"]; G["lift_peel"] = {**q, "free": {**q["free"], "thigh_l": ["flexion", "abduction", "rotation"]}, "points": {k: v for k, v in q["points"].items() if k[-2:] != "_l" or k[:4] == "flat"}, "like": ["lift_low", ["heel_l", "ball_l"]], "raise": {"heel_l": .05, "ball_l": .045}}
+    P["lift_off"] = P["lift_peel"]; G["lift_off"] = {**G["lift_peel"], "raise": {"heel_l": .018, "ball_l": .016}}
+    P["lift_mid"]["angles"] |= {"thigh_l": {"flexion": -6, "abduction": 3, "rotation": 2}, "shin_l": {"flexion": 20}, "foot_l": {"dorsiflexion": 10}}
+    clip("leg_lift", [(0, "lift_low"), (.3, "lift_low"), (.48, "lift_off", 1), (.64, "lift_peel", 1), (.98, "lift_mid", 1), (1.7, "lift_top"), (2.0, "lift_top")], 1.85, setup="rail")
 
     # on hands and knees
     ALL4 = {**FLAT, "root": {"flexion": 88}, "neck": {"flexion": -8}, "thigh": {"flexion": 88}, "shin": {"flexion": 90}, "foot": {"dorsiflexion": -60}, "toes": {"extension": -36}, "upper_arm": {"flexion": 86, "abduction": 4, "rotation": -31}, "forearm": {"flexion": -3}, "radius": {"supination": -135}, "hand": {"flexion": -90}}
@@ -204,6 +216,13 @@ def add(g):
     pose("child_up", "all_fours", {"thigh": {"flexion": 88, "abduction": 10}}, hold=KNEEL, reach=[]); G["child_up"] = {**FOURS, "free": {**ARMS, **CF}, "points": {**CK, **HF}}
     pose("child_half", None, {**ALL4, "root": {"flexion": 88}, **back(22), "thigh": {"flexion": 104, "abduction": 12}, "shin": {"flexion": 114}, "foot": {"dorsiflexion": -60}, "upper_arm": {"flexion": 118, "abduction": 9, "rotation": -25}, "forearm": {"flexion": 4}, "hand": {"flexion": -55}}, hold=KNEEL)
     G["child_half"] = {**FOURS, "free": {**ARMS, **CF}, "within": {"root": 15, "thigh": 15}, "points": {**CK, **HF}}
+    TOETOPS = {"toetop_r": ["toes_r", [0, .008, .028]], "toetop_l": ["toes_l", [0, .008, .028]]}; KNEEL2 = {"knee": fl, "toes": fl}  # the tops of the toes carry the lower leg, the ankles are above them
+    def toetops(n, like=None, sides="rl"):
+        q = G[n]; G[n] = {**q, "spots": {**q.get("spots", {}), **TOETOPS}, "sink": 5, "points": {**{k: v for k, v in q["points"].items() if k not in [f"instep_{x}" for x in sides]}, **({} if like else {f"toetop_{x}": [q["points"][f"instep_{x}"][0], 0, None] for x in sides})}}
+        if like: G[n]["points"] = {k: v for k, v in G[n]["points"].items() if k[:-2] != "knee"}; G[n]["like"] = [like, [*[f"toetop_{x}" for x in sides], "knee_r", "knee_l"]]
+    for n in ("child_up", "child_half", "child"): G[n] = {**G[n], "free": {**G[n]["free"], "foot": ["dorsiflexion"], "toes": ["extension"]}, "floor": .5}; toetops(n, None if n == "child_up" else "child_up"); P[n] = {**P[n], "hold": KNEEL2}
+    for x in "rl": G["child_up"]["points"]["flat_palm_" + x] = [None, .002, None]
+    for x in "rl": G["child_up"]["points"]["flat_palm_" + x] = [None, .008, None]; G["child_half"]["points"]["flat_palm_" + x] = [None, .016, None]
     there("childs_pose", "child_up", "child", t=(.5, 2.8, 5.5), mid="child_half")
     # seated forward bend
     pose("sit_tall", None, {"root": {"flexion": -4}, "thigh": {"flexion": 86, "abduction": 3}, "shin": {"flexion": 2}, "foot": {"dorsiflexion": 0}, "upper_arm": {"flexion": 40, "abduction": 4}, "forearm": {"flexion": 14}, "radius": {"supination": -120}}, hold={"seat": fl, "heel": fl})
@@ -224,7 +243,7 @@ def add(g):
     # thread the needle: the right arm under the body, right shoulder and ear down
     pose("thread", None, S({**ALL4, "root": {"flexion": 108}, **back(10, 34), **NOD(4, 6), "thigh": {"flexion": 108}, "upper_arm_r": {"flexion": 88, "abduction": -26, "rotation": 10}, "forearm_r": {"flexion": 6}, "radius_r": {"supination": -10}, "hand_r": {"flexion": 0}, "upper_arm_l": {"flexion": 130, "abduction": 14, "rotation": -30}, "forearm_l": {"flexion": 20}, "hand_l": {"flexion": -50}}), hold={"knee": fl, "instep": fl, "flat_palm_l": fl}, reach=["upper_arm_l"])
     G["thread"] = {"free": {**ARMS, "root": ["flexion", "rotation"], "spine": ["flexion", "rotation"], "neck": ["flexion", "rotation", "side_bend"], "thigh": ["flexion"], "shin": ["flexion"]}, "spread": .08, "within": {"upper_arm": 30, "shin": 12, "hand": 30, "neck_01": 7, "neck_02": 7, "head": 20}, "palms": 20, "faces": {"palm_face_l": DOWNWARD, "palm_face": UP},
-        "points": {**{f"{k}_{x}": [None, 0, None] for k in ("knee", "instep") for x in "rl"}, "flat_palm_l": [None, 0, None], "hand_back_r": [None, .022, None], "head_side_r": [None, .01, None]}}
+        "points": {**{f"{k}_{x}": [None, 0, None] for k in ("knee", "instep") for x in "rl"}, "flat_palm_l": [None, 0, None], "hand_back_r": [None, .055, None], "head_side_r": [None, .01, None]}}
     P["thread"]["hold"] = KNEEL; P["thread"]["reach"] = []
     KN = {"knee_r": [-.075, 0, 0], "knee_l": [.075, 0, 0], "instep_r": [-.105, 0, None], "instep_l": [.105, 0, None]}; HIPS = {"thigh": ["flexion", "abduction"], "shin": ["flexion"]}
     pose("thread_up", "all_fours", {}, hold=KNEEL, reach=[]); G["thread_up"] = {**FOURS, "free": {**ARMS, "root": ["flexion"], **HIPS}, "points": {**KN, "flat_palm_r": [None, 0, None], "flat_palm_l": [None, 0, None]}}
@@ -233,6 +252,12 @@ def add(g):
     G["thread_lift"] = {"free": {**{f"{k}_l": v for k, v in ARMS.items()}, "root": ["flexion"], **HIPS}, "spread": .08, "palms": 15, "faces": {"palm_face_l": DOWNWARD}, "points": {**KN, "flat_palm_l": [None, 0, None]}, "com": [.024, None]}
     pose("thread_half", None, S({**ALL4, "root": {"flexion": 96}, **back(5, 18), **NOD(-2, 3), "thigh": {"flexion": 97}, "upper_arm_r": {"flexion": 78, "abduction": -18, "rotation": -10}, "forearm_r": {"flexion": 40}, "radius_r": {"supination": -60}, "hand_r": {"flexion": 0}, "upper_arm_l": {"flexion": 114, "abduction": 8, "rotation": -30}, "forearm_l": {"flexion": 14}, "hand_l": {"flexion": -65}}), hold=KNEEL)
     G["thread_half"] = {"free": {**ARMS, **HIPS}, "spread": .08, "palms": 15, "within": {"upper_arm": 30, "hand": 30, "shin": 12}, "faces": {"palm_face_l": DOWNWARD}, "points": {**KN, "flat_palm_l": [None, 0, None], "flat_palm_r": [.10, .13, .36]}, "com": [.02, None]}
+    G["thread_lift"]["com"] = [.05, None]; G["thread_half"]["com"] = [.04, None]
+    for n in ("thread_up", "thread_lift", "thread_half", "thread"):
+        q = G[n]; G[n] = {**q, "free": {**q["free"], "foot": ["dorsiflexion", "inversion"], "toes": ["extension"]}, "floor": .5, "limits": .5}; toetops(n, None if n == "thread_up" else "thread_up"); P[n] = {**P[n], "hold": {**KNEEL2, **({"flat_palm_l": fl} if n != "thread_up" else {})}}
+    for x in "rl": G["thread_up"]["points"]["flat_palm_" + x] = [None, .010, None]
+    for n in ("thread_half", "thread"): G[n]["points"]["flat_palm_l"] = [None, .006, None]
+    del G["thread_lift"]["points"]["flat_palm_l"]; G["thread_lift"]["like"][1].append("flat_palm_l")
     clip("thread_the_needle", [(0, "thread_up"), (.4, "thread_up"), (1.1, "thread_lift", 1), (2.0, "thread_half", 1), (3.0, "thread"), (5.5, "thread")], 4.2)
     # lizard: a deep lunge, both hands inside the front foot
     pose("lizard", None, {**FLAT, "root": {"flexion": 62}, "spine": {"flexion": 4}, "neck": {"flexion": -14}, "thigh_l": {"flexion": 138, "abduction": 26, "rotation": 10}, "shin_l": {"flexion": 84}, "foot_l": {"dorsiflexion": 6}, "thigh_r": {"flexion": 14}, "shin_r": {"flexion": 40}, "foot_r": {"dorsiflexion": -55}, "toes_r": {"extension": -25}, "upper_arm": {"flexion": 62, "rotation": -30}, "forearm": {"flexion": 10}, "radius": {"supination": -135}, "hand": {"flexion": -80}}, hold={"heel_l": fl, "ball_l": fl, "knee_r": fl, "instep_r": fl, "flat_palm": fl}, reach=["upper_arm", "thigh_l"])
@@ -254,29 +279,43 @@ def add(g):
     pose("floor_top", "flat_hand", {**AT, "root": {"flexion": -114.3}, "spine": {"flexion": .5}, "neck": {"flexion": 14.8}, "scapula": {"elevation": -4.2, "protraction": 1.7}, "upper_arm": {"flexion": -32.5, "abduction": 4.4, "rotation": -48}, "thigh_r": {"flexion": -.7, "abduction": 3.2, "rotation": 7.7}, "shin_r": {"flexion": 109.9, "rotation": -20}, "foot_r": {"dorsiflexion": -1.9, "inversion": -1.4}, **UPLEG(29)}, hold=BACKF, reach=["thigh_r"])
     between("floor_mid", "floor_low", "floor_top", .5); P["floor_mid"]["angles"]["root"] = {"flexion": -107}
     for n in ("floor_low", "floor_mid", "floor_top"):
-        G[n] = {"free": {**ARMS, "thigh_r": ["flexion", "abduction"], "shin_r": ["flexion"], "foot_r": ["dorsiflexion", "inversion"]}, "spread": .06, "within": {"thigh": 14, "shin": 12, "foot": 25}, "faces": PALMS, "spots": {"nape": ["spine_05", [0, .08, -.09]]}, "points": {"nape": [None, .015, None], "heel_r": [-.12, 0, 0], "ball_r": [-.13, 0, None], "knee_r": [-.13, None, None], "flat_palm_r": [None, .026, None], "flat_palm_l": [None, .026, None]}}
+        G[n] = {"free": {**ARMS, "root": ["flexion"], "thigh_r": ["flexion", "abduction"], "shin_r": ["flexion"], "foot_r": ["dorsiflexion", "inversion"]}, "spread": .06, "floor": .5, "limits": .5, "within": {"root": 4, "thigh": 14, "shin": 12, "foot": 25}, "faces": PALMS, "spots": {"nape": ["spine_05", [0, .08, -.09]]}, "points": {"nape": [None, .015, None], "heel_r": [-.12, 0, 0], "ball_r": [-.13, 0, None], "knee_r": [-.13, None, None], "flat_palm_r": [None, .026 if n == "floor_low" else .038, None], "flat_palm_l": [None, .026 if n == "floor_low" else .038, None]}}
     there("single_leg_bridge", "floor_low", "floor_top", t=(.3, 1.5, 2.0), mid="floor_mid")
     clip("butt_lift", [(0, "bridge_low"), (.3, "bridge_low"), (1.4, "bridge_top"), (2.2, "bridge_top")], 1.8)
 
-    # plank pull-through: feet wide, the free hand drags a dumbbell from one side to the other
-    WIDE = {**FLAT, "root": {"flexion": 72.3}, "spine": {"flexion": 1}, "neck": {"flexion": -6}, "scapula": {"protraction": 6.7, "elevation": -2.3}, "upper_arm": {"flexion": 65, "abduction": 7, "rotation": -35}, "forearm": {"flexion": -5}, "radius": {"supination": -152}, "hand": {"flexion": -100}, "thigh": {"abduction": 12, "rotation": -26}, "foot": {"dorsiflexion": 13.5}, "toes": {"extension": 58}}
-    STAY = {"flat_palm_l": fl, "ball": fl}
-    grip = {k: v for k, v in g["fingers"]("r", g["GRIP"]).items()}
-    BZ = -.12; ARM2 = {**ARMS, "hand": ["flexion"]}
+    # plank pull-through: feet wide, the free hand drags a dumbbell from one side to the other. The chest turns towards the
+    # reaching arm's target, so that the arm passes under it and not through it; the hips stay nearly level
+    WIDE = {**FLAT, "root": {"flexion": 76}, "spine": {"flexion": 1}, "neck": {"flexion": -6}, "scapula": {"protraction": 6.7, "elevation": -2.3}, "upper_arm": {"flexion": 70, "abduction": 5, "rotation": -35}, "forearm": {"flexion": -4}, "radius": {"supination": -145}, "hand": {"flexion": -92}, "thigh": {"flexion": 6, "abduction": 17, "rotation": -26}, "shin": {"flexion": 1}, "foot": {"dorsiflexion": 13.5}, "toes": {"extension": 58}}
+    HX, FX, BX, BZ = .18, .36, .29, -.22; grip = g["fingers"]("r", g["GRIP"])
     flip = lambda k: k[:-1] + {"r": "l", "l": "r"}[k[-1]] if k[-2:] in ("_r", "_l") else k
-    for n, x, y, z, sup in (("drag_far", .25, .105, BZ, -100), ("drag_mid", .0, .105, BZ, -110), ("drag_near", -.25, .105, BZ, -130), ("drag_over", .02, .15, -.13, -110), ("drag_off", -.22, .16, -.10, -130)):
-        a = S({**WIDE, **grip, "upper_arm_r": {"flexion": 62, "abduction": -28 if x > -.1 else 8}, "forearm_r": {"flexion": 15 if x > .1 else 40}, "radius_r": {"supination": sup}, "hand_r": {"flexion": 0}})
-        pose(n + "_r", None, a, hold=STAY, reach=["upper_arm_l"])
-        G[n + "_r"] = {"free": {**ARM2, "root": ["flexion", "rotation"], "thigh": ["flexion", "abduction"], "foot": ["dorsiflexion"], "scapula_r": ["protraction"]}, "spread": .08, "palms": 20, "within": {"hand_r": 25, "scapula_r": 9, "upper_arm_r": 34, "root": 6, "thigh": 5, "foot": 5}, "faces": {"palm_face_l": DOWNWARD, "palm_face": DOWNWARD}, "points": {"flat_palm_l": [.17, 0, 0], "flat_palm_r": [x, y, z]}, "like": ["plank_both", ["ball_r", "ball_l"]], "com": [.0, None]}
-        pose(n + "_l", None, {flip(k): v for k, v in a.items()}, hold={"flat_palm_r": fl, "ball": fl}, reach=["upper_arm_r"])
-        q = G[n + "_r"]; G[n + "_l"] = {**q, "com": [-.0, None], "free": {flip(k): v for k, v in q["free"].items()}, "within": {"hand_l": 25, "scapula_l": 9, "upper_arm_l": 34, "root": 6, "thigh": 5, "foot": 5}, "points": {"flat_palm_r": [-.17, 0, 0], "flat_palm_l": [-x, y, z]}, "like": ["plank_both", ["ball_r", "ball_l"]]}
+    WRISTS = {f"{k}_{x}": [f"hand_{x}", o] for x in "rl" for k, o in (("wrist", [0, 0, 0]), ("edge", [.06 if x == "r" else -.06, 0, 0]))}  # a hand that stays down keeps its direction
+    def other(n):  # the same pose with left and right changed over
+        q = P[n + "_r"]; mid = lambda j: j[-2:] not in ("_r", "_l")
+        P[n + "_l"] = {**q, "angles": {flip(j): {k: -v if mid(j) and k in ("rotation", "side_bend") and j.split("_")[0] in ("root", "spine", "neck", "head") else v for k, v in a.items()} for j, a in q["angles"].items()}, "hold": {flip(k): v for k, v in q["hold"].items()}, "reach": [flip(k) for k in q["reach"]]}
+        G[n + "_l"] = {"mirror": n + "_r"}
+    def drag(n, turn, arm, elbow, sup, wrist, face, bell=None, hand=None, closed=1, hips=0):  # turn: of the chest; bell: x and the angle of its handle to the body's line; hand: where the free hand is
+        pose(n + "_r", None, S({**WIDE, **back(1, turn), **NOD(-6, -turn / 5), **{k: {d: v * closed for d, v in a.items()} for k, a in grip.items() if closed}, "root": {"flexion": 76, "rotation": hips}, "upper_arm_r": arm, "forearm_r": {"flexion": elbow}, "radius_r": {"supination": sup}, "hand_r": {"flexion": wrist}}), hold={"flat_palm_l": fl, "ball": fl}, reach=[])
+        if bell: x, w = bell[0], math.radians(bell[1]); at = {"handle_r": [x, .058, BZ], "end_r": [x - .1 * math.sin(w), .058, BZ - .1 * math.cos(w)]}
+        else: at = {"flat_palm_r": hand}
+        G[n + "_r"] = {"free": {**ARMS, "root": ["flexion", "rotation", "side_bend"], "thigh": ["flexion", "abduction", "rotation"], "foot": ["dorsiflexion", "inversion"], "toes": ["extension"], "scapula_r": ["protraction"]}, "spread": .05, "palms": 12 if bell else 25,
+            "within": {"scapula_r": 9, "root": 6, "thigh": 6, "foot": 8, "forearm_l": 4, "hand_l": 25}, "faces": {"palm_face_l": DOWNWARD, "palm_face": face, "toes_r": UP, "toes_l": UP}, "points": {"flat_palm_l": [HX, 0, 0], **at},
+            "spots": {"handle_r": ["hand_r", [-.0247, -.0639, .0456]], "end_r": ["hand_r", [.0724, -.0409, .0518]], **WRISTS}, "like": ["plank_both", ["ball_r", "ball_l", "wrist_l", "edge_l"]], "com": [.04, None], "limits": .5, "margin": 7, "trunk": 1.2, "clear": 6, "floor": 2}
+        other(n)
+    import math
+    drag("drag_far", 30, {"flexion": 68, "abduction": -25, "rotation": 0}, 12, -85, 0, [.7, .5, 0], bell=(BX, 0), hips=5)
+    drag("drag_mid", 16, {"flexion": 60, "abduction": 5, "rotation": 10}, 40, -85, 0, [.9, .2, 0], bell=(0, 0), hips=3)
+    drag("drag_near", 0, {"flexion": 40, "abduction": 14, "rotation": 5}, 45, -90, 0, [1, 0, 0], bell=(-BX, 0))
+    drag("drag_over", 20, {"flexion": 60, "abduction": 0, "rotation": 10}, 55, -95, 0, [1, 0, 0], hand=[.0, .15, -.17], hips=3, closed=.4)
+    drag("drag_off", 0, {"flexion": 50, "abduction": 14, "rotation": 0}, 55, -100, 0, [1, -.3, 0], hand=[-.22, .15, -.14], closed=.5)
+    drag("drag_lift", 7, {"flexion": 65, "abduction": 8, "rotation": -15}, 45, -125, -40, [.3, -1, 0], hand=[-.17, .14, -.03], closed=.12)
+    drag("drag_go", 14, {"flexion": 62, "abduction": 5, "rotation": 0}, 65, -105, -15, [.8, -.6, 0], hand=[-.09, .15, -.10], hips=2, closed=.25)
+    drag("drag_set", 4, WIDE["upper_arm"], -4, -145, -92, DOWNWARD, hand=[-HX, 0, 0], closed=0)  # the weight goes to one hand before the other leaves the floor
+    for x in "rl": P["drag_free_" + x] = P["drag_set_" + x]; P["drag_set_" + x] = {**P["drag_set_" + x], "hold": {"flat_palm": fl, "ball": fl}}; G["drag_free_" + x] = {"same": "drag_set_" + x}
+    G["drag_set_r"]["like"][1] += ["wrist_r", "edge_r"]; G["drag_set_r"]["within"] |= {"forearm": 4, "hand": 25}
     pose("plank_both", None, WIDE, hold={"flat_palm": fl, "ball": fl}, reach=["upper_arm"])
-    G["plank_both"] = {"free": {**ARM2, "root": ["flexion"]}, "spread": .08, "palms": 20, "faces": PALMS, "points": {"flat_palm_l": [.17, 0, 0], "flat_palm_r": [-.17, 0, 0], "ball_r": [None, 0, None], "ball_l": [None, 0, None]}}
-    for x, o in ("rl", "lr"):  # the hand comes straight off the floor, still open, before it closes on the dumbbell
-        pose("drag_lift_" + x, None, S({**WIDE, f"forearm_{x}": {"flexion": 45}, f"hand_{x}": {"flexion": -60}}), hold={f"flat_palm_{o}": fl, "ball": fl}, reach=["upper_arm_" + o])
-        G["drag_lift_" + x] = {**{k: v for k, v in G["drag_over_" + x].items() if k not in ("points", "within")}, "within": {"root": 6, "thigh": 5, "foot": 5}, "points": {f"flat_palm_{o}": [.17 if o == "l" else -.17, 0, 0], f"flat_palm_{x}": [.19 if x == "l" else -.19, .13, 0]}}
-    turn = lambda t, x: [(t, "plank_both"), (t + .3, "plank_both"), (t + .55, "drag_lift_" + x, 1), (t + .85, "drag_over_" + x, 1), (t + 1.2, "drag_far_" + x), (t + 1.4, "drag_far_" + x), (t + 2.0, "drag_mid_" + x, 1), (t + 2.6, "drag_near_" + x), (t + 2.8, "drag_near_" + x), (t + 3.05, "drag_off_" + x, 1), (t + 3.25, "drag_lift_" + x, 1)]
-    clip("plank_pull", [*turn(0, "r"), *turn(3.5, "l"), (7, "plank_both")], 2.6, ["r"], loop=True); M["plank_pull"]["ground"] = [["r", 1.2, 2.8], ["l", 4.7, 6.3]]
+    G["plank_both"] = {"free": {**ARMS, "root": ["flexion"], "thigh": ["abduction", "rotation"], "foot": ["dorsiflexion", "inversion"], "toes": ["extension"]}, "within": {"forearm": 4}, "spread": .08, "palms": 20, "faces": {**PALMS, "toes_r": UP, "toes_l": UP}, "points": {"flat_palm_l": [HX, 0, 0], "flat_palm_r": [-HX, 0, 0], "ball_r": [-FX, 0, None], "ball_l": [FX, 0, None], "wrist_r": [-HX - .012, None, None], "wrist_l": [HX + .012, None, None], "edge_r": [None, .0113, None], "edge_l": [None, .0113, None]}, "spots": WRISTS, "bone": {"upper_arm_r>hand_r": [0, -1, .15], "upper_arm_l>hand_l": [0, -1, .15]}, "limits": .5, "margin": 7, "floor": .6, "even": True}
+    turn = lambda t, x: [(t, "plank_both"), (t + .15, "plank_both"), *[(t + u, f"drag_{n}_{x}", *([1] if go else [])) for u, n, go in ((.35, "set", 0), (.55, "free", 0), (.8, "lift", 1), (1.02, "go", 1), (1.25, "over", 1), (1.6, "far", 0), (1.8, "far", 0), (2.4, "mid", 1), (3.0, "near", 0), (3.15, "near", 0), (3.4, "off", 1), (3.65, "lift", 1), (3.9, "set", 0))]]
+    clip("plank_pull", [*turn(0, "r"), *turn(4.1, "l"), (8.2, "plank_both")], 3, ["r"], loop=True); M["plank_pull"]["ground"] = [["r", 1.6, 3.15], ["l", 5.7, 7.25]]
 
     # ---- where both arms point, in the room: +y up, +z forward, x away from the middle. Set after the check against
     # outside sources and a second review: straight elbows at the bottom, forearms that do not splay, grips as written.
@@ -307,7 +346,7 @@ def add(g):
     pair("shoulder_press", {"upper_arm": {"flexion": 20, "abduction": 72, "rotation": 70}, "forearm": {"flexion": 118}, "radius": {"supination": -150}, "hand": {"flexion": 0}},
          ([.78, -.58, .20], [-.06, 1, .02], [0, 0, 1]), {"upper_arm": {"flexion": 30, "abduction": 160, "rotation": 70}, "forearm": {"flexion": 6}}, ([.14, 1, .04], [.03, 1, .0], [0, 0, 1]), times=(.3, 1.5, 1.9, 3.4))
     # shrug: only the shoulders rise
-    pair("shrug", SIDE, OUT, {"scapula": {"elevation": 23}}, OUT, times=(.3, 1.2, 1.9, 3.0))
+    pair("shrug", SIDE, OUT, {"scapula": {"elevation": 23}}, ([.31, -1, .0], [.28, -1, .10], [-1, 0, 0]), times=(.3, 1.2, 1.9, 3.0))
 
     # ---- yoga on the feet: chair pose and the standing forward fold. Feet hip-width apart and flat, the weight over them.
     STAND = {"heel_r": [-.09, 0, 0], "heel_l": [.09, 0, 0], "ball_r": [-.10, 0, None], "ball_l": [.10, 0, None]}
@@ -330,7 +369,7 @@ def add(g):
     onfeet("fold_top", within={"shin": 5, "root": 10, "thigh": 14}, points={"fingertip_r": [-.17, .012, .17], "fingertip_l": [.17, .012, .17]}, bone={"spine_01>neck_01": [0, -.70, .71]}, faces={"palm_face": [0, 0, -1], "palm_face_l": [0, 0, -1]})
     between("fold_mid", "stand_tall", "fold_top", .5); onfeet("fold_mid", within={"shin": 8}, bone={"spine_01>neck_01": [0, .35, 1], "upper_arm_r>hand_r": [-.1, -1, .1], "upper_arm_l>hand_l": [.1, -1, .1]})
     there("forward_fold", "stand_tall", "fold_top", t=(.5, 2.8, 5.2), mid="fold_mid")
-    arms("rdl_top", [.17, -1, .02], [.15, -1, .10], [-1, 0, 0]); arms("rdl_mid", [.16, -1, .0], [.14, -1, .06], [-1, 0, 0]); arms("rdl_low", [.14, -1, -.10], [.12, -1, -.04], [-1, 0, 0])
+    arms("rdl_top", [.22, -1, .02], [.20, -1, .10], [-1, 0, 0]); arms("rdl_mid", [.24, -1, -.12], [.20, -1, -.06], [-1, 0, 0]); arms("rdl_low", [.20, -1, -.38], [.17, -1, -.32], [-1, 0, 0])
     arms("row_palms_in_low", [.06, -1, 0], [.04, -1, .05], [-1, 0, 0]); arms("row_palms_in_top", [.30, .30, -1], [.10, -1, .12], [-1, 0, 0])
     arms("row_two_low", [.08, -1, 0], [.04, -1, .05], [0, 0, -1]); arms("row_two_top", [.36, .25, -1], [-.02, -1, .10], [-.6, 0, -.8])
     arms("row_elbows_out_low", [.10, -1, 0], [.06, -1, .05], [0, 0, -1]); arms("row_elbows_out_top", [1, .12, -.12], [.02, -1, .04], [0, 0, -1])
@@ -338,11 +377,13 @@ def add(g):
     for n in ("incline", "flexor"): 
         w = {"free": {k: v for k, v in ARMS.items() if k != "hand"}} if n == "flexor" else {}; f = 6 if n == "flexor" else 25
         arms(n + "_low", [.20, -1, .06], [.20, -1, .14], [0, 0, 1], palms=f, **w); arms(n + "_top", [.24, -1, .12], [.10, .72, .70], [0, .7, -.7], palms=f, **w)
+    arms("flexor_low", [.24, -1, .06], [.25, -1, .14], [0, 0, 1], palms=6, free={k: v for k, v in ARMS.items() if k != "hand"})  # the inner plates clear the seat
+    arms("incline_top", [.30, -1, .12], [.26, .58, .80], [0, .7, -.7])  # the inner plates stay beside the chest
     arms("press_low", [.72, -.30, .62], [.0, 1, .0], [0, 0, 1]); arms("press_top", [.10, 1, .05], [-.06, 1, .02], [0, 0, 1])
     arms("decline_low", [.72, -.30, .62], [.0, 1, .0], [0, 0, 1]); arms("decline_top", [.10, 1, .02], [-.06, 1, .0], [0, 0, 1], palms=80)
     # clean: the dumbbells start low beside the feet and finish on the shoulders, elbows forward
     P["clean_low"]["angles"] |= {"root": {"flexion": 57}, "thigh": {"flexion": 124, "abduction": 14, "rotation": 12}, "shin": {"flexion": 97, "rotation": -15}, "foot": {"dorsiflexion": 30}}
-    arms("clean_low", [.18, -1, .0], [.14, -1, .05], [-1, 0, 0]); arms("clean_mid", [.18, -1, -.04], [.14, -1, .02], [-1, 0, 0]); arms("clean_pull", [.55, -1, -.10], [.10, -1, .45], [-1, 0, 0])
+    arms("clean_low", [.32, -1, .0], [.27, -1, .20], [-1, 0, 0]); arms("clean_mid", [.34, -1, -.04], [.29, -1, .16], [-1, 0, 0]); arms("clean_pull", [.55, -1, -.10], [.10, -1, .45], [-1, 0, 0])
     arms("clean_top", [.20, -.62, .80], [.10, .95, -.22], [-1, 0, 0])
     # one-arm row: the working elbow straight at the bottom
     P["row_low"]["angles"]["forearm_l"] = {"flexion": -5}
@@ -355,12 +396,22 @@ def add(g):
         G[n] = d
     for n in ("pullover_mid", "pullover_low", "straight_mid", "straight_low", "close_low", "close_mid"):
         P[n]["angles"] = {**P[n]["angles"], "root": {"flexion": -78}, "thigh": {"flexion": 17, "abduction": 8, "rotation": 5}}
+    # behind the head the palms face up, so that the plate lies flat on them
+    for n in ("pullover_mid", "straight_mid", "pullover_low", "straight_low"):
+        up = [0, 1, .35 if n == "pullover_mid" else 0 if n == "straight_mid" else -.2]; G[n] = {**G[n], "palms": 40, "faces": {"palm_face": up, "palm_face_l": up}}
+    for n in ("top", "mid", "low"): G["pullover_" + n] = {**G["pullover_" + n], "points": {"flat_palm_r": [-.07, None, None], "flat_palm_l": [.07, None, None]}}
+    G["pullover_mid"] = {**G["pullover_mid"], "palms": 25, "free": {**G["pullover_mid"]["free"], "hand": ["flexion"]}, "faces": {"palm_face": [0, 1, .5], "palm_face_l": [0, 1, .5]}}
+    # press on one dumbbell: the elbows wide enough for the lower plate to pass between the forearms
+    for n, ua, fa in (("close_low", [.18, .30, .94], [-.44, .86, -.22]), ("close_mid", [.16, .68, .70], [-.38, .90, -.12])):
+        G[n] = {"free": {**ARMS, "hand": ["flexion"]}, "spread": .02, "palms": 10, "bones": 50, "within": {"hand": 40, "radius": 12}, "points": {"flat_palm_r": [-.075, None, None], "flat_palm_l": [.075, None, None]}, "faces": {"palm_face": UP, "palm_face_l": UP},
+                "bone": {"upper_arm_r>forearm_r": [-ua[0], *ua[1:]], "upper_arm_l>forearm_l": ua, "forearm_r>hand_r": [-fa[0], *fa[1:]], "forearm_l>hand_l": fa}}
     # goblet squat: feet at shoulder width, toes out, the dumbbell upright against the chest all the way down
     for n in ("stand", "50", "85", "bottom"):
-        k = "goblet_" + n; q = G[k]; low = n in ("85", "bottom")
-        P[k]["angles"] = {**P[k]["angles"], "foot": {**P[k]["angles"]["foot"]}, "thigh": {**P[k]["angles"]["thigh"], "abduction": {"stand": 12, "50": 18, "85": 26, "bottom": 34}[n], "rotation": 20}}
-        G[k] = {**q, "palms": 40, "free": {**ARMS, **LEGS3B, "root": ["flexion"]}, "within": {"root": 24, "upper_arm": 50, "forearm": 40}, "bones": 40, "soles": 40, "spots": {"chest_r": ["spine_05", [-.085, .07, .27]], "chest_l": ["spine_05", [.085, .07, .27]]}, "meet": {"flat_palm_r>chest_r": [0, 0, 0], "flat_palm_l>chest_l": [0, 0, 0]},
-            "points": {"heel_r": [-.17, 0, 0], "heel_l": [.17, 0, 0], "ball_r": [-.235, 0, None], "ball_l": [.235, 0, None]}, "faces": {**q["faces"], "sole_r": UP, "sole_l": UP}, "bone": {"upper_arm_r>forearm_r": [-.45, -1, .35], "upper_arm_l>forearm_l": [.45, -1, .35], "spine_01>neck_01": [0, 1, {"stand": .02, "50": .26, "85": .46, "bottom": .52}[n]]}, "com": [None, .10]}
+        k = "goblet_" + n; q = G[k]; th = {"stand": 0, "50": -1.3, "85": -.45, "bottom": .12}[n]
+        P[k]["angles"] = {**P[k]["angles"], "root": {"flexion": {"stand": 3, "50": 14, "85": 18, "bottom": 24}[n]}, "foot": {**P[k]["angles"]["foot"]}, "thigh": {**P[k]["angles"]["thigh"], "abduction": {"stand": 12, "50": 18, "85": 26, "bottom": 34}[n], "rotation": 20}}
+        if n == "bottom": P[k]["angles"] |= {"thigh": {"flexion": 119, "abduction": 26, "rotation": 5}, "shin": {"flexion": 126, "rotation": -28}, "foot": {"dorsiflexion": 34, "inversion": 8}, "upper_arm": {"flexion": 40, "abduction": 16, "rotation": -37}, "forearm": {"flexion": 116}, "radius": {"supination": -10}, "hand": {"flexion": -60, "deviation": 22}}
+        G[k] = {**q, "palms": 40, "free": {**ARMS, **LEGS3B, "root": ["flexion"]}, "within": {"root": 5 if n == "bottom" else 24, "upper_arm": 50, "forearm": 40, "hand": 12 if n == "bottom" else 99, "foot": 5 if n == "bottom" else 99}, "bones": 40, "soles": 40, "spots": {"hipmid": ["pelvis", [0, 0, 0]], "chest_r": ["spine_05", [-.085, .07, .27]], "chest_l": ["spine_05", [.085, .07, .27]]}, "meet": {"flat_palm_r>chest_r": [0, 0, 0], "flat_palm_l>chest_l": [0, 0, 0]},
+            "points": {"hipmid": [0, None, {"50": -.09, "85": -.15, "bottom": -.15}.get(n)], "heel_r": [-.17, 0, 0], "heel_l": [.17, 0, 0], "ball_r": [-.235, 0, None], "ball_l": [.235, 0, None]}, "faces": {"palm_face": [.8, 1, 0], "palm_face_l": [-.8, 1, 0], "sole_r": UP, "sole_l": UP}, "bone": {"upper_arm_r>forearm_r": [-.45, -1, .35], "upper_arm_l>forearm_l": [.45, -1, .35], "spine_01>neck_01": [0, 1, {"stand": .02, "50": .26, "85": .46, "bottom": .52}[n]], **({} if n == "stand" else {"thigh_r>shin_r": [-.62, th, 1], "thigh_l>shin_l": [.62, th, 1]})}, "com": [None, .115]}
     # criss-cross: both hands behind the head, elbows wide
     for n in ("cross_r", "cross_l"):
         G[n] = {"free": {**ARMS, "scapula": ["protraction"]}, "within": {"scapula": 12}, "spread": .05, "spots": {f"skull_{x}": ["head", [(-1 if x == "r" else 1) * .075, .11, -.14]] for x in "rl"}, "meet": {f"flat_palm_{x}>skull_{x}": [0, 0, 0] for x in "rl"}}

@@ -9,6 +9,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Shrug"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-shrug"
     ]
   },
   "view": [
@@ -48,7 +51,6 @@
     "Straight up and down, or up and slightly back."
   ],
   "open": [
-    "The plates press 12 mm into the thighs at the top.",
     "No measured (EMG) study could be opened for this exercise.",
     "The shoulders rise only as far as the model allows (23 degrees at the shoulder blade), less than a full shrug."
   ],
@@ -58,13 +60,5 @@
     "passed": 17,
     "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    }
-  ]
+  "reviews": []
 }

@@ -9,6 +9,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Squat"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-squat"
     ]
   },
   "view": [
@@ -56,7 +59,7 @@
   ],
   "open": [
     "The squat stops with the thighs about level, the least depth the sources give.",
-    "The plates overlap the thighs by up to 18 mm on the way down and up.",
+    "The plates overlap the thighs by up to 6 mm on the way down and up.",
     "No measured (EMG) study was opened for this exercise."
   ],
   "verification": "details_differ",

@@ -41,30 +41,13 @@
     "Whether the side belly muscles are main or helping."
   ],
   "open": [
-    "The hands do not quite hold the leg, and one overlaps the thigh by up to 30 mm."
+    "The hands rest on the knee and shin with open fingers; they do not close round the leg."
   ],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
-    "passed": 16,
-    "failed": [
-      "joint limits"
-    ]
+    "passed": 17,
+    "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "minor"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "minor"
-    }
-  ]
+  "reviews": []
 }

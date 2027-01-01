@@ -9,6 +9,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Standing_Dumbbell_Upright_Row"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-upright-row"
     ]
   },
   "view": [
@@ -45,7 +48,6 @@
     "The sources list the muscles without ranking them; main and helping roles here follow the source that says the shoulders and the trapezius do most of the work."
   ],
   "open": [
-    "The plates press 6 mm into the chest at the top.",
     "No measured (EMG) study was opened for this exercise."
   ],
   "verification": "details_differ",

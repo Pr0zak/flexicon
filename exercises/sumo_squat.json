@@ -6,7 +6,11 @@
     "dumbbell"
   ],
   "movement": "Standing with the feet wide apart and turned out, one dumbbell hanging from both hands between the legs. The knees bend out over the toes until the thighs are about level, then straighten again.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-sumo-squat"
+    ]
+  },
   "view": [
     25,
     4
@@ -52,8 +56,8 @@
     "Trunk: two sources keep it upright, one lets it lean forward about 30 degrees."
   ],
   "open": [
-    "The trunk leans 36 degrees forward at the bottom, more than any source describes, so that the weight stays over the feet.",
-    "The thighs stop about 15 degrees above level; the sources say level.",
+    "The thighs stop about 10 degrees above level; the sources say level.",
+    "The trunk leans 25 degrees forward at the bottom; two of the sources keep it upright.",
     "The hands are open under the top plate; the fingers do not wrap round the dumbbell.",
     "Standing, the arms point about 20 degrees forward to keep the dumbbell clear of the hips.",
     "No measured (EMG) study was opened for this exercise."

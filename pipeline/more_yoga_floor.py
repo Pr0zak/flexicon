@@ -36,12 +36,12 @@ def add(L):
     ON = {"flat_palm": fl, "ball": fl}
     def staff(n, root, arm, bend, foot, abd, **goal):
         pose(n, None, {**P["plank_top"]["angles"], "root": {"flexion": root}, "neck": {"flexion": -5}, "upper_arm": {"flexion": arm, "abduction": abd, "rotation": -20}, "forearm": {"flexion": bend}, "radius": {"supination": -145}, "hand": {"flexion": -88}, "thigh": {"flexion": 0, "abduction": 3, "rotation": -20}, "shin": {"flexion": 2}, "foot": {"dorsiflexion": foot}, "toes": {"extension": 60}}, hold=ON)
-        G[n] = {"free": {**ARM1, "root": ["flexion"], "thigh": ["abduction"], "foot": ["dorsiflexion"], "toes": ["extension"]}, "spread": .05, "palms": 20, "soles": 20, "faces": {**PALMS, "toes_r": UP, "toes_l": UP}, "within": {"root": 8, "toes": 18, "forearm": 25}, "bones": 60, **({} if n == "staff_low" else {"like": ["staff_low", ["ball_r", "ball_l"]]}),
-                "points": {**side("flat_palm", .20, .004, 0), **(side("ball", .13, 0, None) if n == "staff_low" else {})}, **goal}
-    staff("staff_top", 71, 70, 2, 14, -2); G["staff_top"]["within"]["forearm"] = 4
-    staff("staff_q1", 75, 48, 30, 18, 6); staff("staff_mid", 78, 30, 54, 22, 12); staff("staff_q3", 81, 12, 74, 25, 15)
-    staff("staff_low", 84, -6, 92, 28, 16, bone={**{f"upper_arm_{x}>forearm_{x}": [m * .26, 0, -1] for x, m in (("r", -1), ("l", 1))}, **{f"forearm_{x}>hand_{x}": [0, -1, .05] for x in "rl"}})
-    clip("chaturanga", [(0, "staff_top"), (.6, "staff_top"), (1.2, "staff_q1", 1), (1.7, "staff_mid", 1), (2.2, "staff_q3", 1), (2.9, "staff_low"), (4.7, "staff_low")], 3.8)
+        G[n] = {"free": {**ARM1, "root": ["flexion"], "thigh": ["abduction"], "foot": ["dorsiflexion"], "toes": ["extension"]}, "spread": .05, "palms": 20, "soles": 20, "faces": {**PALMS, "toes_r": UP, "toes_l": UP}, "within": {"root": 8, "toes": 18, "forearm": 25}, "bones": 60, **({} if n == "chaturanga_low" else {"like": ["chaturanga_low", ["ball_r", "ball_l"]]}),
+                "points": {**side("flat_palm", .20, .004, 0), **(side("ball", .13, 0, None) if n == "chaturanga_low" else {})}, **goal}
+    staff("chaturanga_top", 71, 70, 2, 14, -2); G["chaturanga_top"]["within"]["forearm"] = 4
+    staff("chaturanga_q1", 75, 48, 30, 18, 6); staff("chaturanga_mid", 78, 30, 54, 22, 12); staff("chaturanga_q3", 81, 12, 74, 25, 15)
+    staff("chaturanga_low", 84, -6, 92, 28, 16, bone={**{f"upper_arm_{x}>forearm_{x}": [m * .26, 0, -1] for x, m in (("r", -1), ("l", 1))}, **{f"forearm_{x}>hand_{x}": [0, -1, .05] for x in "rl"}})
+    clip("chaturanga", [(0, "chaturanga_top"), (.6, "chaturanga_top"), (1.2, "chaturanga_q1", 1), (1.7, "chaturanga_mid", 1), (2.2, "chaturanga_q3", 1), (2.9, "chaturanga_low"), (4.7, "chaturanga_low")], 3.8)
 
     # ---- camel: kneeling upright, the hands go to the back of the pelvis, the chest lifts and the back bends, then the hands reach for the heels
     SHINS = {**side("knee", .10, 0, 0), **side("instep", .10, 0, None)}

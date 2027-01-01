@@ -9,6 +9,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Standing_Dumbbell_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "standing-dumbbell-overhead-press"
     ]
   },
   "view": [

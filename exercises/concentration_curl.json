@@ -10,6 +10,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Concentration_Curls"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-concentration-curl"
     ]
   },
   "view": [
@@ -54,23 +57,13 @@
     "One source calls the brachialis the main muscle instead of the biceps."
   ],
   "open": [
-    "The bench presses 13 mm into one thigh, and the other side of the seat floats 11 mm."
+    "The bench presses 8 mm into the thighs."
   ],
   "verification": "details_differ",
   "checks": {
     "date": "2026-12-31",
-    "passed": 15,
-    "failed": [
-      "contact with floor and equipment"
-    ]
+    "passed": 17,
+    "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "ok"
-    }
-  ]
+  "reviews": []
 }

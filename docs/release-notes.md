@@ -1,13 +1,12 @@
-Sun salutation A as one flowing sequence, and 18 new yoga poses.
+27 figures repaired, nine new yoga poses, and 532 more names on the list of exercises to make.
 
-- **Sun salutation A**: 12 steps in 32 seconds. The viewer shows each step as a button with its Sanskrit name and the breath, and colours the muscles of the step that is on. The page lists its known faults.
-- Standing: mountain pose, raised arms pose, standing half forward bend, reverse warrior, triangle pose, extended side angle, goddess pose and warrior 1.
-- On hands, knees and forearms: puppy pose, dolphin pose, four-limbed staff pose, camel pose and side plank.
-- Seated: staff pose, boat pose, bound angle pose, head-to-knee forward bend and easy pose.
-- Nine of the 18 fail one or more model checks: the five from reverse warrior to warrior 1, dolphin pose, side plank, bound angle pose and head-to-knee forward bend. Each record lists what is off. None has had a second review yet.
-- The standing forward fold is redrawn with a longer back.
-- Yoga poses show their Sanskrit names, and the search finds them (`also_called` in the records).
-- A motion file can have `steps` (see `docs/format.md`). A sequence has empty `muscles` lists of its own; take them from the exercise of each step.
-- 1 still needs redrawing (plank pull-through).
+- **Repaired:** weights no longer cut deep into arms, legs or trunk, benches meet the back, and hands and feet start in better places. The full list is below.
+- **Dumbbell lunge** now takes a real step forward and pushes back. It was a lunge with the feet in place, and its title changed with it. Only the right leg steps.
+- **Plank pull-through** is redrawn. No figure is marked "needs redrawing" any more.
+- **Dumbbell deadlift** bends more at the hips and less at the knees. In the **sumo squat** the trunk leans less.
+- **New yoga poses:** wide-legged forward bend, pyramid pose, warrior 3, half moon pose, crescent lunge, half lord of the fishes, pigeon pose, half pigeon forward fold and eagle pose. Only crescent lunge passes every model check; each record lists what is off.
+- **Sun salutation A** is rebuilt from the repaired plank and downward dog.
+- **532 names added to the list of exercises to make**, from TalktoFit's open exercise list (MIT). Only names and ids were taken. Another 117 entries were on Flexicon already and now carry TalktoFit's id in `catalogs`.
+- None of the repaired or new figures has had a second review yet. Reviews of the old figures are removed.
 
-If you host your own copy of `embed.html` and `viewer.js`, replace both together.
+Repaired: decline press, incline press, pullover, straight-arm pullover, dumbbell fly, close-grip press, incline curl, flexor incline curl, concentration curl, shrug, upright row, dumbbell deadlift, Romanian deadlift, dumbbell squat, goblet squat, sumo squat, dumbbell lunge, single-leg hip thrust, dumbbell clean, plank pull-through, single-leg bridge, standing leg lift, thread the needle, child's pose, single-leg stretch, plank pose and downward dog.

@@ -87,9 +87,10 @@ def main(src, dst):
                     axis = unit(n + np.array([0, .8, 0])); pos = top - axis * (size["length"] / 2 - size["plate"])
                 else: pos, axis = H(side, PALM[side]), unit(R(side) @ ALONG[side])
                 if isinstance(spec.get("ground"), list):  # it lies on the floor and moves only while a hand has it: [side, from, to]
-                    t = f / c["fps"]; h, a0, b0 = next((g for g in spec["ground"] if t <= g[2]), spec["ground"][0]); k = f if a0 <= t else int(round(a0 * c["fps"]))
+                    t = f / c["fps"]; h, a0, b0 = next((g for g in spec["ground"] if t <= g[2]), spec["ground"][-1]); k = int(round(min(max(t, a0), b0) * c["fps"]))
                     R = lambda s, k=k: world[k, at["hand_" + s], :3, :3]; pos = world[k, at["hand_" + h], :3, 3] + R(h) @ np.array(PALM[h]); axis = unit(R(h) @ ALONG[h])
-                    if h == "l": axis = -axis
+                    if f and axis @ held < 0: axis = -axis  # both ends are alike: the other hand must not turn it round
+                    held = axis
                 if spec.get("ground"): axis = unit(np.array([axis[0], 0, axis[2]])); pos = np.array([pos[0], size["head"], pos[2]])  # it slides on the floor
                 ats.append(pos.round(4).tolist()); turns.append(z_to(axis, np.array([0, 1., 0])).round(5).tolist())
                 E = rim(pos, axis, size); low = min(low, E[:, 1].min())

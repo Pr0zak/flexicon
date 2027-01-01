@@ -7,7 +7,11 @@
     "bench"
   ],
   "movement": "Upper back against a bench, one foot flat, the other leg straight, a dumbbell on the hips. The hips rise until the body is level.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-single-leg-hip-thrust"
+    ]
+  },
   "view": [
     50,
     10
@@ -58,7 +62,7 @@
     "The free leg may be bent or straight."
   ],
   "open": [
-    "The dumbbell overlaps the right thigh by 26 mm at the start.",
+    "The dumbbell overlaps the right thigh by 11 mm at the start.",
     "The balance check fails because it does not count the bench or rail as support."
   ],
   "verification": "details_differ",
@@ -69,13 +73,5 @@
       "balance"
     ]
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "minor"
-    }
-  ]
+  "reviews": []
 }

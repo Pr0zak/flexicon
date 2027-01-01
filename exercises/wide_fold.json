@@ -1,0 +1,77 @@
+{
+  "id": "wide_fold",
+  "title": "Wide-legged forward bend",
+  "also_called": [
+    "Prasarita Padottanasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Feet wide apart and parallel, legs almost straight. The trunk folds forward from the hips with a long back until the palms rest on the floor under the shoulders.",
+  "catalogs": {},
+  "view": [
+    35,
+    8
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [
+      "rectus_abdominis"
+    ],
+    "holds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "tibialis_anterior",
+      "tibialis_posterior",
+      "fibularis_longus"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "erector_spinae",
+      "quadratus_lumborum",
+      "gluteus_maximus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/wide-legged-forward-bend/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/wide-legged-standing-forward-bend-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/wide-legged-forward-bend"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/wide-legged-forward-bend/"
+    }
+  ],
+  "disputed": [
+    "The inner thigh muscles are described both as working and as stretched."
+  ],
+  "open": [
+    "The legs slant inward from the feet by 190 mm (the model's rule allows 100), as they do in any wide stance.",
+    "The head stays above the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2026-12-31",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}
