@@ -1,27 +1,17 @@
-Resistance bands, 30 new exercises, and a second round of posture repairs.
-
-**Resistance bands**
-
-- The viewer now draws resistance bands: long ones with handles, loops, and bands fixed to a post.
-- If you keep your own copy of `viewer.js` or `embed.html`, replace it with the one from this release. An older copy still shows the figure, but without the band.
-
-**Repaired**
-
-- Three incline curls: the head now rests on the pad. It was 45 mm away.
-- Incline press, incline fly, incline shoulder raise and barbell incline press: the head now rests on the pad. It was 35 to 40 mm away. All seven incline figures have a longer backrest.
-- Dumbbell snatch: the trunk starts at 65 degrees from upright, 86 before.
-- Dumbbell deadlift: 62 degrees at the bottom, 70 before. Pistol squat: 48 degrees, 57 before.
-- Seated single-leg calf raise: the hand now holds the dumbbell.
+36 new exercises with a resistance band, dumbbell, barbell, kettlebell and body weight.
 
 **New**
 
-- **Resistance band (12):** squat, curl, overhead press, Romanian deadlift, lateral raise, glute bridge, row, good morning, clamshell, monster walk, pull-through and external rotation.
-- **Dumbbell (12):** one-arm bench press, one-arm fly, decline fly, decline triceps extension, squeeze press, standing press with the palms in, one-arm overhead triceps extension, single-arm floor press, sit-up, side plank, Cossack squat and man maker.
-- **Body weight (6):** cross-body crunch, donkey calf raise, squat thrust, push-up to side plank, single-arm push-up and Hindu push-up.
+- **Resistance band (8):** high face pull, standing hip abduction, kneeling pulldown, lying leg curl, wood chopper, triceps kickback, shrug and pullover.
+- **Dumbbell (11):** overhead squat, single-arm clean and press, woodchopper, walking lunge, Turkish get-up, lying leg curl, tibialis raise, two-arm preacher curl, goblet forward lunge, leaning one-arm lateral raise and one-arm upright row.
+- **Kettlebell (7):** goblet squat, floor press, gorilla row, suitcase carry, hip thrust, curl and Turkish get-up.
+- **Barbell (6):** thruster, walking lunge, Bulgarian split squat, rack pull, drag curl and wide-grip bench press.
+- **Body weight (4):** box squat, elbow to knee, front leg raise and seated leg pull-in.
 
 **Good to know**
 
-- 19 of the 30 new figures pass every model check. The weakest is the man maker, with 11 of 17. Each record gives its faults with their measurements.
-- The squat thrust has only one source so far, so it is marked as unconfirmed.
-- The monster walk takes four steps forward, then plays the same steps in reverse.
-- None of the 30 new and 11 repaired figures has had a second review yet.
+- 21 of the 36 new figures pass every model check. The weakest is the dumbbell walking lunge, with 11 of 17. Each record gives its faults with their measurements.
+- In the two walking lunges and the suitcase carry, the figure walks forward and then jumps back to the start of the loop.
+- In both Turkish get-ups the left foot slides 48 mm.
+- None of the 36 new figures has had a second review yet.
+- The viewer has not changed since 0.14.0.

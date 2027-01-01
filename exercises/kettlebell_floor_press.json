@@ -1,0 +1,62 @@
+{
+  "id": "kettlebell_floor_press",
+  "title": "Kettlebell floor press",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Lying on the floor with bent knees, the figure presses two kettlebells from beside the chest to straight arms and lowers them until the upper arms touch the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-floor-press"
+    ]
+  },
+  "view": [
+    40,
+    16
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_abdominal"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/kettlebell-floor-press/"
+    },
+    {
+      "url": "https://www.trainwell.net/exercises/kettlebell-floor-press"
+    },
+    {
+      "url": "https://au.physitrack.com/home-exercise-video/floor-press"
+    },
+    {
+      "url": "https://www.barbellmedicine.com/blog/best-kettlebell-chest-exercises/"
+    }
+  ],
+  "disputed": [
+    "Whether one or two kettlebells are used.",
+    "Which way the palms face at the start, and whether the wrists turn on the way up."
+  ],
+  "open": [
+    "The sources show one or two kettlebells; the figure uses two.",
+    "The balls of the kettlebells sink up to 4 mm into the forearms."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,87 @@
+{
+  "id": "kettlebell_goblet_squat",
+  "title": "Kettlebell goblet squat",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Standing with a kettlebell held in front of the chest by the sides of its handle, the figure squats until the thighs are about level and stands up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-goblet-squat"
+    ]
+  },
+  "view": [
+    25,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "erector_spinae",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "trapezius_middle",
+      "rhomboids",
+      "latissimus_dorsi",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.onnit.com/academy/kettlebell-goblet-squat-how-to-do-it-get-ripped"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/kettlebell-squats"
+    },
+    {
+      "url": "https://www.coachweb.com/leg-exercises/3379/goblet-squat"
+    },
+    {
+      "url": "https://us.humankinetics.com/blogs/excerpt/how-to-do-a-goblet-squat"
+    }
+  ],
+  "disputed": [
+    "How far apart the feet stand and how far the toes turn out.",
+    "How deep the squat goes: from level thighs to the thighs on the calves.",
+    "Whether the kettlebell is held upright or upside down."
+  ],
+  "open": [
+    "The balance check fails by 18 mm towards the heels: it counts the body only, not the kettlebell held in front.",
+    "The little fingers sink up to 13 mm into the ball of the kettlebell.",
+    "At the bottom the elbows point down and a little outwards; two sources bring them to the inside of the knees.",
+    "No source gives a number for the trunk; at the bottom the figure leans 28 degrees forward."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

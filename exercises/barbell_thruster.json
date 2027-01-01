@@ -1,0 +1,81 @@
+{
+  "id": "barbell_thruster",
+  "title": "Barbell thruster",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "With the bar on the front of the shoulders, the figure squats, stands up and presses the bar overhead in one movement, then lowers it to the shoulders.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-thruster"
+    ]
+  },
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "trapezius_upper"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae",
+      "rhomboids",
+      "latissimus_dorsi",
+      "trapezius_middle"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.crossfit.com/essentials/the-thruster"
+    },
+    {
+      "url": "https://www.trainheroic.com/blog/thrusters/"
+    },
+    {
+      "url": "https://www.coachweb.com/full-body-exercises/6500/how-to-do-the-thruster"
+    },
+    {
+      "url": "https://us.myprotein.com/thezone/training/barbell-thrusters"
+    }
+  ],
+  "disputed": [
+    "How deep the squat goes: to level thighs or with the hips below the knees.",
+    "Whether the toes point straight ahead or a little outwards."
+  ],
+  "open": [
+    "The joint limits check fails: as the bar leaves and returns to the shoulders the wrists bend up to 2.8 degrees past their limit.",
+    "On the shoulders the upper arms point about 24 degrees below level; the sources hold them about level. At the bottom they point 53 degrees below level.",
+    "The bar sinks up to 5 mm into the upper arms.",
+    "The hands slide on the bar by up to 3 cm each and turn up to 7 degrees off it.",
+    "No source gives a number for the trunk; at the bottom the figure leans 33 degrees forward."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "joint limits"
+    ]
+  },
+  "reviews": []
+}

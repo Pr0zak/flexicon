@@ -1,0 +1,63 @@
+{
+  "id": "band_wood_chopper",
+  "title": "Band wood chopper",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Standing with the left side to a loop band that is fixed above head height. Both hands pull it down across the body to the right hip with nearly straight arms, and the trunk turns with them while the feet stay where they are.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-wood-chopper"
+    ]
+  },
+  "view": [
+    -30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique_l",
+      "internal_oblique_r"
+    ],
+    "assists": [
+      "rectus_abdominis",
+      "transversus_abdominis"
+    ],
+    "holds": [
+      "gluteus_maximus",
+      "gluteus_medius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/high-to-low-wood-chop-with-band/"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/resisted-decline-rotations"
+    },
+    {
+      "url": "https://www.rehabhero.ca/exercise/high-to-low-wood-chop"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/how-to-do-the-wood-chop/"
+    }
+  ],
+  "disputed": [
+    "Whether the band is fixed overhead or at the height of the shoulders.",
+    "Whether the hips and feet turn too, or only the trunk."
+  ],
+  "open": [
+    "The sources do not give the height of the anchor in centimetres. Here it is 178 cm, a little above the head, on the left.",
+    "No source says how tight the band is at the start. Here it grows from 54 cm to 148 cm, which is 2.7 times as long.",
+    "The left part of the band passes 6 mm from the left forearm at the end.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

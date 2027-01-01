@@ -1,0 +1,55 @@
+{
+  "id": "band_pullover",
+  "title": "Band pullover",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Lying on the back with bent knees, a tube fixed low behind the head and the straight arms stretched towards it, palms facing each other. The arms go up and over in an arc towards the thighs and return.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-pullover"
+    ]
+  },
+  "view": [
+    35,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/resistance-band-pullover"
+    },
+    {
+      "url": "https://www.rubberbanditz.com/pull-over"
+    },
+    {
+      "url": "https://breakingmuscle.com/band-pullovers-the-torso-builder/"
+    }
+  ],
+  "disputed": [
+    "Whether it is done lying, standing or sitting, and whether the band is fixed low or high.",
+    "Whether the back or the chest is the main muscle."
+  ],
+  "open": [
+    "The sources do not give the height of the anchor in centimetres. Here it is 45 cm above the floor.",
+    "No source says how tight the band is at the start. Here it grows from 135 cm to 334 cm, which is 2.5 times as long.",
+    "Only one source describes the version lying on the back in full.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

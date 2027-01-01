@@ -1,0 +1,74 @@
+{
+  "id": "dumbbell_leg_curl",
+  "title": "Lying dumbbell leg curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Face down on a bench with the knees at its end and a dumbbell held between the feet. The knees bend until the lower legs are almost upright, then straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-leg-curl"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral"
+    ],
+    "holds": [
+      "gluteus_maximus",
+      "soleus",
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/dumbbell-hamstring-curl"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/1198/Dumbbell-Hamstring-Curl"
+    },
+    {
+      "url": "https://www.dmoose.com/blogs/hamstrings/dumbbell-leg-curl"
+    },
+    {
+      "url": "https://fitnessvolt.com/dumbbell-leg-curl-hamstrings/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/legs/hamstring-exercises/hamstring-curls/dumbbell-hamstring-curl/"
+    }
+  ],
+  "disputed": [
+    "One source stops at a right angle in the knees; others bring the dumbbell closer to the buttocks.",
+    "Four sources use a bench, one the floor."
+  ],
+  "open": [
+    "The contact check fails on the simplified model only: it sinks up to 8.6 mm into the bench (limit 8)."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

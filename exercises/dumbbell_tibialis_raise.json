@@ -1,0 +1,51 @@
+{
+  "id": "dumbbell_tibialis_raise",
+  "title": "Dumbbell tibialis raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting along a bench with straight legs, the feet past its end and a dumbbell held between them. Only the ankles move: the toes come up towards the shins and go down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-tibialis-raise"
+    ]
+  },
+  "view": [
+    60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "tibialis_anterior"
+    ],
+    "assists": [
+      "extensor_digitorum_longus",
+      "extensor_hallucis_longus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/tibialis-raise-guide-muscles-worked-how-to-benefits-and-alternatives/"
+    },
+    {
+      "url": "https://getfitcraft.com/guides/tibialis-raise"
+    },
+    {
+      "url": "https://backmusclesolutions.com/blogs/the-ql-blawg/tib-raises"
+    }
+  ],
+  "disputed": [
+    "One source lets only the feet hang past the bench, another the lower legs too.",
+    "No source says how the trunk and the hands are held; here the trunk leans back a little on the hands."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

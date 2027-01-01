@@ -1,0 +1,75 @@
+{
+  "id": "kettlebell_gorilla_row",
+  "title": "Kettlebell gorilla row",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Bent forward over two kettlebells on the floor, the figure pulls one to the ribs while the other hand presses down on its kettlebell, then changes sides.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-gorilla-row"
+    ]
+  },
+  "view": [
+    35,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "teres_major",
+      "teres_minor"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/back/rows/gorilla-rows/"
+    },
+    {
+      "url": "https://www.gymshark.com/blog/article/gorilla-rows"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/break-it-down-the-gorilla-row/"
+    }
+  ],
+  "disputed": [
+    "Whether the trunk stays still or turns a little with each row.",
+    "How wide the feet stand, and whether the kettlebells are between or in front of them."
+  ],
+  "open": [
+    "No source gives an angle for the trunk; the figure holds it about 10 degrees above level.",
+    "The figure keeps the trunk still; some sources let it turn a little with each row."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

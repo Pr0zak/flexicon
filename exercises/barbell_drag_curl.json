@@ -1,0 +1,66 @@
+{
+  "id": "barbell_drag_curl",
+  "title": "Barbell drag curl",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing with palms forward, the figure pulls the bar straight up along the front of the body to the chest; the elbows move back. Then the bar slides down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-drag-curl"
+    ]
+  },
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "trapezius_lower",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://legionathletics.com/drag-curl"
+    },
+    {
+      "url": "https://www.strengthlog.com/drag-curl/"
+    },
+    {
+      "url": "https://barbend.com/drag-curl/"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/barbell-drag-bicep-curls"
+    }
+  ],
+  "disputed": [
+    "Whether the trunk stays upright or tips forward slightly at the hips.",
+    "How high the bar goes: from just below the nipples to the upper chest."
+  ],
+  "open": [
+    "The hands are 46 cm apart; the sources say about shoulder width.",
+    "The sources differ on the trunk; the figure stays upright."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

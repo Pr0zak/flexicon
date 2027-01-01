@@ -1,0 +1,81 @@
+{
+  "id": "dumbbell_woodchopper",
+  "title": "Dumbbell woodchopper",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Both hands hold one dumbbell. It starts outside the right hip in a half squat with the trunk turned to the right, moves up across the body as the legs straighten and the trunk turns, and ends above the left shoulder.",
+  "catalogs": {},
+  "view": [
+    -20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "assists": [
+      "rectus_abdominis",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "gluteus_medius",
+      "gluteus_minimus",
+      "deep_hip_rotators",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/fitness/wood-chop-exercise"
+    },
+    {
+      "url": "https://www.coachweb.com/core-exercises/212/how-to-do-the-dumbbell-woodchop"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/how-to-do-the-wood-chop/"
+    },
+    {
+      "url": "https://trainwell.net/exercises/dumbbell-standing-lumberjack"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/wood-chop-exercise"
+    }
+  ],
+  "disputed": [
+    "How deep the squat is: thighs level with the floor in one source, only soft knees in another.",
+    "The arms are straight in one source and slightly bent in two others.",
+    "One source moves the dumbbell in an arc overhead from side to side, and one does the exercise on one knee."
+  ],
+  "open": [
+    "The contact check fails by 4.3 mm: the ball of the right foot moves 9.3 mm (limit 5) while the foot turns on it.",
+    "The right foot turns 64 degrees on its ball with the heel lifted; this is meant, as one source says to pivot and others lift the heel.",
+    "The left hand lies over the fingers of the right hand and does not hold the handle itself.",
+    "Only the movement from the right hip to the left shoulder is shown.",
+    "No measured (EMG) study of the dumbbell woodchopper was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

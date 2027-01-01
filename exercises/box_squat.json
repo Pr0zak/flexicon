@@ -1,0 +1,74 @@
+{
+  "id": "box_squat",
+  "title": "Bodyweight box squat",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "Standing in front of a box. The hips go back and down until they sit on the box, the trunk straightens for a moment, then the legs push up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bodyweight-box-squat"
+    ]
+  },
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "soleus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_medius",
+      "tibialis_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.coachweb.com/leg-exercises/6283/power-up-your-lower-limbs-with-the-box-squat"
+    },
+    {
+      "url": "https://www.healthline.com/health/box-squats"
+    },
+    {
+      "url": "https://learn.athleanx.com/articles/legs-for-men/how-to-do-box-squats"
+    }
+  ],
+  "disputed": [
+    "Two sources only touch the box, one sits down on it.",
+    "The sources differ on the width of the stance and the height of the box.",
+    "The sources mostly describe the loaded squat; none says where the arms go without a weight."
+  ],
+  "open": [
+    "The balance check fails while sitting because it does not count the box as support: the weight is up to 73 mm behind the feet."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

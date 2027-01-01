@@ -1,0 +1,72 @@
+{
+  "id": "dumbbell_goblet_forward_lunge",
+  "title": "Goblet forward lunge",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Holding one upright dumbbell against the chest with both hands. The right foot steps forward, both knees bend until the front thigh is about level, then the front leg pushes back to standing.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-goblet-forward-lunge"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_r",
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "soleus_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://eleiko.inspire360.com/resource/65847fa68da1dcb95809d4d9"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/94/forward-lunge/"
+    },
+    {
+      "url": "https://ca.physitrack.com/home-exercise-video/forward-lunge-with-dumbbells"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8136561/"
+    }
+  ],
+  "disputed": [
+    "Whether the trunk stays upright or bends forward a little at the hips."
+  ],
+  "open": [
+    "The balance check fails by 350 mm: just before the front foot lands, the weight is already ahead of the rear foot, as in any large step.",
+    "At the bottom the front knee is at 102 degrees and the rear knee at 83 degrees. The front thigh is 12 degrees short of level.",
+    "Only the right leg steps.",
+    "The source for the goblet version does not say how the dumbbell is turned. Here it stands upright.",
+    "The measured (EMG) study tested the lunge with a dumbbell in each hand."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

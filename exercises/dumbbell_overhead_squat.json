@@ -1,0 +1,74 @@
+{
+  "id": "dumbbell_overhead_squat",
+  "title": "Dumbbell overhead squat",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell in each hand held overhead on straight arms. The hips and knees bend until the thighs are level with the floor and straighten again, while the arms stay in line with the trunk.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-overhead-squat"
+    ]
+  },
+  "view": [
+    40,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "soleus",
+      "iliacus",
+      "psoas_major"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "trapezius_lower",
+      "trapezius_middle",
+      "rhomboids",
+      "adductor_longus",
+      "gracilis",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainwell.net/exercises/dumbbell-overhead-squat"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/overhead-dumbbell-squat/"
+    },
+    {
+      "url": "https://www.liftosaur.com/exercises/dumbbell-overhead-squat"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/overhead-squat/"
+    }
+  ],
+  "disputed": [
+    "How deep the squat goes: thighs level with the floor, hips below the knees, or as deep as heels and arms allow.",
+    "One source holds a single dumbbell in both hands, and one describes the exercise with a barbell."
+  ],
+  "open": [
+    "No measured (EMG) study of the overhead squat with two dumbbells was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

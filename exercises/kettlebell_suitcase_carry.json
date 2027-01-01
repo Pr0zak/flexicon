@@ -1,0 +1,88 @@
+{
+  "id": "kettlebell_suitcase_carry",
+  "title": "Kettlebell suitcase carry",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Walking forward with a kettlebell in the right hand only, the trunk upright and level. Four steps; the last one brings the feet together.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-suitcase-carry"
+    ]
+  },
+  "view": [
+    -50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "assists": [],
+    "holds": [
+      "external_oblique_l",
+      "internal_oblique_l",
+      "quadratus_lumborum_l",
+      "erector_spinae_l",
+      "deep_spinal_muscles",
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "trapezius_upper_r",
+      "supraspinatus_r",
+      "infraspinatus_r",
+      "teres_minor_r",
+      "subscapularis_r",
+      "flexor_digitorum_superficialis_r",
+      "flexor_digitorum_profundus_r",
+      "flexor_pollicis_longus_r",
+      "flexor_carpi_radialis_r",
+      "flexor_carpi_ulnaris_r"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://kettlebellsworkouts.com/kettlebell-suitcase-carry/"
+    },
+    {
+      "url": "https://www.jefit.com/my-jefit/exercises/1380/kettlebell-suitcase-carry"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/break-it-down-how-to-do-a-kettlebell-carry/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11042841"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The figure ends 1.49 m ahead of where it began. When the clip repeats, it jumps back to the start; it does not walk back.",
+    "The balance check fails by 213 mm: it counts the body only, and in a step the weight is between the feet.",
+    "The feet check fails by 24 mm: a foot is close to the floor as it begins to swing forward.",
+    "No source says which way the palm faces or what the free arm does; the figure turns the palm to the thigh and lets the free arm hang.",
+    "The figure carries on the right side only; the sources change sides after a set."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

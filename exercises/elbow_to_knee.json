@@ -1,0 +1,54 @@
+{
+  "id": "elbow_to_knee",
+  "title": "Elbow to knee",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the right ankle across the left knee and the hands beside the head. The trunk curls up and turns, and the left elbow moves towards the right knee.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Elbow_to_Knee"
+    ]
+  },
+  "view": [
+    65,
+    18
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "iliacus",
+      "psoas_major"
+    ],
+    "holds": [
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://hermq.com/exercises/abdominals/oblique-crunch/"
+    },
+    {
+      "url": "https://fitnessdrum.com/oblique-crunches-exercise/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "At the top the left elbow and the right knee are about 14 cm apart, measured between the joints; they do not touch."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

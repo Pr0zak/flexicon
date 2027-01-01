@@ -1,0 +1,87 @@
+{
+  "id": "barbell_bulgarian_split_squat",
+  "title": "Barbell Bulgarian split squat",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "With the bar on the upper back and the left foot on a bench behind, the figure bends the right leg until its thigh is level and stands up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-bulgarian-split-squat"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r",
+      "gluteus_medius_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/one-leg-barbell-squat.md"
+    },
+    {
+      "url": "https://ca.repfitness.com/blogs/training/bulgarian-split-squats-how-to"
+    },
+    {
+      "url": "https://www.gymshark.com/blog/article/how-to-bulgarian-split-squat"
+    },
+    {
+      "url": "https://www.equinox.com/articles/2026/08/how-to-bulgarian-split-squat"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/break-it-down-how-to-do-the-bulgarian-split-squat/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8136570/"
+    }
+  ],
+  "disputed": [
+    "Whether the trunk stays upright or leans a little forward.",
+    "Whether the rear foot rests on its top or on its toes.",
+    "How high the bench is: from about 30 cm to knee height."
+  ],
+  "open": [
+    "The balance check fails by 211 mm because it does not count the bench as support.",
+    "The sources differ on the trunk; the figure leans 12 degrees forward at the bottom.",
+    "The rear knee stops about 6 cm above the floor.",
+    "The rear toes are slightly above the bench; the instep rests on it."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

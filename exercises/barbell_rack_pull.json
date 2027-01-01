@@ -1,0 +1,83 @@
+{
+  "id": "barbell_rack_pull",
+  "title": "Barbell rack pull",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "The bar starts on supports just below the knees. The figure straightens hips and knees until it stands, then lowers the bar to the supports.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-rack-pull"
+    ]
+  },
+  "view": [
+    35,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "trapezius_upper",
+      "trapezius_middle"
+    ],
+    "holds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_lower",
+      "deltoid_posterior",
+      "infraspinatus",
+      "teres_major",
+      "teres_minor",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/legs/hamstring-exercises/deadlifts/rack-pulls/"
+    },
+    {
+      "url": "https://barbell-logic.com/rack-pulls/"
+    },
+    {
+      "url": "https://www.roguefitness.com/theindex/movement-library/how-to-do-rack-pulls-for-strength-power"
+    },
+    {
+      "url": "https://legionathletics.com/rack-pulls"
+    }
+  ],
+  "disputed": [
+    "How high the bar starts: from well below the knees to just above them."
+  ],
+  "open": [
+    "The sources start the bar at different heights; the figure starts just below the kneecap.",
+    "Only the two supports are shown, not a whole rack.",
+    "No source gives a number for the trunk; at the start the figure leans 57 degrees forward."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,68 @@
+{
+  "id": "dumbbell_two_arm_preacher_curl",
+  "title": "Two-arm dumbbell preacher curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting with the backs of both upper arms on a sloped pad, palms up. Only the elbows bend, from nearly straight until the dumbbells are at the height of the shoulders.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Two-Arm_Dumbbell_Preacher_Curl"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-preacher-curl"
+    ]
+  },
+  "view": [
+    65,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis"
+    ],
+    "assists": [
+      "brachioradialis"
+    ],
+    "holds": [
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://sweat.com/exercises/two-arm-dumbbell-preacher-curl"
+    },
+    {
+      "url": "https://catalystathletics.com/exercise/829/Dumbbell-Preacher-Curl/"
+    },
+    {
+      "url": "https://repfitness.com/blogs/training/how-to-do-preacher-curls"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737788/"
+    }
+  ],
+  "disputed": [
+    "Whether it is done sitting or standing behind the pad."
+  ],
+  "open": [
+    "The palms are up to 18 degrees off the intended direction.",
+    "No source gives the slope of the pad. Here it is 36 degrees."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

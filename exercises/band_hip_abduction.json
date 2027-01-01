@@ -1,0 +1,62 @@
+{
+  "id": "band_hip_abduction",
+  "title": "Band standing hip abduction",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Standing on the left leg with a short loop band round both ankles and the hands on the hips. The right leg goes straight out to the side and comes back slowly, the trunk stays upright.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-hip-abduction"
+    ]
+  },
+  "view": [
+    10,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_medius_r",
+      "gluteus_minimus_r"
+    ],
+    "assists": [
+      "gluteus_maximus_r"
+    ],
+    "holds": [
+      "gluteus_medius_l",
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/legs/inner-outer-thigh/standing-hip-abduction/"
+    },
+    {
+      "url": "https://uk.physitrack.com/home-exercise-video/resisted-hip-abduction-in-standing---band-around-ankles"
+    },
+    {
+      "url": "https://www.strengthlog.com/?p=31681"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4595911"
+    }
+  ],
+  "disputed": [
+    "Whether the band is a loop round both ankles or is fixed low at the side."
+  ],
+  "open": [
+    "No source says how tight the band is at the start. Here it grows from 57 cm to 108 cm, which is 1.9 times as long.",
+    "No source gives the height of the leg as an angle. Here it stops about 29 degrees out from the vertical."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

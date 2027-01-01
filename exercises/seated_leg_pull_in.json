@@ -1,0 +1,63 @@
+{
+  "id": "seated_leg_pull_in",
+  "title": "Seated leg pull-in",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "Sitting at the end of a flat bench, leaning back with the hands on it and the legs straight out. The knees bend and come towards the chest while the trunk moves towards them, then both open again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_Flat_Bench_Leg_Pull-In"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "iliacus",
+      "psoas_major",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/342/seated-bench-leg-pull-in"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/bench-leg-pull-in-knee-up/"
+    },
+    {
+      "url": "https://fitnessprogramer.com/exercise/seated-bench-leg-pull-in/"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Two sources start with the legs slightly below level, one with them level."
+  ],
+  "open": [
+    "The balance check fails: with the knees in, the weight is 6.8 mm behind the support (it must be 10 mm inside).",
+    "The hands rise up to 9 mm above the bench when the knees come in."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

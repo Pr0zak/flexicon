@@ -1,0 +1,73 @@
+{
+  "id": "barbell_wide_grip_bench_press",
+  "title": "Wide-grip barbell bench press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with the hands 81 cm apart, the figure lowers the bar to the middle of the chest and presses it back up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "wide-grip-barbell-bench-press"
+    ]
+  },
+  "view": [
+    40,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_abdominal"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://tonal.com/pages/resource-hub-exercises/wide-grip-bench-press"
+    },
+    {
+      "url": "https://www.ritfitsports.com/blogs/article/how-to-do-wide-grip-bench-press-on-a-weight-bench"
+    },
+    {
+      "url": "https://barbend.com/types-of-bench-press-grips/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8296276/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10458411/"
+    }
+  ],
+  "disputed": [
+    "Where the bar touches: the middle, the upper or the lower chest.",
+    "How wide the grip is: from about 5 cm outside the usual grip to 81 cm between the hands."
+  ],
+  "open": [
+    "The sources differ on the width of the grip; the figure uses 81 cm, as in two studies.",
+    "The sources differ on where the bar touches; the figure lowers it to the middle of the chest.",
+    "At the top the elbows stop at 165 degrees and the hands turn up to 13 degrees off the bar."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

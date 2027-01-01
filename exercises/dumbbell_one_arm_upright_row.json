@@ -1,0 +1,56 @@
+{
+  "id": "dumbbell_one_arm_upright_row",
+  "title": "One-arm dumbbell upright row",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the left hand on the hip and a dumbbell in the right hand in front of the thigh, palm to the body. The elbow leads up and out to the side and the dumbbell stays close to the trunk until it is at the height of the collarbone.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_One-Arm_Upright_Row"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-single-arm-upright-row"
+    ]
+  },
+  "view": [
+    25,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral_r",
+      "trapezius_upper_r"
+    ],
+    "assists": [
+      "deltoid_anterior_r",
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://www.jefit.com/my-jefit/exercises/36/dumbbell-one-arm-upright-row"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/upright-rows"
+    }
+  ],
+  "disputed": [
+    "Whether the dumbbell stops at the chest, the collarbone or the chin."
+  ],
+  "open": [
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

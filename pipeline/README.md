@@ -29,3 +29,4 @@ One exercise takes about 15 seconds. The output lists every check as `PASS` or `
 - The balance check does not know that a bench or rail carries weight, so it fails for some exercises that lean on one.
 - Look at the result from the front, side and back. The checks do not see a wrong exercise that is physically possible.
 - Compare with sources before you compare with a photo. Photos in exercise catalogues often show another version.
+- A dumbbell that rests on the body or sits between the feet is an entry of `bells` like `{"joint": "foot_r", "at": [x, y, z], ...}`. `at` is its middle in the joint's own frame. `"axis": [x, y, z]` gives the direction of its handle in the room; `"own": [x, y, z]` gives it in the joint's frame, so the dumbbell turns with the joint.

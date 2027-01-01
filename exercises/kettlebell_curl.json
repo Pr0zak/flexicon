@@ -1,0 +1,58 @@
+{
+  "id": "kettlebell_curl",
+  "title": "Kettlebell curl",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Standing with a kettlebell in each hand, palms forward, the figure bends the elbows until the hands are at shoulder height and lowers them again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-curl"
+    ]
+  },
+  "view": [
+    35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ],
+    "holds": [],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/kettlebell-curl/"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/kettlebell-arm-workout"
+    },
+    {
+      "url": "https://calisteniapp.com/exercises/one_arm_kettlebell_biceps_curl/EX564"
+    }
+  ],
+  "disputed": [
+    "Whether one or two kettlebells are used."
+  ],
+  "open": [
+    "The sources show one or two kettlebells; the figure curls two at once, held by the handles.",
+    "At the top the palms are turned up to 37 degrees away from facing the shoulders."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "kettlebell_hip_thrust",
+  "title": "Kettlebell hip thrust",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell",
+    "bench"
+  ],
+  "movement": "With the upper back on the edge of a bench and a kettlebell held on the hips, the figure lifts the hips until the trunk and thighs are level, then lowers them.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-hip-thrust"
+    ]
+  },
+  "view": [
+    35,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_medius",
+      "vastus_lateralis",
+      "vastus_medialis"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.trainwell.net/exercises/kettlebell-hip-thrust"
+    },
+    {
+      "url": "https://us.humankinetics.com/blogs/excerpt/barbell-glute-hip-thrust"
+    },
+    {
+      "url": "https://breakingmuscle.com/hip-thrust/"
+    },
+    {
+      "url": "https://barbend.com/hip-thrust/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6544005/"
+    }
+  ],
+  "disputed": [
+    "Which part of the back rests on the bench: the shoulder blades or the middle of the back."
+  ],
+  "open": [
+    "The balance check fails by 501 mm because it does not count the bench as support.",
+    "The little fingers sink up to 14 mm into the ball of the kettlebell at the start.",
+    "At the start the hips stop a little above the floor.",
+    "The kettlebell rests on the lower belly, slightly above the hips."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

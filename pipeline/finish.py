@@ -237,9 +237,10 @@ def main(src, dst):
             size = {**BIG, "length": spec.get("size", BIG["length"])} if side == "both" else {**BAR, "head": spec.get("plates", BAR["head"])} if side == "bar" else BELL; slant = 0; ats, turns, worst, low, gap = [], [], (0, ""), 9, 9
             for f in range(F):
                 R = lambda s: world[f, at["hand_" + s], :3, :3]
-                H = lambda s, o: world[f, at["hand_" + s], :3, 3] + R(s) @ np.array(o)
+                H = lambda s, o: world[f, at["hand_" + s], :3, 3] + R(s) @ np.array(o); ref = np.array([0, 1., 0])
                 if isinstance(side, dict):  # resting on the body: beside a joint, along x or upright
-                    b = world[f, at[side["joint"]]]; pos = b[:3, 3] + b[:3, :3] @ np.array(side["at"]) + np.array(side.get("plus", [0, 0, 0])); axis = np.array(side["axis"], float)
+                    b = world[f, at[side["joint"]]]; pos = b[:3, 3] + b[:3, :3] @ np.array(side["at"]) + np.array(side.get("plus", [0, 0, 0])); axis = np.array(side.get("axis", [0, 1, 0]), float)
+                    if "own" in side: axis = b[:3, :3] @ unit(np.array(side["own"], float)); ref = b[:3, :3] @ np.eye(3)[np.argmin(np.abs(side["own"]))]  # a direction of the joint: it turns with it
                 elif side == "both":
                     top = (H("r", FLAT["r"]) + H("l", FLAT["l"])) / 2; n = unit(R("r") @ OUT["r"] + R("l") @ OUT["l"])
                     axis = unit(n + np.array([0, .8, 0])); pos = top - axis * (size["length"] / 2 - size["plate"])
@@ -253,7 +254,7 @@ def main(src, dst):
                     if f and axis @ held < 0: axis = -axis  # both ends are alike: the other hand must not turn it round
                     held = axis
                 if spec.get("ground"): axis = unit(np.array([axis[0], 0, axis[2]])); pos = np.array([pos[0], size["head"], pos[2]])  # it slides on the floor
-                ats.append(pos.round(4).tolist()); turns.append(z_to(axis, np.array([0, 1., 0])).round(5).tolist())
+                ats.append(pos.round(4).tolist()); turns.append(z_to(axis, ref).round(5).tolist())
                 E = rim(pos, axis, size); low = min(low, E[:, 1].min())
                 for p in clip["props"]: gap = min(gap, box_gap(E, p).min())
                 if f % 5 == 0:

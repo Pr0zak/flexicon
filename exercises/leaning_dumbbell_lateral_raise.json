@@ -1,0 +1,60 @@
+{
+  "id": "leaning_dumbbell_lateral_raise",
+  "title": "Leaning one-arm lateral raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "The left hand holds a pole and the whole body leans away from it. The right arm hangs straight down with a dumbbell and rises out to the side to shoulder height.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "leaning-single-arm-dumbbell-lateral-raise"
+    ]
+  },
+  "view": [
+    10,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral_r"
+    ],
+    "assists": [
+      "supraspinatus_r",
+      "deltoid_anterior_r",
+      "serratus_anterior_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r",
+      "trapezius_upper_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/leaning-dumbbell-lateral-raise/"
+    },
+    {
+      "url": "https://catalystathletics.com/exercise/859/Leanaway-Lateral-Raise/"
+    },
+    {
+      "url": "https://fitnessvolt.com/leaning-lateral-raise/"
+    }
+  ],
+  "disputed": [
+    "Whether the dumbbell stops at shoulder height or goes higher."
+  ],
+  "open": [
+    "The balance check fails by 78 mm to the right: the check does not count the hand on the pole, which carries the lean.",
+    "The sources do not give the height of the hand on the pole. Here it is at the height of the shoulder.",
+    "No source says how far the body leans. Here it is about 12 degrees.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

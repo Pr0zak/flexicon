@@ -1,0 +1,56 @@
+{
+  "id": "band_tricep_kickbacks",
+  "title": "Band triceps kickback",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Bent forward at the hips with a flat back, both feet on the tube and the upper arms beside the trunk. Only the elbows straighten, until the arms point back in line with the trunk, and bend again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-tricep-kickbacks"
+    ]
+  },
+  "view": [
+    70,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "deltoid_posterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://exercise.com/exercises/resistance-band-tricep-kickback"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/resistance-band-tricep-kickbacks/"
+    },
+    {
+      "url": "https://www.onepeloton.com/en-AU/blog/triceps-kickbacks"
+    }
+  ],
+  "disputed": [
+    "Whether the band lies under the feet or is fixed in front.",
+    "How far the trunk bends forward: level with the floor, or not too far."
+  ],
+  "open": [
+    "The trunk stays 21 degrees above level.",
+    "No source says how tight the band is at the start. Here it grows from 131 cm to 184 cm, which is 1.4 times as long.",
+    "The band lies 8 mm inside the sole of the foot.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

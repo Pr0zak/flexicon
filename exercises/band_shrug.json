@@ -1,0 +1,58 @@
+{
+  "id": "band_shrug",
+  "title": "Band shrug",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Standing on the tube with a handle in each hand and the arms straight at the sides. Only the shoulders rise towards the ears, stay there for a moment and come down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-shrug"
+    ]
+  },
+  "view": [
+    20,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "trapezius_upper"
+    ],
+    "assists": [
+      "levator_scapulae",
+      "trapezius_middle",
+      "rhomboids"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.performancehealthacademy.com/exercises/thera-band-shoulder-shrug.html"
+    },
+    {
+      "url": "https://trainwell.net/exercises/band-shrug"
+    },
+    {
+      "url": "https://liftosaur.com/exercises/band-shrug"
+    },
+    {
+      "url": "https://fitnessvolt.com/band-shrugs/"
+    }
+  ],
+  "disputed": [
+    "Whether the elbows stay straight or bend at the top.",
+    "Whether the trunk is upright or leans forward a little."
+  ],
+  "open": [
+    "The band grows from 170 cm to 178 cm only, because the shoulders move a short way.",
+    "The band lies 8 mm inside the sole of the foot.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

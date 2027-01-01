@@ -1,0 +1,108 @@
+{
+  "id": "dumbbell_turkish_get_up",
+  "title": "Dumbbell Turkish get-up",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "From lying on the back to standing and back again, with a dumbbell held straight up in the right hand all the time. The body comes up over the left elbow and the left hand, the hips lift, the left leg sweeps back to kneeling, and the legs straighten to stand.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-turkish-get-up"
+    ]
+  },
+  "view": [
+    -35,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "gluteus_medius",
+      "gluteus_minimus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "triceps_long_l",
+      "triceps_lateral_l",
+      "triceps_medial_l",
+      "deltoid_anterior_l",
+      "deltoid_lateral_l",
+      "deltoid_posterior_l"
+    ],
+    "holds": [
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "deltoid_posterior_r",
+      "supraspinatus_r",
+      "infraspinatus_r",
+      "teres_minor_r",
+      "subscapularis_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r",
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r",
+      "trapezius_upper_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r",
+      "rhomboids_r",
+      "latissimus_dorsi_r",
+      "deep_spinal_muscles",
+      "transversus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/?p=33148"
+    },
+    {
+      "url": "https://www.ritfitsports.com/blogs/article/how-to-do-the-turkish-get-up"
+    },
+    {
+      "url": "https://breakingmuscle.com/turkish-get-up/"
+    },
+    {
+      "url": "https://www.acefitness.org/prosourcearticle/5686/ace-technique-series-turkish-get-up"
+    },
+    {
+      "url": "https://www.thegymgroup.com/exercises/total-body-exercises/turkish-get-up/"
+    }
+  ],
+  "disputed": [
+    "How far the feet are apart when standing: together or hip width.",
+    "One source lets the bent knee fall across as the body comes up; the others keep that foot planted, as shown."
+  ],
+  "open": [
+    "The feet check fails: the left foot slides up to 48 mm (limit 5) while it is not held, as its heel turns over the tucked toes on the way up from and down to the knee.",
+    "The balance check fails by up to 49 cm, because it counts only the right foot where the left hand, the left knee or the left toes also carry weight.",
+    "The left foot turns up to 11 degrees as it is set down beside the right foot.",
+    "The supporting left arm is bent up to 24 degrees while it carries the body.",
+    "Only the right side is shown."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 13,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

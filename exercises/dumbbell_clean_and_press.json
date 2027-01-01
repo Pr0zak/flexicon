@@ -1,0 +1,84 @@
+{
+  "id": "dumbbell_clean_and_press",
+  "title": "Single-arm dumbbell clean and press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "The right hand lifts a dumbbell from between the lower legs close up the front of the body to the shoulder as the legs straighten, then presses it overhead. It comes back to the shoulder and down the same way.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-single-arm-clean-and-press"
+    ]
+  },
+  "view": [
+    -35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "assists": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "trapezius_upper_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r",
+      "deltoid_posterior_r",
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.origym.co.uk/blog/dumbbell-clean-and-press/"
+    },
+    {
+      "url": "https://barbend.com/dumbbell-clean-and-press/"
+    },
+    {
+      "url": "https://sweat.com/exercises/single-arm-clean-press"
+    },
+    {
+      "url": "https://fitnessvolt.com/33142/dumbbell-clean-and-press/"
+    }
+  ],
+  "disputed": [
+    "One source catches the dumbbell at the shoulder in a squat; two others finish that part standing, as shown.",
+    "One source dips the knees a little before the press; another presses with the arm alone, as shown."
+  ],
+  "open": [
+    "A dumbbell plate is 3 mm inside the right shin near the end of the way down.",
+    "Only the right arm is shown.",
+    "No measured (EMG) study of the single-arm dumbbell clean and press was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

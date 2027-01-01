@@ -1,0 +1,100 @@
+{
+  "id": "kettlebell_turkish_get_up",
+  "title": "Kettlebell Turkish get-up",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "From lying on the back to standing with the kettlebell straight up in the right hand: onto the left elbow, onto the left hand, hips up, the left leg back under the body to kneeling, then up to standing. The same steps in reverse lead back to the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-turkish-get-up"
+    ]
+  },
+  "view": [
+    -35,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "adductor_magnus",
+      "gluteus_medius"
+    ],
+    "holds": [
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "deltoid_posterior_r",
+      "supraspinatus_r",
+      "infraspinatus_r",
+      "teres_minor_r",
+      "subscapularis_r",
+      "trapezius_upper_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r",
+      "rhomboids_r",
+      "latissimus_dorsi_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r",
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r",
+      "deep_spinal_muscles",
+      "transversus_abdominis"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/388/turkish-get-up/"
+    },
+    {
+      "url": "https://www.acefitness.org/continuing-education/certified/march-2025/8824/the-ace-do-it-better-series-the-turkish-get-up/"
+    },
+    {
+      "url": "https://www.strengthlog.com/turkish-get-up/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/blog/6953/nontraditional-core-exercises-for-a-more-productive-workout/"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30691756&resultType=core&format=json"
+    }
+  ],
+  "disputed": [
+    "The free arm lies straight out to the side, or at about 45 degrees.",
+    "One source makes one step of lifting the hips and sweeping the leg back."
+  ],
+  "open": [
+    "The feet check fails: the left foot slides up to 48 mm (limit 5) while it is not held, as its heel turns over the tucked toes on the way up from and down to the knee.",
+    "The balance check fails by up to 49 cm, because it counts only the right foot where the left hand, the left knee or the left toes also carry weight.",
+    "The left foot turns up to 11 degrees as it is set down beside the right foot.",
+    "The supporting left arm is bent up to 24 degrees while it carries the body.",
+    "Only the right side is shown."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 13,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

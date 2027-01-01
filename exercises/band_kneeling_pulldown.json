@@ -1,0 +1,69 @@
+{
+  "id": "band_kneeling_pulldown",
+  "title": "Band kneeling pulldown",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Kneeling upright in front of a tube that is fixed above head height, the arms stretched towards it. The elbows bend and go down to the sides of the trunk until the hands are beside the chest.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-kneeling-pulldown"
+    ]
+  },
+  "view": [
+    130,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "teres_major"
+    ],
+    "assists": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "brachioradialis",
+      "deltoid_posterior",
+      "trapezius_middle",
+      "rhomboids"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://theprehabguys.com/vimeo-video/tall-kneeling-lat-pull-down-band/"
+    },
+    {
+      "url": "https://www.liftosaur.com/exercises/band-kneeling-pulldown"
+    },
+    {
+      "url": "https://dmoose.com/blogs/lats/band-kneeling-lat-pulldown"
+    },
+    {
+      "url": "https://torokhtiy.com/blogs/guides/resistance-band-lat-pull-down"
+    }
+  ],
+  "disputed": [
+    "Whether the band is fixed above the head or at the height of the chest.",
+    "Whether the elbows bend and the hands come to the chest, or the arms stay long and the hands go down to the hips."
+  ],
+  "open": [
+    "The sources do not give the height of the anchor in centimetres. Here it is 158 cm above the floor, about 30 cm above the kneeling figure's head, and in front of it.",
+    "No source says how tight the band is at the start. Here it grows from 82 cm to 191 cm, which is 2.3 times as long.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

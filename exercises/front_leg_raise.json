@@ -1,0 +1,68 @@
+{
+  "id": "front_leg_raise",
+  "title": "Front leg raise",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing on the left leg with the left hand on a rail. The straight right leg swings forward and then back, and the trunk stays upright.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Front_Leg_Raises"
+    ]
+  },
+  "view": [
+    -60,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "iliacus_r",
+      "psoas_major_r",
+      "rectus_femoris_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/1419/Front-to-Back-Leg-Swings"
+    },
+    {
+      "url": "https://fitnessprogramer.com/exercise/leg-swings-front-to-back/"
+    },
+    {
+      "url": "https://spotebi.com/exercise-guide/forward-leg-swings/"
+    }
+  ],
+  "disputed": [
+    "No source says how high the leg goes."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

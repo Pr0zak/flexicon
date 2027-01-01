@@ -1,0 +1,67 @@
+{
+  "id": "band_high_face_pull",
+  "title": "Band high face pull",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Standing in front of a tube that is fixed above head height. Both hands pull it towards the face, the elbows stay high, until the upper arms point straight out to the sides and the hands are beside the head.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-high-face-pull"
+    ]
+  },
+  "view": [
+    130,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "assists": [
+      "trapezius_middle",
+      "trapezius_upper",
+      "trapezius_lower",
+      "rhomboids",
+      "deltoid_lateral"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/banded-face-pull/"
+    },
+    {
+      "url": "https://uk.gymreapers.com/blogs/news/face-pulls-with-bands"
+    },
+    {
+      "url": "https://trainheroic.com/blog/face-pulls"
+    },
+    {
+      "url": "https://www.healthline.com/health/face-pulls"
+    }
+  ],
+  "disputed": [
+    "Whether the band is fixed at the height of the face or above the head.",
+    "Whether the palms face the floor or each other."
+  ],
+  "open": [
+    "The sources do not give the height of the anchor in centimetres. Here it is 180 cm, a little above the head.",
+    "No source says how tight the band is at the start. Here it grows from 105 cm to 194 cm, which is 1.8 times as long.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
