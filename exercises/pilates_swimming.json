@@ -1,0 +1,50 @@
+{
+  "id": "pilates_swimming",
+  "title": "Pilates swimming",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying face down with the arms past the head, chest and limbs just off the floor. The right arm and left leg rise as the left arm and right leg sink, then the other way, in a quick, small flutter.",
+  "catalogs": {},
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.dummies.com/article/how-to-do-the-pilates-swimming-exercise-205309"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/pilates-swimming-level-3"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21109058/"
+    }
+  ],
+  "disputed": [
+    "The legs are held together and turned out, or slightly apart."
+  ],
+  "open": [
+    "At the start the hands are about 2.5 cm above the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": "pilates_teaser",
+  "title": "Pilates teaser",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the straight legs held at 45 degrees. The trunk rolls up until it forms a V with the legs, the arms reaching beside them, then rolls down while the legs stay up.",
+  "catalogs": {},
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "external_oblique",
+      "iliacus",
+      "psoas_major"
+    ],
+    "assists": [
+      "internal_oblique",
+      "rectus_femoris"
+    ],
+    "holds": [
+      "erector_spinae",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-pilates-teaser-exercise"
+    },
+    {
+      "url": "https://www.ideafit.com/wp-content/uploads/files/_archive/112005_pilatesexe.pdf"
+    },
+    {
+      "url": "https://www.scielo.br/j/rbme/a/tTKbZzWhDXsXmjVMRTBTWVm/?lang=en"
+    }
+  ],
+  "disputed": [
+    "One source starts on the back with bent knees and straightens the legs on the way up, another starts at the top with the legs already raised."
+  ],
+  "open": [
+    "The figure starts with the legs already straight and raised; one source starts with bent knees."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

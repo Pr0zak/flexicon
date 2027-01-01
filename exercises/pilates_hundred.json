@@ -1,0 +1,58 @@
+{
+  "id": "pilates_hundred",
+  "title": "Pilates hundred",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the knees over the hips. Head and shoulders lift, the legs straighten at 45 degrees, and the straight arms beat up and down beside the hips. The figure shows ten of the hundred beats.",
+  "catalogs": {},
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ],
+    "holds": [
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.onepeloton.com/blog/pilates-hundred"
+    },
+    {
+      "url": "https://www.ideafit.com/wp-content/uploads/files/_archive/112005_pilatesexe.pdf"
+    },
+    {
+      "url": "https://www.scielo.br/j/rbme/a/tTKbZzWhDXsXmjVMRTBTWVm/?lang=en"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The hands beat between about 8 and 18 cm above the floor; one source gives 8 to 10 cm."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

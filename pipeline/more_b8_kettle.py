@@ -41,9 +41,9 @@ def add(L):
 
     # ---- sumo deadlift: the feet wide and turned out, the kettlebell on the floor between them, straight up between the legs
     n = "kettlebell_sumo_deadlift"; ST = (.25, 38); K = {"shin": 2}
-    lift(n + "_low", ST, 50, (110, 78, 10, 38, 20), (.247, .12), hang(50), knee=(.335, .172), hips=.55, reachout=8, com=.085)
-    lift(n + "_q1", ST, 46, (90, 54, 7, 34, 24), (.39, .125), hang(50), knee=(.335, .157), com=.085, reachout=8)
-    lift(n + "_knee", ST, 36, (63, 34, 5, 30, 28), (.52, .135), hang(42), knee=(.30, .145), com=.085, reachout=5)
+    lift(n + "_low", ST, 43, (108, 86, 12, 38, 20), (.247, .12), hang(44), knee=(.335, .18), hips=.505, reachout=8, com=.11)
+    lift(n + "_q1", ST, 41, (90, 54, 9, 34, 24), (.39, .125), hang(46), knee=(.335, .165), com=.12, reachout=8)
+    lift(n + "_knee", ST, 32, (63, 34, 5, 30, 28), (.52, .135), hang(42), knee=(.30, .145), com=.085, reachout=5)
     lift(n + "_q3", ST, 20, (35, 18, 3, 27, 30), (None, .155), hang(28), reachout=2)
     lift(n + "_q4", ST, 9, (16, 5, 0, 25, 31), (None, .175), hang(20), reachout=1, within=K)
     lift(n + "_top", ST, 0, (2, 0, 0, 24, 32), (None, .190), hang(16), within=K)

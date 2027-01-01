@@ -57,11 +57,12 @@
     "One source calls the brachialis the main muscle instead of the biceps."
   ],
   "open": [
-    "The bench presses 8 mm into the thighs."
+    "The trunk leans about 43 degrees forward with a rounded back; the sources give no angle, and three ask for a straight back or shoulders that are not rounded.",
+    "The bench is 38 cm high, lower than most."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 17,
     "failed": []
   },

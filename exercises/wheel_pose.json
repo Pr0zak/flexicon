@@ -1,0 +1,96 @@
+{
+  "id": "wheel_pose",
+  "title": "Wheel pose",
+  "also_called": [
+    "Urdhva Dhanurasana",
+    "Upward bow",
+    "Chakrasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the feet near the seat and the hands beside the ears. The hips lift, the top of the head touches the floor lightly, and the arms and legs press the body up into an arch.",
+  "catalogs": {},
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "erector_spinae",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_medius",
+      "gluteus_minimus"
+    ],
+    "holds": [
+      "infraspinatus",
+      "teres_minor",
+      "rhomboids",
+      "trapezius_lower",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "fibularis_longus",
+      "fibularis_brevis"
+    ],
+    "stretched": [
+      "psoas_major",
+      "iliacus",
+      "rectus_femoris",
+      "pectineus",
+      "adductor_longus",
+      "adductor_brevis",
+      "sartorius",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/upward-bow-or-wheel-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/full-wheel-pose-upward-bow-pose/"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/reinventing-the-wheel-tips-for-your-best-urdhva-dhanurasana-yet"
+    },
+    {
+      "url": "https://webmd.com/fitness-exercise/how-to-do-wheel-yoga-pose"
+    }
+  ],
+  "disputed": [
+    "Two sources call the abdominals stretched; one calls them strengthened.",
+    "The feet start under the knees or with the heels close to the seat."
+  ],
+  "open": [
+    "The back of the head sinks up to 13 mm into the floor while lying.",
+    "The hands move up to 7.7 mm from their place as the body comes back down."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

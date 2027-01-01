@@ -1,0 +1,86 @@
+{
+  "id": "runners_stretch",
+  "title": "Runner's stretch",
+  "also_called": [
+    "Runner's lunge"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A long lunge with the right foot in front and the hands on both sides of it. The hips go up and back until the right leg is nearly straight and its toes lift, then come down again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Runners_Stretch"
+    ]
+  },
+  "view": [
+    70,
+    8
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_medius_r",
+      "gluteus_minimus_r"
+    ],
+    "stretched": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gluteus_maximus_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r",
+      "iliacus_l",
+      "psoas_major_l",
+      "rectus_femoris_l",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogapedia.com/definition/7496/runners-stretch"
+    },
+    {
+      "url": "https://jrny.sidecentral.com/exercises/Runners_Stretch"
+    },
+    {
+      "url": "https://sportcoaching.com.au/runners-lunge-benefits-form-tips/"
+    },
+    {
+      "url": "https://posewarrior.com/library/runner_lunge"
+    },
+    {
+      "url": "https://www.today.com/today/amp/tdna228102"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Three sources hold the low lunge with the front knee bent; the others lift the hips and straighten the front leg. The figure goes from the first to the second.",
+    "One source allows the back knee on the floor; in the figure it stays up.",
+    "The glutes, quadriceps and calf of the front leg are called active by one source and stretched by another."
+  ],
+  "open": [
+    "The left hand moves up to 17 mm from its place as the hips come back down.",
+    "The right foot turns up to 15 degrees on the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

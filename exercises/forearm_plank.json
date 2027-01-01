@@ -1,0 +1,84 @@
+{
+  "id": "forearm_plank",
+  "title": "Forearm plank",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the forearms with the elbows under the shoulders and the knees on the floor. The knees lift, the body is held in one straight line from head to heels, then the knees go down.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Plank"
+    ],
+    "talktofit-3d-exercises": [
+      "front-plank-on-elbows"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "erector_spinae",
+      "serratus_anterior",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "latissimus_dorsi",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.nike.com/a/how-to-do-a-proper-forearm-plank"
+    },
+    {
+      "url": "https://barbend.com/plank/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6222157"
+    }
+  ],
+  "disputed": [
+    "One source sets the feet apart, another presses the legs together."
+  ],
+  "open": [
+    "The figure starts with the feet already back and the knees down; one source steps the feet back one at a time from kneeling.",
+    "The palms stay about 12 mm above the floor; the forearms carry the weight."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -54,9 +54,9 @@ def add(L):
 
     # ---- stiff-leg deadlift: straight arms, the bar goes down the front of the legs until the plates are on the floor
     n = "barbell_stiff_leg_deadlift_"; W = .24
-    for m, tip, knee, foot, up, y, z in (("top", 1, 5, 1, 16, None, .148), ("q1", 24, 8, -2, 32, None, .078), ("mid", 46, 9, -5, 50, None, .036), ("q3", 70, 10, -7, 72, None, .042), ("low", 94, 12, -8, 90, .215, .060)):
-        g = legs(.11, .02, tip, .07, within={"root": 6, "shin": 4, "upper_arm": 30}); g["free"] |= {k: v for k, v in ARMS.items() if k != "forearm"}
-        bar(n + m, {**tipped(tip, knee, foot), **arm(up, 3, 0, 1, -150)}, W, (y, z), palm=[0, 0, -1], **{**g, "palms": 4})
+    for m, tip, knee, foot, up, y, z in (("top", 1, 5, 1, 16, None, .148), ("q1", 24, 8, -2, 32, None, .078), ("mid", 46, 9, -5, 50, None, .036), ("q3", 68, 14, -6, 72, None, .042), ("low", 84, 22, -6, 85, .213, .060)):
+        g = legs(.11, .02, tip, .09 if m == "low" else .07, within={"root": 6, "shin": 4, "upper_arm": 30}); g["free"] |= {k: v for k, v in ARMS.items() if k != "forearm"}
+        bar(n + m, {**tipped(tip, knee, foot), **arm(up, 3, 0, 1, -150), "scapula": {"protraction": 19 * (tip / 84) ** 2}}, W, (y, z), palm=[0, 0, -1], **{**g, "palms": 4})
     clip(n[:-1], [(0, n + "top"), (.3, n + "top"), (.85, n + "q1", 1), (1.35, n + "mid", 1), (1.85, n + "q3", 1), (2.5, n + "low"), (2.8, n + "low"), (3.4, n + "q3", 1), (3.85, n + "mid", 1), (4.3, n + "q1", 1), (4.8, n + "top")], 2.65, ["bar"], loop=True)
 
     # ---- one foot ahead: the keys of the lunges without weight, with the bar on the back; the pelvis stays level, so the bar does too

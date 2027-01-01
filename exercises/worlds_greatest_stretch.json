@@ -1,0 +1,78 @@
+{
+  "id": "worlds_greatest_stretch",
+  "title": "World's greatest stretch",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A long lunge with the right foot outside the right hand and the left leg straight behind. The left hand stays on the floor while the right arm rises to the ceiling and the chest turns to the right, then the hand comes back down.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Worlds_Greatest_Stretch"
+    ],
+    "talktofit-3d-exercises": [
+      "worlds-greatest-stretch"
+    ]
+  },
+  "view": [
+    60,
+    10
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "stretched": [
+      "iliacus_l",
+      "psoas_major_l",
+      "rectus_femoris_l",
+      "gastrocnemius_medial_l",
+      "gastrocnemius_lateral_l",
+      "soleus_l",
+      "gluteus_maximus_r",
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "external_oblique",
+      "internal_oblique",
+      "intercostals",
+      "pectoralis_major_clavicular_r",
+      "pectoralis_major_sternocostal_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://onepeloton.com/blog/worlds-greatest-stretch"
+    },
+    {
+      "url": "https://www.sweat.com/exercises/worlds-greatest-stretch"
+    },
+    {
+      "url": "https://www.bustle.com/wellness/worlds-greatest-stretch"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "The hands go inside the front foot on both sides of the body, as in the figure, or both inside it with a pause first.",
+    "One source has no arm reach: the forearm goes down beside the foot and the front leg is then straightened.",
+    "The start is a plank, a forward fold or standing; the step into the lunge is not drawn."
+  ],
+  "open": [
+    "The left ankle bends up to 2.4 degrees past its limit."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "joint limits"
+    ]
+  },
+  "reviews": []
+}

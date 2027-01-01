@@ -1,0 +1,75 @@
+{
+  "id": "forearm_side_plank",
+  "title": "Forearm side plank",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the right side on the right forearm with the legs straight and the feet stacked. The hips lift until the body is one line, stay up, then lower. The left arm lies along the side.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Side_Bridge"
+    ],
+    "talktofit-3d-exercises": [
+      "elbow-side-plank"
+    ]
+  },
+  "view": [
+    20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique_r",
+      "internal_oblique_r",
+      "gluteus_medius_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae",
+      "deep_spinal_muscles",
+      "gluteus_maximus",
+      "iliacus",
+      "psoas_major",
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "deltoid_posterior_r",
+      "supraspinatus_r",
+      "infraspinatus_r",
+      "teres_minor_r",
+      "subscapularis_r",
+      "serratus_anterior_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.hingehealth.com/resources/articles/side-plank/"
+    },
+    {
+      "url": "https://barbend.com/side-plank/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137676/"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/side-planks"
+    }
+  ],
+  "disputed": [
+    "One source keeps the top arm on the hip or along the side, another points it to the ceiling."
+  ],
+  "open": [
+    "The supporting foot moves 5.7 mm while the hips lift (limit 5).",
+    "The right hand stays 23 to 31 mm above the floor; the forearm carries the weight.",
+    "The upper foot is held just above the lower one instead of resting on it."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

@@ -57,7 +57,7 @@ def add(L):
 
     # ---- stiff-leg deadlift: the knees nearly straight, the dumbbells in front of the legs, palms towards them, down to the lower shins
     ex = "stiff_leg_deadlift"; HANGS = {"upper_arm": {"flexion": 16}, "forearm": {"flexion": 6}, "radius": {"supination": -150}}
-    for n, tip, arm, ua, fa in (("top", 1, 16, [.07, -1, .22], [.0, -1, .30]), ("mid", 45, 46, [.07, -1, -.10], [.02, -1, -.04]), ("low", 92, 80, [.08, -1, -.24], [.03, -1, -.18])):
+    for n, tip, arm, ua, fa in (("top", 1, 16, [.07, -1, .22], [.0, -1, .30]), ("mid", 45, 46, [.07, -1, -.10], [.02, -1, -.04]), ("low", 82, 76, [.08, -1, -.27], [.03, -1, -.21])):
         k = f"{ex}_{n}"; foot = {"top": 1, "mid": -4, "low": -8}[n]
         pose(k, "bar_grip", {"root": {"flexion": tip}, "neck": {"flexion": -tip / 7}, "thigh": {"flexion": tip + 6 - foot, "abduction": 4, "rotation": 5}, "shin": {"flexion": 6}, "foot": {"dorsiflexion": foot}, **HANGS, "upper_arm": {"flexion": arm}}, hold=FEET, reach=["thigh"])
         g = legs(k, .10, .02, 1); g["bone"] = {"spine_01>neck_01": [0, cos(radians(tip)), sin(radians(tip))]}; g["within"] |= {"shin": 3}

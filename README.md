@@ -12,7 +12,7 @@
 
 | With dumbbells | With a barbell | With a kettlebell | With body weight | Yoga and stretching | 3D figures made | Planned |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| 90 | 24 | 11 | 48 | 64 | **237** | 689 |
+| 90 | 24 | 11 | 54 | 70 | **249** | 677 |
 
 <!-- /counts -->
 

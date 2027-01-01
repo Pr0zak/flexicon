@@ -57,7 +57,10 @@
   ],
   "open": [
     "The sources do not give wrist angles; the figure goes from 42 degrees bent down to 52 degrees bent up.",
-    "No measured (EMG) study is among the sources."
+    "No measured (EMG) study is among the sources.",
+    "The trunk leans about 43 degrees forward with a rounded back; the sources say nothing about the trunk.",
+    "The bench is 38 cm high, lower than most.",
+    "At the top the dumbbells tilt about 11 degrees, the inner ends higher."
   ],
   "verification": "details_differ",
   "checks": {

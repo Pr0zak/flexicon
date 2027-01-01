@@ -1,0 +1,75 @@
+{
+  "id": "open_book",
+  "title": "Open book rotation",
+  "also_called": [
+    "Side-lying thoracic rotation",
+    "Book openings"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the left side with the head on a pillow, the right knee bent in front and both arms forward. The right arm lifts up and over to the back and the chest turns after it, while the pelvis and the legs stay.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "open-book-rotation"
+    ]
+  },
+  "view": [
+    15,
+    24
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae",
+      "deep_spinal_muscles"
+    ],
+    "assists": [
+      "serratus_anterior_r"
+    ],
+    "holds": [
+      "transversus_abdominis"
+    ],
+    "stretched": [
+      "pectoralis_major_clavicular_r",
+      "pectoralis_major_sternocostal_r",
+      "intercostals",
+      "latissimus_dorsi_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://au.physitrack.com/home-exercise-video/thoracic-rotation-in-side-lying"
+    },
+    {
+      "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-side-lying-thoracic-rotation-exercise"
+    },
+    {
+      "url": "https://complete-pilates.co.uk/book-openings/"
+    }
+  ],
+  "disputed": [
+    "Bottom leg straight and top leg bent, as the figure shows, or both knees bent.",
+    "The moving arm stays long, or its hand rests on the opposite shoulder.",
+    "The sources do not say whether the hand reaches the floor behind; in the figure it does not."
+  ],
+  "open": [
+    "The lower back turns and bends up to 0.7 degrees past its limit when the chest is open.",
+    "Balance: the check finds the centre of mass up to 92 mm outside the contact points; the body lies on its side.",
+    "The left arm sinks up to 4.5 mm into the floor, and a little over 8 mm in the light model.",
+    "The pillow under the head is an addition; the sources do not all use one."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "joint limits",
+      "balance",
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

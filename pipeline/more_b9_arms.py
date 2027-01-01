@@ -40,16 +40,14 @@ def add(L):
     run(n, [(0, "low"), (.3, "low"), (.75, "q1", 1), (1.15, "half", 1), (1.55, "q3", 1), (2.1, "top"), (2.5, "top"), (3.1, "q3", 1), (3.55, "half", 1), (4.0, "q1", 1), (4.6, "low")], 2.3, ["r"])
 
     # ---- wrist curls: sitting at the end of a bench, the forearms on the thighs, the hands past the knees; only the wrists move
-    bench("b9arms_seat", .23, 1.10, .42, .28)
-    for n, way, past, lean, hi, lo, KEYS in (("wrist_curl", -1, .07, 36, .115, .066, (("low", -52, -17, 11), ("half", 3, 6, -14), ("top", 58, 4, -18))), ("reverse_wrist_curl", 1, .085, 41, .112, .066, (("low", 42, -168, -20), ("half", -5, -168, -20), ("top", -52, -168, -20)))):
-        for k, bend, sup, dev in KEYS:
-            pose(f"{n}_{k}", "bar_grip", {"root": {"flexion": lean}, "spine": {"flexion": 3}, "neck": {"flexion": 2}, "thigh": {"flexion": 116, "abduction": 13, "rotation": 4}, "shin": {"flexion": 86}, "foot": {"dorsiflexion": 2}, **arm(36, -6, 3, 74, sup, dev, bend)}, setup="b9arms_seat", hold=SIT, reach=["thigh"])
-            G[f"{n}_{k}"] = {"free": {**ARMS, "hand": ["deviation"], "root": ["flexion"], "thigh": ["flexion"]}, "spread": .02, "even": True, "limits": 1, "margin": 4, "within": {"root": 5, "thigh": 20},
-                "points": {**side("seat", None, .42, None), **side("heel", None, 0, None)}, "spots": {**HUBS, **{f"{a}_{x}": [f"{j}_{x}", [0, 0, 0]] for a, j in (("elbow", "forearm"), ("wrist", "hand")) for x in "rl"}, **{f"lap_{x}": [f"thigh_{x}", [0, -.42 + .245 - past, hi]] for x in "rl"}, **{f"knee_top_{x}": [f"thigh_{x}", [0, -.42 - past, lo]] for x in "rl"}},
-                "meet": {**both("bar", "hub", [.2 * way, 0, 0]), **both("elbow", "lap", [0, 0, 0]), **both("wrist", "knee_top", [0, 0, 0])}}
-            if k == "half": G[f"{n}_{k}"]["points"] |= {f"{a}_{x}": [None, None, None] for a in ("elbow", "wrist") for x in "rl"}
-            else: G[f"{n}_{k}"] |= {"like": [f"{n}_half", [f"{a}_{x}" for a in ("elbow", "wrist", "seat", "heel") for x in "rl"]], "points": {}, "meet": both("bar", "hub", [.2 * way, 0, 0])}  # the forearms and the trunk stay where they are
-        run(n, [(0, "low"), (.3, "low"), (.9, "half", 1), (1.5, "top"), (2.0, "top"), (2.8, "half", 1), (3.6, "low")], 1.75, setup="b9arms_seat")
+    TOP = .38; bench("b9arms_seat", -.24, 1.10, TOP, .28)
+    # the trunk, the thighs and the arms are the same in every key; only the wrists, and the turn of the forearms that keeps the handle level, change
+    for n, way, seat, hold_arm, KEYS in (("wrist_curl", -1, "b9arms_seat", (55.4, -11.6, 4.5, 70.5), (("low", -52, -17, 9, .012), ("half", 3, 2, -18, .03), ("top", 56, 0, -18, 0))),
+                                         ("reverse_wrist_curl", 1, "b9arms_seat", (55.6, -10.5, 7, 72), (("low", 42, -164, -18, -.03), ("half", -5, -164, -20, -.03), ("top", -52, -164, -20, -.03)))):
+        for k, bend, sup, dev, yaw in KEYS:  # yaw: how far the handle's little-finger end points forward; held straight across, the wrists would be at the end of their range
+            pose(f"{n}_{k}", "bar_grip", {"root": {"flexion": 3}, "spine": {"flexion": 11}, "neck": {"flexion": -2}, "scapula": {"elevation": -7.5, "protraction": 6}, "thigh": {"flexion": 93.8, "abduction": 13, "rotation": 4}, "shin": {"flexion": 90}, "foot": {"dorsiflexion": 2}, **arm(*hold_arm, sup, dev, bend)}, setup=seat, hold=SIT, reach=["thigh"])
+            G[f"{n}_{k}"] = {"free": {"radius": ["supination"], "hand": ["deviation"]}, "spread": .02, "even": True, "limits": 1, "margin": 4, "points": {**side("seat", None, TOP, .48), **side("heel", None, 0, None)}, "spots": HUBS, "meet": both("bar", "hub", [.197 * way, 0, yaw])}
+        run(n, [(0, "low"), (.3, "low"), (.9, "half", 1), (1.5, "top"), (2.0, "top"), (2.8, "half", 1), (3.6, "low")], 1.75, setup=seat)
 
     # ---- rear raise lying: chest on a bench at 30 degrees, the arms go from hanging to level, out to the sides
     n = "lying_rear_lateral_raise"

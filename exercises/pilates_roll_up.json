@@ -1,0 +1,59 @@
+{
+  "id": "pilates_roll_up",
+  "title": "Pilates roll-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with straight legs and the arms overhead. The arms rise, the spine rolls up off the floor and rounds over the legs as the hands reach past the toes, then it rolls down the same way.",
+  "catalogs": {},
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "external_oblique"
+    ],
+    "assists": [
+      "iliacus",
+      "psoas_major",
+      "internal_oblique"
+    ],
+    "holds": [
+      "transversus_abdominis"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.onepeloton.com/blog/pilates-roll-up"
+    },
+    {
+      "url": "https://complete-pilates.co.uk/pilates-roll-up/"
+    },
+    {
+      "url": "https://www.ideafit.com/wp-content/uploads/files/_archive/112005_pilatesexe.pdf"
+    }
+  ],
+  "disputed": [
+    "Two sources sit up tall before rolling down, the third rolls down from the fold."
+  ],
+  "open": [
+    "At the start the hands are about 8 cm above the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

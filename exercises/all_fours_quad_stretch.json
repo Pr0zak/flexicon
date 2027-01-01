@@ -1,0 +1,67 @@
+{
+  "id": "all_fours_quad_stretch",
+  "title": "All-fours quad stretch",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On hands and knees, the right foot lifts and the right hand takes the ankle behind the body. The heel comes toward the buttock and the right thigh lifts back in line with the trunk, over the left hand and the left knee.",
+  "catalogs": {
+    "free-exercise-db": [
+      "All_Fours_Quad_Stretch"
+    ]
+  },
+  "view": [
+    75,
+    10
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "rectus_abdominis",
+      "gluteus_maximus"
+    ],
+    "stretched": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "iliacus_r",
+      "psoas_major_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/quad-stretch-all-fours"
+    },
+    {
+      "url": "https://www.kovofitness.com/exercises/all-fours-quad-stretch"
+    }
+  ],
+  "disputed": [
+    "The sources do not say plainly whether the right knee stays on the floor; in the figure it is lifted."
+  ],
+  "open": [
+    "The left little finger bends back up to 1.8 degrees past its limit.",
+    "The left foot slides up to 6 mm and turns up to 7 degrees on the floor.",
+    "Balance: the centre of mass is up to 34 mm outside the left hand, knee and foot while the right arm and leg are lifted.",
+    "The right chest muscle lies 8.0% on its neighbours at one moment; the limit is 7%.",
+    "The right hand is up to 6 mm from the ankle it holds at the start of the hold, and on it at the deepest point."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "joint limits",
+      "broad muscles lie close",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}
