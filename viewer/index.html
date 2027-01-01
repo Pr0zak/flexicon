@@ -32,7 +32,7 @@ h1,h2,h3,p,ul,ol,dl{margin:0}
 #fbsend,#asksend{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600;min-width:96px}#fbsend:hover,#asksend:hover{border-color:var(--ink)}
 #fbgit.quiet{background:none;border-color:transparent;color:var(--dim);font-weight:400;text-decoration:underline;padding:0 6px}#fbgit.quiet:hover{color:var(--ink)}.panel .note{margin-top:8px}
 .skip{position:absolute;left:-999px;top:12px;z-index:5;background:var(--panel);color:var(--ink);padding:10px 14px;border-radius:8px}.skip:focus{left:12px}
-.m,.swatch{forced-color-adjust:none}
+.m{forced-color-adjust:none}
 #sources[data-empty]{list-style:none;padding-left:0}
 .filter{min-height:36px;display:flex;align-items:center;gap:10px;margin-top:8px;flex:none}.filter button{min-height:36px;padding:0 12px;font-size:.8667rem}.filter span{white-space:nowrap;color:var(--dim);font-size:.8667rem;font-variant-numeric:tabular-nums}
 #askopen .short{display:none}
@@ -82,10 +82,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px;margin:0 -10px 4px}
 #list{overflow:auto;flex:1;min-height:0;margin-top:4px;padding:0 4px 4px 0;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 #list h3{display:flex;justify-content:space-between;font-size:.8667rem;font-weight:600;color:var(--dim);padding:14px 8px 4px;font-variant-numeric:tabular-nums}
 #list h3 span{font-weight:400}
-#list a{position:relative;display:flex;gap:10px;align-items:center;min-height:34px;padding:4px 8px;border-radius:6px;color:inherit;text-decoration:none;font-size:.9333rem;line-height:1.3}
+#list a{position:relative;display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:10px;align-items:center;min-height:48px;padding:5px 8px 5px 6px;border-radius:10px;color:inherit;text-decoration:none;font-size:.9333rem;font-weight:550;line-height:1.25}
+#list small{display:block;margin-top:1px;color:var(--dim);font-size:.8rem;font-weight:400;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#list .later{min-height:38px;color:var(--dim);font-weight:400}
+.tile{width:36px;height:36px;border-radius:8px;background:var(--stage) center/cover}.later .tile{height:26px;background:none;border:1px dashed var(--track);opacity:.6}
 #list a:hover{background:var(--raise)}
 #list a:focus-visible{outline-offset:-2px}
-#list a[aria-current]{background:var(--tint);color:var(--accent);font-weight:600}
+#list a[aria-current]{background:var(--tint);color:var(--accent);font-weight:650}#list a[aria-current] small{color:inherit}
 #list .none{color:var(--dim);padding:14px 8px}#list .askfor{margin:0 8px;white-space:normal;text-align:left;padding:8px 12px}
 .key{flex:none;display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:2px 8px;padding:10px 8px 0;border-top:1px solid var(--line);color:var(--dim);font-size:.8rem}
 .key span{display:inline-flex;align-items:center;gap:6px}
@@ -96,7 +99,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px;margin:0 -10px 4px}
 
 /* State marks: a shape as well as a colour */
 .m{width:10px;height:10px;flex:none;display:inline-block;background:currentColor}
-.m-dot{border-radius:50%}
+.m-dot{border-radius:50%}.dash{width:12px;height:10px;border:1px dashed var(--track);border-radius:3px}
 .m-tri{clip-path:polygon(50% 2%,100% 96%,0 96%)}
 .m-dia{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
 .m-ring{border-radius:50%;background:none;border:2px solid currentColor}
@@ -138,27 +141,29 @@ body[data-todo] .bar,body[data-todo] #hint,body[data-todo] #roles~.note{display:
 .seg button[aria-pressed=true]{background:var(--tint)}
 .seg button:focus-visible{outline-offset:-2px}
 .spacer{flex:1}
-#movement{margin-top:16px;max-width:68ch}
-#roles{list-style:none;padding:0;margin:10px -8px 0}
-.role{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px;width:100%;min-height:36px;padding:6px 8px;text-align:left;justify-content:initial;align-items:start;white-space:normal;background:none;border-color:transparent;font-weight:400}
+#movement{margin-top:18px;max-width:62ch;font-size:1.0625rem}
+#roles{list-style:none;padding:0;margin:16px 0 0;border:1px solid var(--line);border-radius:12px;background:var(--panel);overflow:hidden}#roles:empty{display:none}
+#roles li+li{border-top:1px solid var(--line)}
+.role{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;width:100%;min-height:52px;padding:10px 12px;text-align:left;justify-content:initial;align-items:center;white-space:normal;background:none;border-color:transparent;border-radius:11px;font-size:1rem;font-weight:500;line-height:1.35}
+.role b{border-radius:6px;padding:3px 0;color:#14110d;font-size:.8667rem;font-weight:650;text-align:center;forced-color-adjust:none}.role:focus-visible{outline-offset:-3px}
 .role:hover{background:var(--raise)}
-.role[aria-pressed=true]{background:var(--raise);border-color:var(--edge);color:var(--ink);font-weight:400}
-#roles[data-only] .role[aria-pressed=false]{color:var(--dim)}
-.swatch{width:14px;height:14px;border-radius:4px;border:1px solid rgb(0 0 0/.35);margin-top:4px}
+.role[aria-pressed=true]{background:var(--raise);border-color:var(--edge);color:var(--ink);font-weight:600}
+#roles[data-only] .role[aria-pressed=false]{color:var(--dim)}#roles[data-only] .role[aria-pressed=false] b{opacity:.45}
 .note{color:var(--dim);font-size:.8667rem;margin-top:6px;max-width:68ch}
 
 /* How far it is checked */
 article{padding-top:6px}
 article h3{font-size:1rem;font-weight:650;margin-bottom:8px}
 article section+section{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
-dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px}
-dt{color:var(--dim)}
-dd{margin:0;display:flex;gap:8px}
-dd .m{margin-top:6px}
-.nb{white-space:nowrap}
+dl{border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+dl>div{display:grid;grid-template-columns:32px minmax(0,1fr);gap:0 12px;padding:12px 14px}dl>div+div{border-top:1px solid var(--line)}
+dt{color:var(--dim);font-size:.8667rem;line-height:1.3}
+dd{margin:0;grid-column:2;font-weight:600;line-height:1.35}dd small{display:block;margin-top:2px;color:var(--dim);font-size:.8667rem;font-weight:400}
+.state{grid-row:1/3;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,currentColor 15%,transparent)}.state.is-info{color:var(--dim)}.state svg{stroke-width:2.6}
+.meter{display:flex;gap:2px;margin:6px 0 4px}.meter i{flex:1;height:6px;border-radius:2px;background:var(--warn)}.meter .on{background:var(--good)}
 article ul,article ol{padding-left:1.2rem}
 article li+li{margin-top:4px}
-#openbox{background:var(--fault);border:1px solid color-mix(in srgb,var(--warn) 45%,var(--line));border-radius:10px;padding:14px 16px;margin-top:20px}
+#openbox{background:var(--fault);border:0;border-radius:12px;padding:14px 16px;margin-top:20px}
 #openbox+section{border-top:0;padding-top:0}
 #openbox h3{display:flex;align-items:center;gap:8px}
 #sources{overflow-wrap:anywhere}
@@ -176,7 +181,7 @@ article li+li{margin-top:4px}
   .list[data-open]>.find{display:block;margin-top:8px}.list[data-open]>.filter{display:flex}.list[data-open]>.choices{display:grid}#map{height:204px}.list[data-open]>.only:not([hidden]){display:block}.choices select{height:44px;font-size:1rem}.list[data-open]>#list{display:block}.list[data-open]>.key{display:grid}
   .list[data-open]>#top{display:none}body[data-browse]{overflow:hidden}
   #browse[aria-expanded=true]{background:var(--tint);border-color:var(--accent);color:var(--accent)}
-  html{scroll-padding-top:72px}.role{min-height:44px}
+  html{scroll-padding-top:72px}
 }
 @media(max-width:760px){
   .layout{grid-template-columns:minmax(0,1fr);gap:20px}
@@ -184,7 +189,7 @@ article li+li{margin-top:4px}
   header{height:52px}header nav a:not(.icon){display:none}#askopen .long{display:none}#askopen .short{display:inline}
     .bar{padding:8px}
   #play{min-width:0}
-  .role{min-height:44px;align-items:center}.swatch{margin-top:0}
+  
 }
 @media(max-width:380px){header h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}   /* the mark stands for the name */
 @media(prefers-reduced-motion:no-preference){button,.button,#list a{transition:background-color .12s,border-color .12s,color .12s}}
@@ -203,7 +208,7 @@ article li+li{margin-top:4px}
 <p class="only" id="onlymade" hidden>Exercises without a 3D figure are left out.</p>
 <div id="list"></div>
 <button id="top" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Top</button>
-<p class="key"><span><span class="m m-dot is-good"></span>No known faults</span><span><span class="m m-tri is-warn"></span>Small faults listed</span><span><span class="m m-dia is-bad"></span>Needs redrawing</span><span><span class="m m-ring is-info"></span>Not made yet</span></p>
+<p class="key"><span><span class="m m-dot is-good"></span>No known faults</span><span><span class="m m-dia is-bad"></span>Needs redrawing</span><span><span class="dash"></span>No 3D figure yet</span><span>No mark: small faults</span></p>
 </nav>
 <div>
 <div class="title"><h2 id="name" tabindex="-1"></h2><p id="also"></p><div class="tags" id="group"></div></div>
@@ -217,11 +222,11 @@ article li+li{margin-top:4px}
 <p id="movement"></p>
 <ol id="steps" hidden></ol>
 <ul id="roles"></ul>
-<p class="note">The colours show which muscles the sources name, not how hard they work. Select a row to colour only those muscles.</p>
+<p class="note">Select a row to colour only those muscles. The colours show which muscles the sources name, not how hard they work.</p>
 </div>
 <article>
 <section><h3>How far it is checked</h3><dl id="status"></dl></section>
-<section id="openbox"><h3><span class="m m-tri is-warn"></span>Known faults</h3><ul id="open"></ul></section>
+<section id="openbox"><h3 id="faults">Known faults</h3><ul id="open"></ul></section>
 <section id="disputedbox"><h3>Where sources disagree</h3><ul id="disputed"></ul></section>
 <section><h3>Sources compared</h3><ol id="sources"></ol></section>
 <section class="acts"><button id="fbopen" aria-expanded="false" aria-controls="feedback">Give feedback</button><button id="report" hidden>Ask for this exercise</button><button id="share" hidden>Copy link</button></section>

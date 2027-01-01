@@ -2,7 +2,7 @@
 // Every element the embed does not have is optional here, so an older embed.html keeps working with this file.
 import { Figure, ROLE } from "./figure.js";
 import { glasses, inSeason } from "./newyear.js";
-import { MUSCLES, TYPES, filtered, fits, muscleGroups, sections } from "./browse.js";
+import { MUSCLES, TYPES, filtered, fits, muscleGroups, sections, stretched } from "./browse.js";
 const $ = (id) => document.getElementById(id), q = new URLSearchParams(location.search), embed = document.body.dataset.mode === "embed", root = document.documentElement;
 const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const LABEL = { drives: "Main work", assists: "Helping", holds: "Steadying", stretched: "Stretched" };
@@ -39,7 +39,7 @@ let stage = -1; const known = (id) => catalog.exercises.find((e) => e.id === id)
 function muscles(x) {
   $("roles").removeAttribute("data-only");
   $("roles").replaceChildren(...Object.keys(LABEL).filter((r) => x.muscle_names[r]).map((r) => {
-    const i = el("span", { className: "swatch" }), b = el("button", { type: "button", className: "role" }, i, el("span", {}, el("b", {}, LABEL[r] + ": "), x.muscle_names[r]));
+    const i = el("b", {}, LABEL[r]), b = el("button", { type: "button", className: "role" }, i, el("span", { className: "sr" }, ": "), el("span", {}, x.muscle_names[r]));
     i.style.background = `rgb(${ROLE[r]})`; b.dataset.role = r; b.setAttribute("aria-pressed", "false"); b.onclick = () => { if (on) colour(only === r ? null : r); }; return el("li", {}, b); }));
 }
 function steps() {                          // the buttons of a sequence, one for each step
@@ -53,6 +53,14 @@ function stepNow() {
   muscles(x); for (const [k, b] of [...$("steps").querySelectorAll("button")].entries()) { current(b, k === i, "step"); if (k === i) { const row = $("steps"); if (row.scrollWidth > row.clientWidth) row.scrollTo({ left: b.parentElement.offsetLeft - row.offsetLeft - 12, behavior: "smooth" }); } }
 }
 
+const ICON = { good: "M5 12.5l4.5 4.5L19 7.5", warn: "M12 6v7.5M12 17.6v.1", bad: "M7 7l10 10M17 7L7 17", info: "M7 12h10" };
+function facts(rows) {                      // [label, what is found, kind, a line below it, a bar of checks]
+  $("status").replaceChildren(...rows.map(([name, found, kind = "info", more, bar]) => {
+    const icon = el("span", { className: `state ${MARK[kind][0]}` }); icon.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICON[kind]}"/></svg>`;
+    return el("div", {}, icon, el("dt", {}, name), el("dd", {}, found, ...(bar ? [bar] : []), ...(more ? [el("small", {}, more)] : []))); }));
+}
+const ALL = 17;                             // model checks made on a figure
+const meter = (passed) => { const m = el("span", { className: "meter" }); m.setAttribute("aria-hidden", "true"); for (let i = 0; i < ALL; i++) m.append(el("i", { className: i < passed ? "on" : "" })); return m; };
 function tags(x) {                         // the equipment and the muscle groups under the name; each one filters the list by itself
   const tag = (name, value) => { const b = el("button", { type: "button", title: `Show all: ${value}` }, value); b.onclick = () => { for (const k of ["type", "muscle", "bench"]) choose(k, k === name ? value : ""); $("find").value = ""; list(); $("list").scrollTop = 0; if ($("browse").offsetParent) browse(true); }; return b; };
   $("group").replaceChildren(tag("type", x.group), ...muscleGroups(x).map((m) => tag("muscle", m)));
@@ -62,13 +70,13 @@ function describe(x) {
   $("name").textContent = x.title; $("also").textContent = x.also_called?.length ? `Also called ${x.also_called.join(", ")}` : ""; tags(x); $("movement").textContent = x.movement; document.title = `${x.title} · Flexicon`;
   muscles(x);
   const review = x.reviews.at(-1), said = { ok: "no fault found", minor: "small fault", wrong: "objection" }, failed = x.checks.failed;
-  const facts = [
+  facts([
     ["3D figure", x.status.view_text, VIEW_MARK[x.status.view]],
-    ["Sources", x.status.verification_text, { agree: "good", unconfirmed: "warn" }[x.status.verification]],
-    ["Last review", review ? `${review.by === "person" ? "Person" : "AI model"}: ${said[review.verdict]}${review.answer ? ", not upheld" : ""} ` : "Needs a second review", !review ? "warn" : review.answer ? "info" : { ok: "good", minor: "warn", wrong: "bad" }[review.verdict], review && el("span", { className: "nb" }, `(${review.date})`)],
-    ["Model checks", !x.checks.passed ? "Made from checked poses" : failed.length ? `Failed: ${failed.join(", ")}` : "All passed", !x.checks.passed ? "info" : failed.length ? "warn" : "good"]];
-  $("status").replaceChildren(...facts.flatMap(([k, v, kind = "info", more = ""]) => [el("dt", {}, k), el("dd", { className: MARK[kind][0] }, mark(kind), el("span", {}, v, more || ""))]));
+    ["Sources", x.status.verification_text, { agree: "good", unconfirmed: "warn" }[x.status.verification], x.sources.length && `${x.sources.length} ${x.sources.length === 1 ? "page" : "pages"} compared`],
+    ["Last review", review ? `${review.by === "person" ? "Person" : "AI model"}: ${said[review.verdict]}${review.answer ? ", not upheld" : ""} ` : "Needs a second review", !review ? "warn" : review.answer ? "info" : { ok: "good", minor: "warn", wrong: "bad" }[review.verdict], review?.date],
+    ["Model checks", !x.checks.passed ? "Made from checked poses" : failed.length ? `${x.checks.passed} of ${ALL} passed` : `All ${ALL} passed`, !x.checks.passed ? "info" : failed.length ? "warn" : "good", failed.length && `Failed: ${failed.join(", ")}`, x.checks.passed && meter(x.checks.passed)]]);
   for (const k of ["open", "disputed"]) { $(k + "box").hidden = !x[k].length; items(k, x[k]); }
+  $("faults").textContent = x.open.length === 1 ? "1 known fault" : `${x.open.length} known faults`;
   $("disputedbox").firstElementChild.textContent = x.verification === "unconfirmed" ? "Not confirmed" : "Where sources disagree";
   items("sources", x.sources.length ? x.sources.map((s) => link(s.url)) : ["None found"]); $("sources").toggleAttribute("data-empty", !x.sources.length); $("report").hidden = true; $("fbopen").hidden = false;
   $("c").removeAttribute("aria-hidden"); $("c").setAttribute("aria-label", `3D figure doing ${x.title}. Use the view buttons or drag to turn it.`);
@@ -141,8 +149,7 @@ function absent(p) {
   $("name").textContent = p.title; $("also").textContent = ""; $("group").replaceChildren(el("span", {}, "Not made yet")); document.title = `${p.title} · Flexicon`;
   $("movement").textContent = "This exercise has no 3D figure yet. Nothing about it has been checked here and it has no sources.";
   $("roles").replaceChildren(); $("steps").hidden = true;
-  const facts = [["3D figure", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Model checks", "None yet"]];
-  $("status").replaceChildren(...facts.flatMap(([k, v]) => [el("dt", {}, k), el("dd", { className: MARK.info[0] }, mark("info"), el("span", {}, v))]));
+  facts([["3D figure", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Model checks", "None yet"]]);
   for (const k of ["open", "disputed"]) $(k + "box").hidden = true;
   shownX = null; feedback(false, true); $("fbopen").hidden = true; $("report").hidden = false;
   items("sources", ["None yet"]); $("sources").setAttribute("data-empty", ""); $("c").setAttribute("aria-hidden", "true"); $("report").textContent = "Ask for this exercise"; $("report").disabled = false; $("report").onclick = () => ask(p.title, $("report"));
@@ -177,7 +184,8 @@ function list() {                           // the exercises that fit the words 
   for (const [head, es] of parts) {
     rows.push(el("h3", {}, head, el("span", {}, String(es.length))));
     for (const e of es) {
-      const a = el("a", { href: "#" + e.id }, mark(e.status ? VIEW_MARK[e.status.view] ?? "info" : "info"), e.title, el("span", { className: "sr" }, ", " + (e.status ? said[e.status.view] ?? e.status.view_text : "not made yet")));
+      const on = e.status ? [...muscleGroups(e)].sort((a, b) => (b === want.muscle) - (a === want.muscle)) : [], names = on.join(", ").toLowerCase(), a = el("a", { href: "#" + e.id, className: e.status ? "" : "later" }, tile(on[0], on.length && stretched(e, on[0])), el("span", {}, e.title, ...(on.length ? [el("small", {}, names[0].toUpperCase() + names.slice(1))] : [])),
+        ...(e.status && e.status.view !== "faults" ? [mark(VIEW_MARK[e.status.view])] : []), el("span", { className: "sr" }, ", " + (e.status ? said[e.status.view] ?? e.status.view_text : "not made yet")));
       current(a, e.id === $("pick").value); rows.push(a);
     }
   }
@@ -187,6 +195,17 @@ function list() {                           // the exercises that fit the words 
   $("map").toggleAttribute("data-on", !!want.muscle); for (const p of $("map").querySelectorAll("[data-m]")) p.toggleAttribute("data-on", p.dataset.m === want.muscle);
   $("clear").hidden = $("onlymade").hidden = !chosen; $("made").hidden = chosen;   // a filter shows only exercises with a figure, so that button has nothing to add
   $("browse").toggleAttribute("data-set", chosen || !!words.length); $("browse").setAttribute("aria-label", chosen || words.length ? "Search and filter the exercises. The list is narrowed" : "Search and filter the exercises");
+}
+const tile = (m, blue) => { const s = el("span", { className: "tile" }); if (m) s.style.backgroundImage = `var(--tile-${MUSCLES.indexOf(m)}${blue ? "s" : ""})`; return s; };
+function tiles() {                          // one small picture for each muscle group: the body map, cut out round that muscle. As images, so that the browser draws each only once
+  const box = (p) => { const n = p.getAttribute("d").match(/-?[\d.]+/g).map(Number), x = n.filter((_, k) => k % 2 === 0), y = n.filter((_, k) => k % 2); const l = Math.min(...x), t = Math.min(...y); return { x: l, y: t, width: Math.max(...x) - l, height: Math.max(...y) - t }; };   // read from the path: on a phone the map is not laid out yet
+  const sides = [...$("map").children], css = getComputedStyle(root), part = css.getPropertyValue("--track"), line = css.getPropertyValue("--stage");
+  MUSCLES.forEach((m, i) => {
+    const own = (g) => [...g.querySelectorAll("[data-m]")].filter((p) => p.dataset.m === m), size = (g) => own(g).reduce((n, p) => { const b = box(p); return n + b.width * b.height; }, 0), g = size(sides[1]) > size(sides[0]) ? sides[1] : sides[0];   // the side that shows more of it
+    const b = box(own(g)[0]), w = Math.max(40, b.width * 1.25, b.height * 1.2), y = Math.max(b.y + b.height / 2 - w / 2, box(g.querySelector(".body")).y - 3);
+    for (const [end, lit] of [["", `rgb(${ROLE.drives})`], ["s", `rgb(${ROLE.stretched})`]]) { const draw = [...g.querySelectorAll("path")].map((p) => `<path d="${p.getAttribute("d")}" ${p.dataset.m ? `fill="${p.dataset.m === m ? lit : part}" stroke="${line}" stroke-width=".8"` : `fill="${part}" opacity=".45"`}/>`).join("");
+    root.style.setProperty(`--tile-${i}${end}`, `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="${(b.x + b.width / 2 - w / 2).toFixed(1)} ${y.toFixed(1)} ${w.toFixed(1)} ${w.toFixed(1)}">${draw}</svg>`)}")`); }
+  });
 }
 function choices() {                        // the filters, each with how many exercises it has; the sort order
   const made = catalog.exercises, count = (test) => made.filter(test).length, fill = (name, first, options) => { const s = $("choices").querySelector(`[name=${name}]`); s.append(new Option(first, ""), ...options.filter(([, , n]) => n !== 0).map(([value, label, n]) => new Option(n == null ? label : `${label} (${n})`, value))); s.onchange = () => { want[name] = s.value; list(); $("list").scrollTop = 0; }; };
@@ -223,7 +242,7 @@ addEventListener("keydown", (e) => {        // Space plays, the arrows step one 
 
 function page() {                           // everything the embed does not have
   const dark = () => root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-  const themed = () => { $("theme").dataset.now = dark() ? "dark" : "light"; $("theme").setAttribute("aria-label", dark() ? "Switch to the light theme" : "Switch to the dark theme"); };
+  const themed = () => { $("theme").dataset.now = dark() ? "dark" : "light"; $("theme").setAttribute("aria-label", dark() ? "Switch to the light theme" : "Switch to the dark theme"); tiles(); };
   $("theme").onclick = () => { const to = dark() ? "light" : "dark"; delete root.dataset.theme;
     try { if (dark() === (to === "dark")) localStorage.removeItem("flexicon-theme"); else { root.dataset.theme = to; localStorage.setItem("flexicon-theme", to); } } catch { root.dataset.theme = to; }
     themed(); };

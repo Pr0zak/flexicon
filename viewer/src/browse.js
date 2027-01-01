@@ -27,6 +27,8 @@ export function muscleGroups(e) {
     about.set(e, [...new Set((main.length ? main : [...assists, ...holds]).map(groupOf).filter(Boolean))]); }
   return about.get(e);
 }
+// In this exercise the group is only stretched: the figure shows it in blue
+export const stretched = (e, m) => !(e.muscles.drives ?? []).some((id) => groupOf(id) === m) && (e.muscles.stretched ?? []).some((id) => groupOf(id) === m);
 export const TYPES = ["Dumbbell", "Barbell", "Kettlebell", "Resistance band", "Suspension trainer", "Bodyweight", "Yoga and stretching"];
 export const MUSCLES = GROUPS.map(([name]) => name);
 export const filtered = (want) => !!(want.type || want.muscle || want.bench);
