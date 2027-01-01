@@ -1,0 +1,70 @@
+{
+  "id": "barbell_box_squat",
+  "title": "Barbell box squat",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "With the bar on the upper back, the hips go back and down until the figure sits on a box with the thighs about level. It sits for a moment, leans forward a little and stands up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-box-squats"
+    ]
+  },
+  "view": [
+    55,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/box-squat/"
+    },
+    {
+      "url": "https://www.healthline.com/health/box-squats"
+    },
+    {
+      "url": "https://www.westside-barbell.com/a/blog/box-squatting"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=21132859&rettype=abstract&retmode=text"
+    }
+  ],
+  "disputed": [
+    "Height of the box: thighs about level in two sources; the third also uses higher and lower boxes.",
+    "Foot width: wider than the shoulders in one source; another changes it with the aim of the exercise."
+  ],
+  "open": [
+    "The balance check fails while sitting because it does not count the box as support: the weight is up to 143 mm behind the feet.",
+    "The sources give no angles; the trunk leans 10 degrees while sitting and up to 29 degrees on the way down and up."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

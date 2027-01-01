@@ -1,0 +1,62 @@
+{
+  "id": "kettlebell_shrug",
+  "title": "Kettlebell shrug",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Standing with a kettlebell in each hand and straight arms at the sides. The shoulders rise straight up toward the ears, stay there for a moment and lower again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-shrug"
+    ]
+  },
+  "view": [
+    12,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "trapezius_upper"
+    ],
+    "assists": [
+      "levator_scapulae"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "deltoid_lateral"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainwell.net/exercises/kettlebell-shrug"
+    },
+    {
+      "url": "https://www.kovofitness.com/exercises/kettlebell-shrug"
+    },
+    {
+      "url": "https://www.strongermobileapp.com/exercises/kettlebell-shrug"
+    },
+    {
+      "url": "https://boxlifemagazine.com/shrugs/"
+    }
+  ],
+  "disputed": [
+    "Foot width: shoulder width or slightly wider."
+  ],
+  "open": [
+    "Only one source gives the grip: palms facing the body.",
+    "No measured (EMG) study of the shrug was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

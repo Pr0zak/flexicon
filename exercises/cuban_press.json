@@ -1,0 +1,65 @@
+{
+  "id": "cuban_press",
+  "title": "Cuban press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a light dumbbell in each hand. The elbows rise out to the sides until the upper arms are level, the forearms turn up until they are upright, and the dumbbells are pressed overhead. The way back is the same in reverse.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Cuban_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "cuban-press"
+    ]
+  },
+  "view": [
+    25,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral",
+      "deltoid_anterior",
+      "infraspinatus"
+    ],
+    "assists": [
+      "deltoid_posterior",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/cuban-press"
+    },
+    {
+      "url": "https://www.strengthlog.com/cuban-press/"
+    },
+    {
+      "url": "https://www.coachweb.com/exercises/shoulder-exercises/208/cuban-press"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Where it starts: three sources from hanging arms, one with the upper arms already level."
+  ],
+  "open": [
+    "The dumbbells are not level while the arms move: the thumb side is higher or lower than the other.",
+    "No measured (EMG) study of the Cuban press was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

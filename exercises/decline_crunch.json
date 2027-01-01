@@ -1,0 +1,68 @@
+{
+  "id": "decline_crunch",
+  "title": "Decline crunch",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "Lying head down on a sloped bench with the shins held over its raised end, hands beside the head. The head, the shoulders and the upper back curl up while the low back stays on the bench, then lower.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Decline_Crunch"
+    ],
+    "talktofit-3d-exercises": [
+      "decline-crunch"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "rectus_femoris",
+      "iliacus",
+      "psoas_major",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://fitnessvolt.com/decline-crunch/"
+    },
+    {
+      "url": "https://liftmanual.com/decline-crunch/"
+    },
+    {
+      "url": "https://www.acefitness.org/continuing-education/prosource/research-special-issue-2015/5318/abs-abs-abs/"
+    }
+  ],
+  "disputed": [
+    "Hands: beside the head, behind it, or across the chest."
+  ],
+  "open": [
+    "The balance check fails by 511 mm because it does not count the sloped bench.",
+    "The bench slopes 30 degrees; one source gives 30 to 45, the others give no number.",
+    "The hips press up to 6 mm into the bench and the legs up to 6 mm into a roller."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

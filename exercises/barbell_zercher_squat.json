@@ -1,0 +1,78 @@
+{
+  "id": "barbell_zercher_squat",
+  "title": "Zercher squat",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing with the bar in the bend of the elbows and the hands together in front of the chest. Hips and knees bend until the thighs are about level, then straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "zercher-squat"
+    ]
+  },
+  "view": [
+    35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "latissimus_dorsi",
+      "trapezius_middle",
+      "rhomboids",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/zercher-squat-ultimate-guide"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/legs/quad-exercises/squats/zercher-squat/"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/zercher-squat"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Foot width: shoulder width, wider, or any comfortable width.",
+    "Hands: three sources clasp them, one crosses the arms."
+  ],
+  "open": [
+    "At the bottom the trunk leans about 35 degrees forward.",
+    "The bar presses up to 2 mm into the forearms."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

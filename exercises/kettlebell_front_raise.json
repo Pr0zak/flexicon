@@ -1,0 +1,59 @@
+{
+  "id": "kettlebell_front_raise",
+  "title": "Kettlebell front raise",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Standing with both hands on the handle of one kettlebell in front of the hips. Nearly straight arms lift it forward to about shoulder height and lower it again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-front-raise"
+    ]
+  },
+  "view": [
+    40,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/kettlebell-single-arm-frontal-raise"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/standing-front-shoulder-plate-dumbbell-kettlebell-raises/"
+    },
+    {
+      "url": "https://elitefts.com/education/exercise-index/front-raises-with-kettle-bells"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819"
+    }
+  ],
+  "disputed": [
+    "One kettlebell in both hands, one in one hand, or one in each hand.",
+    "How high: shoulder height, arms level, or chest level."
+  ],
+  "open": [
+    "The figure uses one kettlebell in both hands; two of the sources show other ways to hold the weight.",
+    "The measured (EMG) study used a front raise without kettlebells, done sitting."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

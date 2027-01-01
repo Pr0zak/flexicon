@@ -1,17 +1,20 @@
-44 new exercises: a suspension trainer, a pull-up bar, a barbell, kettlebells and stretches.
+23 new exercises with a barbell, kettlebells and body weight, and a redesigned viewer.
 
 **New**
 
-- **Suspension trainer (12), a new group:** row, chest press, biceps curl, standing triceps extension, squat, lunge, face pull, Y raise, T fly, hamstring curl, pike and knee tuck.
-- **Pull-up bar and body weight (12):** dead hang, scapular pull-up, pull-up, chin-up, wide-grip and neutral-grip pull-up, hanging knee raise, hanging leg raise, toes-to-bar, inverted row, push-up plus and bench dragon flag.
-- **Barbell (7):** hang power clean, push jerk, Pendlay row, underhand row, snatch-grip deadlift, Z press and seated military press.
-- **Kettlebell (3):** two-arm military press, seated overhead press and renegade row.
-- **Stretching and mobility (10):** ankle circles, arm circles, chin to chest, hug knees to chest, one knee to chest, legs up the wall, quadruped thoracic rotation, standing lateral stretch, upper back stretch and wall calf stretch.
+- **Barbell (10):** box squat, Zercher squat, step-up with knee drive, deficit deadlift, deficit Romanian deadlift, decline bench press, behind-the-neck press, JM press, rear delt row and wrist curl.
+- **Kettlebell (6):** bench press, front raise, shrug, calf raise, alternating curtsy lunge and goblet squat prying hold.
+- **Body weight (6):** L-sit pull-up, parallel bar support hold, decline crunch, deficit reverse lunge, front-foot-elevated split squat and squat to stand.
+- **Dumbbell (1):** Cuban press.
+
+**Viewer**
+
+- The list can be filtered by equipment, muscle and bench, and sorted by name, equipment or muscle. A muscle can also be picked on a small body map.
+- Each exercise in the list shows its main muscle. The checks, the muscles and the feedback button are redrawn.
+- The embedded view looks and works as before.
 
 **Good to know**
 
-- 25 of the 44 new figures pass every model check. The 12 on the suspension trainer each fail the balance check, because it does not count the straps as support. Each record gives its faults with their measurements.
-- The straps use the same `bands` key in the motion files as the resistance bands. A copy of `viewer.js` from before 0.14.0 shows the figure without them.
-- `group` can now be `Suspension trainer`, and `equipment` can hold `suspension_trainer`.
-- None of the 44 new figures has had a second review yet.
-- The viewer has not changed since 0.14.0.
+- 16 of the 23 new figures pass every model check. The weakest is the barbell step-up with knee drive, with 14 of 17. Each record gives its faults with their measurements.
+- Two are marked as not confirmed: only one publisher describes the knee drive, and only two pages describe the prying hold.
+- None of the 23 new figures has had a second review yet.

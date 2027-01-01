@@ -268,7 +268,7 @@ def main(src, dst):
                 for f in range(1, F): turns[f] = turns[f] * (-1 if turns[f - 1] @ turns[f] < 0 else 1)
                 bells.append({"size": KETTLE, "at": [q.round(4).tolist() for q, _ in places], "turn": [q.round(5).tolist() for q in turns]})
                 notes.append(f"{side}: " + "; ".join(f"{k} deepest {v*1000:.0f} mm{where}" for k, (v, where) in worst.items()) + f"; lowest {low[0]*100:.1f} cm over the floor at {low[1] / c['fps']:.1f}s; nearest bench {gap*100:.1f} cm; {note}"); continue
-            size = {**BIG, "length": spec.get("size", BIG["length"])} if side == "both" else {**BAR, "head": spec.get("plates", BAR["head"])} if side == "bar" else BELL; slant = 0; ats, turns, worst, low, gap = [], [], (0, ""), 9, 9
+            size = {**BIG, "length": spec.get("size", BIG["length"])} if side == "both" else {**BAR, "head": spec.get("plates", BAR["head"])} if side == "bar" or (isinstance(side, dict) and side.get("bar")) else BELL; slant = 0; ats, turns, worst, low, gap = [], [], (0, ""), 9, 9
             for f in range(F):
                 R = lambda s: world[f, at["hand_" + s], :3, :3]
                 H = lambda s, o: world[f, at["hand_" + s], :3, 3] + R(s) @ np.array(o); ref = np.array([0, 1., 0])

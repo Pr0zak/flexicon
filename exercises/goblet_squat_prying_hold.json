@@ -1,0 +1,48 @@
+{
+  "id": "goblet_squat_prying_hold",
+  "title": "Goblet squat prying hold",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "A deep squat with a light kettlebell held by its handle in front of the chest and the elbows inside the knees. At the bottom the elbows push the knees apart a little, let go and push again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "goblet-squat-prying-hold"
+    ]
+  },
+  "view": [
+    25,
+    8
+  ],
+  "muscles": {
+    "stretched": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.goodreads.com/author_blog_posts/13885663-prying-goblet-squats---try-this-incredible-warm-up-exercise"
+    },
+    {
+      "url": "https://www.strongfirst.com/kettlebell-simple-sinister-tips-for-heavy-goblet-squats/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "Only two usable pages describe this exercise, so the movement and the muscles are not confirmed.",
+    "The stretched muscles are our reading of \"groin\" and \"hips\"; no page names a muscle that works.",
+    "The elbows are on the inside of the thighs, above and about 10 cm behind the knees, not right at the knees.",
+    "The little fingers go up to 16 mm into the kettlebell.",
+    "How long to stay down and how far the knees move are our choice."
+  ],
+  "verification": "unconfirmed",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "barbell_rear_delt_row",
+  "title": "Barbell rear delt row",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Bent forward until the trunk is nearly level, with a wide overhand grip. The bar is pulled to the upper chest with the upper arms straight out to the sides, then lowered until the arms are straight.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-rear-delt-row"
+    ]
+  },
+  "view": [
+    35,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior",
+      "rhomboids",
+      "trapezius_middle"
+    ],
+    "assists": [
+      "trapezius_lower",
+      "infraspinatus",
+      "teres_minor",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/barbell-rear-delt-row/"
+    },
+    {
+      "url": "https://sweat.com/exercises/barbell-rear-delt-row"
+    },
+    {
+      "url": "https://breakingmuscle.com/barbell-high-row/"
+    }
+  ],
+  "disputed": [
+    "Where the bar goes: high on the chest in two sources, towards the lower ribs in one.",
+    "Grip: a little wider than the shoulders, or very wide."
+  ],
+  "open": [
+    "The hands turn up to 7 degrees off the bar.",
+    "The wrists bend at the bottom so that the hands stay on the bar.",
+    "The figure stands bent over from the start; lifting the bar from the floor is not shown.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

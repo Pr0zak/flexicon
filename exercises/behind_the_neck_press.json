@@ -1,0 +1,74 @@
+{
+  "id": "behind_the_neck_press",
+  "title": "Behind-the-neck press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing with the bar on the top of the back and the hands a little wider than the shoulders. The bar goes straight up behind the head until the arms are almost straight, then back down to the base of the neck.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "behind-the-neck-press"
+    ]
+  },
+  "view": [
+    140,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_posterior",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/behind-the-neck-press"
+    },
+    {
+      "url": "https://www.strengthlog.com/behind-the-neck-press/"
+    },
+    {
+      "url": "https://liftosaur.com/exercises/barbell-behind-the-neck-press"
+    },
+    {
+      "url": "https://us.myprotein.com/thezone/training/behind-neck-press-benefits"
+    },
+    {
+      "url": "https://www.catalystathletics.com/exercise/204/Press-Behind-The-Neck/"
+    }
+  ],
+  "disputed": [
+    "How far down the bar goes: to the base of the neck or the top of the back in most sources, to just above it in one.",
+    "The top: arms straight, or just short of straight.",
+    "Standing or sitting; the grip a little wider than the shoulders, or much wider in the weightlifting version."
+  ],
+  "open": [
+    "The hands turn up to 5 degrees off the bar.",
+    "Standing is shown; some of the sources sit.",
+    "At the top the elbows stay slightly bent.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

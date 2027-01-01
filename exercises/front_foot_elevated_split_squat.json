@@ -1,0 +1,72 @@
+{
+  "id": "front_foot_elevated_split_squat",
+  "title": "Front-foot-elevated split squat",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "The right foot is flat on a low platform, the left foot behind on the floor. The hips go straight down until the right knee is fully bent and the left knee is near the floor, then rise; the feet stay where they are.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "front-foot-elevated-split-squat"
+    ]
+  },
+  "view": [
+    65,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/front-foot-elevated-split-squat/"
+    },
+    {
+      "url": "https://www.catalystathletics.com/exercise/729/FLE-Split-Squat/"
+    },
+    {
+      "url": "https://www.physitrack.com/es/exercise-library/how-to-perform-the-front-foot-elevated-split-squat-exercise"
+    }
+  ],
+  "disputed": [
+    "The front knee: one source lets it go well past the toes, one keeps it behind them.",
+    "Height of the platform: about 5 to 13 cm, or just enough for a full knee bend."
+  ],
+  "open": [
+    "The balance check fails by 429 mm because it does not count the foot on the platform.",
+    "The platform is 8 cm high.",
+    "The toes of the left foot go up to 5 mm into the floor at the bottom.",
+    "The middle of the left knee stays 12 cm above the floor.",
+    "Only the right foot is in front.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

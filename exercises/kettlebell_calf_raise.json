@@ -1,0 +1,57 @@
+{
+  "id": "kettlebell_calf_raise",
+  "title": "Kettlebell calf raise",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Standing with the balls of the feet on a low board and a kettlebell in each hand. The heels rise as high as they go, then lower below the edge of the board.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-calf-raise"
+    ]
+  },
+  "view": [
+    150,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainwell.net/exercises/kettlebell-calf-raise"
+    },
+    {
+      "url": "https://www.kovofitness.com/exercises/kettlebell-standing-calf-raise"
+    },
+    {
+      "url": "https://exercisetimer.net/exercise-library/kettlebell-standing-calf-raise"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/break-it-down-the-calf-raise/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4483433"
+    }
+  ],
+  "disputed": [
+    "A kettlebell in each hand, or one in one hand with the other hand on a support.",
+    "The edge of a step, or the flat floor."
+  ],
+  "open": [
+    "No source gives the height of the board.",
+    "The measured (EMG) study was done without a weight."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,70 @@
+{
+  "id": "deficit_barbell_romanian_deadlift",
+  "title": "Deficit barbell Romanian deadlift",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing upright on a platform 5 cm high with the bar in front of the thighs. The hips go back and the trunk tips forward with a flat back and slightly bent knees, until the bar is near the feet; then the body straightens again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "deficit-barbell-romanian-deadlift"
+    ]
+  },
+  "view": [
+    45,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "erector_spinae"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8835508&rettype=xml"
+    },
+    {
+      "url": "https://torokhtiy.com/blogs/guides/deficit-romanian-deadlift"
+    },
+    {
+      "url": "https://exercise.com/exercises/deficit-romanian-deadlift"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/romanian-deadlift"
+    }
+  ],
+  "disputed": [
+    "Height of the platform: 2.5 to 10 cm in one guide, 15 cm in the study."
+  ],
+  "open": [
+    "The sources do not say how far down the bar goes; the figure stops with the bar over the feet and the plates 5 cm above the floor.",
+    "The sources give no angles; at the bottom the trunk is level.",
+    "The bar sinks up to 3 mm into the shins.",
+    "Balance is checked only at the start."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

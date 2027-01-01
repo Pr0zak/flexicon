@@ -1,0 +1,79 @@
+{
+  "id": "deficit_reverse_lunge",
+  "title": "Deficit reverse lunge",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing on a low platform. The left foot steps back and down to the floor, both knees bend until the left knee is near the floor, then the right leg pushes back up onto it.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bodyweight-deficit-reverse-lunge"
+    ]
+  },
+  "view": [
+    65,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "adductor_magnus_r",
+      "gluteus_medius_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://muscleevo.net/deficit-reverse-lunge/"
+    },
+    {
+      "url": "https://boxlifemagazine.com/deficit-reverse-lunges/"
+    },
+    {
+      "url": "https://fitnessvolt.com/deficit-reverse-lunge/"
+    },
+    {
+      "url": "https://mdpi.com/2076-3417/14/24/11480"
+    }
+  ],
+  "disputed": [
+    "Height of the platform: from 5 to 20 cm.",
+    "Trunk: upright, a slight lean, or about 20 degrees forward."
+  ],
+  "open": [
+    "The balance check fails by 447 mm because it does not count the foot on the platform.",
+    "The platform is 10 cm high.",
+    "The toes of the left foot go up to 6 mm into the floor at the bottom.",
+    "The trunk leans 15 degrees forward at the bottom.",
+    "The middle of the left knee ends 13 cm above the floor; two sources go until the knee is below the top of the platform.",
+    "The measured (EMG) study was of a reverse lunge from the floor.",
+    "Only the left foot steps back."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,74 @@
+{
+  "id": "parallel_bar_support_hold",
+  "title": "Parallel bar support hold",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing between two parallel bars with a hand on each. A short push lifts the body until the arms are straight and the feet are off the floor; it is held there with the shoulders pressed down, then the feet go back to the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "parallel-bar-support-hold"
+    ]
+  },
+  "view": [
+    50,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "trapezius_middle",
+      "trapezius_lower",
+      "latissimus_dorsi",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "serratus_anterior",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.caliverse.app/exercises/parallel-bar-support-hold-128"
+    },
+    {
+      "url": "https://www.liftosaur.com/exercises/bodyweight-support-hold"
+    },
+    {
+      "url": "https://antranik.org/support-hold/"
+    },
+    {
+      "url": "https://www.flashmavi.com/learn/support-position-parallel-bars"
+    },
+    {
+      "url": "https://dieringe.com/exercises/support-hold"
+    }
+  ],
+  "disputed": [
+    "The body: straight and upright in one source, slightly hollow with the feet a little in front in three."
+  ],
+  "open": [
+    "The hands sink up to 7 mm into the bars.",
+    "The hold lasts about 2.5 seconds here; it is longer in training.",
+    "Height and distance of the bars are not given by the sources; the figure uses bars 1 m high and 48 cm apart.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "deficit_deadlift",
+  "title": "Deficit deadlift",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing on a platform 5 cm high, with the bar on the floor in front of the shins. Hips and knees straighten together and lift the bar close to the legs until the body is upright, then lower it to the floor again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "deficit-deadlift"
+    ]
+  },
+  "view": [
+    30,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "erector_spinae"
+    ],
+    "holds": [
+      "latissimus_dorsi",
+      "trapezius_upper",
+      "trapezius_middle",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainheroic.com/blog/deficit-deadlift"
+    },
+    {
+      "url": "https://barbend.com/deficit-deadlift/"
+    },
+    {
+      "url": "https://barbell-logic.com/how-to-deficit-deadlift/"
+    },
+    {
+      "url": "https://legionathletics.com/deficit-deadlift"
+    }
+  ],
+  "disputed": [
+    "Height of the platform: from 2.5 to 10 cm.",
+    "How high the hips start: a little lower than in an ordinary deadlift in one source, higher in another."
+  ],
+  "open": [
+    "The sources give no angles; the trunk leans 67 degrees at the start.",
+    "At the start the plates sink 3 mm into the floor, and the bar sinks up to 2 mm into the shins.",
+    "Balance is checked only while the bar lies on the floor.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

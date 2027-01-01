@@ -1,0 +1,84 @@
+{
+  "id": "barbell_step_up_knee_drive",
+  "title": "Barbell step-up with knee drive",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "With the bar on the upper back, the right foot is flat on a bench and the left on the floor. The right leg lifts the body until it is straight, and the left knee goes on up to hip height; then the left foot goes back down to the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-step-up-knee-drive"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_r",
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gluteus_medius_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://uk.physitrack.com/home-exercise-video/barbell-step-up-with-knee-drive"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/high-step-up-with-knee-drive---with-barbell"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/step-ups-with-knee-drive---with-barbell"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/glutes/step-ups/barbell-step-ups/"
+    },
+    {
+      "url": "https://trainwell.net/exercises/barbell-step-up"
+    },
+    {
+      "url": "https://ojs.ub.uni-konstanz.de/cpa/article/view/4475/4164"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "Only one publisher describes this exercise with the knee drive. The other sources describe the step-up without it.",
+    "The right foot stays on the bench for the whole loop; stepping up from the floor and the right foot's step down are not shown.",
+    "The end of the loop is 1.9 mm away from its start (limit 1).",
+    "The balance check fails: when the left foot comes back to the floor the centre of mass is 7.4 mm outside the support, behind (it must be 10 mm inside).",
+    "Balance is not checked for about 2.7 seconds of the movement, while the right foot alone carries the body.",
+    "The trunk leans forward up to 26 degrees while the left foot leaves the floor; the sources give no angle.",
+    "No opened source names muscles for the version with the knee drive; the list follows the step-up with a barbell, for the right leg only.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "unconfirmed",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "contact with floor and equipment",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

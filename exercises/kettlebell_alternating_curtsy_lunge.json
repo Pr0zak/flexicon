@@ -1,0 +1,77 @@
+{
+  "id": "kettlebell_alternating_curtsy_lunge",
+  "title": "Kettlebell alternating curtsy lunge",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Standing with a kettlebell held in front of the chest. One foot steps back and across behind the other leg, both knees bend, and the front leg pushes back to standing. Then the other foot does the same.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-alternating-curtsy-lunge"
+    ]
+  },
+  "view": [
+    20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "gluteus_medius"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "pectineus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.lyfta.app/en/exercise/kettlebell-gobelt-curtsey-lunge-8yy"
+    },
+    {
+      "url": "https://ca.physitrack.com/home-exercise-video/curtsy-lunge"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/break-it-down-the-curtsy-lunge/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/legs/quad-exercises/lunges/curtsy-lunges"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The balance check fails by 119 mm: just before the rear foot lands, the weight is already behind the front foot.",
+    "The little fingers go up to 13 mm into the kettlebell.",
+    "At the bottom the front thigh slopes 9 degrees from hip down to knee.",
+    "The middle of the rear knee stays 13 cm above the floor.",
+    "No measured (EMG) study of the curtsy lunge was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

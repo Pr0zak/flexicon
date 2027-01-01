@@ -1,0 +1,81 @@
+{
+  "id": "l_sit_pull_up",
+  "title": "L-sit pull-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hanging from a high bar, palms facing forward. The straight legs rise until they are level, and stay there while the arms pull the body up until the chin is over the bar and lower it again; then the legs come down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "l-sit-pull-up"
+    ]
+  },
+  "view": [
+    60,
+    0
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "teres_major",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower",
+      "deltoid_posterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/l-sit-pull-progression/"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/l-sit-pull-up"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/l-sit-pull-ups/"
+    },
+    {
+      "url": "https://www.dummies.com/article/home-auto-hobbies/food-drink/recipes/paleo-diet-recipes/advanced-pull-for-paleo-fitness-the-l-sit-pull-upchin-up-203902"
+    },
+    {
+      "url": "https://shefit.com/blogs/shefit-blog/lsit-pullup-guide"
+    },
+    {
+      "url": "https://fitnessvolt.com/l-sit-exercise-guide/"
+    }
+  ],
+  "disputed": [
+    "Grip: palms forward and a little or much wider than the shoulders; one source turns the palms to the face, at shoulder width."
+  ],
+  "open": [
+    "The hands sink up to 6 mm into the bar.",
+    "The trunk leans back a little while the legs are level; no source gives its angle.",
+    "The figure lifts and lowers the legs once in each loop.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

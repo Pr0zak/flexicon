@@ -1,0 +1,62 @@
+{
+  "id": "jm_press",
+  "title": "JM press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with a grip 42 cm wide. The bar comes down over the throat while the elbows bend and stay up in front of the trunk, until the forearms meet the upper arms; then it is pressed up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "jm-press"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_abdominal"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://elitefts.com/blogs/training/how-to-perform-the-jm-press-a-step-by-step-guide-from-the-inventor"
+    },
+    {
+      "url": "https://legionathletics.com/jm-press"
+    },
+    {
+      "url": "https://garagegymreviews.com/jm-press"
+    },
+    {
+      "url": "https://learn.athleanx.com/articles/how-to-do-the-jm-press"
+    }
+  ],
+  "disputed": [
+    "One source describes another movement: the upper arms stay still and the bar starts over the forehead, much like a lying triceps extension. The figure follows the inventor of the exercise and a second source.",
+    "Where the bar is at the start: over the upper chest, or over the forehead."
+  ],
+  "open": [
+    "The hands turn up to 3 degrees off the bar.",
+    "The back and the bench overlap by up to 4 mm.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

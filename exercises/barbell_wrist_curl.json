@@ -1,0 +1,56 @@
+{
+  "id": "barbell_wrist_curl",
+  "title": "Barbell wrist curl",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Sitting with the forearms on the thighs, palms up, the hands with the bar past the knees. Only the wrists move: they bend back until the bar is low, then curl it up as far as they go.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-wrist-curl"
+    ]
+  },
+  "view": [
+    55,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/barbell-wrist-curl/"
+    },
+    {
+      "url": "https://barbend.com/barbell-wrist-curl/"
+    },
+    {
+      "url": "https://us.myprotein.com/thezone/training/barbell-wrist-curl-exercise-forearm-technique/"
+    }
+  ],
+  "disputed": [
+    "At the bottom the bar rolls out into the fingers, or the hands stay closed.",
+    "The forearms lie on the thighs or on a bench."
+  ],
+  "open": [
+    "The hands turn up to 9 degrees off the bar.",
+    "The fingers stay closed; rolling the bar into the fingers is not shown.",
+    "The sources do not say how far the trunk leans; the figure bends forward so that the forearms lie on the thighs.",
+    "The sources name the forearm flexors as a group; the single muscles are our reading.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

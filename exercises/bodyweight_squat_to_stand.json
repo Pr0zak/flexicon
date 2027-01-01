@@ -1,0 +1,64 @@
+{
+  "id": "bodyweight_squat_to_stand",
+  "title": "Squat to stand",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing, the figure folds forward and holds its toes. Without letting go it sinks into a deep squat with the chest up, then lifts the hips and straightens the legs again, and stands up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bodyweight-squat-to-stand"
+    ]
+  },
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://postureguymike.com/exercises/squat-to-stand"
+    },
+    {
+      "url": "https://thebodyblueprint.com/squat-to-stand-guide/"
+    },
+    {
+      "url": "https://www.drfitology.com/exercises/quads/squat-to-stand"
+    }
+  ],
+  "disputed": [
+    "Foot width: shoulder width or hip width.",
+    "The hands hold the toes or the ankles.",
+    "One source lets the arms reach overhead at the end."
+  ],
+  "open": [
+    "At the bottom the trunk leans about 45 degrees forward.",
+    "The fingers touch the toes but do not close round them.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

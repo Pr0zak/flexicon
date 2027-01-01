@@ -1,0 +1,59 @@
+{
+  "id": "kettlebell_bench_press",
+  "title": "Kettlebell bench press",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with a kettlebell in each hand, palms facing each other. Both go from beside the chest to straight arms above the shoulders and come back down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-bench-press"
+    ]
+  },
+  "view": [
+    40,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://liftosaur.com/exercises/kettlebell-bench-press"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/kettlebell-bench-press"
+    },
+    {
+      "url": "https://barbend.com/kettlebell-exercises-for-stronger-bench-press/"
+    }
+  ],
+  "disputed": [
+    "Palms: all three sources have them face each other, one also allows them to face the feet."
+  ],
+  "open": [
+    "At the bottom the kettlebells rest on the outer side of the forearms and go up to 2 mm into them.",
+    "The bench presses up to 4 mm into the hips.",
+    "No source gives an angle between the upper arms and the body.",
+    "No measured (EMG) study of the kettlebell bench press was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,69 @@
+{
+  "id": "decline_barbell_bench_press",
+  "title": "Decline barbell bench press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Lying on a bench that falls towards the head, the feet hooked under a roller. The bar comes down to the lower chest and is pressed up until the arms are straight.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "decline-barbell-bench-press"
+    ]
+  },
+  "view": [
+    50,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/decline-bench"
+    },
+    {
+      "url": "https://legionathletics.com/decline-bench-press"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/decline-barbell-bench-press/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5504579"
+    }
+  ],
+  "disputed": [
+    "Where the bar touches: the middle of the chest, or the lower chest.",
+    "The top: elbows locked, or not locked.",
+    "Whether the decline changes the work of the chest: a study of muscle activity found no clear difference from the flat bench."
+  ],
+  "open": [
+    "The balance check fails because it does not count the bench as support: the weight is 584 mm away from what it counts.",
+    "The bench falls 17 degrees towards the head; the sources say 15 to 30.",
+    "At the top the elbows stay slightly bent, and the hands turn up to 6 degrees off the bar.",
+    "The grip is 66 cm wide; the sources differ.",
+    "Taking the bar from the rack is not shown."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}
