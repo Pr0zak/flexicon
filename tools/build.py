@@ -114,8 +114,10 @@ def main():
             z.writestr(zipfile.ZipInfo(str(p.relative_to(DIST)), (2026, 1, 1, 0, 0, 0)), p.read_bytes(), zipfile.ZIP_DEFLATED)
     subprocess.run([ROOT / "node_modules/.bin/esbuild", "viewer/src/main.js", "--bundle", "--minify", "--format=esm", "--log-level=error", "--outfile=dist/viewer.js", "--legal-comments=none",
                     "--banner:js=/* Flexicon viewer, MIT. Includes three.js, MIT, (c) 2010-2025 three.js authors. */"], cwd=ROOT, check=True)
-    for f in ("index.html", "embed.html"):
+    for f in ("embed.html", "archivo.woff2", "archivo-license.txt"):
         shutil.copy(ROOT / "viewer" / f, DIST / f)
+    page = (ROOT / "viewer/index.html").read_text(); assert page.count("<!--bodymap-->") == 1
+    (DIST / "index.html").write_text(page.replace("<!--bodymap-->", (ROOT / "viewer/bodymap.svg").read_text().split("-->\n", 1)[1].strip()))
     shutil.copy(ROOT / "brand/mark.svg", DIST / "mark.svg")
     print(f"Flexicon {version}: {len(entries)} exercises, {(DIST / 'flexicon-data.zip').stat().st_size // 1024} kB zip")
 

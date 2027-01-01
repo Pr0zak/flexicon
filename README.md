@@ -60,4 +60,4 @@ Making or changing a movement needs the pose tools: [pipeline/README.md](pipelin
 
 ## Licence
 
-Code MIT, data CC BY 4.0. The figure is adapted from [human-muscle-rig](https://github.com/robin38n/human-muscle-rig) by Robin Neubauer, which is made from BodyParts3D. The credit to show is in [NOTICE.md](NOTICE.md).
+Code MIT, data CC BY 4.0. The figure is adapted from [human-muscle-rig](https://github.com/robin38n/human-muscle-rig) by Robin Neubauer, which is made from BodyParts3D. The credit to show is in [NOTICE.md](NOTICE.md). The viewer uses the typeface [Archivo](https://github.com/Omnibus-Type/Archivo) under the SIL Open Font License.

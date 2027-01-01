@@ -53,9 +53,13 @@ function stepNow() {
   muscles(x); for (const [k, b] of [...$("steps").querySelectorAll("button")].entries()) { current(b, k === i, "step"); if (k === i) { const row = $("steps"); if (row.scrollWidth > row.clientWidth) row.scrollTo({ left: b.parentElement.offsetLeft - row.offsetLeft - 12, behavior: "smooth" }); } }
 }
 
+function tags(x) {                         // the equipment and the muscle groups under the name; each one filters the list by itself
+  const tag = (name, value) => { const b = el("button", { type: "button", title: `Show all: ${value}` }, value); b.onclick = () => { for (const k of ["type", "muscle", "bench"]) choose(k, k === name ? value : ""); $("find").value = ""; list(); $("list").scrollTop = 0; if ($("browse").offsetParent) browse(true); }; return b; };
+  $("group").replaceChildren(tag("type", x.group), ...muscleGroups(x).map((m) => tag("muscle", m)));
+}
 function describe(x) {
   shownX = x; feedback(false, true);
-  $("name").textContent = x.title; $("group").textContent = [x.group, ...(x.also_called ?? [])].join(" · "); $("movement").textContent = x.movement; document.title = `${x.title} · Flexicon`;
+  $("name").textContent = x.title; $("also").textContent = x.also_called?.length ? `Also called ${x.also_called.join(", ")}` : ""; tags(x); $("movement").textContent = x.movement; document.title = `${x.title} · Flexicon`;
   muscles(x);
   const review = x.reviews.at(-1), said = { ok: "no fault found", minor: "small fault", wrong: "objection" }, failed = x.checks.failed;
   const facts = [
@@ -134,7 +138,7 @@ async function askSend() {
 // Exercises that are listed but have no figure yet: the page says so in place of the figure
 const slug = (title) => "todo-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
 function absent(p) {
-  $("name").textContent = p.title; $("group").textContent = "Not made yet"; document.title = `${p.title} · Flexicon`;
+  $("name").textContent = p.title; $("also").textContent = ""; $("group").replaceChildren(el("span", {}, "Not made yet")); document.title = `${p.title} · Flexicon`;
   $("movement").textContent = "This exercise has no 3D figure yet. Nothing about it has been checked here and it has no sources.";
   $("roles").replaceChildren(); $("steps").hidden = true;
   const facts = [["3D figure", "Not made yet"], ["Sources", "None yet"], ["Last review", "None"], ["Model checks", "None yet"]];
@@ -162,6 +166,8 @@ async function pick(id) {
   const ends = $("to0")?.parentElement; if (ends && !embed) ends.style.display = on.steps ? "none" : "";
   $("wait")?.remove();
 }
+let browse = () => {};                       // on narrow screens: opens and closes the list over the page
+const choose = (name, value) => { want[name] = value; $("choices").querySelector(`[name=${name}]`).value = value; };
 let madeOnly = false, told, hits = []; const want = { type: "", muscle: "", bench: "", sort: "" };   // hits: what the list shows, in its order; the arrows beside the picker follow it
 function list() {                           // the exercises that fit the words and the choices, made or not, under their headings
   const words = $("find").value.toLowerCase().split(/\s+/).filter(Boolean), said = { ready: "no known faults", faults: "small faults listed", redraw: "needs redrawing" }, chosen = filtered(want);
@@ -178,6 +184,7 @@ function list() {                           // the exercises that fit the words 
   const wanted = $("find").value.trim(), more = el("button", { type: "button", className: "askfor" }, `Ask for “${wanted.slice(0, 60)}”`); more.onclick = () => ask(wanted.slice(0, 80), more);
   $("list").replaceChildren(...(rows.length ? rows : [el("p", { className: "none" }, chosen ? `No exercise matches ${wanted ? `“${wanted}” and ` : ""}these filters.` : `No exercise matches “${wanted}”.`), ...(wanted.length >= 3 && !madeOnly && !chosen ? [more] : [])]));
   for (const s of $("choices").querySelectorAll("select")) s.toggleAttribute("data-set", !!s.value && s.name !== "sort");
+  $("map").toggleAttribute("data-on", !!want.muscle); for (const p of $("map").querySelectorAll("[data-m]")) p.toggleAttribute("data-on", p.dataset.m === want.muscle);
   $("clear").hidden = $("onlymade").hidden = !chosen; $("made").hidden = chosen;   // a filter shows only exercises with a figure, so that button has nothing to add
   $("browse").toggleAttribute("data-set", chosen || !!words.length); $("browse").setAttribute("aria-label", chosen || words.length ? "Search and filter the exercises. The list is narrowed" : "Search and filter the exercises");
 }
@@ -187,7 +194,13 @@ function choices() {                        // the filters, each with how many e
   fill("muscle", "Muscle", MUSCLES.map((x) => [x, x, count((e) => muscleGroups(e).includes(x))]));
   fill("bench", "Bench", [["yes", "With a bench", count((e) => e.equipment.includes("bench"))], ["no", "No bench", count((e) => !e.equipment.includes("bench"))]]);
   fill("sort", "Sort: A to Z", [["type", "Sort: equipment"], ["muscle", "Sort: muscle"]]);
-  $("clear").onclick = () => { for (const k of ["type", "muscle", "bench"]) { want[k] = ""; $("choices").querySelector(`[name=${k}]`).value = ""; } list(); $("choices").querySelector("select").focus(); };
+  $("clear").onclick = () => { for (const k of ["type", "muscle", "bench"]) choose(k, ""); list(); $("choices").querySelector("select").focus(); };
+  const map = $("map"), near = (e) => {     // the muscle under the pointer, or the nearest one: some are only a few pixels wide
+    for (const r of [0, 4, 8, 13]) for (let a = 0; a < (r ? 8 : 1); a++) { const p = document.elementFromPoint(e.clientX + r * Math.cos(a * Math.PI / 4), e.clientY + r * Math.sin(a * Math.PI / 4))?.closest("#map [data-m]"); if (p) return p.dataset.m; }
+    return ""; };
+  const hint = (m) => { for (const p of map.querySelectorAll("[data-m]")) p.toggleAttribute("data-near", p.dataset.m === m); };
+  map.onpointermove = (e) => hint(near(e)); map.onpointerleave = () => hint("");
+  map.onclick = (e) => { const m = near(e); if (m) { choose("muscle", want.muscle === m ? "" : m); list(); $("list").scrollTop = 0; } };
 }
 const fail = (e) => { let w = $("wait"); if (!w) { w = el("div", { id: "wait" }); $("c").after(w); } w.setAttribute("role", "alert"); w.dataset.error = "1"; w.textContent = "The 3D figure could not be shown: " + e.message;
   const again = el("button", { type: "button" }, "Try again"); again.onclick = () => { if (!figure || !catalog) return location.reload(); w.removeAttribute("data-error"); w.setAttribute("role", "status"); w.textContent = "Loading the figure…"; open(wanted); }; w.append(again); };
@@ -223,7 +236,7 @@ function page() {                           // everything the embed does not hav
   $("fbopen").onclick = () => feedback($("feedback").hidden); $("feedback").addEventListener("input", collected); $("fbsend").onclick = feedbackSend;
   for (const ev of ["pointerdown", "focus", "click"]) $("fbgit").addEventListener(ev, collected);   // the moment is read when the link is used
   choices(); $("find").oninput = list; $("made").onclick = () => { madeOnly = !madeOnly; $("made").setAttribute("aria-pressed", madeOnly); list(); }; list();
-  const nav = $("find").closest("nav"), browse = (v) => {      // on narrow screens the search and the list open over the page
+  const nav = $("find").closest("nav"); browse = (v) => {      // on narrow screens the search and the list open over the page
     if (v === nav.hasAttribute("data-open")) return; nav.toggleAttribute("data-open", v); document.body.toggleAttribute("data-browse", v); $("browse").setAttribute("aria-expanded", v);
     if (v) { $("find").focus(); $("list").querySelector("[aria-current]")?.scrollIntoView({ block: "center" }); } else $("browse").focus({ preventScroll: true }); };
   $("browse").onclick = () => browse(!nav.hasAttribute("data-open"));
