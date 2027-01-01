@@ -58,13 +58,14 @@
     "The sources say shoulders, core and legs without naming every muscle; the muscles shown are a reading of those words."
   ],
   "open": [
-    "The toes sink up to 12 mm into the floor in the held plank and as the left foot lands (limit 8).",
+    "The toes sink up to 12 mm into the floor in the held plank and as the left foot lands, and 16 mm on the lighter model (limit 8).",
     "At the start the toes lie about 19 degrees off flat.",
-    "The left knee shifts 5.0 mm as the right foot lifts (limit 5)."
+    "The left knee shifts 5.2 mm as the right foot lifts (limit 5).",
+    "On the lighter model the left foot slides 5.7 mm (limit 5)."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 14,
     "failed": [
       "contact with floor and equipment"

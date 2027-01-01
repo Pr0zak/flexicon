@@ -1,0 +1,79 @@
+{
+  "id": "gate_pose",
+  "title": "Gate pose",
+  "also_called": [
+    "Parighasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Kneeling on the left knee with the right leg straight out to the side, the arms open to the sides. The trunk then bends to the right, the right hand goes down to the shin and the left arm comes over the ear.",
+  "catalogs": {},
+  "view": [
+    0,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique_r",
+      "internal_oblique_r"
+    ],
+    "assists": [],
+    "holds": [
+      "gluteus_maximus",
+      "rectus_abdominis",
+      "transversus_abdominis"
+    ],
+    "stretched": [
+      "external_oblique_l",
+      "internal_oblique_l",
+      "intercostals_l",
+      "pectoralis_major_clavicular_l",
+      "pectoralis_major_sternocostal_l",
+      "biceps_brachii_long_l",
+      "biceps_brachii_short_l",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gastrocnemius_lateral_r",
+      "gastrocnemius_medial_r",
+      "soleus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/gate-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/a-go-to-gate-pose-sequence-for-a-sweet-side-body-stretch/"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/gate-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/gate-pose"
+    },
+    {
+      "url": "https://us.humankinetics.com/blogs/excerpt/gate-pose"
+    }
+  ],
+  "disputed": [
+    "The toes of the straight leg point away from the body, forward, or the same way as the hips, depending on the source. The figure's toes point away.",
+    "One source turns the palm of the upper arm down; the others do not say."
+  ],
+  "open": [
+    "The right hand stays about 3 mm off the shin in the full position, and rests on its upper half; the sources let it slide down to the shin or the ankle."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

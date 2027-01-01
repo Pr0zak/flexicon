@@ -1,0 +1,59 @@
+{
+  "id": "dumbbell_floor_fly",
+  "title": "Dumbbell floor fly",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Lying on the back on the floor, knees bent, feet flat. The arms open from above the chest to the sides, elbows a little bent, until the upper arms are almost on the floor, then close again. The palms face each other at the top.",
+  "catalogs": {},
+  "view": [
+    145,
+    24
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "pectoralis_minor"
+    ],
+    "holds": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/chest/chest-fly/dumbbell-floor-fly/"
+    },
+    {
+      "url": "https://repfitness.com/blogs/training/dumbbell-fly-variations"
+    },
+    {
+      "url": "https://training.fit/?p=1786"
+    }
+  ],
+  "disputed": [
+    "Two sources keep a slight bend in the elbows; one describes straight arms for the floor version.",
+    "One source lets the upper arms or elbows touch the floor, another stops just above it."
+  ],
+  "open": [
+    "At the bottom the upper arms stop 6 mm above the floor.",
+    "No measured (EMG) study is among the sources."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

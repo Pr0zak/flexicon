@@ -1,0 +1,60 @@
+{
+  "id": "alternate_incline_curl",
+  "title": "Alternate incline dumbbell curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting back on a sloped bench with both arms hanging and a dumbbell in each hand. The right forearm rises, palm up, and goes down again, then the left.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Alternate_Incline_Dumbbell_Curl"
+    ]
+  },
+  "view": [
+    45,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "flexor_digitorum_superficialis"
+    ],
+    "holds": []
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/115/dumbbell-alternating-incline-curl"
+    },
+    {
+      "url": "https://www.strengthlog.com/incline-dumbbell-curl/"
+    },
+    {
+      "url": "https://repfitness.com/blogs/training/how-to-do-incline-dumbbell-curls"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737788/"
+    }
+  ],
+  "disputed": [
+    "How steep the bench is: 45 degrees in one source, 45 to 65 in another."
+  ],
+  "open": [
+    "The balance check fails by 11.5 mm because it does not count the backrest as support.",
+    "The elbow moves through 114 degrees, from 160 to 46; the study measured about 134.",
+    "Only one source says which way the palms face; the figure follows it with the palms forward."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

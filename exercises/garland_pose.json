@@ -1,0 +1,77 @@
+{
+  "id": "garland_pose",
+  "title": "Garland pose",
+  "also_called": [
+    "Malasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From standing with the feet apart and turned out, the knees bend until the hips are low between the heels. The palms meet in front of the chest with the elbows inside the knees.",
+  "catalogs": {},
+  "view": [
+    35,
+    10
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [
+      "psoas_major"
+    ],
+    "holds": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "erector_spinae",
+      "quadratus_lumborum",
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "pelvic_floor"
+    ],
+    "stretched": [
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/garland-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/garland-pose/"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/yoga-poses-that-can-stretch-your-hip-muscles"
+    },
+    {
+      "url": "https://jenbellyoga.com/blog/ultimate-guide-how-to-garland-pose-yogi-squat-malasana-anatomy-break-down/"
+    }
+  ],
+  "disputed": [
+    "Foot position differs: together, shoulder-width or about mat-width, with the toes turned out by different amounts. The figure's feet are about 34 cm apart at the heels and turned out about 41 degrees.",
+    "One source has the trunk lean forward between the thighs, another keeps the chest lifted.",
+    "The inner thighs are called both working and stretched. They are listed as steadying here."
+  ],
+  "open": [
+    "The hips stop with the buttocks about 27 cm above the floor; the sources bring them lower, near the floor.",
+    "The elbows come inside the knees but stay about 10 mm clear of the thighs; the sources press them against the knees."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

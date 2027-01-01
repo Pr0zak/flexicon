@@ -1,0 +1,54 @@
+{
+  "id": "reclined_bound_angle",
+  "title": "Reclined bound angle pose",
+  "also_called": [
+    "Supta Baddha Konasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the back with the knees up and the feet together, the knees fall open to the sides until the soles face each other. The arms lie out from the sides with the palms up.",
+  "catalogs": {},
+  "view": [
+    40,
+    35
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [],
+    "stretched": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/reclining-bound-angle-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/reclining-bound-angle-pose/"
+    }
+  ],
+  "disputed": [
+    "One source lies flat on the floor, the other over a rolled blanket with a block under each thigh. The figure lies flat.",
+    "The arms at about 45 degrees from the sides come from one source only."
+  ],
+  "open": [
+    "The feet slide 43 mm on the floor while they roll from flat to sole against sole (limit 5 mm).",
+    "The pose starts from lying with the knees up; one source comes into it from sitting, the other lies back over a support. That step is not drawn."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,87 @@
+{
+  "id": "plow_pose",
+  "title": "Plow pose",
+  "also_called": [
+    "Halasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From lying on the back, the knees draw in, the pelvis rolls up over the shoulders and the legs straighten over the head until the toes touch the floor. The arms stay on the floor behind the back.",
+  "catalogs": {},
+  "view": [
+    75,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "psoas_major"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis"
+    ],
+    "holds": [
+      "quadratus_lumborum",
+      "deltoid_posterior",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "stretched": [
+      "erector_spinae",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_minor",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/plow-pose/?scope=anon"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/plow/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/plough-pose"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/the-mythology-behind-halasana-plow-pose/"
+    }
+  ],
+  "disputed": [
+    "Two sources lay the shoulders on folded blankets with the head lower; the figure lies on the flat floor.",
+    "The arms lie flat with the palms down, or the fingers are interlaced, or the hands hold the back. The figure's palms are down.",
+    "Most of the muscle list comes from one source."
+  ],
+  "open": [
+    "Balance fails: as the toes reach the floor, the centre of mass is 24 mm outside what touches the floor.",
+    "Contact with floor and equipment fails in the light model: the toes sink 8.5 mm into the floor as they land (limit 8 mm).",
+    "In the final position the forearms are 9 mm and the hands 20 mm above the floor.",
+    "The hips stay 22 cm short of being above the shoulders, and the trunk leans about 62 degrees from the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "balance",
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

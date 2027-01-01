@@ -1,0 +1,59 @@
+{
+  "id": "dumbbell_drag_curl",
+  "title": "Dumbbell drag curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing, palms forward. The elbows bend and travel back, so that both dumbbells rise close to the front of the body to the lower chest, then go down the same way.",
+  "catalogs": {},
+  "view": [
+    65,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "brachialis"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "trapezius_lower",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://generationiron.com/dumbbell-drag-curl-exercise-guide/"
+    },
+    {
+      "url": "https://barbend.com/drag-curl/"
+    },
+    {
+      "url": "https://www.strengthlog.com/drag-curl/"
+    },
+    {
+      "url": "https://legionathletics.com/drag-curl"
+    }
+  ],
+  "disputed": [
+    "The top is at about nipple height or slightly below in one source, at the upper chest in another.",
+    "Three of the four sources describe the barbell version; one of them says the same steps apply to dumbbells."
+  ],
+  "open": [
+    "At the top the forearms slope up about 13 degrees; one source describes them as level.",
+    "No measured (EMG) study is among the sources."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

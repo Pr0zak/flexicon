@@ -1,0 +1,64 @@
+{
+  "id": "three_quarter_sit_up",
+  "title": "3/4 sit-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A sit-up with a shortened way down. From lying on the back with the knees bent the trunk comes up until it is upright, lowers only about three quarters of the way, and comes up again before it is lowered to the floor.",
+  "catalogs": {
+    "free-exercise-db": [
+      "3_4_Sit-Up"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/3-4-sit-up-guide/"
+    },
+    {
+      "url": "https://generationiron.com/three-fourth-sit-ups-exercise-guide/"
+    },
+    {
+      "url": "https://loadmuscle.com/exercises/3-4-sit-up"
+    }
+  ],
+  "disputed": [
+    "One source goes all the way up and only three quarters of the way down, as shown; another stops three quarters of the way up; a third gives no range.",
+    "One source holds the feet down under a weight or a pad; the others leave them free, as shown."
+  ],
+  "open": [
+    "As the trunk comes near the floor the weight is for a moment 16 mm outside the support, towards the head; at least 10 mm inside is expected.",
+    "Three quarters of the way down is shown as the trunk 22 degrees above the floor; the sources give no angle.",
+    "Only one shortened repetition is shown before the trunk goes back to the floor.",
+    "Seen from the side the palms cover the temples and part of the face at the top."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

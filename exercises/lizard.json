@@ -57,12 +57,15 @@
     "Back knee down or lifted."
   ],
   "open": [
-    "The left foot dips up to 24 mm into the floor as it lands.",
-    "The left foot turns out by about 1 degree more than the model's limit."
+    "The body presses up to 25 mm into the floor, and 26 mm on the lighter model (limit 8).",
+    "The forearms turn 1.2 degrees and the left thigh bends 0.8 degrees past the model's limit.",
+    "The left foot is measured as sliding 230 mm while it steps forward (limit 5).",
+    "The hands slide about 25 cm along the floor on the way into the pose instead of being lifted and placed.",
+    "The fingers point about 12 degrees inward; they turn by up to 6 degrees while the hands are down."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 12,
     "failed": [
       "joint limits",
@@ -70,14 +73,5 @@
       "feet"
     ]
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "wrong",
-      "answer": "Checked against pictures and measurements and not upheld; see the open points for what remains."
-    }
-  ]
+  "reviews": []
 }

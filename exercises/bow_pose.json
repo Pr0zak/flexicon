@@ -1,0 +1,82 @@
+{
+  "id": "bow_pose",
+  "title": "Bow pose",
+  "also_called": [
+    "Dhanurasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Face down, the knees bend and the hands take the ankles. The chest and the thighs then lift off the floor.",
+  "catalogs": {},
+  "view": [
+    80,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae",
+      "quadratus_lumborum",
+      "gluteus_maximus",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus"
+    ],
+    "holds": [
+      "deltoid_posterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "rhomboids",
+      "trapezius_lower",
+      "tibialis_anterior",
+      "fibularis_longus",
+      "fibularis_brevis"
+    ],
+    "stretched": [
+      "rectus_femoris",
+      "psoas_major",
+      "iliacus",
+      "rectus_abdominis",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/bow-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/how-to-do-bow-pose-dhanurasana/"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/dhanurasana-arjunas-bow"
+    }
+  ],
+  "disputed": [
+    "The hands hold the outer ankles in one source, and the insides of the feet or the ankles in another. The figure holds the outer ankles.",
+    "The front of the thigh is called both working and stretched. Its two-joint part is listed as stretched here and the other three as working.",
+    "The thighs lift fully or stay down in a milder version."
+  ],
+  "open": [
+    "While the knees bend, the weight is 0.1 mm outside what the model rests on, towards the feet (it should be 10 mm inside).",
+    "The fingertips press up to 7 mm into the ankles until the chest is up; in the full position they only touch."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

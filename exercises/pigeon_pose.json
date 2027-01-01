@@ -52,11 +52,12 @@
     "The hips stay about 6 cm above the floor with no support drawn; the sources put a folded blanket or block there.",
     "One small inner-thigh muscle of the front leg is squeezed to 0.25 of its volume (limit 0.3).",
     "Part of the body presses 10 mm into the floor on the lighter model (limit 8).",
-    "The step into the pose is not drawn: the clip starts with the legs in place."
+    "The step into the pose is not drawn: the clip starts with the legs in place.",
+    "The fingers point inward, 32 degrees on the right hand and 12 degrees on the left; pointing them straight ahead failed more checks."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 15,
     "failed": [
       "deformation",

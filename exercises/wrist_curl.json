@@ -1,0 +1,56 @@
+{
+  "id": "wrist_curl",
+  "title": "Seated dumbbell wrist curl, palms up",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting at the end of a bench, forearms on the thighs, palms up, hands past the knees. Only the wrists bend: the dumbbells go from below the wrists to as high as the wrists allow.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_Dumbbell_Palms-Up_Wrist_Curl"
+    ]
+  },
+  "view": [
+    60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis"
+    ],
+    "holds": [
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/wrist-curl-variations"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-wrist-curl/"
+    },
+    {
+      "url": "https://puregym.com/exercises/arms-and-shoulders/forearm-and-grip-exercises/wrist-curls"
+    }
+  ],
+  "disputed": [
+    "Two sources let the dumbbell roll out to the fingers at the bottom; the figure keeps a closed grip."
+  ],
+  "open": [
+    "The sources do not give wrist angles; the figure goes from 52 degrees bent back to 58 degrees curled.",
+    "No measured (EMG) study is among the sources."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

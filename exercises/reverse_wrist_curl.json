@@ -1,0 +1,69 @@
+{
+  "id": "reverse_wrist_curl",
+  "title": "Seated dumbbell wrist curl, palms down",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting at the end of a bench, forearms on the thighs, palms down, hands past the knees. Only the wrists bend: the backs of the hands rise from hanging to as high as the wrists allow.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_Dumbbell_Palms-Down_Wrist_Curl"
+    ]
+  },
+  "view": [
+    60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris"
+    ],
+    "assists": [
+      "extensor_digitorum",
+      "thumb_extensors"
+    ],
+    "holds": [
+      "brachioradialis",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "palmaris_longus",
+      "pronator_teres"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/wrist-curl-variations"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-wrist-extension"
+    },
+    {
+      "url": "https://fitnessvolt.com/exercises/dumbbell-reverse-wrist-curl/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/forearm-and-grip-exercises/wrist-extensions/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/29/wrist-curl-extension/"
+    }
+  ],
+  "disputed": [
+    "One source starts and ends with straight wrists; the others go from bent down to bent up.",
+    "Two sources kneel at a bench with the forearms on it; the others sit."
+  ],
+  "open": [
+    "The sources do not give wrist angles; the figure goes from 42 degrees bent down to 52 degrees bent up.",
+    "No measured (EMG) study is among the sources."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

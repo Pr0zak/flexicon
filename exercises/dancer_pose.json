@@ -1,0 +1,90 @@
+{
+  "id": "dancer_pose",
+  "title": "Dancer pose",
+  "also_called": [
+    "Natarajasana",
+    "Lord of the dance pose"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing on the right leg, the left hand takes the inside of the left foot behind the body. The left leg then lifts back and up while the right arm reaches forward and up.",
+  "catalogs": {},
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_l",
+      "biceps_femoris_long_l",
+      "biceps_femoris_short_l",
+      "semitendinosus_l",
+      "semimembranosus_l",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l",
+      "erector_spinae",
+      "quadratus_lumborum"
+    ],
+    "assists": [
+      "adductor_magnus_l"
+    ],
+    "holds": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r",
+      "gluteus_medius_r",
+      "tensor_fasciae_latae_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r",
+      "triceps_long_l",
+      "triceps_lateral_l",
+      "triceps_medial_l",
+      "deltoid_posterior_l",
+      "infraspinatus_l",
+      "teres_minor_l"
+    ],
+    "stretched": [
+      "rectus_femoris_l",
+      "psoas_major_l",
+      "iliacus_l",
+      "rectus_abdominis",
+      "pectoralis_major_clavicular_l",
+      "pectoralis_major_sternocostal_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/lord-of-the-dance-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/lord-of-the-dance-pose/"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/king-dancer"
+    }
+  ],
+  "disputed": [
+    "The full version holds the foot with both hands overhead. The figure uses one hand.",
+    "The trunk stays upright in some versions and tips forward in another.",
+    "The free arm points forward in some sources and straight up in one."
+  ],
+  "open": [
+    "The left foot slides 8 mm as it leaves the floor (limit 5 mm).",
+    "The thumb of the holding hand presses up to 5 mm into the foot in the full position."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

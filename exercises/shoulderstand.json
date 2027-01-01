@@ -1,0 +1,69 @@
+{
+  "id": "shoulderstand",
+  "title": "Shoulderstand",
+  "also_called": [
+    "Salamba Sarvangasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From lying on the back, the knees draw in and the pelvis rolls up. The hands support the back and the legs straighten upward.",
+  "catalogs": {},
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "holds": [
+      "rhomboids",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "gluteus_maximus"
+    ],
+    "stretched": []
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/supported-shoulderstand/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/supported-shoulderstand-pose/"
+    },
+    {
+      "url": "https://www.yogajournal.com/poses/shoulder-support?scope=anon"
+    },
+    {
+      "url": "https://getfitcraft.com/exercises/shoulder-stand-pose"
+    }
+  ],
+  "disputed": [
+    "One source turns the inner thighs slightly in; another turns them away from each other.",
+    "The instructions put folded blankets under the shoulders; the figure lies on the flat floor."
+  ],
+  "open": [
+    "Balance fails: while the hips roll up, just before the hands reach the back, the centre of mass is 65 mm outside what touches the floor.",
+    "The palms stop 19 mm short of the back.",
+    "The elbows are wider than the shoulders: 53 cm between the elbow joints, 34 cm between the shoulder joints.",
+    "The trunk leans about 66 degrees from the floor instead of standing upright, and the hips stay 19 cm short of being above the shoulders.",
+    "The upper back is 27 mm above the floor in the final position; the weight is on the upper arms and the back of the head."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -258,6 +258,7 @@ def add(g):
     for x in "rl": G["thread_up"]["points"]["flat_palm_" + x] = [None, .010, None]
     for n in ("thread_half", "thread"): G[n]["points"]["flat_palm_l"] = [None, .006, None]
     del G["thread_lift"]["points"]["flat_palm_l"]; G["thread_lift"]["like"][1].append("flat_palm_l")
+    for n in ("thread_up", "thread_lift", "thread_half", "thread"): G[n]["bone"] = {"hand_l>middle_01_l": [.07, .06, 1]}  # the fingers forward: the hand does not turn on the floor
     clip("thread_the_needle", [(0, "thread_up"), (.4, "thread_up"), (1.1, "thread_lift", 1), (2.0, "thread_half", 1), (3.0, "thread"), (5.5, "thread")], 4.2)
     # lizard: a deep lunge, both hands inside the front foot
     pose("lizard", None, {**FLAT, "root": {"flexion": 62}, "spine": {"flexion": 4}, "neck": {"flexion": -14}, "thigh_l": {"flexion": 138, "abduction": 26, "rotation": 10}, "shin_l": {"flexion": 84}, "foot_l": {"dorsiflexion": 6}, "thigh_r": {"flexion": 14}, "shin_r": {"flexion": 40}, "foot_r": {"dorsiflexion": -55}, "toes_r": {"extension": -25}, "upper_arm": {"flexion": 62, "rotation": -30}, "forearm": {"flexion": 10}, "radius": {"supination": -135}, "hand": {"flexion": -80}}, hold={"heel_l": fl, "ball_l": fl, "knee_r": fl, "instep_r": fl, "flat_palm": fl}, reach=["upper_arm", "thigh_l"])
@@ -269,6 +270,8 @@ def add(g):
     L = P["lizard"]["angles"]
     pose("lizard_land", None, S({**L, "root": {"flexion": 61}, "thigh_r": {"flexion": 20, "abduction": -5}, "shin_r": {"flexion": 48}, "thigh_l": {"flexion": 150, "abduction": 31, "rotation": 30}, "shin_l": {"flexion": 98, "rotation": 30}, "foot_l": {"dorsiflexion": 15, "inversion": -15}}), hold=BACKLEG); G["lizard_land"] = {**G["lizard"], "faces": PALMS, "points": {**G["lizard"]["points"], "heel_l": [None, .12, -.12], "ball_l": [.31, .12, None]}, "within": {}, "palms": 30, "free": {**G["lizard"]["free"], "spine": ["flexion"]}}
     q = G["lizard_step"]; G["lizard_step"] = {**q, "free": {**q["free"], **ONE("l")}, "points": {**q["points"], "heel_l": [None, .16, None], "ball_l": [.27, .13, None]}}
+    for n in ("lizard_up", "lizard_step", "lizard_land", "lizard"): G[n] = {**G[n], "bone": {"hand_r>middle_01_r": [0.21, 0.06, 0.98], "hand_l>middle_01_l": [-0.21, 0.06, 0.98]}}  # the fingers forward: the hands do not turn on the floor
+    G["lizard_land"]["points"] |= {"flat_palm_l": [.09, .02, .10], "flat_palm_r": [-.17, .02, .08]}; G["lizard_land"]["palms"] = 60
     clip("lizard", [(0, "lizard_up"), (.4, "lizard_up"), (1.3, "lizard_step", 1), (2.2, "lizard_land", 1), (2.8, "lizard"), (5.5, "lizard")], 4)
     # pigeon: the front shin across, the back leg long
     # butt lift: the bridge, up and down

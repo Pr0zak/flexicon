@@ -1,4 +1,5 @@
 """Yoga on the floor: puppy, dolphin, four-limbed staff, camel and side plank."""
+from math import cos, radians, sin
 
 def add(L):
     P, C, G, M, SETUPS = (L[k] for k in ("P", "C", "G", "M", "SETUPS"))
@@ -26,21 +27,27 @@ def add(L):
         pose(n, None, {**FLAT, "root": {"flexion": root}, "neck": {"flexion": -4}, "upper_arm": {"flexion": arm, "abduction": 0, "rotation": -4}, "forearm": {"flexion": bend}, "radius": {"supination": -160}, "hand": {"flexion": -4},
              "thigh": {"flexion": thigh, "abduction": 3, "rotation": turn}, "shin": {"flexion": shin}, "foot": {"dorsiflexion": foot, "inversion": 8}, "toes": {"extension": toes}}, hold=hold)
         G[n] = {"free": {**ARM1, "root": ["flexion"], "thigh": ["flexion", "abduction", "rotation"], "shin": ["flexion"], "foot": ["dorsiflexion", "inversion"], "toes": ["extension"]}, "spread": .05, "palms": 20, "soles": 30 if heel else 12, "faces": {**PALMS, "toes_r": UP, "toes_l": UP}, "bones": 60, "bone": {f"forearm_{x}>hand_{x}": [0, -.02, 1] for x in "rl"},
-                "within": {"root": 10, "thigh": 15, "shin": 15, "foot": 12, "toes": 20}, "points": {**side("forearm", .17, .002, 0), **side("flat_palm", None, .006, None), **side("ball", .13, 0, -.925), **side("knee", .10 if not heel else .085, knee, None), **(side("heel", None, heel, None) if heel else {})}}
+                "within": {"root": 10, "thigh": 15, "shin": 15, "foot": 12, "toes": 20}, "points": {**side("forearm", .17, .002, 0), **side("flat_palm", None, .006, None), **side("ball", .13, 0, -.925), **side("knee", None if heel else .10, knee, None), **side("heel", .082, heel, None), **side("tip", .135, None, None)}, "spots": {f"tip_{x}": [f"toes_{x}", [0, -.012, .06]] for x in "rl"}}  # the heel behind the ball, the toes forward: the feet do not turn
     dolphin("dolphin_low", 108, 108, 90, 112, 95, 30, 70, 12, knee=-.006, hold={**FORE, "knee": fl})
+    def tucked(n):  # the shin turns in, so that the heel stays behind the ball of the foot
+        P[n]["angles"] |= {"shin": {"flexion": P[n]["angles"]["shin"]["flexion"], "rotation": -20}, "foot": {"dorsiflexion": 32, "inversion": 18}}; q = G[n]
+        q["free"]["shin"] = ["flexion", "rotation"]; q["within"] |= {"shin": 20, "foot": 25, "toes": 30}; q |= {"floor": .5, "limits": 1, "margin": 3, "soles": 24}
+    tucked("dolphin_low")
     P["dolphin_leave"] = {**P["dolphin_low"], "hold": FORE}; G["dolphin_leave"] = G["dolphin_low"]
-    dolphin("dolphin_lift", 118, 122, 88, 118, 76, 22, 48, 8); dolphin("dolphin_mid", 130, 138, 84, 115, 34, 12, 36, 0, heel=.10); dolphin("dolphin_q3", 138, 148, 80, 107, 12, 12, 26, -8, heel=.075); dolphin("dolphin_top", 144, 156, 78, 101, 3, 12, 20, -8, heel=.05)
+    dolphin("dolphin_lift", 118, 122, 88, 118, 76, 22, 48, 8); dolphin("dolphin_mid", 130, 138, 84, 115, 34, 12, 36, 0, heel=.10); tucked("dolphin_lift"); dolphin("dolphin_q3", 138, 148, 80, 107, 12, 12, 26, -8, heel=.075); dolphin("dolphin_top", 144, 156, 78, 101, 3, 12, 20, -8, heel=.05)
+    for n in ("dolphin_mid", "dolphin_q3", "dolphin_top"): G[n] |= {"limits": 1, "margin": 3}
     clip("dolphin_pose", [(0, "dolphin_low"), (.6, "dolphin_leave"), (1.4, "dolphin_lift", 1), (2.2, "dolphin_mid", 1), (2.9, "dolphin_q3", 1), (3.7, "dolphin_top"), (5.8, "dolphin_top")], 4.8)
 
     # ---- four-limbed staff: from the plank the elbows bend back along the ribs until the upper arms are level; the feet roll forward over the toes
+    ahead = lambda deg, *xs: {f"hand_{x}>middle_01_{x}": [(-1 if x == "r" else 1) * sin(radians(deg)), .06, cos(radians(deg))] for x in xs or "rl"}  # the fingers of a planted hand point forward, this many degrees outward: without it the hand turns on the floor
     ON = {"flat_palm": fl, "ball": fl}
     def staff(n, root, arm, bend, foot, abd, **goal):
         pose(n, None, {**P["plank_top"]["angles"], "root": {"flexion": root}, "neck": {"flexion": -5}, "upper_arm": {"flexion": arm, "abduction": abd, "rotation": -20}, "forearm": {"flexion": bend}, "radius": {"supination": -145}, "hand": {"flexion": -88}, "thigh": {"flexion": 0, "abduction": 3, "rotation": -20}, "shin": {"flexion": 2}, "foot": {"dorsiflexion": foot}, "toes": {"extension": 60}}, hold=ON)
-        G[n] = {"free": {**ARM1, "root": ["flexion"], "thigh": ["abduction"], "foot": ["dorsiflexion"], "toes": ["extension"]}, "spread": .05, "palms": 20, "soles": 20, "faces": {**PALMS, "toes_r": UP, "toes_l": UP}, "within": {"root": 8, "toes": 18, "forearm": 25}, "bones": 60, **({} if n == "chaturanga_low" else {"like": ["chaturanga_low", ["ball_r", "ball_l"]]}),
+        G[n] = {"free": {**ARMS, "root": ["flexion"], "thigh": ["abduction"], "foot": ["dorsiflexion"], "toes": ["extension"]}, "spread": .05, "palms": 20, "soles": 20, "faces": {**PALMS, "toes_r": UP, "toes_l": UP}, "within": {"root": 8, "toes": 18, "forearm": 25}, "bones": 60, "bone": ahead(5), "limits": 1, "margin": 3, **({} if n == "chaturanga_low" else {"like": ["chaturanga_low", ["ball_r", "ball_l"]]}),
                 "points": {**side("flat_palm", .20, .004, 0), **(side("ball", .13, 0, None) if n == "chaturanga_low" else {})}, **goal}
     staff("chaturanga_top", 71, 70, 2, 14, -2); G["chaturanga_top"]["within"]["forearm"] = 4
     staff("chaturanga_q1", 75, 48, 30, 18, 6); staff("chaturanga_mid", 78, 30, 54, 22, 12); staff("chaturanga_q3", 81, 12, 74, 25, 15)
-    staff("chaturanga_low", 84, -6, 92, 28, 16, bone={**{f"upper_arm_{x}>forearm_{x}": [m * .26, 0, -1] for x, m in (("r", -1), ("l", 1))}, **{f"forearm_{x}>hand_{x}": [0, -1, .05] for x in "rl"}})
+    staff("chaturanga_low", 84, -6, 92, 28, 16, bone={**{f"upper_arm_{x}>forearm_{x}": [m * .26, 0, -1] for x, m in (("r", -1), ("l", 1))}, **{f"forearm_{x}>hand_{x}": [0, -1, .05] for x in "rl"}, **ahead(5)})
     clip("chaturanga", [(0, "chaturanga_top"), (.6, "chaturanga_top"), (1.2, "chaturanga_q1", 1), (1.7, "chaturanga_mid", 1), (2.2, "chaturanga_q3", 1), (2.9, "chaturanga_low"), (4.7, "chaturanga_low")], 3.8)
 
     # ---- camel: kneeling upright, the hands go to the back of the pelvis, the chest lifts and the back bends, then the hands reach for the heels
@@ -65,7 +72,7 @@ def add(L):
         pose(n, None, {**FLAT, "root": {"side_bend": tilt - hip}, "pelvis": {"side_bend": hip}, **{f"spine_0{i + 1}": {"side_bend": v * bend} for i, v in enumerate((.1, .2, .25, .25, .2))}, "thigh_r": {"flexion": 2, "abduction": -hip}, "thigh_l": {"flexion": 2, "abduction": hip - 4}, "shin": {"flexion": 2}, "foot": {"dorsiflexion": 0},
              "upper_arm_r": {"flexion": 4, "abduction": out}, "forearm_r": {"flexion": 2}, "radius_r": {"supination": -55}, "hand_r": {"flexion": -90}, **arm_l}, hold=EDGE)
         G[n] = {"free": {**{f"{k}_r": v for k, v in ARM1.items()}, "root": ["flexion", "side_bend"], "scapula_r": ["elevation"], "foot_r": ["inversion"]}, "soles": 50, "spread": .05, "palms": 20, "bones": 60, **({} if n == "vasi_top" else {"like": ["vasi_top", ["flat_palm_r"]]}), "faces": {"palm_face": DOWN, "sole_r": [-.9, .44, 0]}, "within": {"root": 5, "foot_r": 25, "forearm_r": 3, "hand_r": 14, "upper_arm_r": 25, "scapula_r": 6, "radius_r": 15},
-                "points": {**({"flat_palm_r": [None, .016, -.065]} if n == "vasi_top" else {}), "foot_edge_r": [0, 0, 0]}, "bone": {"upper_arm_r>hand_r": [0, -1, 0]}, "com": [None, -.03], **goal}
+                "points": {**({"flat_palm_r": [None, .016, -.065]} if n == "vasi_top" else {}), "foot_edge_r": [0, 0, 0]}, "bone": {"upper_arm_r>hand_r": [0, -1, 0], "hand_r>middle_01_r": [-.83, .06, -.56]}, "com": [None, -.03], **goal}
     LARM = lambda f, a, r=0, b=4, s=-85: {"upper_arm_l": {"flexion": f, "abduction": a, "rotation": r}, "forearm_l": {"flexion": b}, "radius_l": {"supination": s}, "hand_l": {"flexion": 0}}
     vasi("vasi_low", -69, 25, 10, LARM(4, 8), 38); vasi("vasi_mid", -68, 13, 5, LARM(8, 45), 46); vasi("vasi_high", -66, 2, 0, LARM(6, 85)); vasi("vasi_top", -66, 0, 0, LARM(4, 113))
     clip("side_plank", [(0, "vasi_low"), (.6, "vasi_low"), (1.5, "vasi_mid", 1), (2.3, "vasi_high", 1), (3.1, "vasi_top"), (5.2, "vasi_top")], 4.2)

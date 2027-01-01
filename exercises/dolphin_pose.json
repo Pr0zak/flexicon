@@ -56,13 +56,13 @@
     "One source allows the forehead to rest on the floor; the others keep the head off the floor."
   ],
   "open": [
-    "The tucked toes press 25 mm into the floor at the start (limit 15).",
-    "The balls of the feet move 7 mm while the hips rise (limit 5).",
-    "At the start the heels point inward instead of straight back."
+    "The right knee is 5.0 mm off the floor for a moment as it leaves the floor (limit 5).",
+    "On the lighter model a part of the body presses 9 mm into the floor (limit 8).",
+    "The feet turn by 8 degrees while the hips rise."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 15,
     "failed": [
       "contact with floor and equipment"

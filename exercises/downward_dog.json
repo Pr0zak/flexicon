@@ -49,11 +49,11 @@
   ],
   "open": [
     "At the start the toes lie about 16 degrees off flat.",
-    "The shoulders do not open into a fully straight line, and the heels stay 35 mm above the floor."
+    "The shoulders do not open into a fully straight line, and the heels stay 36 mm above the floor."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 17,
     "failed": []
   },

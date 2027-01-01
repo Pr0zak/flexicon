@@ -1,0 +1,73 @@
+{
+  "id": "fish_pose",
+  "title": "Fish pose",
+  "also_called": [
+    "Matsyasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From lying on the back with straight legs, the elbows press down and the chest lifts and arches until the crown of the head touches the floor.",
+  "catalogs": {},
+  "view": [
+    75,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae"
+    ],
+    "assists": [
+      "splenius",
+      "semispinalis_capitis",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "holds": [],
+    "stretched": [
+      "psoas_major",
+      "intercostals",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "sternocleidomastoid",
+      "scalenes"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/fish-pose/?scope=anon"
+    },
+    {
+      "url": "https://www.healthline.com/healthy/fish-pose"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/fish-pose/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/fish-pose"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/fish/"
+    }
+  ],
+  "disputed": [
+    "Three sources put the hands under the buttocks or thighs; two prop the body on the forearms. The figure rests on the forearms with the hands beside the hips.",
+    "Four sources let the head touch the floor with little weight; one keeps the neck straight and the head off the floor."
+  ],
+  "open": [
+    "The top of the head ends 4 mm above the floor instead of resting lightly on it.",
+    "The palms turn 28 degrees on the floor while the chest lifts and lowers; they should stay still."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

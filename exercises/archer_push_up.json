@@ -1,0 +1,87 @@
+{
+  "id": "archer_push_up",
+  "title": "Archer push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A push-up with the hands wide apart. The chest goes down towards one hand while the other arm stays straight out to the side, then up and down towards the other hand.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "archer-push-up"
+    ]
+  },
+  "view": [
+    25,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "deltoid_lateral",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis",
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/archer-push-up"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/chest/press-up/archer-push-ups/"
+    },
+    {
+      "url": "https://www.freeletics.com/en/blog/posts/freeletics-exercises-archer-pushups/"
+    },
+    {
+      "url": "https://fitnessvolt.com/archer-pushup/"
+    }
+  ],
+  "disputed": [
+    "The hands are slightly wider than the shoulders in two sources and about one and a half shoulder widths apart in another.",
+    "The straight arm stays straight in one source and keeps a slight bend in another."
+  ],
+  "open": [
+    "The hands are 88 cm apart, wider than the sources say; closer together the straight arm would not fit beside the lowered chest.",
+    "The hands move up to 6 mm on the floor; 5 mm is allowed.",
+    "The hands turn on the floor: each up to 16 degrees while the chest goes down to one side, 31 degrees over the whole movement.",
+    "The chest stops about 8 cm above the floor and does not touch the hand.",
+    "The fingers point about 40 degrees outward; only one source turns them, and only slightly."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

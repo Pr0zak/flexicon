@@ -1,0 +1,107 @@
+{
+  "id": "crow_pose",
+  "title": "Crow pose",
+  "also_called": [
+    "Kakasana",
+    "Bakasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From a squat with the hands on the floor, the knees are set on the backs of the upper arms. The weight moves forward over the hands until both feet lift, with the elbows bent.",
+  "catalogs": {},
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "serratus_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "iliacus",
+      "psoas_major",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "gluteus_minimus",
+      "gluteus_medius",
+      "gluteus_maximus",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "pronator_teres",
+      "pronator_quadratus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "palmaris_longus",
+      "tibialis_anterior",
+      "fibularis_longus",
+      "fibularis_brevis",
+      "pelvic_floor"
+    ],
+    "stretched": [
+      "rhomboids",
+      "trapezius_middle",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/crane-pose/?scope=anon"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/crow-pose-kakasana-and-crane-pose-bakasana/"
+    },
+    {
+      "url": "https://yogainternational.com/article/view/so-whats-the-difference-between-crow-and-crane/"
+    },
+    {
+      "url": "https://yogauonline.com/pose-library/yoga-pose-primer-balancing-effort-and-ease-with-bakasana/"
+    },
+    {
+      "url": "https://yogauonline.com/pose-library/crane-pose-and-anatomy-target-the-right-muscles-for-strength-and-stability/"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/crow-pose"
+    }
+  ],
+  "disputed": [
+    "Several sources use the name Bakasana for this pose with bent elbows; two keep it for the version with straight arms, crane pose.",
+    "The knees rest on the backs of the upper arms, on their outer sides or in the armpits, depending on the source.",
+    "The gluteal muscles are called both working and stretched. The role of the chest muscles and the serratus anterior is stated unclearly."
+  ],
+  "open": [
+    "Contact with floor and equipment fails: as the knees come onto the arms, the toes sink 8.2 mm into the floor (limit 8 mm), 8.8 mm in the light model.",
+    "In the final position the palms are pressed 7.9 mm into the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

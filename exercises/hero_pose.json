@@ -1,0 +1,60 @@
+{
+  "id": "hero_pose",
+  "title": "Hero pose",
+  "also_called": [
+    "Virasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From kneeling tall with the knees together and the feet apart, the hips sink between the feet until the trunk is upright over them. The hands rest on the thighs.",
+  "catalogs": {},
+  "view": [
+    40,
+    12
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [],
+    "stretched": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/hero-pose/?scope=anon"
+    },
+    {
+      "url": "https://www.yogajournal.com/practice/virasana-pose-explainer/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/hero-pose"
+    },
+    {
+      "url": "https://www.yogaeasy.com/artikel/hero-pose"
+    },
+    {
+      "url": "https://www.yogabasics.com/asana/hero/"
+    }
+  ],
+  "disputed": [
+    "The knees touch in one source, are about 2 to 3 cm apart in another and hip-width apart in a third.",
+    "One source points the toes straight back, one angles the big toes slightly in.",
+    "One source sits back onto the heels; the others sit between the feet."
+  ],
+  "open": [
+    "The seat stays 72 mm above the floor between the heels, and no block or cushion is drawn under it: the model's knees are at the end of their range (160 degrees)."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

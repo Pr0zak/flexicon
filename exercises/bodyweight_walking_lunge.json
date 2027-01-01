@@ -1,0 +1,88 @@
+{
+  "id": "bodyweight_walking_lunge",
+  "title": "Walking lunge",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Two lunges moving forward. The right foot steps ahead and both knees bend until the rear knee is near the floor; on the way up the left leg comes straight through into the next step.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Bodyweight_Walking_Lunge"
+    ],
+    "talktofit-3d-exercises": [
+      "walking-lunge"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "iliacus",
+      "psoas_major",
+      "sartorius",
+      "tensor_fasciae_latae"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "erector_spinae",
+      "deep_spinal_muscles"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/legs/quad-exercises/lunges/walking-lunges/"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/how-to-do-walking-lunge"
+    },
+    {
+      "url": "https://www.healthline.com/health/fitness-exercise/lunges-muscles-worked"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8136561/"
+    }
+  ],
+  "disputed": [
+    "The trunk is upright in one source, upright or leaning slightly back in another.",
+    "The feet start at hip width, at shoulder width or together, depending on the source.",
+    "The hands are at the sides, on the hips or behind the head."
+  ],
+  "open": [
+    "The figure ends 1.76 m ahead of where it began. When the clip repeats, it jumps back to the start; it does not walk back.",
+    "The balance check fails by 321 mm: before the front foot lands, the weight is already ahead of the rear foot, as in any large step.",
+    "The feet check fails by 52 mm: the rear foot is close to the floor as it begins to swing forward.",
+    "At the bottom the front knee is at 98 degrees and the rear knee at 81 degrees; the rear knee stops about 8 cm above the floor.",
+    "After each lunge the figure passes through a tall stance on one foot without a stop; one source brings the feet together between the steps."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

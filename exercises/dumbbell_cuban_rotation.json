@@ -1,0 +1,63 @@
+{
+  "id": "dumbbell_cuban_rotation",
+  "title": "Dumbbell Cuban rotation",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing, leaning slightly forward. The right upper arm is level, out to the side, with the elbow bent 90 degrees. The forearm turns from hanging down to sloping up, until the dumbbell is level with the head, while the upper arm stays where it is.",
+  "catalogs": {},
+  "view": [
+    200,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "teres_minor_r",
+      "infraspinatus_r"
+    ],
+    "assists": [
+      "supraspinatus_r",
+      "deltoid_posterior_r"
+    ],
+    "holds": [
+      "deltoid_lateral_r",
+      "deltoid_anterior_r",
+      "subscapularis_r",
+      "trapezius_upper_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r",
+      "rhomboids_r",
+      "serratus_anterior_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-cuban-rotation"
+    },
+    {
+      "url": "https://fitnessvolt.com/24528/dumbbell-cuban-rotation"
+    },
+    {
+      "url": "https://www.strengthlog.com/cuban-press/"
+    },
+    {
+      "url": "https://www.coachweb.com/exercises/shoulder-exercises/208/cuban-press"
+    }
+  ],
+  "disputed": [
+    "Two sources lean slightly forward; the two that describe it as part of the Cuban press stand upright.",
+    "One arm at a time or both together."
+  ],
+  "open": [
+    "The sources do not give the angle of the forearm at the top; in the figure it ends about 50 degrees above level.",
+    "No measured (EMG) study is among the sources."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -51,11 +51,12 @@
     "No source names the infraspinatus or says which side stretches most."
   ],
   "open": [
-    "Only one side is shown."
+    "Only one side is shown.",
+    "The right hand turns about 6 degrees as it is put back on the floor."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 17,
     "failed": []
   },

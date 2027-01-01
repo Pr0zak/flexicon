@@ -1,0 +1,80 @@
+{
+  "id": "lateral_lunge",
+  "title": "Lateral lunge",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From standing, the right foot takes a wide step to the side, the hips go back and the right knee bends while the left leg stays straight. The right leg pushes back to standing, then the left side does the same.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bodyweight-alternating-lateral-lunge"
+    ]
+  },
+  "view": [
+    15,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "gluteus_medius",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/50/side-lunge/"
+    },
+    {
+      "url": "https://onepeloton.com/blog/lateral-lunge"
+    },
+    {
+      "url": "https://www.nike.com/a/the-perfect-lateral-lunge"
+    }
+  ],
+  "disputed": [
+    "How far the trunk leans: one source keeps the chest up without leaning forward, two let the trunk tip at the hips.",
+    "Where the hands go: wherever they help the balance, at the sides, or clasped in front of the chest."
+  ],
+  "open": [
+    "The feet check fails: the straight leg slopes, so its knee is 209 mm inside the foot (the limit is 100 mm).",
+    "The balance check fails by 205 mm: just before the stepping foot lands, the weight is already outside the standing foot.",
+    "The bent knee stops at an inside angle of 117 degrees and the thigh about 35 degrees short of level; no source gives a depth.",
+    "At the bottom the bent knee is 6 cm inside the heel.",
+    "The trunk leans 44 degrees forward at the bottom; the sources allow a slight lean.",
+    "The stepping foot is turned out about 12 degrees; the sources keep both feet pointing forward.",
+    "No measured (EMG) study of the lateral lunge was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

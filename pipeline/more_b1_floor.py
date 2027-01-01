@@ -1,4 +1,5 @@
 """Bodyweight work on the floor: bird dog, fire hydrant, hollow hold, diamond and knee push-up, lying leg raise."""
+from math import cos, radians, sin
 
 def add(L):
     P, C, G = (L[k] for k in ("P", "C", "G"))
@@ -9,11 +10,12 @@ def add(L):
     ONE = lambda d, *xs: {f"{k}_{x}": v for k, v in d.items() for x in xs}
     LEG = {"thigh": ["flexion", "abduction", "rotation"], "shin": ["flexion", "rotation"], "foot": ["dorsiflexion", "inversion"], "toes": ["extension"]}
     ROOT = {"root": ["flexion"]}
+    ahead = lambda deg, *xs: {f"hand_{x}>middle_01_{x}": [(-1 if x == "r" else 1) * sin(radians(deg)), .06, cos(radians(deg))] for x in xs or "rl"}  # the fingers of a planted hand point forward, this many degrees outward: without it the hand turns on the floor
 
     # ---- on hands and knees: the start of the bird dog and the fire hydrant
     def table(n, hold):
         pose(n, None, ALL4, hold=hold)
-        G[n] = {"free": {**ARMS, **LEG, **ROOT}, "spread": .06, "palms": 25, "faces": PALMS, "spots": TOETOPS, "floor": .5, "limits": .5, "sink": 4, "even": True, "bones": 40, "bone": {"thigh_r>shin_r": DOWN, "thigh_l>shin_l": DOWN, "upper_arm_r>hand_r": DOWN, "upper_arm_l>hand_l": DOWN},
+        G[n] = {"free": {**ARMS, **LEG, **ROOT}, "spread": .06, "palms": 25, "faces": PALMS, "spots": TOETOPS, "floor": .5, "limits": .5, "sink": 4, "even": True, "bones": 40, "bone": {"thigh_r>shin_r": DOWN, "thigh_l>shin_l": DOWN, "upper_arm_r>hand_r": DOWN, "upper_arm_l>hand_l": DOWN, **ahead(5)},
                 "within": {"root": 6, "forearm": 4, "foot": 15}, "points": {**side("knee", .10, -.002, 0), **side("toetop", .10, .003, None), **side("flat_palm", .18, .005, None)}}
     def fours(n, start, hold, legs, arms, moving, com, free={}, **goal):
         """The planted hands and knees stay, the other limbs as drafted; the weight moves over what carries it."""
@@ -23,9 +25,9 @@ def add(L):
 
     # ---- bird dog: the right arm and the left leg reach out level with the trunk
     ON = {"flat_palm_l": fl, "knee_r": fl, "toes_r": fl}
-    table("bird_dog_low", ON); G["bird_dog_low"] |= {"even": False, "points": {**G["bird_dog_low"]["points"], "flat_palm_r": [-.18, .010, None]}}
+    table("bird_dog_low", ON); G["bird_dog_low"] |= {"even": False, "faces": {**PALMS, "palm_face": [-.15, -1, 0]}, "points": {**G["bird_dog_low"]["points"], "flat_palm_r": [-.18, .017, None]}}
     limbs = lambda arm, abd, bend, turn, hand, thigh, shin, foot, toes: {"upper_arm_r": {"flexion": arm, "abduction": abd, "rotation": -31}, "forearm_r": {"flexion": bend}, "radius_r": {"supination": turn}, "hand_r": {"flexion": hand}, "thigh_l": {"flexion": thigh}, "shin_l": {"flexion": shin}, "foot_l": {"dorsiflexion": foot}, "toes_l": {"extension": toes}}
-    W = [.035, None]; POSTS = {"upper_arm_l>hand_l": [.05, -1, .02], "thigh_r>shin_r": [-.10, -1, .02]}
+    W = [.035, None]; POSTS = {"upper_arm_l>hand_l": [.05, -1, .02], "thigh_r>shin_r": [-.10, -1, .02], **ahead(5, "l")}
     fours("bird_dog_off", "bird_dog_low", ON, "r", "l", limbs(86, 4, 44, -130, -88, 82, 102, -58, -30), W, bone=POSTS, bones=40)
     fours("bird_dog_mid", "bird_dog_low", ON, "r", "l", limbs(128, 4, 30, -105, -40, 42, 42, -35, 0), W, bone=POSTS, bones=40)
     fours("bird_dog_top", "bird_dog_low", ON, "r", "l", limbs(170, 4, -5, -90, 0, -2, 3, -20, 0), W, bone=POSTS, bones=40)
@@ -33,10 +35,10 @@ def add(L):
 
     # ---- fire hydrant: the bent right leg lifts out to the side, the knee keeps its angle
     ON = {"flat_palm": fl, "knee_l": fl, "toes_l": fl}
-    table("fire_hydrant_low", ON)
+    table("fire_hydrant_low", ON); G["fire_hydrant_low"]["points"] |= side("knee", .10, -.005, 0)
     for n, (x, y), out, up in (("fire_hydrant_off", (.04, -1), 2, .25), ("fire_hydrant_mid", (.42, -.91), 25, .15), ("fire_hydrant_top", (.77, -.64), 50, 0)):
         fours(n, "fire_hydrant_low", ON, "l", "rl", {"thigh_r": {"flexion": 88, "abduction": out}, "shin_r": {"flexion": 90}, "foot_r": {"dorsiflexion": -56}, "toes_r": {"extension": -30}}, [.015, None], weigh=.4, free=ONE({"thigh": LEG["thigh"], "shin": LEG["shin"]}, "r"),
-              bone={"upper_arm_r>hand_r": [-.10, -1, .02], "upper_arm_l>hand_l": [.05, -1, .02], "thigh_l>shin_l": [0, -1, .02], "thigh_r>shin_r": [-x, y, 0], "shin_r>foot_r": [0, up, -1]}, bones=50)
+              bone={"upper_arm_r>hand_r": [-.10, -1, .02], "upper_arm_l>hand_l": [.05, -1, .02], "thigh_l>shin_l": [0, -1, .02], "thigh_r>shin_r": [-x, y, 0], "shin_r>foot_r": [0, up, -1], **ahead(5)}, bones=50, palms=40)
     clip("fire_hydrant", [(0, "fire_hydrant_low"), (.3, "fire_hydrant_low"), (.55, "fire_hydrant_off", 1), (1.0, "fire_hydrant_mid", 1), (1.6, "fire_hydrant_top"), (2.1, "fire_hydrant_top"), (2.8, "fire_hydrant_mid", 1), (3.3, "fire_hydrant_off", 1), (3.6, "fire_hydrant_low")], 1.85, loop=True)
 
     # ---- hollow hold: flat on the back with the arms overhead, then arms, shoulders and legs come up and only the low back stays down
@@ -63,11 +65,11 @@ def add(L):
     # on the knees: the line runs from the head to the knees, the lower legs lie on the floor
     LOWLEG = {"shin": ["flexion"], "foot": ["dorsiflexion"], "toes": ["extension"]}; first = ("knee_push_up_top", ["knee_r", "knee_l", "toetop_r", "toetop_l"])
     def kneel(n, root, arm, abd, bend, chest=None, **goal):
-        press(n, first, {"root": {"flexion": root}, "upper_arm": {"flexion": arm, "abduction": abd, "rotation": -30}, "forearm": {"flexion": bend}, "radius": {"supination": -140}, "hand": {"flexion": -88}, "thigh": {"flexion": 0, "abduction": 0}, "shin": {"flexion": 92 - root}, "foot": {"dorsiflexion": -56}, "toes": {"extension": -30}},
+        press(n, first, {"root": {"flexion": root}, "upper_arm": {"flexion": arm, "abduction": abd, "rotation": -30}, "forearm": {"flexion": bend}, "radius": {"supination": -140 if n == first[0] else -105}, "hand": {"flexion": -88}, "thigh": {"flexion": 0, "abduction": 0}, "shin": {"flexion": 92 - root}, "foot": {"dorsiflexion": -56}, "toes": {"extension": -30}},
               LOWLEG, {"knee": fl, "toes": fl}, within={"root": 12, "forearm": 25, "foot": 12, "toes": 12},
-              points={**side("flat_palm", .215, .006, 0), **({**side("knee", None, 0, None), **side("toetop", None, 0, None)} if n == first[0] else {}), **({"chest": [None, chest, None]} if chest else {})}, **goal)
-    kneel("knee_push_up_top", 60, 58, 0, 4, bone={"upper_arm_r>hand_r": [-.06, -1, 0], "upper_arm_l>hand_l": [.06, -1, 0]}); G["knee_push_up_top"]["within"]["forearm"] = 5
-    kneel("knee_push_up_mid", 72, 30, 22, 52, .20); kneel("knee_push_up_low", 84, -4, 30, 100, .045, bone={"upper_arm_r>forearm_r": [-.62, .12, -1], "upper_arm_l>forearm_l": [.62, .12, -1]})
+              points={**side("flat_palm", .245, .006, 0), **({**side("knee", None, 0, None), **side("toetop", None, 0, None)} if n == first[0] else {}), **({"chest": [None, chest, None]} if chest else {})}, **goal)
+    kneel("knee_push_up_top", 60, 58, 0, 4, bone={"upper_arm_r>hand_r": [-.12, -1, -.06], "upper_arm_l>hand_l": [.12, -1, -.06], **ahead(4)}); G["knee_push_up_top"]["within"]["forearm"] = 5
+    kneel("knee_push_up_mid", 72, 30, 22, 52, .20, bone={"upper_arm_r>forearm_r": [-.35, -.6, -.8], "upper_arm_l>forearm_l": [.35, -.6, -.8], **ahead(4)}); kneel("knee_push_up_low", 84, -4, 30, 100, .045, bone={"upper_arm_r>forearm_r": [-.44, .12, -1], "upper_arm_l>forearm_l": [.44, .12, -1], **ahead(4)})
     clip("knee_push_up", [(0, "knee_push_up_top"), (.3, "knee_push_up_top"), (1.0, "knee_push_up_mid", 1), (1.7, "knee_push_up_low"), (1.9, "knee_push_up_low"), (2.6, "knee_push_up_mid", 1), (3.3, "knee_push_up_top")], 1.8, loop=True)
 
     # ---- lying leg raise: both straight legs from just above the floor to upright

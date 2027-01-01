@@ -157,8 +157,16 @@ for n in ("dog_low", "dog_q1", "dog_mid", "dog_q3"):  # the toes stay flat while
 for n in ("dog_off", "dog_lift", "dog_near", "dog_low", "dog_q1", "dog_mid", "dog_q3"): G[n]["points"] = {k: v for k, v in G[n]["points"].items() if k[:4] != "ball"}; G[n] |= {"like": ["dog_table", ["ball_r", "ball_l"]]}
 for n, y in (("dog_off", .065), ("dog_lift", .11), ("dog_near", .165)): G[n]["points"] |= {"knee_r": [None, y, None], "knee_l": [None, y, None]}
 for n in ("dog_table", "dog_off", "dog_lift", "dog_near", "dog_low", "dog_q1", "dog_mid", "dog_q3"): G[n]["even"] = True
-G["dog_table"]["spots"] = {"wrist_r": ["hand_r", [0, 0, 0]], "wrist_l": ["hand_l", [0, 0, 0]]}; G["dog_table"]["points"] |= {**both("flat_palm", .226, 0, 1.401), **both("wrist", .231, .021, 1.357), "knee_r": [None, .004, None], "knee_l": [None, .004, None]}
+G["dog_table"]["points"] |= {**both("flat_palm", .22, 0, 1.401), "knee_r": [None, .004, None], "knee_l": [None, .004, None]}
 G["dog_table"]["bone"] |= {"shin_r>foot_r": [0, .25, -1], "shin_l>foot_l": [0, .25, -1]}; G["dog_leave"] = G["dog_table"]
+for n in ("dog_table", "dog_off", "dog_lift", "dog_near", "dog_low", "dog_q1", "dog_mid", "dog_q3", "dog_top"):  # the heel stays behind the ball of the foot and the toes point forward: without it the feet turn on the floor
+    q = G[n]["points"]; G[n]["spots"] = {**G[n].get("spots", {}), "tip_r": ["toes_r", [0, -.012, .06]], "tip_l": ["toes_l", [0, -.012, .06]]}
+    G[n]["bone"] = {**G[n].get("bone", {}), "hand_r>middle_01_r": [.07, .06, 1], "hand_l>middle_01_l": [-.07, .06, 1]}; G[n]["free"]["hand"] = ["flexion"]  # the fingers forward
+    for k, x in (("heel", .117 if n in ("dog_table", "dog_off") else .102), ("tip", .152)): q |= both(k, x, *q.get(f"{k}_l", [None, None, None])[1:])
+G["dog_top"]["free"] |= {"thigh": LEGS3["thigh"], "foot": LEGS3["foot"]}
+for n in ("dog_low", "dog_q1", "dog_mid", "dog_q3", "dog_top"): G[n] |= {"limits": 2, "margin": 4}
+for n in ("dog_table", "dog_off", "dog_lift", "dog_near"): G[n]["floor"] = 2; G[n]["sink"] = 1; G[n]["soles"] = 58; G[n]["within"] |= {"foot": 20, "shin": 18, "toes": 26}
+G["dog_low"]["soles"] = 25
 for n in ("cobra_low", "cobra_mid", "cobra_top"): cobra(n)
 WFREE = {**{k: v for k, v in LEGS3.items() if k != "shin"}, "shin_r": ["flexion", "rotation"], "shin_l": ["flexion"], "toes": ["extension"], "root": ["flexion", "side_bend", "rotation"], "spine": ["flexion", "side_bend"], "upper_arm": ["abduction", "horizontal"]}
 WFEET = {"heel_r": [-.64, 0, 0], "ball_r": [-.779, 0, .0], "heel_l": [.40, 0, -.04], "ball_l": [.387, 0, .098]}

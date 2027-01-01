@@ -1,0 +1,68 @@
+{
+  "id": "bird_dog_row",
+  "title": "Bird dog row",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Left hand and right knee on a flat bench, the left leg held straight back. The right arm pulls a dumbbell from hanging straight up to the lower ribs and lowers it again.",
+  "catalogs": {},
+  "view": [
+    -60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi_r",
+      "rhomboids_r",
+      "trapezius_middle_r"
+    ],
+    "assists": [
+      "trapezius_lower_r",
+      "trapezius_upper_r",
+      "deltoid_posterior_r",
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "deep_spinal_muscles",
+      "transversus_abdominis",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_maximus_l",
+      "biceps_femoris_long_l",
+      "biceps_femoris_short_l",
+      "semitendinosus_l",
+      "semimembranosus_l",
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://experiencelife.lifetime.life/article/how-to-do-the-bird-dog-row/"
+    },
+    {
+      "url": "https://fitnessvolt.com/bird-dog-rows/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "Only two instruction pages could be opened, and no measured (EMG) study of this exercise was found.",
+    "The left hand lies flat on the bench; one source grips its edge.",
+    "Only one source says which way the palm faces; the figure follows it with the palm inward."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -56,14 +56,15 @@ def add(L):
         G[n] = {"free": {**ARM1, **LEG, "shin_l": ["flexion"], "scapula": ["protraction", "elevation"]}, "spread": .04, "palms": 15, "bones": 20, "spots": {**REST, "hinge_r": ["shin_r", [0, 0, 0]], "ankle_r": ["foot_r", [0, 0, 0]], **HIPS},
                 "within": {"scapula": 10, "hand": 25, "forearm": 25, "thigh_l": 14, "shin_l": 9, "foot_l": 6, "foot_r": 40, **within}, "faces": PALMS,
                 "points": {"hip_r": [-.0873, .108, 0], **{k: [x, 0, None] for k, x in (("under_shin", None), ("under_foot", .135), ("under_knee", .10), ("under_toes", .09))}, "hinge_r": [-.32, None, None], "ankle_r": [None, None, .135], **side("flat_palm", out, height, z)}, **more}
-    pigeon("pigeon_low", (6, 6, 6, 5, 5), -4, {"flexion": 60, "abduction": 20}, 70, -70, .42, hold=LAID, height=.018)
-    pigeon("pigeon_mid", (-1, -1, -1, -1, -1), -3, {"flexion": 55, "abduction": 12}, 40, -80, .42, lean=3, height=.03)
-    pigeon("pigeon_top", (-8, -8, -8, -7, -7), -4, {"flexion": 45, "abduction": 4}, 6, -80, .42, lean=3.3)
+    FINGERS = {"hand_r>middle_01_r": [0.53, 0.06, 0.85], "hand_l>middle_01_l": [-0.21, 0.06, 0.98]}  # the hands do not turn on the floor
+    pigeon("pigeon_low", (6, 6, 6, 5, 5), -4, {"flexion": 60, "abduction": 20}, 70, -70, .42, hold=LAID, height=.018, bone=FINGERS)
+    pigeon("pigeon_mid", (-1, -1, -1, -1, -1), -3, {"flexion": 55, "abduction": 12}, 40, -80, .42, lean=3, height=.03, bone=FINGERS)
+    pigeon("pigeon_top", (-8, -8, -8, -7, -7), -4, {"flexion": 45, "abduction": 4}, 6, -80, .42, lean=3.3, bone=FINGERS)
     steady("pigeon_pose", [(0, "pigeon_low"), (.6, "pigeon_low"), (1.7, "pigeon_mid", 1), (2.8, "pigeon_top"), (5.0, "pigeon_top")], 3.9, STAYS)
     # half pigeon, folded: the same legs; from the upright trunk the hands walk forward and the chest sinks over the front shin
     pigeon("pigeon_fold_mid", (7, 7, 7, 6, 6), 0, {"flexion": 80, "abduction": 14}, 50, -55, .76, out=.21, height=.024)
     pigeon("pigeon_fold_top", (12, 12, 12, 10, 10), 0, {"flexion": 140, "abduction": 12}, 18, -25, .97, out=.24, height=.032, within={"scapula": 5})
-    P["pigeon_fold_start"] = {**P["pigeon_top"], "hold": LAID}; G["pigeon_fold_start"] = G["pigeon_top"]
+    pigeon("pigeon_fold_start", (-8, -8, -8, -7, -7), -4, {"flexion": 45, "abduction": 4}, 6, -80, .42, hold=LAID, lean=3.3)
     steady("half_pigeon", [(0, "pigeon_fold_start"), (.6, "pigeon_fold_start"), (1.9, "pigeon_fold_mid", 1), (3.2, "pigeon_fold_top"), (5.6, "pigeon_fold_top")], 4.4, STAYS)
 
     # ---- eagle: from standing the weight goes onto the left foot, the right thigh crosses over the left and the toes come down outside the left foot; the arms cross at the elbows with the forearms upright

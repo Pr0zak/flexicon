@@ -63,12 +63,12 @@
   ],
   "open": [
     "The figure starts on one hand and one foot with low hips; the sources turn over from the plank.",
-    "The supporting foot moves 7 mm while the hips lift (limit 5).",
+    "The supporting foot moves 6.7 mm while the hips lift (limit 5).",
     "The upper foot is held just above the lower one instead of resting on it."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 15,
     "failed": [
       "feet"

@@ -1,0 +1,64 @@
+{
+  "id": "hand_to_big_toe",
+  "title": "Reclined hand-to-big-toe pose",
+  "also_called": [
+    "Supta Padangusthasana"
+  ],
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the back with the left leg straight on the floor, the right knee comes to the chest and two fingers of the right hand hook the big toe. The right leg then straightens upward.",
+  "catalogs": {},
+  "view": [
+    -75,
+    14
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "gastrocnemius_lateral_l",
+      "gastrocnemius_medial_l",
+      "soleus_l"
+    ],
+    "stretched": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gastrocnemius_lateral_r",
+      "gastrocnemius_medial_r",
+      "soleus_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r",
+      "gluteus_maximus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.yogajournal.com/poses/reclining-big-toe-pose/?scope=anon"
+    },
+    {
+      "url": "https://www.yogajournal.com/practice/beginners/how-to/for-beginners-supta-padangusthasana/?scope=anon"
+    },
+    {
+      "url": "https://yogauonline.com/yoga-poses/reclining-hand-to-toe-pose/"
+    }
+  ],
+  "disputed": [
+    "The sources allow a strap around the foot in place of the hand, and set different heights for the leg."
+  ],
+  "open": [
+    "The straight leg ends about 30 degrees past vertical, towards the head: nearer to vertical the figure's hand does not reach the toe. The sources bring the leg towards vertical and use a strap when the hand does not reach.",
+    "The hooked fingers press up to 5 mm into the skin of the toe."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

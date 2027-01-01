@@ -30,39 +30,33 @@ def add(L):
     SETUPS["b3l_thrust"] = {"props": [{**q, "at": [*q["at"][:2], round(q["at"][2] + .016, 3)]} for q in SETUPS["thrust_bench"]["props"]]}
     clip("dumbbell_hip_thrust", [(0, n + "low"), (.3, n + "low"), (.75, n + "q1", 1), (1.1, n + "mid", 1), (1.5, n + "q3", 1), (2.0, n + "top"), (2.8, n + "top")], 2.4, [{"joint": "pelvis", "at": BELL, "axis": [1, 0, 0]}], setup="b3l_thrust")
 
-    # ---- step-up: the right foot onto the bench, the right leg lifts the body, the left foot follows; down in the reverse order
-    n = "dumbbell_step_up_"; O = .007; W, B = .11, .15; T = .43; Z = O + .42
-    SETUPS["b3l_step"] = across(O + .59, T, .40)
-    foot = lambda x, y, z, flat=True: {f"heel_{x}": [(-1 if x == "r" else 1) * W, y, z], f"ball_{x}": [(-1 if x == "r" else 1) * B, y if flat is True else flat, z + .137 if flat is True else None]}
-    on = {"prop": "pad"}; PINS = {"b3l_over_r": PIN, "b3l_under_r": PIN}; HL = {"heel_l": fl, "ball_l": fl, "b3l_over_l": PIN}; HR = {"heel_r": fl, "ball_r": fl, **PINS}  # a pose shown by itself stands on the floor
-    def step(k, hold, root, right, left, points, flat, com=None, hips=None, lean=None, bends="rl", **more):
+    # ---- step-up: the right foot stays on the bench, the right leg lifts the body until both feet stand on it, the left foot goes back to the floor
+    n = "dumbbell_step_up_"; W, B = .09, .105; T = .43; O = .063; Z = O + .36; on = {"prop": "pad"}; SAFE = {"limits": .5, "margin": 4}; FLOORED = [0, 1, -.0145]; SOLE2 = ("sole_r", "sole_l"); TOE = ("sole_r", "toes_l")
+    SETUPS["b3l_step"] = across(Z + .18, T, .40); PLACES["b3l_ahead_r"] = {"joint": "foot_r", "at": [0, -.05, .40]}
+    PINS = {"b3l_over_r": PIN, "b3l_ahead_r": PIN}; R = {"b3l_heel_r": on, "b3l_ball_r": on, **PINS}; BALL = {"ball_l": fl}; HL = {"heel_l": fl, **BALL}; HR = {"heel_r": fl, "ball_r": fl, **PINS}  # above the edge the right foot is only pinned
+    def step(k, hold, root, right, left, points, flat, com=(None, None), hips=None, lean=None, straight="", nudge=(0, 0, 0), swing=0, **more):
         leg = lambda q, x: {f"thigh_{x}": {"flexion": q[0], "abduction": 1, "rotation": 4}, f"shin_{x}": {"flexion": q[1]}, f"foot_{x}": {"dorsiflexion": q[2]}, f"toes_{x}": {"extension": q[3] if len(q) > 3 else 0}}
-        pose(n + k, "bar_grip", {**SIDE, "root": {"flexion": root}, "neck": {"flexion": -root / 2}, **leg(right, "r"), **leg(left, "l")}, hold=hold, reach=[], **({"setup": "b3l_step"} if k == "stand" or on in hold.values() else {}))
-        G[n + k] = {"free": {**ARMS, **ONE("r"), **ONE("l"), **{f"shin_{x}": ["flexion"] for x, q in (("r", right), ("l", left)) if q[1] < 35}, **({"toes_l": ["extension"]} if "ball_l" in points and points["ball_l"][1] == 0 else {}), "root": ["flexion", "side_bend"]}, "within": {"root": 7, "forearm": 4, "foot": 36, "shin": 30, "thigh": 30, **more.pop("within", {})}, "spread": .03, "bones": 50, "palms": 25, "soles": 150, "spots": HIPMID,
-                    "points": {**({"knee_r": [-W - .015, None, None]} if right[1] > 70 else {}), **points, **({"hipmid": hips} if hips else {})}, "faces": {**INWARD, **{f"sole_{x}": UP for x in flat}, **({"toes_l": UP} if "ball_l" in points and points["ball_l"][1] == 0 else {})}, "weigh": 2, "bone": {**two("upper_arm", "forearm", .36, -1, 0), **two("forearm", "hand", .33, -1, .08), "spine_01>neck_01": [0, 1, tan(radians(root if lean is None else lean))]}, "com": com or [0, None], **more}
-    BALLS = {"b3l_heel_r": on, "b3l_ball_r": on, **PINS, "ball_l": fl}; ALONE = {k: v for k, v in BALLS.items() if k != "ball_l"} | {"heel_r": on, "ball_r": on, "b3l_mid_r": on}; KNEE = {"knee_l": [.11, None, None]}; SAFE = {"limits": .5, "margin": 3}
-    S0 = (4, 4, 1); HERE = {**foot("l", .002, O)}; ON = foot("r", T + .002, Z)
-    step("stand", FEET, 1, S0, S0, {**HERE, **foot("r", .002, O)}, "rl", [0, O + .07]); again(n + "go", n + "stand", FEET)
-    for k, h in (("shift", HL), ("settle", FEET)): step(k, h, 1, S0, S0, {**HERE, **foot("r", .002, O)}, "rl", [.09, O + .07])
-    step("peel", HL, 1, (30, 50, 0), S0, {**HERE, **foot("r", .13, O + .0)}, "rl", [.09, O + .07], **SAFE)
-    step("lift", HL, 1, (80, 108, 0), S0, {**HERE, **foot("r", .44, O + .10)}, "rl", [.135, O + .11], **SAFE)
-    step("over", HL, 1, (98, 108, 0), S0, {**HERE, **foot("r", T + .075, O + .30)}, "rl", [.12, O + .08], **SAFE)
-    for k, h in (("land", BALLS), ("touch", HL)): step(k, h, 2, (90, 90, 0), S0, {**HERE, **ON}, "rl", [.095, O + .08], **SAFE)
-    TIP = {"ball_l": [B, 0, O + .137]}
-    step("lean", BALLS, 13, (96, 100, 10), (-4, 8, 14, 10), {**ON, **TIP, "heel_l": [W, .018, None]}, "r", [None, None], [.035, None, O + .16])
-    step("tip", BALLS, 21, (104, 112, 16), (-10, 8, 8, 30), {**ON, **TIP}, "r", [None, None], [-.03, .925, O + .245])
-    for k, h in (("off", BALLS), ("free", ALONE)): step(k, h, 32, (106, 110, 16), (-14, 4, -30, 50), {**ON, **TIP, **({"ball_l": [B, .014, O + .137]} if k == "free" else {})}, "r", [-.07, Z + .015], [None, None, None], **{**SAFE, "margin": 5})
-    step("rise", ALONE, 24, (82, 90, 14), (-4, 14, -30, 40), {**ON, **KNEE, "ball_l": [B, .16, O + .16]}, "r", [-.095, Z + .05], [None, 1.07, None], **{**SAFE, "margin": 5})
-    step("high", HR, 14, (46, 52, 9), (22, 62, -8), {**ON, **KNEE, "ball_l": [B, .50, O + .21]}, "r", [-.095, Z + .07], [None, 1.21, None], **SAFE)
-    step("near", HR, 5, (14, 16, 3), (54, 78, -2), {**ON, **foot("l", T + .075, O + .30)}, "rl", [-.095, Z + .07], [None, 1.30, None], **{**SAFE, "weigh": 4})
-    TOP = {**FEET, **PINS}
-    for k, h in (("both", TOP), ("lone", HR)): step(k, h, 1, S0, S0, {**ON, **foot("l", T + .002, Z)}, "rl", [-.10, Z + .07])
-    step("top", TOP, 1, S0, S0, {**ON, **foot("l", T + .002, Z)}, "rl", [0, Z + .07])
-    out = [(0, "stand"), (.3, "go"), (.7, "shift"), (.9, "peel", 1), (1.1, "lift", 1), (1.4, "over", 1), (1.6, "land"), (1.9, "lean", 1), (2.2, "tip", 1), (2.4, "off"), (2.5, "free"), (2.8, "rise", 1), (3.1, "high", 1), (3.4, "near", 1), (3.7, "both"), (4.0, "top")]
-    end, rest = 4.0, .6
-    # on the way down each hold begins where the way up ended it
-    down = [(round(2 * end + rest - t, 2), {"both": "lone", "land": "touch", "shift": "settle", "stand": "go"}.get(p, p), *w) for t, p, *w in out[::-1]]
-    clip("dumbbell_step_up", [(t, n + p, *w) for t, p, *w in out + down], end + rest / 2, BOTH, loop=True, setup="b3l_step")
+        pose(n + k, "bar_grip", {**SIDE, "root": {"flexion": root}, "neck": {"flexion": -root / 3}, **leg(right, "r"), **leg(left, "l")}, hold=hold, reach=[], **({"setup": "b3l_step"} if on in hold.values() else {}))
+        # the checker turns the figure until the right foot lies as it did at first; what that moves the left foot by is taken off its targets (nudge)
+        points = {j: [v if v is None else v + e for v, e in zip(q, nudge)] if j in ("heel_l", "ball_l") else q for j, q in points.items()}
+        G[n + k] = {"free": {**ARMS, **ONE("r"), **ONE("l"), **{f"shin_{x}": ["flexion"] for x in straight}, **({"toes_l": ["extension"]} if "toes_l" in flat else {}), "root": ["flexion", "side_bend"]}, "within": {"root": 7, "forearm": 4, "foot": 36, "shin": 30, "thigh": 30, **more.pop("within", {})}, "spread": .03, "bones": 50, "palms": 25, "soles": 800, "spots": HIPMID,
+                    "points": {**ON, **({"knee_r": [-.078, None, None]} if right[1] > 40 else {}), **points, **({"hipmid": hips} if hips else {})}, "faces": {**INWARD, **{k: FLOORED if k[:4] == "sole" else UP for k in flat}}, "bone": {**two("upper_arm", "forearm", .36, -1, swing), **two("forearm", "hand", .33, -1, swing + .08), "spine_01>neck_01": [0, 1, tan(radians(root if lean is None else lean))]}, "com": list(com), **more}
+    S0 = (4, 4, 1); ON = {"heel_r": [-W, T + .002, Z], "ball_r": [-.12, T, Z + .1345]}; left = lambda y, z: {"heel_l": [W, y + .002, z], "ball_l": [B, y, z + .137]}; TIP = lambda y=None, b=0: {"ball_l": [B, b, O + .137], "heel_l": [W, y, None]}
+    step("low", {**R, **HL}, 2, (90, 90, 0), S0, left(0, O), SOLE2, hips=[.056, None, .096], within={"shin_l": 8}, nudge=(0, .0015, 0), **SAFE)
+    for k, h in (("bow", BALL), ("heel", HL)): step(k, {**R, **h}, 8, (93, 96, 5), (0, 6, 6), left(0, O), SOLE2, hips=[.052, .885, .130], nudge=(-.002 if k == "bow" else -.001, .002, 0), **SAFE)
+    step("lean", {**R, **BALL}, 17, (104, 104, 30), (-2, 8, 20, 12), TIP(.024), TOE, hips=[.020, .897, .213], nudge=(-.008, .001, -.006), **{**SAFE, "margin": 1})
+    step("press", {**R, **BALL}, 20, (106, 106, 32), (-1, 9, 12, 22), TIP(.062), TOE, hips=[-.016, .909, .243], nudge=(-.008, .001, -.005), **{**SAFE, "margin": 1})
+    step("tip", {**R, **BALL}, 22, (108, 108, 34), (0, 10, 4, 32), TIP(), TOE, hips=[-.05, .923, .273], nudge=(-.013, .003, -.007), swing=.08, **{**SAFE, "margin": 1})
+    for k, h, y in (("off", R, 0), ("set", {**R, **BALL}, 0), ("free", R, .008)): step(k, h, 22.5, (104, 104, 34), (-6, 8, -28, 48), TIP(b=y), TOE, [-.057, Z + (.165 if k == "free" else .12)], within={"root": 3}, nudge=(-.011, .0005, -.007), swing=.21 if k == "free" else .17, **{**SAFE, "margin": 2})
+    G[n + "set"] = {"same": n + "off"}
+    step("rise", R, 23, (82, 90, 14), (-4, 16, -30, 30), {"ball_l": [B, .16, O + .13], "heel_l": [W, None, None]}, ("sole_r",), [-.09, Z + .05], [None, 1.06, None], swing=.12, **SAFE)
+    step("high", HR, 13, (46, 52, 9), (18, 62, -8), {"ball_l": [B, .50, O + .15], "knee_l": [.11, None, None]}, ("sole_r",), [-.095, Z + .06], [None, 1.20, None], **SAFE)
+    step("near", HR, 5, (14, 16, 3), (50, 78, -2), left(T + .075, Z - .09), SOLE2, [-.095, Z + .07], [None, 1.30, None], **SAFE)
+    for k, h in (("both", {**HR, **HL}), ("lone", HR)): step(k, h, 1, S0, S0, left(T, Z), SOLE2, [-.085, Z + .07], straight="rl")
+    step("top", {**HR, **HL}, 1, S0, S0, left(T, Z), SOLE2, [0, Z + .07], straight="rl")
+    out = [(0, "low"), (.3, "low"), (.55, "bow", 1), (.8, "lean", 1), (.93, "press", 1), (1.07, "tip", 1), (1.3, "off"), (1.34, "free"), (1.75, "rise", 1), (2.1, "high", 1), (2.45, "near", 1), (2.8, "both"), (3.1, "top")]; end, rest = 3.1, .5
+    down = [(round(2 * end + rest - t, 2), {"both": "lone", "off": "set", "bow": "heel"}.get(p, p), *w) for t, p, *w in out[::-1]]  # a foot is let go at a key where it still stands, and held from the key where it stands again
+    clip("dumbbell_step_up", [(t, n + p, *w) for t, p, *w in out + down[:-1]], end + rest / 2, BOTH, loop=True, setup="b3l_step")
 
     # ---- renegade row: a high plank with a hand on each dumbbell; one hand pulls its dumbbell to the ribs, then the other
     n = "renegade_row_"; HX, FX = .20, .30; BALLS = {"ball": PIN}; GR = lambda *xs: {k: PIN for x in xs for k in (f"palm_{x}", f"b3l_end_{x}")}

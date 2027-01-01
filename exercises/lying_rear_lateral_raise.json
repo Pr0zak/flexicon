@@ -1,0 +1,61 @@
+{
+  "id": "lying_rear_lateral_raise",
+  "title": "Lying rear lateral raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Face down with the chest on a bench sloped at 30 degrees, the arms hanging, palms facing each other. Both arms rise out to the sides to shoulder height, elbows slightly bent.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Lying_Rear_Lateral_Raise"
+    ]
+  },
+  "view": [
+    40,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "infraspinatus",
+      "teres_minor",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/rear-lateral-raise"
+    },
+    {
+      "url": "https://generationiron.com/dumbbell-lying-rear-lateral-raise-exercise-guide/"
+    },
+    {
+      "url": "https://fitnessvolt.com/dumbbell-lying-rear-lateral-raise/"
+    }
+  ],
+  "disputed": [
+    "The slope of the bench is 15 to 20 degrees in one source, about 30 in another and 35 in the third.",
+    "Palms facing each other in two sources; one of them also allows palms down."
+  ],
+  "open": [
+    "The balance check fails by 703 mm because it does not count the bench as support.",
+    "The feet stay behind the bench on their toes with the legs straight; one source puts the knees on the seat or the feet on the floor beside it.",
+    "No measured (EMG) study is among the sources."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

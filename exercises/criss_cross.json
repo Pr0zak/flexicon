@@ -9,6 +9,9 @@
   "catalogs": {
     "talktofit-3d-exercises": [
       "bicycle-crunches"
+    ],
+    "free-exercise-db": [
+      "Air_Bike"
     ]
   },
   "view": [
