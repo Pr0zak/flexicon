@@ -1,0 +1,57 @@
+{
+  "id": "band_row",
+  "title": "Band row",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Sitting on the floor with straight legs and a tube band round the soles of both feet. The hands pull to the lower ribs, the elbows go back close to the sides, and the trunk stays upright.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-row"
+    ]
+  },
+  "view": [
+    60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle"
+    ],
+    "assists": [
+      "deltoid_posterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "trapezius_upper",
+      "trapezius_lower"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/seated-resistance-band-row"
+    },
+    {
+      "url": "https://eat-move-save.extension.illinois.edu/move/exercise/seated-row"
+    },
+    {
+      "url": "https://www.healthline.com/health/resistance-band-row-exercise"
+    }
+  ],
+  "disputed": [
+    "The band goes round the feet, or is tied to furniture."
+  ],
+  "open": [
+    "No source says how tight the band is at the start. Here it grows from 91 cm to 160 cm, which is 1.8 times as long.",
+    "The sources do not say how far the elbows go back. Here the hands stop beside the lower ribs with the elbows at 67 degrees."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

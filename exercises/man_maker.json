@@ -1,0 +1,93 @@
+{
+  "id": "man_maker",
+  "title": "Man maker",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "In a high plank with a hand on each dumbbell: a push-up, then a row with each arm. The feet jump in behind the dumbbells, the dumbbells come to the shoulders and the hips sink into a squat, then the figure stands up and presses them overhead. The dumbbells go back to the floor and the feet jump back to the plank.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "man-maker"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "gluteus_maximus",
+      "latissimus_dorsi",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "pectoralis_major_sternocostal",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_abdominal",
+      "rhomboids",
+      "trapezius_upper",
+      "trapezius_middle",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "deltoid_lateral"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://experiencelife.lifetime.life/article/how-to-do-the-man-maker-exercise/"
+    },
+    {
+      "url": "https://letsworkout.app/exercises/dumbbell-man-maker/"
+    },
+    {
+      "url": "https://impossiblefitness.com/movements/man-maker/"
+    },
+    {
+      "url": "https://blog.twl.com.au/man-maker-exercise/"
+    }
+  ],
+  "disputed": [
+    "One source cleans the dumbbells, sinks into a squat again and then stands and presses, as here; others catch them in the squat and press in one movement.",
+    "The sources differ on how many push-ups there are and where they come."
+  ],
+  "open": [
+    "The balance check fails by 814 mm because it does not count the hands on the dumbbells as support.",
+    "The feet check fails: a foot moves 6.5 mm as it lands in the plank (limit 5), and while the dumbbells come up the left knee is 107 mm inside the foot (limit 100).",
+    "The contact check fails: the figure ends 2.2 mm from where it began (limit 1).",
+    "The joint limits check fails: the ankles bend 1.5 degrees too far for a moment as the feet jump back.",
+    "The dumbbells sink up to 5 mm into the floor.",
+    "A foot sinks 5.8 mm into the floor for a moment as it lands in the plank.",
+    "The feet turn 5 degrees as they land in the squat.",
+    "At the shoulders the ends of the dumbbells stay about 1.5 cm from where they would rest.",
+    "No measured (EMG) study was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 11,
+    "failed": [
+      "joint limits",
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

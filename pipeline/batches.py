@@ -111,9 +111,9 @@ def add(g):
     # seated: on a short pad, leaning on a sloped one
     bench("seat", -.40, .36, .42, .34); bench("seat_front", .36, .40, .42, .30); bench("seat_calf", 0, .36, .42, .34)
     BACK = ["spine_01", "spine_02", "spine_03", "spine_04", "spine_05"]; SIT = {"seat": {"prop": "pad"}, **FEET}
-    pose("incline_low", "bar_grip", {"root": {"flexion": -42}, "neck": {"flexion": 6}, "thigh": {"flexion": 50, "abduction": 14, "rotation": 8}, "shin": {"flexion": 98}, "foot": {"dorsiflexion": 0}, "upper_arm": {"flexion": -40, "abduction": 8}, "forearm": {"flexion": 6}, "radius": {"supination": -15}, "scapula": {"protraction": -6}}, setup="seat", hold=SIT, reach=["thigh"])
+    pose("incline_low", "bar_grip", {"root": {"flexion": -46}, "spine_01": {"flexion": 3}, "spine_02": {"flexion": 3}, "spine_03": {"flexion": 3}, "neck": {"flexion": -3.5}, "thigh": {"flexion": 44.5, "abduction": 14, "rotation": 8}, "shin": {"flexion": 98}, "foot": {"dorsiflexion": 0}, "upper_arm": {"flexion": -40, "abduction": 11}, "forearm": {"flexion": 6}, "radius": {"supination": -15}, "scapula": {"protraction": -6}}, setup="seat", hold=SIT, reach=["thigh"])
     pose("incline_top", "incline_low", {"forearm": {"flexion": 108}, "upper_arm": {"flexion": -38, "abduction": 16, "rotation": 14}})
-    LEAN = [{"tilt": -48, "size": [.28, .07, .74], "on": ["pelvis", *BACK], "along": -.02}]
+    LEAN = [{"tilt": -48, "size": [.28, .07, .96], "on": ["pelvis", *BACK], "along": -.13}]  # long enough for the head
     there("incline_curl", "incline_low", "incline_top", bells=BOTH, setup="seat", slopes=[{**LEAN[0], "tilt": -58}])
     pose("flexor_low", "incline_low", {"hand": {"flexion": -30}}); pose("flexor_top", "incline_low", {**P["incline_top"]["angles"], "hand": {"flexion": -38}})
     there("flexor_incline_curl", "flexor_low", "flexor_top", bells=BOTH, setup="seat", slopes=[{**LEAN[0], "tilt": -58}])
@@ -130,9 +130,9 @@ def add(g):
     SETUPS["seat_block"] = {"props": SETUPS["seat_calf"]["props"] + [{"id": "block", "kind": "box", "at": [-.20, .025, .607], "size": [.22, .05, .13], "finish": "wood", "edge": .005}]}
     ON = {"seat": {"prop": "pad"}, "heel_l": fl, "ball_l": fl, "ball_r": {"prop": "block"}}
     for n, dorsi, toe, thigh, shin in (("heel_low", 11, -8, 84, 80), ("heel_mid", -4, 10, 90, 84), ("heel_top", -22, 28, 96, 86)):
-        pose(n, None, {"root": {"flexion": 2}, "thigh_l": {"flexion": 90, "abduction": 10, "rotation": 6}, "shin_l": {"flexion": 88}, "foot_l": {"dorsiflexion": 0}, "thigh_r": {"flexion": thigh, "abduction": 6}, "shin_r": {"flexion": shin}, "foot_r": {"dorsiflexion": dorsi}, "toes_r": {"extension": toe},
-             "upper_arm": {"flexion": 40, "abduction": 0, "rotation": -30}, "forearm": {"flexion": 62}, "radius": {"supination": -120}}, setup="seat_block", hold=ON, reach=["thigh_l"])
-        G[n] = {"palms": 10, "faces": {"palm_face": [0, -1, 0], "palm_face_l": [0, -1, 0]}, "within": {"foot": 12}, "free": {**ARMS, "thigh_r": ["flexion"], "shin_r": ["flexion"], "thigh_l": ["flexion"], "shin_l": ["flexion"], "foot_l": ["dorsiflexion"]}, "points": {"seat_r": [None, .42, 0], "ball_r": [-.20, .05, .56], "heel_l": [None, 0, None], "ball_l": [None, 0, .54], "flat_palm_r": [-.13, {"heel_low": .805, "heel_mid": .845, "heel_top": .885}[n], .55], "flat_palm_l": [.16, .57, .34]}}
+        pose(n, None, {**g["fingers"]("r", g["GRIP"]), "root": {"flexion": 2}, "thigh_l": {"flexion": 90, "abduction": 10, "rotation": 6}, "shin_l": {"flexion": 88}, "foot_l": {"dorsiflexion": 0}, "thigh_r": {"flexion": thigh, "abduction": 6}, "shin_r": {"flexion": shin}, "foot_r": {"dorsiflexion": dorsi}, "toes_r": {"extension": toe},
+             "upper_arm_r": {"flexion": 8, "abduction": 2}, "forearm_r": {"flexion": 66}, "radius_r": {"supination": -85}, "upper_arm_l": {"flexion": 40, "abduction": 0, "rotation": -30}, "forearm_l": {"flexion": 62}, "radius_l": {"supination": -120}}, setup="seat_block", hold=ON, reach=["thigh_l"])
+        G[n] = {"palms": 10, "faces": {"palm_face": [1, 0, 0], "palm_face_l": [0, -1, 0]}, "within": {"foot": 12}, "spots": {"hub_r": ["hand_r", [-.0247, -.0639, .0456]], "bar_r": ["hand_r", [.1696, -.0179, .0580]], "knee_mid": ["shin_r", [0, 0, 0]]}, "meet": {"hub_r>knee_mid": [0, .23, -.045], "bar_r>hub_r": [0, -.196, -.04]}, "limits": 1, "margin": 3, "free": {**ARMS, "thigh_r": ["flexion"], "shin_r": ["flexion"], "thigh_l": ["flexion"], "shin_l": ["flexion"], "foot_l": ["dorsiflexion"]}, "points": {"seat_r": [None, .42, 0], "ball_r": [-.20, .05, .56], "heel_l": [None, 0, None], "ball_l": [None, 0, .54], "flat_palm_l": [.16, .57, .34]}}
     there("seated_calf_raise", "heel_low", "heel_top", t=(.3, 1.3, 1.8), mid="heel_mid", bells=[{"joint": "shin_r", "at": [0, 0, 0], "plus": [0, .215, -.045], "axis": [0, 1, 0]}], setup="seat_block")
 
     # face down
@@ -380,7 +380,7 @@ def add(g):
     arms("chest_low", [.08, -1, 0], [.05, -1, .05], [-1, 0, 0]); arms("chest_top", [.25, .30, -1], [.04, -1, .12], [-1, 0, 0])
     for n in ("incline", "flexor"): 
         w = {"free": {k: v for k, v in ARMS.items() if k != "hand"}} if n == "flexor" else {}; f = 6 if n == "flexor" else 25
-        arms(n + "_low", [.20, -1, .06], [.20, -1, .14], [0, 0, 1], palms=f, **w); arms(n + "_top", [.24, -1, .12], [.10, .72, .70], [0, .7, -.7], palms=f, **w)
+        arms(n + "_low", [.25, -1, .06], [.24, -1, .14], [0, 0, 1], palms=f, **w); arms(n + "_top", [.24, -1, .12], [.10, .72, .70], [0, .7, -.7], palms=f, **w)
     arms("flexor_low", [.24, -1, .06], [.25, -1, .14], [0, 0, 1], palms=6, free={k: v for k, v in ARMS.items() if k != "hand"})  # the inner plates clear the seat
     arms("incline_top", [.30, -1, .12], [.26, .58, .80], [0, .7, -.7])  # the inner plates stay beside the chest
     arms("press_low", [.72, -.30, .62], [.0, 1, .0], [0, 0, 1]); arms("press_top", [.12, 1, .05], [-.04, 1, .02], [0, 0, 1])

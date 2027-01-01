@@ -1,0 +1,64 @@
+{
+  "id": "band_pull_through",
+  "title": "Band pull-through",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Facing away from a loop band that is fixed low behind the body and comes forward between the legs. The hips go back with a flat back, the hands travel back between the legs, then the hips come forward to standing.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-pull-through"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "erector_spinae",
+      "adductor_magnus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "adductor_longus",
+      "gracilis",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/band-pull-through/"
+    },
+    {
+      "url": "https://generationiron.com/banded-pull-through-exercise-guide/"
+    }
+  ],
+  "disputed": [
+    "The palms face each other in one source and face the body in the other."
+  ],
+  "open": [
+    "No source gives the height of the anchor, only as low as possible or below the hips. Here the band is fixed 10 cm above the floor on a short post, 1 m behind the feet.",
+    "No source gives an angle for the lowest position. Here the trunk stops 24 degrees above level.",
+    "No source gives the bend of the knees for the version with a band. Here they bend to 155 degrees."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

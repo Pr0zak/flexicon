@@ -1,0 +1,72 @@
+{
+  "id": "decline_fly",
+  "title": "Decline dumbbell fly",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying head-down on a sloped bench with the legs held by pads. The arms open from above the chest out to the sides in an arc, elbows slightly bent and palms facing each other, and close again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Decline_Dumbbell_Flyes"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-decline-chest-fly"
+    ]
+  },
+  "view": [
+    40,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "pectoralis_major_clavicular"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "pectoralis_minor",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "rhomboids"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/chest/chest-fly/decline-dumbbell-fly/"
+    },
+    {
+      "url": "https://nfpt.com/how-to-do-decline-bench-dumbbell-flyes"
+    },
+    {
+      "url": "https://fitnessvolt.com/decline-dumbbell-fly-chest/"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Whether the palms face each other or up.",
+    "Whether the feet stay on the floor or the legs go under pads."
+  ],
+  "open": [
+    "The balance check fails: it puts the weight 499 mm off the support, for it does not count the bench and the rollers.",
+    "The bench slopes 25 degrees; the one source that gives an angle says 30.",
+    "No measured (EMG) study was opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,4 +1,4 @@
-"""After `pipeline motion`: puts the dumbbells, the barbell or the kettlebell in the hands frame by frame, checks them, and writes what the pages play.
+"""After `pipeline motion`: puts the dumbbells, the barbell, the kettlebell or the band in place frame by frame, checks them, and writes what the pages play.
 Run inside the rig's checkout: python finish.py <baked.json> <out.json>"""
 import json, sys
 import numpy as np
@@ -107,6 +107,92 @@ def kettle(which, spec, world, at, fps, skin_at, owner):
     if rest: note += f"; on the forearm at {rest} deg"
     return out, note
 
+# ---- resistance band. `band` in the clip's settings: {"kind": "tube" (a handle in each hand), "loop" (a long loop, one end in each hand), "neck" (a long loop under the feet and round the back of the neck, held in front of the shoulders),
+#   "through" (a long loop from a post between the legs to both hands) or "mini" (round both legs: "round" the joints of the lower and upper end, "up" metres above the lower one),
+#   "feet": which feet stand on it, "sole": it lies on the soles of raised feet, not under them, "post": [x, y, z] where it is fixed, "hands": which hands hold it, "near": the parts to measure its distance from, "push": the way (x away from the middle) it gives way where a straight line would cut the body, "over": the parts it lies on}
+TUBE, LOOP, MINI = {"radius": .006}, {"radius": .005}, {"width": .05, "thick": .004}
+GRIP, STRAP, NECK = {"radius": .0145}, {"radius": .0035}, .12  # the handle, its strap, and from the grip to where the strap meets the tube
+
+def outline(Q):
+    """Convex outline of points in a plane."""
+    Q = sorted(map(tuple, Q)); turn = lambda a, b, c: (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0])
+    def half(R):
+        H = []
+        for p in R:
+            while len(H) > 1 and turn(H[-2], H[-1], p) <= 0: H.pop()
+            H.append(p)
+        return H[:-1]
+    return np.array(half(Q) + half(Q[::-1]))
+
+def taut(a, b, push, S, r, far):
+    """The band from a to b, bent towards `push` only as far as the skin S asks: how far it stands off the straight line at 16 places up to `far` metres before b, and those places."""
+    L = np.linalg.norm(b - a); u = (b - a) / L; e = unit(push - (push @ u) * u); D = S - a; t = D @ u; h = D @ e + r + .001
+    on = (np.abs(D @ np.cross(u, e)) < r + .006) & (t > .01) & (t < L - .01) & (h > 0); s = np.linspace(0, L - far, 17)[1:]; H = [(0., 0.)]
+    for p in sorted(zip(t[on], h[on])) + [(L, 0.)]:
+        while len(H) > 1 and (H[-1][1] - H[-2][1]) * (p[0] - H[-2][0]) <= (p[1] - H[-2][1]) * (H[-1][0] - H[-2][0]): H.pop()
+        H.append(p)
+    return np.interp(s, *zip(*H)), a + s[:, None] * u, e
+
+def band(spec, world, at, fps, skin_at, owner):
+    """The lines of the band (see docs/format.md) and a line about it."""
+    F = len(world); kind = spec["kind"]; part = lambda *names: np.array([o.startswith(names) for o in owner]); soft = np.exp(-(np.arange(-4, 5) / 2.) ** 2 / 2); soft /= soft.sum()
+    smooth = lambda A: np.stack([np.convolve(np.concatenate([c[-5:-1], c, c[1:5]]), soft, "valid") for c in np.asarray(A).reshape(F, -1).T], 1).reshape(np.shape(A))  # over time; the clip is a loop
+    length = lambda P, closed=False: np.linalg.norm(np.diff(np.concatenate([P, P[:1]]) if closed else P, axis=0), axis=2).sum(0)
+    said = lambda L: f"length {L[0]*100:.0f} cm at the start, {L.min()*100:.0f} ({L.argmin() / fps:.1f}s) to {L.max()*100:.0f} cm ({L.argmax() / fps:.1f}s), {L.max() / L.min():.2f} times"
+    if kind == "mini":
+        low, high = spec.get("round", ("shin", "thigh")); legs = part(low, high); way = np.radians(np.linspace(90, 270, 10)); out = []
+        for f in range(F):
+            w = world[f]; J = lambda n: w[at[n], :3, 3]; c = {s: J(f"{low}_{s}") + spec.get("up", .075) * unit(J(f"{high}_{s}") - J(f"{low}_{s}")) for s in "rl"}; x = unit(c["l"] - c["r"]); o = (c["r"] + c["l"]) / 2
+            n = sum(unit(J(f"{high}_{s}") - J(f"{low}_{s}")) for s in "rl"); n = unit(n - (n @ x) * x); y = np.cross(n, x); D = skin_at(f)[legs] - o; D = D[(np.abs(D @ n) < MINI["width"] / 2) & (np.min([np.linalg.norm(D + o - c[s], axis=1) for s in "rl"], axis=0) < .11)]; H = outline(np.stack([D @ x, D @ y], 1)); E = np.roll(H, -1, 0) - H; N = np.stack([E[:, 1], -E[:, 0]], 1) / np.linalg.norm(E, axis=1)[:, None]; k = (N * H).sum(1) + MINI["thick"] / 2 + .001
+            ring = []
+            for s, more in (("r", 0), ("l", np.pi)):  # from the middle of each thigh outwards to the outline
+                q = np.array([(c[s] - o) @ x, (c[s] - o) @ y])
+                for a in way + more: v = np.array([np.cos(a), np.sin(a)]); g = N @ v; d = min((k - N @ q)[g > 1e-9] / g[g > 1e-9]); p = q + d * v; ring.append(o + p[0] * x + p[1] * y)
+            out.append(ring)
+        P = smooth(out).transpose(1, 0, 2); return [{"size": MINI, "closed": True, "path": P}], "band: " + said(length(P, True))
+    size = TUBE if kind == "tube" else LOOP; r = size["radius"]; post = spec.get("post"); feet = "" if post else spec.get("feet", "rl"); hands = spec.get("hands", "rl"); X0 = skin_at(0); edge = {}; sole = []
+    for s in feet:  # where it comes out from under the arch of the foot, on both sides
+        B = lambda j, o: world[0, at[f"{j}_{s}"], :3, 3] + world[0, at[f"{j}_{s}"], :3, :3] @ np.array(o); heel, ball = B("foot", [.0056 if s == "r" else -.0056, -.0592, -.0243]), B("toes", [0, -.014, 0]); go = (ball - heel) * [1, 0, 1]; go = unit(go); across = np.array([go[2], 0, -go[0]]); mid = (heel + ball) / 2
+        D = X0[part("foot_" + s, "toes_" + s)] - mid
+        if spec.get("sole"):  # the foot points up: across the sole, outside the skin
+            go = unit(ball - heel); out = unit(np.cross([1, 0, 0], go)); out = out * np.sign(out @ (mid - world[0, at["foot_" + s], :3, 3])); across = np.cross(go, out); across = across * np.sign(across[0]); D = D[np.abs(D @ go) < .02]; top = (D @ out).max(); l = D[D @ out > top - .025] @ across
+            edge[s] = [mid + across * q + out * (top + r) for q in (l.min() - r, l.max() + r)], go; continue
+        D = D[(np.abs(D @ go) < .02) & (D[:, 1] + mid[1] < .03)]; l = D @ across; sole.append(D[np.abs(l) < .015, 1].min() + mid[1]); edge[s] = [np.array([*(mid + across * q)[[0]], r, (mid + across * q)[2]]) for q in (l.min() - r, l.max() + r)], go  # towards the right, towards the left
+    start = lambda s, dz: (edge[s if s in feet else feet][0][0 if s == "r" else 1]) + dz * edge[s if s in feet else feet][1]
+    hold = {s: (world[:, at["hand_" + s], :3, 3] + world[:, at["hand_" + s], :3, :3] @ PALM[s], world[:, at["hand_" + s], :3, :3] @ np.array(ALONG[s])) for s in "rl"}; over = part(*spec.get("over", ("thigh", "shin", "foot", "pelvis", "spine"))); arms = part(*spec["near"]) if "near" in spec else part("upper_arm", "forearm", "radius") & ~over
+    def strand(s, A, B, far):  # from A, at the feet or the post, to B, for every frame
+        H, points, near = [], [], (9, 0); A = np.broadcast_to(A, (F, 3)); push = np.array(spec.get("push", [1, 0, 0]), float) * [-1 if s == "r" else 1, 1, 1]; own = over & np.array([o[-2:] != ("_l" if s == "r" else "_r") or not o.startswith(("upper_arm", "forearm", "radius")) for o in owner])
+        for f in range(F): h, p, e = taut(A[f], B[f], push, skin_at(f)[own], r, far); H.append(h); points.append((p, e))
+        H = smooth(H); P = np.array([p + h[:, None] * e for h, (p, e) in zip(H, points)])
+        for f in range(0, F, 5): d = np.linalg.norm(skin_at(f)[arms][:, None] - P[f][None], axis=2).min() if arms.any() else 9; near = min(near, (d, f))
+        P = np.concatenate([A[:, None], P], 1).transpose(1, 0, 2); notes.append(f"{s} bends up to {H.max()*100:.1f} cm round the body at {H.max(1).argmax() / fps:.1f}s" + (f", nearest other skin {near[0]*1000:.0f} mm at {near[1] / fps:.1f}s" if arms.any() else "")); keep = list(range(len(P)))
+        while True:  # points that a straight piece passes within 1.5 mm of in every frame are left out
+            best = min(((max(np.linalg.norm(P[j] - P[a] - (((P[j] - P[a]) * (P[b] - P[a])).sum(1) / ((P[b] - P[a]) ** 2).sum(1))[:, None] * (P[b] - P[a]), axis=1).max() for j in range(a + 1, b)), b_, i) for i, (a, b_, b) in enumerate(zip(keep, keep[1:], keep[2:]), 1)), default=(9, 0, 0))
+            if best[0] > .0015: return P[keep]
+            keep.pop(best[2])
+    notes = []; lines = []
+    if kind == "tube":
+        S = {s: strand(s, start(s, 0) if feet else np.array(post, float), hold[s][0], NECK) for s in hands}; P = np.concatenate([S["r"][::-1], S["l"]]) if len(hands) == 2 else S[hands]; lines.append({"size": TUBE, "closed": False, "path": P}); L = length(P)
+        if post: lines.append({"size": TUBE, "closed": True, "path": (np.array(post) + .046 * np.array([[-1, 0, -1], [-1, 0, 1], [1, 0, 1], [1, 0, -1]]))[:, None]})  # its knot round the post
+        for s in hands:
+            ends = [hold[s][0] + q * hold[s][1] for q in (-.0635, .0635)]; lines += [{"size": GRIP, "closed": False, "finish": "rubber", "path": np.array(ends)}, {"size": STRAP, "closed": False, "path": np.array([ends[0], S[s][-1], ends[1]])}]
+            pull = [float(np.degrees(np.arccos(np.clip(unit(S[s][-1, f] - hold[s][0][f]) @ unit(world[f, at["forearm_" + s], :3, 3] - world[f, at["hand_" + s], :3, 3]), -1, 1)))) for f in range(F)]; notes.append(f"{s} pull against the forearm {pull[0]:.0f} deg at the start, {min(pull):.0f} to {max(pull):.0f}")
+    elif kind == "neck":
+        skin = part("neck", "spine_05", "head"); turn = np.radians(np.linspace(-15, 195, 9)); ring = []
+        for f in range(F):  # from the right side of the neck round the back to the left side, level with its lowest joint
+            x, n, z = world[f, at["spine_05"], :3, :3].T; o = world[f, at["neck_01"], :3, 3] + spec.get("up", 0) * n; D = skin_at(f)[skin] - o; D = D[(np.abs(D @ n) < .008) & (np.linalg.norm(D, axis=1) < .11)]
+            H = outline(np.stack([D @ x, D @ z], 1)); E = np.roll(H, -1, 0) - H; N = np.stack([E[:, 1], -E[:, 0]], 1) / np.linalg.norm(E, axis=1)[:, None]; k = (N * H).sum(1) + r + .001; q = (H.min(0) + H.max(0)) / 2; row = []
+            for a in turn: v = np.array([-np.cos(a), -np.sin(a)]); g = N @ v; p = q + v * min((k - N @ q)[g > 1e-9] / g[g > 1e-9]); row.append(o + p[0] * x + p[1] * z)
+            ring.append(row)
+        ring = smooth(ring).transpose(1, 0, 2); S = {s: np.concatenate([strand(s, start(s, 0), hold[s][0], 0), strand(s, hold[s][0], e, 0)[1:-1]]) for s, e in (("r", ring[0]), ("l", ring[-1]))}
+        P = np.concatenate([S["r"], ring, S["l"][::-1]]); lines.append({"size": LOOP, "closed": True, "path": P}); L = length(P, True)
+    elif kind == "through":
+        mid = (hold["r"][0] + hold["l"][0]) / 2; line = hold["l"][0] - hold["r"][0]; line /= np.linalg.norm(line, axis=1)[:, None]; S = [strand(s, np.array(post) + [m * .046, 0, .046], mid + m * .012 * line, 0) for s, m in (("r", -1), ("l", 1))]; still = lambda m: np.tile(np.array(post) + [m * .046, 0, -.046], (1, F, 1))
+        P = np.concatenate([still(-1), S[0], [hold["r"][0] - .04 * line, hold["l"][0] + .04 * line], S[1][::-1], still(1)]); lines.append({"size": LOOP, "closed": True, "path": P}); L = length(S[0])
+    else:
+        S = {(s, q): strand(s, start(s, -q * .012), hold[s][0] + q * .045 * hold[s][1], 0) for s in "rl" for q in (-1, 1)}; P = np.concatenate([S["r", -1][::-1], S["l", -1], S["l", 1][::-1], S["r", 1]]); lines.append({"size": LOOP, "closed": True, "path": P}); L = length(P, True) / 2
+    return lines, "band: " + said(L) + "; " + (f"{(2 * r - min(sole))*1000:.0f} mm into the sole; " if sole else "") + "; ".join(notes)
+
 def main(src, dst):
     m = model.build(); sk = m.skeleton; names = list(sk.names); at = {n: i for i, n in enumerate(names)}
     data = json.load(open(src)); out = {}
@@ -180,6 +266,11 @@ def main(src, dst):
             bells.append({"size": size, "at": ats, "turn": turns})
             notes.append(f"{side if isinstance(side, str) else side['joint']}: deepest {worst[0]*1000:.0f} mm {worst[1]}; lowest over floor {low*100:.1f} cm; nearest bench {gap*100 if gap < 9 else float('nan'):.1f} cm" + (f"; hands up to {slant:.0f} deg off the bar; bar tilts up to {max(np.degrees(np.arcsin(abs(pose_z(t)[1]))) for t in turns):.1f} deg" if side == "bar" else ""))
         clip["dumbbells"] = bells
+        if "band" in spec:
+            kept = {}; skin_at = lambda f: kept[f] if f in kept else kept.setdefault(f, pose.skin(V, J, W, pose.skin_matrices(sk, world[f])))
+            if spec["band"].get("post"):  # the post that it is tied to
+                x, y, z = spec["band"]["post"]; tall = spec["band"].get("tall", y + .12); clip["props"] += [{"id": "band_post", "kind": "box", "at": [x, tall / 2, z], "size": [.08, tall, .08], "finish": "wood", "edge": .01}, {"id": "band_post_base", "kind": "box", "at": [x, .02, z], "size": [.36, .04, .36], "finish": "wood", "edge": .01}]
+            lines, note = band(spec["band"], world, at, c["fps"], skin_at, owner); clip["bands"] = [{**b, "path": b["path"].round(4).tolist()} for b in lines]; notes.append(note)
         # joint angles a reader can check against the photo
         def ang(a, b, c2, f): u, v = world[f, at[a], :3, 3] - world[f, at[b], :3, 3], world[f, at[c2], :3, 3] - world[f, at[b], :3, 3]; return float(np.degrees(np.arccos(unit(u) @ unit(v))))
         mid = META.get(name, {}).get("mid", c["duration"] / 2)

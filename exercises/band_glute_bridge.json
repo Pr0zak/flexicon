@@ -1,0 +1,57 @@
+{
+  "id": "band_glute_bridge",
+  "title": "Band glute bridge",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Lying on the back with a mini loop band round both thighs just above the knees. The hips rise until shoulders, hips and knees are in one line, then go down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-glute-bridge"
+    ]
+  },
+  "view": [
+    60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "holds": [
+      "gluteus_medius",
+      "tensor_fasciae_latae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/glute-bridge-with-band/"
+    },
+    {
+      "url": "https://www.liftosaur.com/exercises/band-glute-bridge"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6088126"
+    }
+  ],
+  "disputed": [
+    "Feet hip width or shoulder width apart."
+  ],
+  "open": [
+    "The loop gets 16 percent longer at the top, because the knees move apart a little."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

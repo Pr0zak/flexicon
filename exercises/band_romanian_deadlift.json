@@ -1,0 +1,61 @@
+{
+  "id": "band_romanian_deadlift",
+  "title": "Band Romanian deadlift",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Standing on a long loop band with one end in each hand. The hips go back with a slight knee bend until the hands are past the knees, then the hips come forward again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-romanian-deadlift"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "erector_spinae"
+    ],
+    "holds": [
+      "trapezius_middle",
+      "rhomboids",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.setforset.com/blogs/news/deadlift-with-resistance-band"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/romanian-deadlift"
+    },
+    {
+      "url": "https://torokhtiy.com/blogs/guides/resistance-band-deadlift"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The knees bend from about 15 to 27 degrees on the way down; the sources keep the same slight bend.",
+    "At the bottom the trunk is about 9 degrees above level; the sources give no angle.",
+    "The band goes 6 mm into the soles, because the feet are drawn flat on the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

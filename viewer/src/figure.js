@@ -6,7 +6,7 @@ import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeom
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 
 export const ROLE = { drives: [232, 92, 10], assists: [246, 182, 84], holds: [240, 228, 60], stretched: [52, 124, 214] };
-const FINISH = { textile: [0x7a5c8e, .95, 0], wood: [0xb98a55, .7, 0], rubber: [0x24272c, .85, 0], steel: [0xaeb4bb, .35, .7], iron: [0x34383e, .5, .4], mat: [0x33566b, .95, 0] };
+const FINISH = { textile: [0x7a5c8e, .95, 0], wood: [0xb98a55, .7, 0], rubber: [0x24272c, .85, 0], steel: [0xaeb4bb, .35, .7], iron: [0x34383e, .5, .4], mat: [0x33566b, .95, 0], band: [0x1f9d63, .6, 0] };
 export const mat = (n) => { const [color, roughness, metalness] = FINISH[n]; return new THREE.MeshStandardMaterial({ color, roughness, metalness }); };
 
 export function dumbbell(size) {           // lies along +Z, the middle of the handle at the origin; with `sleeve` it is a barbell: the plates sit that far in from the ends
@@ -29,6 +29,24 @@ export function kettlebell(size) {         // the grip lies along +Z with its mi
   add(new THREE.SphereGeometry(size.ball, 48, 32, 0, 2 * Math.PI, 0, low), "iron").position.y = -d;
   const foot = add(new THREE.CircleGeometry(size.ball * Math.sin(low), 48), "iron"); foot.rotation.x = Math.PI / 2; foot.position.y = -d - size.base;
   return g;
+}
+
+export class Band {                        // straight pieces through the points of a path: a round tube, or with `width` a flat strip that stands across the plane of its loop
+  constructor({ size, path, closed, finish }) {
+    const flat = size.width, m = mat(finish ?? "band"), piece = flat ? new THREE.BoxGeometry(size.thick, size.width, 1) : new THREE.CylinderGeometry(size.radius, size.radius, 1, 16).rotateX(Math.PI / 2);
+    const bend = flat ? new THREE.CylinderGeometry(size.thick / 2, size.thick / 2, size.width, 12) : new THREE.SphereGeometry(size.radius, 16, 12), part = (g) => { const o = new THREE.Mesh(g, m); o.castShadow = true; this.group.add(o); return o; };
+    this.group = new THREE.Group(); this.path = path; this.flat = flat; this.at = path.map(() => new THREE.Vector3()); this.bends = path.map(() => part(bend)); this.pieces = path.slice(closed ? 0 : 1).map(() => part(piece));
+  }
+  seek(i, j, u) {                          // between the frames i and j
+    const P = this.at, n = P.length, y = new THREE.Vector3(), x = new THREE.Vector3(), z = new THREE.Vector3(), B = new THREE.Vector3(), turn = new THREE.Matrix4();
+    this.path.forEach((p, k) => P[k].fromArray(p[i] ?? p[0]).lerp(B.fromArray(p[j] ?? p[0]), u));   // one entry: the point does not move
+    if (this.flat) { P.forEach((p, k) => y.add(x.crossVectors(p, P[(k + 1) % n]))); y.normalize(); }
+    this.pieces.forEach((o, k) => {
+      const a = P[k], b = P[(k + 1) % n]; z.subVectors(b, a); o.position.lerpVectors(a, b, .5); o.scale.z = Math.max(z.length(), 1e-6);
+      if (this.flat) { x.crossVectors(y, z).normalize(); o.quaternion.setFromRotationMatrix(turn.makeBasis(x, y, z.crossVectors(x, y))); } else o.quaternion.setFromUnitVectors(B.set(0, 0, 1), z.normalize());
+    });
+    this.bends.forEach((o, k) => { o.position.copy(P[k]); if (this.flat) o.quaternion.setFromUnitVectors(B.set(0, 1, 0), y); });
+  }
 }
 
 export class Figure {
@@ -71,7 +89,7 @@ export class Figure {
     this.tex.needsUpdate = true;
   }
   open(ex) {
-    this.ex = ex; this.props.clear(); this.bells = [];
+    this.ex = ex; this.props.clear(); this.bells = []; this.bands = (ex.bands ?? []).map((b) => new Band(b)); for (const b of this.bands) this.props.add(b.group);
     for (const p of ex.props ?? []) {
       const s = p.size, o = new THREE.Mesh(new RoundedBoxGeometry(s[0], s[1], s[2], 4, Math.min(p.edge ?? .005, Math.min(...s) / 2.01)), mat(p.finish)); o.position.set(...p.at); o.rotation.x = -(p.tilt ?? 0) * Math.PI / 180; o.castShadow = o.receiveShadow = true; this.props.add(o); }
     for (const b of ex.dumbbells ?? []) { const o = b.size.ball ? kettlebell(b.size) : dumbbell(b.size); this.props.add(o); this.bells.push([o, b]); }
@@ -91,6 +109,7 @@ export class Figure {
     for (const [n, q] of Object.entries(c.rotations)) { const b = this.bones[n]; if (!b) continue; if (q.length === 1) b.quaternion.fromArray(q[0]); else b.quaternion.copy(A.fromArray(q[i]).slerp(B.fromArray(q[j]), u)); } // one entry: the joint does not move
     const p = c.rootTranslation; this.root.position.set(...p[i].map((v, k) => v + (p[j][k] - v) * u));
     for (const [o, b] of this.bells) { o.position.set(...b.at[i].map((v, k) => v + (b.at[j][k] - v) * u)); o.quaternion.copy(A.fromArray(b.turn[i]).slerp(B.fromArray(b.turn[j]), u)); }
+    for (const b of this.bands) b.seek(i, j, u);
   }
   size(w, h) { this.r.setSize(w, h, false); this.cam.aspect = w / h; this.cam.updateProjectionMatrix(); this.frame(); }
   draw() { this.ctl.update(); this.r.render(this.scene, this.cam); }

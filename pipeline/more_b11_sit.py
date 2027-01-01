@@ -52,7 +52,7 @@ def add(L):
     run(n, [(0, "low"), (.3, "low"), (.95, "half", 1), (1.6, "top"), (2.3, "top"), (3.1, "half", 1), (3.9, "low")], 1.95, setup="b11sit_bent")
 
     # ---- incline shoulder raise: straight arms over the shoulders; only the shoulder blades slide forward, off the pad, and back
-    n = "incline_shoulder_raise"; BENCH = {**{k: v for k, v in P["incline_low"]["angles"].items() if k in ("neck", "shin", "foot")}, "root": {"flexion": -57}, "thigh": {"flexion": 35, "abduction": 14, "rotation": 8}}
+    n = "incline_shoulder_raise"; BENCH = {**{k: v for k, v in P["incline_low"]["angles"].items() if k in ("shin", "foot")}, "neck": {"flexion": -.2}, "root": {"flexion": -57}, "thigh": {"flexion": 35, "abduction": 14, "rotation": 8}}
     for k, pro, up, f in (("low", -10, 0, 145), ("top", 17, 6, 136)):
         key(f"{n}_{k}", "seat", BENCH, {**arm(f, -7, 0, 4, -150), "scapula": {"protraction": pro, "elevation": up}}, [.17, 1, .0], [.07, 1, .0], [0, 0, 1], [1, 0, 0], within={"forearm": 3})
     run(n, [(0, "low"), (.3, "low"), (1.3, "top"), (2.3, "top"), (3.5, "low")], 1.8, setup="seat")

@@ -54,8 +54,8 @@
     "One source ends with the dumbbells nearly touching, another keeps them apart."
   ],
   "open": [
-    "The balance check fails because it does not count the bench or rail as support. The centre of mass is 73 mm behind the feet and seat.",
-    "The seat presses 11 mm into the thighs.",
+    "The balance check fails because it does not count the sloped backrest as support. The centre of mass is 75 mm behind the feet and seat.",
+    "The seat presses 10 mm into the thighs.",
     "At the bottom the handles are about 12 cm above the shoulder joints."
   ],
   "verification": "details_differ",

@@ -82,8 +82,8 @@ def add(L):
     # ---- snatch with the right arm: from the floor between the feet in one pull to overhead, caught with bent knees, then up; down by way of the shoulder
     n = "dumbbell_snatch_"; H, BH = .19, .239; LOOSE = {f"{f}_0{i}": {"flexion": v} for f in ("index", "middle", "ring", "little") for i, v in ((1, 12), (2, 18), (3, 10))}
     HANG = {"ua": [.34, -1, -.10], "fa": [.24, -1, .14]}
-    def snatch(k, tip, th, sh, ft, arm, goal, ua=None, fa=None, palm=(-.28, 0, -1), hips=None, com=.075, lua=None, lfa=None, shoulder=0, line=None, **more):
-        pose(n + k, None, {**fingers("r", GRIP), **fingers("l", LOOSE), "root": {"flexion": tip}, "neck": {"flexion": -tip / 5}, "thigh": {"flexion": th, "abduction": 20 if line else 10, "rotation": 14}, "shin": {"flexion": sh, "rotation": -8}, "foot": {"dorsiflexion": ft}, **{j + "_r": v for j, v in arm.items()}, "scapula_r": {"elevation": shoulder, "protraction": more.pop("reachout", 0)},
+    def snatch(k, tip, th, sh, ft, arm, goal, ua=None, fa=None, palm=(-.28, 0, -1), hips=None, com=.075, lua=None, lfa=None, shoulder=0, line=None, side_bend=(), **more):
+        pose(n + k, None, {**{f"spine_0{i + 1}": {"side_bend": v} for i, v in enumerate(side_bend)}, **fingers("r", GRIP), **fingers("l", LOOSE), "root": {"flexion": tip}, "neck": {"flexion": -tip / 5}, "thigh": {"flexion": th, "abduction": 20 if line else 10, "rotation": 14}, "shin": {"flexion": sh, "rotation": -8}, "foot": {"dorsiflexion": ft}, **{j + "_r": v for j, v in arm.items()}, "scapula_r": {"elevation": shoulder, "protraction": more.pop("reachout", 0)},
             "upper_arm_l": {"flexion": tip * .8, "abduction": 20}, "forearm_l": {"flexion": 14}, "radius_l": {"supination": -85}}, hold=FEET, reach=["thigh"])
         bone = {"spine_01>neck_01": [0, cos(radians(tip)), sin(radians(tip))], "upper_arm_l>forearm_l": lua or HANG["ua"], "forearm_l>hand_l": lfa or HANG["fa"]}
         if line: bone |= two("thigh", "shin", *line)
@@ -92,11 +92,11 @@ def add(L):
         G[n + k] = {"free": {**ARMS, **LEGS3B, "root": ["flexion"]}, "within": {"root": more.pop("deep", 8), "forearm_l": 12, "forearm_r": more.pop("elbow", 25)}, "spread": .03, "bones": 50, "palms": 30, "soles": 40, "spots": {**HANDLE, **HIPMID},
                     "points": {**side("heel", H, 0, 0), **side("ball", BH, 0, None), "hipmid": [0, hips, None], **goal}, "faces": {**SOLES, "palm_face": list(palm), "palm_face_l": [-1, 0, 0]}, "bone": bone, "com": [None, com], "weigh": 2, **more}
     bell = lambda x, y, z: {"handle_r": [x, y, z], "end_r": [None if x is None else x - .1, y, z]}
-    LONG = {"upper_arm": {"flexion": 50, "abduction": -10}, "forearm": {"flexion": 4}, "radius": {"supination": -160}}
+    LONG = {"upper_arm": {"flexion": 50, "abduction": -10}, "forearm": {"flexion": 4}, "radius": {"supination": -152}}
     LUA, LFA = [.75, -.75, -.20], [.40, -.75, .70]
-    snatch("low", 74, 136, 84, 20, {**LONG, "upper_arm": {"flexion": 70, "abduction": -12}}, bell(-.01, .058, .10), lua=LUA, lfa=LFA, elbow=6, reachout=23, line=[.50, -.40, 1], limits=.5, margin=3, deep=14)
-    snatch("knee", 52, 88, 58, 14, LONG, bell(-.02, .36, .17), hips=.68, lua=LUA, lfa=LFA, elbow=6, reachout=8, line=[.50, -.75, 1], limits=.5, margin=3)
-    snatch("hip", 20, 34, 26, 8, {**LONG, "upper_arm": {"flexion": 26, "abduction": -4}}, bell(-.05, None, .29), hips=.84, ua=[.0, -1, .26], elbow=6, line=[.35, -2, 1])
+    snatch("low", 49, 130, 104, 24, {**LONG, "upper_arm": {"flexion": 54, "abduction": -12}}, bell(-.01, .058, .12), hips=.44, com=.085, side_bend=(0, -3, -4, -4, -3), lua=LUA, lfa=LFA, elbow=6, reachout=23, line=[.62, -.05, 1], limits=.5, margin=3, deep=14)
+    snatch("knee", 42, 82, 62, 16, LONG, bell(-.02, .36, .21), hips=.66, lua=LUA, lfa=LFA, elbow=6, reachout=8, line=[.50, -.75, 1], limits=1, margin=5)
+    snatch("hip", 20, 34, 26, 8, {**LONG, "upper_arm": {"flexion": 26, "abduction": -4}}, bell(-.05, None, .29), hips=.84, ua=[.0, -1, .26], elbow=6, line=[.35, -2, 1], limits=1, margin=5)
     HIGH = {"upper_arm": {"flexion": 84, "abduction": 22, "rotation": 40}, "forearm": {"flexion": 100}, "radius": {"supination": -150}}
     snatch("pull", 1, 5, 4, 0, {"upper_arm": {"flexion": 30, "abduction": 75, "rotation": -30}, "forearm": {"flexion": 100}, "radius": {"supination": -150}}, {}, ua=[-.9, -.05, .45], fa=[.30, -1, .42], shoulder=14)
     snatch("whip", 1, 10, 10, 3, {"upper_arm": {"flexion": 50, "abduction": 70, "rotation": 20}, "forearm": {"flexion": 95}, "radius": {"supination": -150}}, {}, ua=[-.85, .15, .45], fa=[.25, .65, .75], palm=(-.28, -.75, .65), shoulder=10)

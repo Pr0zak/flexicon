@@ -1,0 +1,63 @@
+{
+  "id": "single_arm_push_up",
+  "title": "Single-arm push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A push-up on the right hand with the feet wide apart and the left hand behind the back. The right elbow bends close to the side until the chest is near the floor, then the arm straightens.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Single-Arm_Push-Up"
+    ]
+  },
+  "view": [
+    -50,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular_r",
+      "pectoralis_major_sternocostal_r",
+      "pectoralis_major_abdominal_r"
+    ],
+    "assists": [
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r",
+      "deltoid_anterior_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.vitalproteins.com/blogs/fitness/how-to-do-one-arm-push-ups"
+    },
+    {
+      "url": "https://fitnessvolt.com/one-arm-pushup-progression/"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16540847/"
+    }
+  ],
+  "disputed": [
+    "The feet are hip width apart, slightly wider or spread wide.",
+    "The free hand is behind the back, on the thigh or at the side.",
+    "No opened page says that the triceps and the front of the shoulder do the work; the study only recorded them."
+  ],
+  "open": [
+    "The little finger sinks about 10 mm into the floor at the bottom.",
+    "The chest stops about 8 cm above the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

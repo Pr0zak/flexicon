@@ -1,0 +1,53 @@
+{
+  "id": "band_external_rotation",
+  "title": "Band external rotation",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Standing with the right elbow bent at the side and a tube band fixed on the left at waist height. The right forearm swings outward while the elbow stays at the side.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-external-rotation"
+    ]
+  },
+  "view": [
+    15,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "infraspinatus_r"
+    ],
+    "holds": [
+      "deltoid_anterior_r",
+      "deltoid_lateral_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.merckmanuals.com/home/multimedia/video/standing-resisted-shoulder-external-rotation"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/resisted-shoulder-external-rotation-in-standing---version-2"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5455191"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "No source says on which side the band is fixed. It is on the left here, because from there it pulls against an outward turn of the right arm.",
+    "One source puts a rolled towel between the elbow and the body. It is not drawn; the elbow stays a little away from the side.",
+    "No source says how far the forearm turns. Here it goes from 30 degrees inward to 42 degrees outward.",
+    "No source describes the trunk; upright is an assumption.",
+    "The band grows from 72 cm to 107 cm, 1.5 times as long."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

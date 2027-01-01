@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ROLES = ("drives", "assists", "holds", "stretched")
-GROUPS = ("Dumbbell", "Barbell", "Kettlebell", "Bodyweight", "Yoga and stretching")
+GROUPS = ("Dumbbell", "Barbell", "Kettlebell", "Resistance band", "Bodyweight", "Yoga and stretching")
 VERIFICATION = ("agree", "details_differ", "unconfirmed")
 VERDICTS = ("ok", "minor", "wrong")
 FIELDS = {"id": str, "title": str, "group": str, "equipment": list, "movement": str, "catalogs": dict, "view": list, "muscles": dict,
@@ -89,6 +89,12 @@ def check_motion(path, bones):
         size = b.get("size", {})
         if not all(isinstance(size.get(k), (int, float)) and size[k] > 0 for k in (("handle", "width", "drop", "ball", "base") if "ball" in size else ("handle", "head", "plate", "length"))):
             bad.append("a dumbbell needs size: handle, head, plate and length; a kettlebell: handle, width, drop, ball and base")
+    for b in m.get("bands", []):
+        size, path = b.get("size", {}), b.get("path", [])
+        if not any(size.keys() == k for k in ({"radius"}, {"width", "thick"})) or not all(isinstance(v, (int, float)) and 0 < v < .2 for v in size.values()) or b.get("finish", "band") not in ("band", "rubber"):
+            bad.append("a band needs size: radius, or width and thick; its finish is band or rubber")
+        if not isinstance(b.get("closed"), bool) or ("width" in size and not b["closed"]) or len(path) < (3 if b["closed"] else 2) or not all(len(p) in (1, n) and all(numbers(v, 3) for v in p) for p in path):
+            bad.append("a band needs closed (true for a flat one) and a path of points, each with one place or one for every frame")
     for p in m["props"]:
         if not numbers(p["size"], 3) or not numbers(p["at"], 3) or p["finish"] not in ("textile", "wood", "rubber", "steel", "iron", "mat"):
             bad.append(f"prop {p.get('id')} is not valid")

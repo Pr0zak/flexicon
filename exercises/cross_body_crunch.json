@@ -1,0 +1,60 @@
+{
+  "id": "cross_body_crunch",
+  "title": "Cross-body crunch",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with bent knees and the fingertips behind the ears. Head and shoulders curl up and the trunk turns left while the left knee comes up, so that the right elbow goes towards the left knee. The right foot stays on the floor.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Cross-Body_Crunch"
+    ]
+  },
+  "view": [
+    70,
+    16
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "external_oblique_r",
+      "internal_oblique_l"
+    ],
+    "assists": [
+      "iliacus",
+      "psoas_major"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "quadratus_lumborum",
+      "gluteus_maximus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/cross-body-crunch"
+    },
+    {
+      "url": "https://fitnessvolt.com/cross-body-crunch/"
+    }
+  ],
+  "disputed": [
+    "In one source the knee comes up to meet the elbow; in the other the left ankle rests on the right leg and the legs stay still.",
+    "One source changes sides with every repetition, the other finishes one side first.",
+    "The sources do not say which side's obliques turn the trunk."
+  ],
+  "open": [
+    "All repetitions go to one side: right elbow to left knee."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -27,7 +27,7 @@ def add(L):
 
     # ---- dumbbell deadlift: hips and knees bend together until the dumbbells are beside the shins near the floor, the back straight
     tan = lambda d: __import__("math").tan(d / 57.3)
-    for n, t, shin, foot, w, y in (("top", 1, 4, 2, .24, None), ("mid", 40, 34, 6, .27, None), ("low", 60, 84, 16, .27, .175)):
+    for n, t, shin, foot, w, y in (("top", 1, 4, 2, .24, None), ("mid", 36, 34, 6, .27, None), ("low", 51, 86, 19, .28, .195)):
         k = "dlift_" + n; slope = {"top": None, "mid": -1.35, "low": -.36}[n]
         pose(k, "bar_grip", {"root": {"flexion": t}, "neck": {"flexion": -t / 4}, "thigh": {"flexion": t + shin - foot, "abduction": 5, "rotation": 5}, "shin": {"flexion": shin}, "foot": {"dorsiflexion": foot}, **SIDE}, hold=FEET, reach=["thigh"])
         b, f = hang(w)

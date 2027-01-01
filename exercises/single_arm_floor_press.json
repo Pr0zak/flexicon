@@ -1,0 +1,58 @@
+{
+  "id": "single_arm_floor_press",
+  "title": "Single-arm floor press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Lying on the floor with the knees bent and the feet flat, the left hand on the belly. The right arm presses a dumbbell from where the upper arm rests on the floor to a straight arm above the shoulder.",
+  "catalogs": {},
+  "view": [
+    -50,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular_r",
+      "pectoralis_major_sternocostal_r",
+      "pectoralis_major_abdominal_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "assists": [
+      "deltoid_anterior_r",
+      "serratus_anterior_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://liftmanual.com/dumbbell-single-arm-floor-press/"
+    },
+    {
+      "url": "https://hortonbarbell.com/single-arm-db-floor-press-how-to-benefits-common-mistakes/"
+    }
+  ],
+  "disputed": [
+    "The legs are bent in both sources; one also gives straight legs as a harder version.",
+    "The free hand lies on the belly here; the sources also put that arm out to the side or along the body."
+  ],
+  "open": [
+    "The left hand hovers about 1 to 2 cm above the belly.",
+    "Neither source says which way the palm faces; here it faces the feet.",
+    "Only the right arm is shown.",
+    "No measured (EMG) study of a floor press was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

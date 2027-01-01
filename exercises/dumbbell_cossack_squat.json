@@ -1,0 +1,82 @@
+{
+  "id": "dumbbell_cossack_squat",
+  "title": "Dumbbell Cossack squat",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the feet wide apart, one dumbbell held upright at the chest in both hands. The hips sink over the right foot and the right knee bends fully, while the left leg stays straight. Then the right leg pushes back to the middle.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-cossack-squat"
+    ]
+  },
+  "view": [
+    10,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r",
+      "adductor_magnus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gluteus_medius_r",
+      "gluteus_minimus_r",
+      "sartorius_r",
+      "tensor_fasciae_latae_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae",
+      "deltoid_anterior",
+      "deep_hip_rotators_r",
+      "tibialis_anterior_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainwell.net/exercises/dumbbell-cossack-squat"
+    },
+    {
+      "url": "https://smartworkout.app/en/exercise-library/legs/dumbbell-cossack-squat"
+    },
+    {
+      "url": "https://fitnessprogramer.com/exercise/dumbbell-cossack-squat/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The feet check fails: in the wide stance the legs slant, so the right knee is up to 162 mm inside the foot (the limit is 100 mm).",
+    "The balance check fails by 9.1 mm: the weight is behind the feet on the way up. The check does not count the dumbbell held in front.",
+    "The right knee bends to an inside angle of 70 degrees; the sources go as low as possible.",
+    "The trunk leans 30 degrees forward at the bottom; the sources ask for a raised chest.",
+    "The left foot turns onto its heel; no source says what that foot does.",
+    "At the bottom the fingers overlap the plate by 5 mm, and the dumbbell is about 3 cm further from the chest than at the start.",
+    "Only the right side is shown.",
+    "No measured (EMG) study was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

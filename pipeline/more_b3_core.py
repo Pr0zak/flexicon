@@ -86,10 +86,10 @@ def add(L):
 
     # ---- pistol squat: on the right foot, the left leg straight in front, the arms forward; the hips sink until thigh and calf meet
     ONE = {"thigh": ["flexion", "abduction", "rotation"], "shin": ["flexion", "rotation"], "foot": ["dorsiflexion", "inversion"]}
-    for n, lean, bow, knee, ankle, hip, left in (("top", -4, 2, 6, 2, .87, .30), ("q1", 8, 4, 45, 18, .80, .24), ("half", 20, 7, 88, 29, .62, .14), ("q3", 19, 30, 118, 34, .44, .06), ("low", 16, 46, 138, 35, .378, .05)):
+    for n, lean, bow, knee, ankle, hip, left in (("top", -4, 2, 6, 2, .87, .30), ("q1", 8, 4, 45, 18, .80, .24), ("half", 20, 7, 88, 29, .62, .14), ("q3", 17, 25, 118, 34, .44, .06), ("low", 13, 36, 138, 35, .378, .05)):
         k = "pistol_squat_" + n
         pose(k, None, {**FLAT, "root": {"flexion": lean}, **back(bow), "neck": {"flexion": -(lean + bow) / 4}, "thigh_r": {"flexion": lean + knee - ankle, "abduction": -4, "rotation": 4}, "shin_r": {"flexion": knee}, "foot_r": {"dorsiflexion": ankle}, "thigh_l": {"flexion": 88 + lean - left * 57, "abduction": -2}, "shin_l": {"flexion": 3}, "foot_l": {"dorsiflexion": 0},
              "upper_arm": {"flexion": 90, "abduction": 2}, "forearm": {"flexion": 4}, "radius": {"supination": -140}}, hold={"heel_r": fl, "ball_r": fl})
         G[k] = {"free": {**ARMS, **one(ONE, "r"), "thigh_l": ["flexion", "abduction", "rotation"], "root": ["flexion", "side_bend", "rotation"]}, "spread": .04, "soles": 60, "bones": 50, "palms": 15, "within": {"root": 9, "forearm": 4, "thigh_r": 20, "shin_r": 20, "foot_r": 14, "thigh_l": 35}, "spots": {"hips": ["thigh_r", [0, 0, 0]]},
-                "points": {"heel_r": [-.09, 0, 0], "ball_r": [-.11, 0, .138], "knee_r": [-.115, None, None], "hips": [-.150, hip, None]}, "faces": {"sole_r": UP, **PALMS}, "bone": {**two("upper_arm", "hand", .05, -.02, 1), "thigh_l>shin_l": [.02, -left, 1]}, "com": [-.100, .092], "weigh": 3}
+                "points": {"heel_r": [-.09, 0, 0], "ball_r": [-.11, 0, .138], "knee_r": [-.115, None, None], "hips": [-.150, hip, None]}, "faces": {"sole_r": UP, **PALMS}, "bone": {**two("upper_arm", "hand", .05, -.02, 1), "thigh_l>shin_l": [.02, -left, 1]}, "com": [-.100, {"q3": .08, "low": .068}.get(n, .092)], "weigh": 3}
     n = "pistol_squat_"; clip("pistol_squat", [(0, n + "top"), (.3, n + "top"), (.9, n + "q1", 1), (1.45, n + "half", 1), (1.95, n + "q3", 1), (2.5, n + "low"), (2.8, n + "low"), (3.3, n + "q3", 1), (3.75, n + "half", 1), (4.25, n + "q1", 1), (4.9, n + "top")], 2.65, loop=True)

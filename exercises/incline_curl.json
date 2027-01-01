@@ -48,12 +48,13 @@
     "Bench angle: 45 to 65 degrees."
   ],
   "open": [
-    "The balance check fails because it does not count the bench or rail as support.",
-    "At the top the elbows bend only to 68 degrees, so that the plates stay clear of the chest."
+    "The balance check fails because it does not count the sloped backrest as support. The centre of mass is 24 mm behind the feet and seat.",
+    "At the top the elbows bend only to 68 degrees, so that the plates stay clear of the chest.",
+    "The small of the back stays about 2 cm off the backrest."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 16,
     "failed": [
       "balance"

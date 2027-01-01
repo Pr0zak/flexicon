@@ -1,0 +1,54 @@
+{
+  "id": "squeeze_press",
+  "title": "Dumbbell squeeze press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with two dumbbells held side by side and pressed together above the chest, palms facing each other. They stay together while they come down to the chest and go up again.",
+  "catalogs": {},
+  "view": [
+    40,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "pectoralis_major_clavicular"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_anterior",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://gymkee.com/exercises/chest/dumbbell-squeeze-press/"
+    },
+    {
+      "url": "https://generationiron.com/dumbbell-squeeze-press-pecs/"
+    },
+    {
+      "url": "https://exercise.com/exercises/dumbbell-squeeze-press"
+    }
+  ],
+  "disputed": [
+    "Whether the chest or the triceps is the main muscle."
+  ],
+  "open": [
+    "The sources do not say how far the elbows point out.",
+    "No measured (EMG) study was found for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

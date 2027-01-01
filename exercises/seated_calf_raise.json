@@ -35,28 +35,13 @@
   ],
   "disputed": [],
   "open": [
-    "The hand rests on the dumbbell instead of gripping it."
+    "No source says how the dumbbell is held; the figure grips the handle with one hand."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 17,
     "failed": []
   },
-  "reviews": [
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
-      "verdict": "ok"
-    }
-  ]
+  "reviews": []
 }

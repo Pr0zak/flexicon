@@ -72,17 +72,16 @@
     "How deep the catch is: soft knees, a partial dip or a squat."
   ],
   "open": [
-    "The end of the loop is 2.6 mm away from its start (limit 1).",
-    "The dumbbell is 7 mm above the floor at its lowest point.",
-    "The sources do not say which way the palm faces overhead."
+    "The dumbbell is 5 mm above the floor at its lowest point.",
+    "The sources do not say which way the palm faces overhead.",
+    "At the start the trunk leans about 65 degrees forward and the hips are level with the knees; one source has the hips above the knees.",
+    "On the way down the plates touch the right shin by 2 mm."
   ],
   "verification": "details_differ",
   "checks": {
     "date": "2027-01-01",
-    "passed": 15,
-    "failed": [
-      "contact with floor and equipment"
-    ]
+    "passed": 17,
+    "failed": []
   },
   "reviews": []
 }

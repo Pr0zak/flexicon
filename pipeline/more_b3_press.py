@@ -42,7 +42,7 @@ def add(L):
     clip(n[:-1], [(0, n + "top"), (.3, n + "top"), (.85, n + "mid", 1), (1.3, n + "q3", 1), (1.9, n + "low"), (2.3, n + "low")], 2.1, BOTH, setup="long_bench")
 
     # ---- incline fly: the bench of the incline press; the arms open from above the shoulders to the sides, elbows a little bent, palms to each other
-    n = "incline_fly_"; BENCH = {**{k: v for k, v in P["incline_low"]["angles"].items() if k in ("neck", "shin", "foot")}, "root": {"flexion": -57}, "thigh": {"flexion": 35, "abduction": 14, "rotation": 8}}
+    n = "incline_fly_"; BENCH = {**{k: v for k, v in P["incline_low"]["angles"].items() if k in ("shin", "foot")}, "neck": {"flexion": -.2}, "root": {"flexion": -57}, "thigh": {"flexion": 35, "abduction": 14, "rotation": 8}}
     for m, a, ua, fa, palm in (("top", {**arm(140, -7, -90, 26, -5), "scapula": {"protraction": 4}}, [.20, 1, .0], [-.32, 1, .0], [-1, -.32, 0]), ("mid", {**arm(115, 45, -80, 24, 0), "scapula": {"protraction": -2}}, [.75, .66, .0], [.386, .923, .0], [-.923, .386, 0]), ("low", {**arm(75, 85, -60, 24, 5), "scapula": {"protraction": -8}}, [1, -.12, .0], [.944, .329, .0], [-.329, .944, 0])):
         pose(n + m, "bar_grip", {**BENCH, **a}, setup="seat", hold=SIT, reach=["thigh"]); aim(n + m, ua, fa, palm, [0, 0, 1], within={"hand": 12})
     there(n[:-1], n + "top", n + "low", t=(.3, 1.8, 2.2), mid=n + "mid", bells=BOTH, setup="seat", slopes=[{**LEAN[0], "tilt": -43}])

@@ -1,0 +1,66 @@
+{
+  "id": "band_overhead_press",
+  "title": "Band overhead press",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "The left foot stands on a tube band and the right foot is a step ahead. Both hands press from beside the shoulders to straight overhead; the band runs up behind the body and the arms.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-overhead-press"
+    ]
+  },
+  "view": [
+    130,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "trapezius_upper",
+      "serratus_anterior",
+      "pectoralis_major_clavicular"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "deltoid_posterior",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://workoutlabs.com/exercise-guide/resistance-band-standing-shoulder-press-overhead-press/"
+    },
+    {
+      "url": "https://bodylastics.com/standing-shoulder-press-with-bands"
+    },
+    {
+      "url": "https://fitnessvolt.com/band-shoulder-press-guide/"
+    }
+  ],
+  "disputed": [
+    "The band runs behind the arms in one source and starts in front of them in another.",
+    "Most sources stand with one foot ahead; one also allows both feet on a loop band.",
+    "The sources do not agree on which foot holds the band, the front one or the back one."
+  ],
+  "open": [
+    "At the start the handles are at the height of the top of the head, because the upper arms are level and the forearms upright; the sources also say shoulder height.",
+    "The band goes 8 mm into the soles, because the feet are drawn flat on the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

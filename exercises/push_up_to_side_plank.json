@@ -1,0 +1,75 @@
+{
+  "id": "push_up_to_side_plank",
+  "title": "Push-up to side plank",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A push-up, then the body turns sideways over one straight arm while the other arm rises to the ceiling. The hand comes back to the floor, and after the next push-up the body turns to the other side.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Push_Up_to_Side_Plank"
+    ]
+  },
+  "view": [
+    40,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "gluteus_medius",
+      "gluteus_maximus",
+      "tensor_fasciae_latae",
+      "iliacus",
+      "psoas_major",
+      "pectineus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/push-up-side-plank"
+    },
+    {
+      "url": "https://loadmuscle.com/exercises/push-up-to-side-plank"
+    }
+  ],
+  "disputed": [
+    "The hands are at shoulder width in one source and slightly wider in the other.",
+    "The body turns after the arms are straight in one source and while they still push in the other."
+  ],
+  "open": [
+    "The big toe of the upper foot sinks up to 14 mm into the floor while the feet roll over.",
+    "The ball of the upper foot moves up to 12 mm as it rolls; 5 mm is allowed.",
+    "The feet check fails by 83 mm: the heels swing round while the feet roll from the toes onto their edges. Once on their edges the feet turn up to 7 degrees.",
+    "The balance check fails by 68 mm while the body turns: it counts only the hand and the places held on the feet.",
+    "The figure ends 4 mm from where it began.",
+    "The sources do not say what the feet do; here they stay apart, the upper foot in front."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

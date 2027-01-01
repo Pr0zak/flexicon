@@ -51,12 +51,13 @@
     "One source counts the lower back as a main muscle, the other as a helper."
   ],
   "open": [
-    "The plates stop 5.5 cm above the floor.",
-    "Only two published instructions could be opened, and no measured (EMG) study."
+    "The plates stop about 8 cm above the floor.",
+    "Only two published instructions could be opened, and no measured (EMG) study.",
+    "At the bottom the trunk leans about 62 degrees forward; the sources give no angle."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "passed": 17,
     "failed": []
   },

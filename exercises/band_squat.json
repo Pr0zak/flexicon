@@ -1,0 +1,83 @@
+{
+  "id": "band_squat",
+  "title": "Band squat",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Standing on a tube band with a handle at each shoulder. The hips and knees bend until the thighs are about level, then the figure stands up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-squat"
+    ]
+  },
+  "view": [
+    35,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_medius"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://workoutlabs.com/exercise-guide/resistance-band-squats/"
+    },
+    {
+      "url": "https://www.jefit.com/my-jefit/exercises/215/band-squat"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/squat-with-resistance-bands"
+    },
+    {
+      "url": "https://www.healthline.com/nutrition/banded-squats"
+    },
+    {
+      "url": "https://eat-move-save.extension.illinois.edu/move/exercise/banded-squat"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4242956"
+    }
+  ],
+  "disputed": [
+    "Where the band goes: handles at the shoulders, a loop over the upper back, the ends in front of the chest, or the arms held out in front."
+  ],
+  "open": [
+    "At the bottom the trunk leans about 29 degrees forward; the sources ask for a trunk as upright as possible.",
+    "At the start the hands and handles are at the height of the chin, a little above the shoulders.",
+    "The band goes 8 mm into the soles, because the feet are drawn flat on the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

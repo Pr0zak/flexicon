@@ -1,0 +1,63 @@
+{
+  "id": "one_arm_fly",
+  "title": "One-arm dumbbell fly",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with the left hand on the stomach. The right arm opens from above the chest out to the side in an arc, the elbow slightly bent, and closes again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "One-Arm_Flat_Bench_Dumbbell_Flye"
+    ]
+  },
+  "view": [
+    40,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular_r",
+      "pectoralis_major_abdominal_r",
+      "pectoralis_major_sternocostal_r"
+    ],
+    "assists": [
+      "deltoid_anterior_r"
+    ],
+    "holds": [
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/chest/chest-fly/single-arm-fly/"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/171/dumbbell-one-arm-fly"
+    }
+  ],
+  "disputed": [
+    "Where the free hand goes: holding the bench, out to the side or on the chest."
+  ],
+  "open": [
+    "The free hand lies on the stomach; two sources have it hold the bench.",
+    "The sources do not give the elbow angle in degrees.",
+    "No measured (EMG) study was opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

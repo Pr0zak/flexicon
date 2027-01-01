@@ -1,0 +1,69 @@
+{
+  "id": "one_arm_triceps_extension",
+  "title": "One-arm overhead triceps extension",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the left hand on the hip and the right arm straight up, a dumbbell in the hand. Only the elbow bends, until the dumbbell is behind the head, and straightens again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_One-Arm_Triceps_Extension"
+    ],
+    "talktofit-3d-exercises": [
+      "single-arm-tricep-extension"
+    ]
+  },
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "holds": [
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "deltoid_posterior_r",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/standing-one-arm-overhead-dumbbell-triceps-extension/"
+    },
+    {
+      "url": "https://strongcurves.com/exercises/single-arm-overhead-tricep-extension"
+    },
+    {
+      "url": "https://fitnesskar.com/en/exercises/427-dumbbell-standing-one-arm-extension"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://www.coachweb.com/tricep-exercises/6053/how-to-do-an-overhead-dumbbell-tricep-extension"
+    }
+  ],
+  "disputed": [
+    "Whether the palm faces forward or in.",
+    "Whether it is done standing or sitting."
+  ],
+  "open": [
+    "The left hand lies flat on the side of the hip with the fingers pointing down; it does not wrap round the hip.",
+    "The sources do not give the elbow angle at the bottom.",
+    "No measured (EMG) study was opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

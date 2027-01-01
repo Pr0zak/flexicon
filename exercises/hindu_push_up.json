@@ -1,0 +1,66 @@
+{
+  "id": "hindu_push_up",
+  "title": "Hindu push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From an upside-down V the elbows bend and head and chest sweep down and forward close to the floor, then the arms straighten and the chest rises with the hips low. The hips lift back to the V over straight arms.",
+  "catalogs": {},
+  "view": [
+    80,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "latissimus_dorsi",
+      "rectus_abdominis"
+    ],
+    "holds": [
+      "erector_spinae",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://spotebi.com/exercise-guide/hindu-push-ups/"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/hindu-judo-push-up-dive-bombers/"
+    },
+    {
+      "url": "https://elitefts.com/education/exercise-index/hindu-push-ups"
+    }
+  ],
+  "disputed": [
+    "The feet are hip width apart in one source and wider than the shoulders in another.",
+    "Whether the elbows bend again on the way back is not clear; the figure keeps the arms straight."
+  ],
+  "open": [
+    "The balls of the feet move up to 11 mm as the body sweeps through; 5 mm is allowed.",
+    "The hands turn about 5 degrees on the floor.",
+    "The body sinks up to 6.5 mm into the floor where the hands and feet press on it.",
+    "The chest stops about 10 cm above the floor at the lowest point."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

@@ -74,7 +74,7 @@ def add(L):
 
     # ---- incline press: on a sloped bench, the bar comes down to the upper chest
     n = "barbell_incline_press"; HIGH = [0, .07, .116]
-    BODY = {"root": {"flexion": -57}, "neck": {"flexion": 6}, "thigh": {"flexion": 35, "abduction": 14, "rotation": 8}, "shin": {"flexion": 98}, "foot": {"dorsiflexion": 0}}
+    BODY = {"root": {"flexion": -57}, "neck": {"flexion": -.2}, "thigh": {"flexion": 35, "abduction": 14, "rotation": 8}, "shin": {"flexion": 98}, "foot": {"dorsiflexion": 0}}
     for k, pro, a, at, ua, fa in (("low", -10, arm(22, 48, 0, 100, -150), (0, 0), [.70, -.70, .30], [.02, 1, .0]), ("q1", -7, arm(45, 46, 0, 88, -150), (.081, .061), [.85, -.25, .45], None), ("half", -4, arm(75, 36, 0, 66, -150), (.159, .122), [.80, .30, .45], None),
                                 ("q25", -2, arm(92, 26, 0, 52, -150), (.205, .160), [.68, .58, .35], None), ("q3", 0, arm(105, 16, 0, 40, -150), (.252, .197), [.55, .80, .25], None), ("q35", 0, arm(114, 11, 0, 31, -150), (.283, .2225), [.47, .9, .16], None), ("q4", 1, arm(122, 6, 0, 20, -150), (.322, .254), [.38, 1, .08], None), ("q5", 2, arm(129, 2, 0, 12, -150), (.361, .285), [.30, 1, .05], None), ("top", 2, arm(135, -2, 0, 5, -150), (.388, .307), [.22, 1, .02], [.20, 1, .02])):
         bar(f"{n}_{k}", {**BODY, "scapula": {"protraction": pro}, **a}, W, on=None if at is None else ["spine_05", [0, HIGH[1] + at[1], HIGH[2] + at[0]]], ua=ua, fa=fa, palm=[0, .5, 1], palms=6, bones=12, within={"hand": 32}, hold=SIT, reach=["thigh"], setup="seat")

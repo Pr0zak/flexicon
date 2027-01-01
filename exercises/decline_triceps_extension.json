@@ -1,0 +1,62 @@
+{
+  "id": "decline_triceps_extension",
+  "title": "Decline dumbbell triceps extension",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying head-down on a sloped bench with the legs held by pads, the arms straight up and the palms facing each other. Only the elbows bend, until the dumbbells are beside the head, and straighten again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Decline_Dumbbell_Triceps_Extension"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-decline-skullcrusher"
+    ]
+  },
+  "view": [
+    60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "anconeus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://liftmanual.com/dumbbell-decline-triceps-extension/"
+    },
+    {
+      "url": "https://fitnessprogramer.com/exercise/decline-dumbbell-triceps-extension/"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/222/dumbbell-decline-tricep-extension"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    }
+  ],
+  "disputed": [
+    "Whether the dumbbells come down beside the ears or towards the forehead."
+  ],
+  "open": [
+    "The balance check fails: it puts the weight 499 mm off the support, for it does not count the bench and the rollers.",
+    "No measured (EMG) study was opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,68 @@
+{
+  "id": "squat_thrust",
+  "title": "Squat thrust",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From standing the hands go to the floor in a squat, both feet jump back to a plank and in again to the hands, and the body stands up. There is no push-up and no jump at the end.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "squat-thrusts"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.coachweb.com/bodyweight-exercises/6545/how-to-do-squat-thrusts-because-you-ll-have-to-do-them-at-some-point"
+    }
+  ],
+  "disputed": [
+    "The name is also used for versions with a push-up or a jump."
+  ],
+  "open": [
+    "The balance check fails by 388 mm: the weight is between the hands and the feet while both feet are in the air.",
+    "The feet check fails by 8 mm: the feet are still close to the floor as they land beside the hands.",
+    "The balls of the feet move 7 mm as the body stands up; 5 mm is allowed.",
+    "The fingers sink up to 6.5 mm into the floor as the feet jump back; the knees pass about 4 cm above it.",
+    "In the squat the hips are clearly above the knees.",
+    "Only one opened page describes the exercise and names muscles."
+  ],
+  "verification": "unconfirmed",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

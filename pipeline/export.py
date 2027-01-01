@@ -16,6 +16,8 @@ def main(name):
     turns = {b: q if any(f != q[0] for f in q) else q[:1] for b, q in turns.items()}
     m = {"format": 1, **{k: x[k] for k in ("duration", "fps", "frames", "loop")}, **{k: rounded(x[k], 3) for k in ("checkAt", "centre", "reach")},
          **{k: rounded(x[k], 4) for k in ("props", "dumbbells", "rootTranslation")}, "rotations": turns}
+    if x.get("bands"):
+        m["bands"] = [{**b, "path": [p if any(q != p[0] for q in p) else p[:1] for p in b["path"]]} for b in rounded(x["bands"], 4)]
     open(f"{HERE}/../motion/{name}.json", "w").write(json.dumps(m, separators=(",", ":")) + "\n")
 
 

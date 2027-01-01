@@ -1,0 +1,81 @@
+{
+  "id": "banded_monster_walk",
+  "title": "Banded monster walk",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "In a half squat with a mini loop band just above the ankles. Short steps forward with the feet kept at hip width, then the same steps backward.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "banded-monster-walk"
+    ]
+  },
+  "view": [
+    40,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_medius"
+    ],
+    "assists": [
+      "gluteus_maximus",
+      "gluteus_minimus",
+      "tensor_fasciae_latae"
+    ],
+    "holds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "rectus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.backfitpro.com/medical-scientific-articles/2012/%5B59%5DCambridge,E.(2012)Progressive-hip-rehabilitation-The-effect-of-resistance-band-placement-on-gluteal-activation%5BClin.Biomech.%5D.pdf"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372021/"
+    },
+    {
+      "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-monster-walk-with-band-exercise"
+    },
+    {
+      "url": "https://www.hingehealth.com/resources/articles/monster-walk/"
+    },
+    {
+      "url": "https://www.performancehealthacademy.com/this-is-how-to-do-a-monster-walk.html"
+    }
+  ],
+  "disputed": [
+    "The steps go straight forward and back, or forward and outward on a diagonal.",
+    "Some pages use the name for a walk to the side.",
+    "The band is just above the ankles, at the knees or round the feet."
+  ],
+  "open": [
+    "The figure takes four steps forward and ends 0.75 m ahead of where it began. Then the same steps run in reverse as the walk backward, so the clip ends where it started.",
+    "No source says what the arms do. Here they hang down with slightly bent elbows.",
+    "The contact check fails by 12 mm: a foot goes into the floor as the weight leaves it.",
+    "The feet check fails by 13 mm: it counts a foot that is just leaving the floor as standing on it.",
+    "The balance check fails by 61 mm: between two steps the weight is beside the foot that carries it.",
+    "The band grows from 63 cm to 88 cm, 1.4 times as long."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

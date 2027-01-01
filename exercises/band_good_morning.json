@@ -1,0 +1,74 @@
+{
+  "id": "band_good_morning",
+  "title": "Band good morning",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Standing on a long loop band that runs round the back of the neck. With slightly bent knees the hips go back and the trunk tips forward with a flat back, then the figure stands up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-good-morning"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "erector_spinae",
+      "adductor_magnus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "quadratus_lumborum",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "iliacus",
+      "psoas_major",
+      "adductor_longus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/banded-good-morning/"
+    },
+    {
+      "url": "https://elitefts.com/education/exercise-index/good-mornings-with-bands"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/466/Band-Good-Morning"
+    },
+    {
+      "url": "https://rehabhero.ca/exercise/banded-good-morning"
+    }
+  ],
+  "disputed": [
+    "The knees are slightly bent in most sources and straight but not locked in one."
+  ],
+  "open": [
+    "No source gives an angle for the lowest position. Here the trunk stops 17 degrees above level.",
+    "No source says where the hands hold the band. Here they hold it in front of the shoulders.",
+    "The band is drawn as a thin round loop. It is 384 cm long at the start and 284 cm at the bottom, which is longer than a common loop of 2 x 104 cm."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

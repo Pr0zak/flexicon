@@ -1,0 +1,64 @@
+{
+  "id": "dumbbell_sit_up",
+  "title": "Dumbbell sit-up",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Lying on the back with the knees bent and the feet flat, a dumbbell held across the chest with both hands. The trunk curls up from the head down until it is almost upright near the thighs, then lowers again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-situp"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris"
+    ],
+    "holds": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/weighted-situps"
+    },
+    {
+      "url": "https://www.trainwell.net/exercises/dumbbell-sit-up"
+    },
+    {
+      "url": "https://sweat.com/exercises/weighted-sit-up"
+    }
+  ],
+  "disputed": [
+    "Two sources keep the weight on the chest, as here; one presses it overhead on the way up."
+  ],
+  "open": [
+    "The balance check fails: on the way down, as the low back reaches the floor, the weight is only 0.8 mm inside the support (at least 10 mm is expected), towards the head.",
+    "For a moment on the way up the body sinks 5.4 mm into the floor.",
+    "The sources do not say which way the dumbbell lies; here it lies across the chest with a hand on each end.",
+    "No measured (EMG) study of the weighted sit-up was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

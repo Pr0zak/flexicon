@@ -1,0 +1,68 @@
+{
+  "id": "dumbbell_side_plank",
+  "title": "Dumbbell side plank",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Lying on the right side on the right forearm, the left foot on the right, a dumbbell held on the upper hip with the left hand. The hips lift off the floor until the body is one line, stay there, and lower again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-side-plank"
+    ]
+  },
+  "view": [
+    20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique_r",
+      "internal_oblique_r",
+      "quadratus_lumborum_r"
+    ],
+    "assists": [
+      "gluteus_medius_r",
+      "gluteus_minimus_r",
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "iliacus",
+      "psoas_major"
+    ],
+    "holds": [
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "deltoid_posterior_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://aderap.com/library/exercises/weighted-side-plank/"
+    },
+    {
+      "url": "https://elite-performance-institute.com/exercise-library/core-exercises/dumbbell-side-plank/"
+    },
+    {
+      "url": "https://www.mindcorefitness.com/exercises/side-plank-dumbbell-hold"
+    }
+  ],
+  "disputed": [
+    "The dumbbell rests on the upper hip, as here, or is held up with a straight arm."
+  ],
+  "open": [
+    "The feet check fails: the supporting foot moves 5.5 mm while the hips lift (limit 5).",
+    "The upper foot is held just above the lower one instead of resting on it.",
+    "The left elbow points up and behind the back.",
+    "Only the right side is shown.",
+    "No measured (EMG) study of the weighted version was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

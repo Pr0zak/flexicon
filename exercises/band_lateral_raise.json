@@ -1,0 +1,59 @@
+{
+  "id": "band_lateral_raise",
+  "title": "Band lateral raise",
+  "group": "Resistance band",
+  "equipment": [
+    "band"
+  ],
+  "movement": "Standing on a tube band with a handle in each hand. Both arms rise to the sides, a little to the front, until the elbows are at shoulder height.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "band-lateral-raise"
+    ]
+  },
+  "view": [
+    20,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "trapezius_upper"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://bodylastics.com/wp-content/uploads/2022/07/Standing-Lateral-Raise-With-Bands-1.pdf"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/resistance-band-lateral-raises-side-raises"
+    },
+    {
+      "url": "https://www.strengthlog.com/resistance-band-lateral-raise/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310615/"
+    }
+  ],
+  "disputed": [
+    "Both feet side by side, or one foot ahead with the band under the other.",
+    "Straight to the side, or slightly to the front."
+  ],
+  "open": [
+    "The tube measures 1.68 m at the start and 2.98 m at the top, 1.8 times as long.",
+    "The band goes 8 mm into the soles, because the feet are drawn flat on the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

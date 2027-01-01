@@ -44,9 +44,10 @@
     "How steep the bench is: 45 degrees in one source, 45 to 65 in another."
   ],
   "open": [
-    "The balance check fails by 11.5 mm because it does not count the backrest as support.",
+    "The balance check fails because it does not count the sloped backrest as support. The centre of mass is 25 mm behind the feet and seat.",
     "The elbow moves through 114 degrees, from 160 to 46; the study measured about 134.",
-    "Only one source says which way the palms face; the figure follows it with the palms forward."
+    "Only one source says which way the palms face; the figure follows it with the palms forward.",
+    "The small of the back stays about 2 cm off the backrest."
   ],
   "verification": "details_differ",
   "checks": {

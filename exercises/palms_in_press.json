@@ -1,0 +1,71 @@
+{
+  "id": "palms_in_press",
+  "title": "Standing dumbbell press, palms in",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing, the dumbbells beside the head with the palms facing each other and the elbows a little in front of the shoulders. Both arms press straight up and come back down.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Palms-In_Dumbbell_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "standing-neutral-grip-dumbbell-overhead-press"
+    ]
+  },
+  "view": [
+    20,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "serratus_anterior",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "rhomboids",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://coachweb.com/exercises/shoulder-exercises/3190/1-neutral-grip-shoulder-press"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://www.trainfulldepth.com/library/neutral-grip-dumbbell-shoulder-press"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "One of the three sources does not say whether the press is done standing or seated.",
+    "No measured (EMG) study of this grip was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
