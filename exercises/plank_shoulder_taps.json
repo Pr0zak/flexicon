@@ -1,0 +1,58 @@
+{
+  "id": "plank_shoulder_taps",
+  "title": "Plank shoulder taps",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A plank on straight arms. One hand leaves the floor, touches the front of the opposite shoulder and returns, then the other hand does the same.",
+  "catalogs": {},
+  "view": [
+    35,
+    8
+  ],
+  "muscles": {
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "serratus_anterior",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/plank-with-shoulder-taps/"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/shoulder-taps"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37815235/"
+    }
+  ],
+  "disputed": [
+    "One source names only the abdominal muscles; another adds shoulders, triceps, thighs and glutes."
+  ],
+  "open": [
+    "The feet are about 34 cm apart; the sources give no distance."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

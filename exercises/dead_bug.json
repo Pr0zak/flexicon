@@ -1,0 +1,59 @@
+{
+  "id": "dead_bug",
+  "title": "Dead bug",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the arms straight up and the knees bent over the hips. One arm goes back overhead while the opposite leg straightens to just above the floor; both return, then the other side.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dead_Bug"
+    ],
+    "talktofit-3d-exercises": [
+      "dead-bug"
+    ]
+  },
+  "view": [
+    75,
+    10
+  ],
+  "muscles": {
+    "assists": [
+      "iliacus",
+      "psoas_major"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/dead-bug"
+    },
+    {
+      "url": "https://www.sussex.ac.uk/sport/documents/dead-bug.pdf"
+    },
+    {
+      "url": "https://www.healthline.com/health/exercise-fitness/dead-bug-exercise"
+    },
+    {
+      "url": "https://www.strengthlog.com/dead-bug/"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11689975/"
+    }
+  ],
+  "disputed": [],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,72 @@
+{
+  "id": "mountain_climber",
+  "title": "Mountain climber",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A plank on straight arms. One knee drives towards the chest and the leg goes back, then the other; the other foot stays on the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "mountain-climber"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris"
+    ],
+    "assists": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "pectoralis_major_sternocostal",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/fitness/what-do-mountain-climbers-work"
+    },
+    {
+      "url": "https://sweat.com/exercises/mountain-climber"
+    },
+    {
+      "url": "https://koreascience.kr/article/JAKO202112354514607.page"
+    }
+  ],
+  "disputed": [
+    "Slow single steps or a running switch of both legs: the sources describe both.",
+    "One source names only the abdominal muscles; another adds shoulders, chest, hips and legs."
+  ],
+  "open": [
+    "The hips rise about 8 cm and the knee swings out about 16 cm to the side while the leg passes under the body, so that the knee clears the floor; the sources do not describe this."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

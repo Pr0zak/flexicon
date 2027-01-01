@@ -1,0 +1,69 @@
+{
+  "id": "jackknife_sit_up",
+  "title": "Jackknife sit-up (V-up)",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the legs straight and the arms overhead. The straight legs and the trunk rise together into a V, the hands reach for the feet, then both lower.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Jackknife_Sit-Up"
+    ]
+  },
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_femoris"
+    ],
+    "holds": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/jackknife-sit-up/"
+    },
+    {
+      "url": "https://exercise.com/exercises/v-up"
+    },
+    {
+      "url": "https://www.webmd.com/fitness-exercise/how-to-do-v-ups"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/abs/v-sit-ups/"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21088553/"
+    }
+  ],
+  "disputed": [
+    "Two sources keep the hands and the feet off the floor between repetitions; the others do not say so."
+  ],
+  "open": [
+    "At the top the fingertips stop about 15 cm short of the balls of the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

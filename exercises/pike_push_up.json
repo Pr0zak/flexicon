@@ -1,0 +1,66 @@
+{
+  "id": "pike_push_up",
+  "title": "Pike push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hands and balls of the feet on the floor, hips high, arms and legs straight. The elbows bend and the head goes down to just above the floor, then the arms straighten; the hips stay high.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "pike-push-up"
+    ]
+  },
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "trapezius_upper",
+      "serratus_anterior",
+      "pectoralis_major_clavicular"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "deltoid_posterior"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/chest/press-up/pike-push-ups/"
+    },
+    {
+      "url": "https://sweat.com/exercises/pike-push-up"
+    },
+    {
+      "url": "https://fitnessvolt.com/pike-push-up/"
+    }
+  ],
+  "disputed": [
+    "Hands under the shoulders, at shoulder width or slightly wider, depending on the source.",
+    "One source lists the upper chest as working, another says the chest does very little."
+  ],
+  "open": [
+    "On the way down the hips come forward about 36 cm and sink about 15 cm; the sources say only that they stay high."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

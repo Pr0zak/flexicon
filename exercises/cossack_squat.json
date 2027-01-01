@@ -1,0 +1,78 @@
+{
+  "id": "cossack_squat",
+  "title": "Cossack squat",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with the feet wide apart. The hips sink over the right foot and the right knee bends fully, while the left leg stays straight and turns onto its heel with the toes up. Then the right leg pushes back to the middle.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "cossack-squat"
+    ]
+  },
+  "view": [
+    10,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "adductor_magnus_r",
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "iliacus_r",
+      "psoas_major_r"
+    ],
+    "stretched": [
+      "adductor_magnus_l",
+      "adductor_longus_l",
+      "gracilis_l",
+      "biceps_femoris_long_l",
+      "semitendinosus_l",
+      "semimembranosus_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/cossack-squat/"
+    },
+    {
+      "url": "https://www.strengthlog.com/cossack-squat/"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/cossack-squat"
+    }
+  ],
+  "disputed": [
+    "Main muscles: one source puts the hip flexors first beside the glutes and quadriceps; the others do not name them."
+  ],
+  "open": [
+    "The feet check fails: in the wide stance the legs slant, so the right knee is up to 190 mm inside the foot (the limit is 100 mm), and at the bottom the right sole tilts 3.2 degrees (limit 3).",
+    "The balance check fails by 1.5 mm: on the return to standing the weight is just behind the feet.",
+    "The heels are 84 cm apart; the source that gives a number says about 4 feet (120 cm).",
+    "The right knee bends to an inside angle of 67 degrees and the right thigh stays 11 degrees short of level; the sources bend the knee fully.",
+    "The trunk leans 37 degrees forward at the bottom; the sources ask for an upright trunk.",
+    "The feet turn out about 42 degrees at the start; the source that says so has them straight or slightly out.",
+    "The left foot stands 7 cm further back than the right.",
+    "Only the right side is shown.",
+    "No measured (EMG) study of the Cossack squat was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

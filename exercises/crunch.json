@@ -1,0 +1,55 @@
+{
+  "id": "crunch",
+  "title": "Crunch",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the knees bent and the feet flat, hands beside the head. The head, the shoulders and the upper back curl up off the floor while the low back stays down, then lower.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Crunches"
+    ],
+    "talktofit-3d-exercises": [
+      "crunches"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/crunch/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/crunch/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21088553/"
+    }
+  ],
+  "disputed": [
+    "The hands are behind the head, beside it or near the chest, depending on the source."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,73 @@
+{
+  "id": "superman",
+  "title": "Superman",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying face down with the arms straight past the head. Arms, chest and straight legs lift off the floor together, stay up for about two seconds and go down again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Superman"
+    ],
+    "talktofit-3d-exercises": [
+      "supermans"
+    ]
+  },
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae",
+      "deep_spinal_muscles",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/fitness/superman-exercise"
+    },
+    {
+      "url": "https://fitnessvolt.com/superman/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/9/superman/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6165989/"
+    }
+  ],
+  "disputed": [
+    "Lift height: about 15 cm in one source, as high as comfortable in another.",
+    "Hold time: 2 to 3 seconds in one source, 2 to 5 in another."
+  ],
+  "open": [
+    "At the top the hands are about 35 cm and the feet about 18 cm above the floor; one source gives about 15 cm for the lift."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

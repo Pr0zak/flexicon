@@ -1,0 +1,72 @@
+{
+  "id": "dumbbell_good_morning",
+  "title": "Dumbbell good morning",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell resting on each shoulder. The knees stay slightly bent, the hips push back and the trunk tips forward until it is nearly level, then the hips straighten.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-good-morning"
+    ]
+  },
+  "view": [
+    65,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_medius",
+      "gluteus_minimus",
+      "adductor_longus",
+      "adductor_brevis",
+      "gracilis",
+      "biceps_femoris_short",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/legs/hamstring-exercises/good-mornings/dumbbell-good-mornings/"
+    },
+    {
+      "url": "https://fitnessvolt.com/dumbbell-good-morning-guide/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4304869/"
+    }
+  ],
+  "disputed": [
+    "Dumbbells: one on each shoulder, or one held in both hands below the neck.",
+    "Knees: softly bent all the way, or bent only while lowering."
+  ],
+  "open": [
+    "The rear end of each dumbbell sits on top of the shoulder; the source has it behind the shoulder.",
+    "No opened source gives the palm direction; palms facing each other is an assumption.",
+    "The measured (EMG) study used a barbell."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

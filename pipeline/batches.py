@@ -325,12 +325,13 @@ def add(g):
             m = -1 if x == "r" else 1; u, f, q = (ua, fa, palm) if x in sides else (HANG if n[:6] != "front_" else FRONT)
             bone |= {f"upper_arm_{x}>forearm_{x}": [m * u[0], *u[1:]], f"forearm_{x}>hand_{x}": [m * f[0], *f[1:]]}; face["palm_face" if x == "r" else "palm_face_l"] = [m * q[0], *q[1:]]
         G[n]["bone"], G[n]["faces"] = bone, face
-    HANG = ([.17, -1, .0], [.15, -1, .10], [-1, 0, 0]); FRONT = ([.05, -1, .22], [-.02, -1, .30], [0, 0, -1])
+    HANG = ([.17, -1, .0], [.15, -1, .10], [-1, 0, 0]); FRONT = ([.085, -1, .22], [-.01, -1, .30], [0, 0, -1])
     arms("curl_low", [.18, -1, .02], [.17, -1, .14], [0, 0, 1]); arms("curl_top", [.15, -1, .06], [.06, .78, .62], [0, .62, -.78])
     arms("hammer_curl_low", *HANG)
     for x in "rl": arms("hammer_curl_" + x, [.15, -1, .06], [.02, .78, .62], [-1, 0, 0], sides=x)
     arms("front_raise_low", *FRONT)
-    for x in "rl": arms("front_raise_" + x, [.05, .16, 1], [-.02, .18, 1], [0, -1, 0], sides=x)
+    for x, y in ("rl", "lr"):  # the wrists are kept close to the draft, or the hanging dumbbell tilts while the other one rises
+        arms("front_raise_" + x, [.05, .16, 1], [-.02, .18, 1], [0, -1, 0], sides=x, within={"hand": 3}); P["front_raise_" + x]["angles"] |= {f"hand_{x}": {"flexion": 3, "deviation": 3}, f"hand_{y}": {"flexion": 10, "deviation": 0}}
     # ---- further standing work with two dumbbells, both arms together
     def pair(n, draft, low, up, top, times=(.3, 1.4, 1.8, 3.2)):
         pose(n + "_low", "bar_grip", {**LEGS, **draft}, hold=FEET, reach=["thigh"]); pose(n + "_top", n + "_low", up)
@@ -379,7 +380,7 @@ def add(g):
         arms(n + "_low", [.20, -1, .06], [.20, -1, .14], [0, 0, 1], palms=f, **w); arms(n + "_top", [.24, -1, .12], [.10, .72, .70], [0, .7, -.7], palms=f, **w)
     arms("flexor_low", [.24, -1, .06], [.25, -1, .14], [0, 0, 1], palms=6, free={k: v for k, v in ARMS.items() if k != "hand"})  # the inner plates clear the seat
     arms("incline_top", [.30, -1, .12], [.26, .58, .80], [0, .7, -.7])  # the inner plates stay beside the chest
-    arms("press_low", [.72, -.30, .62], [.0, 1, .0], [0, 0, 1]); arms("press_top", [.10, 1, .05], [-.06, 1, .02], [0, 0, 1])
+    arms("press_low", [.72, -.30, .62], [.0, 1, .0], [0, 0, 1]); arms("press_top", [.12, 1, .05], [-.04, 1, .02], [0, 0, 1])
     arms("decline_low", [.72, -.30, .62], [.0, 1, .0], [0, 0, 1]); arms("decline_top", [.10, 1, .02], [-.06, 1, .0], [0, 0, 1], palms=80)
     # clean: the dumbbells start low beside the feet and finish on the shoulders, elbows forward
     P["clean_low"]["angles"] |= {"root": {"flexion": 57}, "thigh": {"flexion": 124, "abduction": 14, "rotation": 12}, "shin": {"flexion": 97, "rotation": -15}, "foot": {"dorsiflexion": 30}}

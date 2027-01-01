@@ -1,0 +1,58 @@
+{
+  "id": "glute_march",
+  "title": "Glute bridge march",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back in a bridge, feet flat and hips lifted. One foot leaves the floor and the bent knee comes over the hips, the foot goes down again, then the other side. The hips stay up.",
+  "catalogs": {},
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "gluteus_medius",
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "rectus_femoris",
+      "sartorius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://liftosaur.com/exercises/bodyweight-glute-bridge-march"
+    },
+    {
+      "url": "https://www.yourhousefitness.com/blog/how-to-do-a-glute-bridge-march"
+    },
+    {
+      "url": "https://www.craftsbury.com/blog/move-of-the-month-glute-bridge-marching"
+    },
+    {
+      "url": "https://gofitify.com/exercises/bodyweight/bridge-marching"
+    }
+  ],
+  "disputed": [
+    "One source lifts the knee to hip height, another starts with the foot just off the floor or at mid-shin height."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

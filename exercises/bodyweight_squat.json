@@ -1,0 +1,72 @@
+{
+  "id": "bodyweight_squat",
+  "title": "Bodyweight squat",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with the feet a little wider than the hips. The hips go back and down with the knees bending, the arms rise to the front, then the legs straighten to standing.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Bodyweight_Squat"
+    ],
+    "talktofit-3d-exercises": [
+      "bodyweight-squat"
+    ]
+  },
+  "view": [
+    40,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "soleus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "tibialis_anterior",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/"
+    },
+    {
+      "url": "https://www.strengthlog.com/air-squat/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783452"
+    }
+  ],
+  "disputed": [
+    "Depth: until the thighs are about level with the floor, or as low as possible.",
+    "Arms: at the sides, or held out in front for balance."
+  ],
+  "open": [
+    "At the bottom the thighs still slope 13 degrees from hip down to knee and the knees are bent to an inside angle of 71 degrees; one source goes as low as possible.",
+    "The trunk leans about 37 degrees forward at the bottom, a little more than the shins."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

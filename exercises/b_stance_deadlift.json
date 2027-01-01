@@ -1,0 +1,77 @@
+{
+  "id": "b_stance_deadlift",
+  "title": "B-stance Romanian deadlift",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the left foot a little behind the right, on its ball, and a dumbbell in each hand. The hips push back and the trunk tips forward over the right leg, then the hips straighten.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kickstand-dumbbell-romanian-deadlift"
+    ]
+  },
+  "view": [
+    65,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_l",
+      "semitendinosus_l",
+      "semimembranosus_l",
+      "gluteus_maximus_l"
+    ],
+    "holds": [
+      "erector_spinae",
+      "gluteus_medius_r",
+      "adductor_longus_r",
+      "adductor_magnus_r",
+      "soleus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "latissimus_dorsi",
+      "deltoid_posterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/legs/hamstring-exercises/deadlifts/b-stance-deadlift/"
+    },
+    {
+      "url": "https://www.trainwell.net/exercises/staggered-stance-dumbbell-romanian-deadlift"
+    },
+    {
+      "url": "https://fitnessvolt.com/b-stance-rdl/"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/single-leg-deadlift"
+    }
+  ],
+  "disputed": [
+    "How far back the rear foot stands differs slightly between the sources."
+  ],
+  "open": [
+    "Only the right leg is shown as the working leg.",
+    "No measured (EMG) study of the B-stance deadlift was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

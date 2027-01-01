@@ -1,0 +1,64 @@
+{
+  "id": "reverse_crunch",
+  "title": "Reverse crunch",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the arms by the sides and the knees bent over the hips. The pelvis rolls up off the floor and the knees come towards the chest, then the hips lower again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Reverse_Crunch"
+    ],
+    "talktofit-3d-exercises": [
+      "reverse-crunch"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris"
+    ],
+    "holds": [
+      "latissimus_dorsi"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/reverse-crunch/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/abs/reverse-crunches/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16649890/"
+    }
+  ],
+  "disputed": [
+    "Two sources start with the feet in the air, one with the feet flat on the floor.",
+    "The study measured the exercise on a 30 degree incline, not on a flat floor."
+  ],
+  "open": [
+    "The palms are about 1.4 cm above the floor; the forearms rest on it."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,69 @@
+{
+  "id": "push_up",
+  "title": "Push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Face down on the hands and the balls of the feet, body straight. The elbows bend until the chest is just above the floor, then the arms straighten.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Pushups"
+    ],
+    "talktofit-3d-exercises": [
+      "push-up"
+    ]
+  },
+  "view": [
+    60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_abdominal",
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "serratus_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/push-up/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13029269/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792988/"
+    }
+  ],
+  "disputed": [
+    "Hands at shoulder width in two sources, slightly wider in a third.",
+    "One source lets the elbows flare outward; tucked elbows are described as a variation for the triceps."
+  ],
+  "open": [],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

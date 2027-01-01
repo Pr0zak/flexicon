@@ -1,0 +1,68 @@
+{
+  "id": "triceps_kickback",
+  "title": "Dumbbell triceps kickback",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Leaning forward with the left foot ahead and the left hand on the left thigh. The right upper arm stays beside the trunk while the elbow straightens and bends.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Tricep_Dumbbell_Kickback"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-tricep-kickback"
+    ]
+  },
+  "view": [
+    -80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "assists": [],
+    "holds": [
+      "deltoid_posterior_r",
+      "latissimus_dorsi_r",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "flexor_carpi_ulnaris_r",
+      "extensor_carpi_ulnaris_r",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/55/triceps-kickback/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/triceps-dumbbell-kickback/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/tricep-extension/tricep-kickbacks/"
+    },
+    {
+      "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/"
+    }
+  ],
+  "disputed": [
+    "One source supports the free hand on the own thigh; two put a knee and a hand on a bench.",
+    "One source also suggests holding the elbow above the shoulder for a longer movement."
+  ],
+  "open": [
+    "No opened source says which way the palm faces; that it faces the body is an assumption.",
+    "On the way down the plates brush the right thigh by 3 mm."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

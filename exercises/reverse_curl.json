@@ -1,0 +1,60 @@
+{
+  "id": "reverse_curl",
+  "title": "Dumbbell reverse curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing. Both dumbbells are curled up with the palms facing down, the upper arms still.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Dumbbell_Reverse_Curl"
+    ]
+  },
+  "view": [
+    35,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "brachioradialis",
+      "brachialis"
+    ],
+    "assists": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-reverse-curl/"
+    },
+    {
+      "url": "https://www.strengthlog.com/reverse-dumbbell-curl/"
+    },
+    {
+      "url": "https://barbend.com/reverse-biceps-curl/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/"
+    }
+  ],
+  "disputed": [
+    "The sources name the brachioradialis or the biceps as the main muscle.",
+    "An EMG study with a cable measured slightly less brachioradialis activity with the palms down than with the palms up."
+  ],
+  "open": [
+    "At the start the inner plates overlap the thighs by 2 mm.",
+    "At the start the arms hang slightly forward, so that the dumbbells pass in front of the thighs."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

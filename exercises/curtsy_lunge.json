@@ -1,0 +1,77 @@
+{
+  "id": "curtsy_lunge",
+  "title": "Dumbbell curtsy lunge",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell in each hand. The left foot steps back and across behind the right leg, both knees bend, then the right leg pushes back to standing.",
+  "catalogs": {},
+  "view": [
+    20,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "gluteus_medius_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "soleus_r",
+      "gastrocnemius_lateral_r",
+      "gastrocnemius_medial_r",
+      "rectus_femoris_l"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "gluteus_minimus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/curtsy-lunge/"
+    },
+    {
+      "url": "https://fitnessvolt.com/curtsy-lunge/"
+    },
+    {
+      "url": "https://www.healthline.com/health/fitness-exercise/curtsy-lunge"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/legs/quad-exercises/lunges/curtsy-lunges/"
+    }
+  ],
+  "disputed": [
+    "Which foot drives the return: the front one in two sources, the rear one or either in another.",
+    "Height of the back knee: nearly touching the floor, or a few inches above it."
+  ],
+  "open": [
+    "The balance check fails by 124 mm: just before the left foot lands, the weight is already behind the right foot.",
+    "At the bottom the right thigh slopes 11 degrees from hip down to knee; two sources go until it is about level.",
+    "The left knee stops 10 cm above the floor.",
+    "No opened source says how far across the left foot goes; here it lands 19 cm past the right heel.",
+    "Only the left foot steps back.",
+    "No opened source gives the palm direction; palms facing the body is an assumption.",
+    "No measured (EMG) study of the curtsy lunge was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

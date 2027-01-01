@@ -1,0 +1,52 @@
+{
+  "id": "zottman_curl",
+  "title": "Zottman curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing. Both dumbbells are curled up with the palms up, the forearms turn at the top, and the dumbbells go down with the palms down. At the bottom the palms turn forward again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Zottman_Curl"
+    ],
+    "talktofit-3d-exercises": [
+      "zottman-curl"
+    ]
+  },
+  "view": [
+    30,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/bicep-curl/zottman-curls/"
+    },
+    {
+      "url": "https://www.strengthlog.com/zottman-curl/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "While the palms face back at the bottom, the dumbbells hang in front of the thighs instead of at the sides.",
+    "At the top, before the turn, the wrists are bent back by about 30 degrees."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

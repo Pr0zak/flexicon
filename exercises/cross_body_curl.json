@@ -1,0 +1,59 @@
+{
+  "id": "cross_body_curl",
+  "title": "Cross-body hammer curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing. The right arm curls its dumbbell across the chest towards the left shoulder, the palm facing the body. The left arm hangs.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Cross_Body_Hammer_Curl"
+    ],
+    "talktofit-3d-exercises": [
+      "cross-body-hammer-curl"
+    ]
+  },
+  "view": [
+    -15,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "brachioradialis_r",
+      "brachialis_r",
+      "biceps_brachii_long_r"
+    ],
+    "assists": [
+      "biceps_brachii_short_r"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/cross-body-hammer-curl/"
+    },
+    {
+      "url": "https://exercise.com/exercises/cross-body-hammer-curl"
+    },
+    {
+      "url": "https://www.myprotein.com/thezone/training/cross-body-hammer-curl-preparation-technique-recovery/"
+    }
+  ],
+  "disputed": [
+    "The sources name the brachioradialis or the biceps as the main muscle."
+  ],
+  "open": [
+    "Only the right arm curls; the sources alternate the arms.",
+    "At the top the hand is in front of the breastbone, not at the left shoulder."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

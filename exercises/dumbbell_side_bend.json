@@ -1,0 +1,61 @@
+{
+  "id": "dumbbell_side_bend",
+  "title": "Dumbbell side bend",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell in the right hand and the left hand behind the head. The trunk bends to the right and comes back upright; the hips stay still.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Side_Bend"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-side-bend"
+    ]
+  },
+  "view": [
+    0,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique_l",
+      "internal_oblique_l"
+    ],
+    "assists": [
+      "quadratus_lumborum_l",
+      "psoas_major_l",
+      "erector_spinae_l",
+      "rectus_abdominis"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/dumbbell-side-bend/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-side-bend/"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-side-bend/"
+    }
+  ],
+  "disputed": [
+    "Two sources return to upright; one continues to the other side.",
+    "The sources differ on how far to stretch."
+  ],
+  "open": [
+    "That the palm faces the thigh is a reading of \"at your side\"; no opened source states it."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

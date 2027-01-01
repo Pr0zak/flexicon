@@ -1,0 +1,74 @@
+{
+  "id": "sit_up",
+  "title": "Sit-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the knees bent and the feet flat, hands beside the head. The trunk curls up from the head down until it is upright near the thighs, then lowers again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Sit-Up"
+    ],
+    "talktofit-3d-exercises": [
+      "sit-up"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "external_oblique",
+      "internal_oblique",
+      "tensor_fasciae_latae",
+      "sartorius"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/sit-up/"
+    },
+    {
+      "url": "https://www.strengthlog.com/sit-up/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/abs/sit-ups/"
+    },
+    {
+      "url": "https://barbend.com/sit-up/"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16649890/"
+    }
+  ],
+  "disputed": [
+    "The hands are behind the head, at its sides or in front of the chest, depending on the source.",
+    "One source always hooks the feet under something, one only if they lift.",
+    "The knees are bent about 90 degrees in one source and only slightly in another."
+  ],
+  "open": [
+    "On the way down, as the low back reaches the floor, the weight is for a moment 9 mm outside the support, towards the head; at least 10 mm inside is expected.",
+    "The fingertips are behind the ears, but seen from the side the palms cover the temples and part of the face at the top."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

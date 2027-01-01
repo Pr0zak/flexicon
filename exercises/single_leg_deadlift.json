@@ -1,0 +1,79 @@
+{
+  "id": "single_leg_deadlift",
+  "title": "Single-leg Romanian deadlift",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing on the right leg with a dumbbell in each hand. The trunk tips forward from the hip while the left leg rises behind, the dumbbells go down in front of the right leg, then the hip straightens again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "single-leg-dumbbell-romanian-deadlift"
+    ]
+  },
+  "view": [
+    75,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "adductor_magnus_r"
+    ],
+    "holds": [
+      "gluteus_medius_r",
+      "gluteus_minimus_r",
+      "erector_spinae",
+      "external_oblique",
+      "rectus_abdominis",
+      "adductor_longus_r",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "flexor_digitorum_superficialis",
+      "gluteus_maximus_l",
+      "biceps_femoris_short_r",
+      "soleus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.onepeloton.com/blog/single-leg-deadlift"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/legs/hamstring-exercises/deadlifts/single-leg-deadlift/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/127/single-arm-single-leg-romanian-dead-lift/"
+    },
+    {
+      "url": "https://www.strengthlog.com/single-leg-romanian-deadlift/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716453/"
+    }
+  ],
+  "disputed": [
+    "Load: a dumbbell in each hand, or one in the hand opposite the standing leg.",
+    "Depth: the dumbbells just below the knee, at mid-shin, or the trunk level with the floor."
+  ],
+  "open": [
+    "The feet check fails: the left foot slides 6.9 mm as it leaves the floor (limit 5).",
+    "The dumbbells stop about 28 to 33 cm above the floor.",
+    "Only the right leg is shown."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

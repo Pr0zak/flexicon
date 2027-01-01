@@ -20,13 +20,13 @@ def add(L):
     FLOORLEGS = {"root": {"flexion": -91}, "neck": {"flexion": 2}, "spine": {"flexion": 2}, "thigh": {"flexion": 43, "abduction": 3.2, "rotation": 7.7}, "shin": {"flexion": 110, "rotation": -20}, "foot": {"dorsiflexion": -23}}
     pose("floorpress_low", "bar_grip", {**FLOORLEGS, "upper_arm": {"flexion": -8, "abduction": 50}, "forearm": {"flexion": 88}, "radius": {"supination": -150}, "scapula": {"protraction": -6}}, hold=ONFLOOR, reach=["thigh"])
     pose("floorpress_top", "floorpress_low", {"upper_arm": {"flexion": 90, "abduction": -7}, "forearm": {"flexion": 7}, "scapula": {"protraction": 4}})
-    arms("floorpress_low", [.72, -.22, .66], [.0, 1, .0], [0, 0, 1]); arms("floorpress_top", [.10, 1, .05], [-.06, 1, .02], [0, 0, 1])
+    arms("floorpress_low", [.72, -.22, .66], [.0, 1, .0], [0, 0, 1]); arms("floorpress_top", [.12, 1, .05], [-.02, 1, .02], [0, 0, 1])
     there("floor_press", "floorpress_low", "floorpress_top", bells=BOTH)
 
     # ---- incline press: on the sloped bench of the incline curl. From beside the upper chest to straight arms above the shoulders
     pose("inclinepress_low", "bar_grip", {**{k: v for k, v in P["incline_low"]["angles"].items() if k in ("neck", "shin", "foot")}, "root": {"flexion": -57}, "thigh": {"flexion": 35, "abduction": 14, "rotation": 8}, "upper_arm": {"flexion": 30, "abduction": 58}, "forearm": {"flexion": 92}, "radius": {"supination": -150}, "scapula": {"protraction": -8}}, setup="seat", hold=SIT, reach=["thigh"])
     pose("inclinepress_top", "inclinepress_low", {"upper_arm": {"flexion": 140, "abduction": -7}, "forearm": {"flexion": 7}, "scapula": {"protraction": 4}})
-    arms("inclinepress_low", [.66, -.68, .14], [.0, 1, .0], [0, 0, 1]); arms("inclinepress_top", [.10, 1, .0], [-.06, 1, .0], [0, 0, 1])
+    arms("inclinepress_low", [.66, -.68, .14], [.0, 1, .0], [0, 0, 1]); arms("inclinepress_top", [.13, 1, .0], [-.01, 1, .0], [0, 0, 1])
     there("incline_press", "inclinepress_low", "inclinepress_top", bells=BOTH, setup="seat", slopes=[{**LEAN[0], "tilt": -43}])
 
     # ---- lying triceps extension: on the flat bench. The upper arms stay upright, the elbows bend until the dumbbells are beside the head
