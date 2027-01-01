@@ -1,0 +1,80 @@
+{
+  "id": "dumbbell_windmill",
+  "title": "Dumbbell windmill",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "The right arm holds a dumbbell straight overhead. The hips go back to the right, the trunk tips over to the left and the left hand slides down the left leg, then the body comes back up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-windmill"
+    ]
+  },
+  "view": [
+    0,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "rectus_abdominis"
+    ],
+    "holds": [
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "deltoid_posterior_r",
+      "supraspinatus_r",
+      "infraspinatus_r",
+      "teres_minor_r",
+      "subscapularis_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r",
+      "rhomboids_r",
+      "transversus_abdominis"
+    ],
+    "stretched": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "piriformis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainwell.net/exercises/dumbbell-single-windmill"
+    },
+    {
+      "url": "https://gymkee.com/exercises/abs/dumbbell-windmill/"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/windmill-exercise"
+    },
+    {
+      "url": "https://barbend.com/kettlebell-windmill/"
+    }
+  ],
+  "disputed": [
+    "How wide the feet stand: from hip width to wider than the shoulders.",
+    "Whether the trunk folds at the hips or bends at the waist."
+  ],
+  "open": [
+    "The left knee falls 112 mm to the inside of the foot on the way up (limit 100).",
+    "The head follows the trunk; the sources keep the eyes on the dumbbell."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

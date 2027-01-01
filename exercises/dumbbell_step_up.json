@@ -1,0 +1,80 @@
+{
+  "id": "dumbbell_step_up",
+  "title": "Dumbbell step-up",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "With a dumbbell in each hand, the right foot goes onto a bench and the right leg lifts the body until both feet stand on it. The left foot steps down first, then the right.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Step_Ups"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "adductor_magnus_r",
+      "soleus_r",
+      "gastrocnemius_lateral_r",
+      "gastrocnemius_medial_r",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ],
+    "holds": [
+      "gluteus_medius_r",
+      "adductor_longus_r",
+      "gracilis_r",
+      "rectus_abdominis",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-step-up/"
+    },
+    {
+      "url": "https://www.sussex.ac.uk/sport/documents/7-step-ups.pdf"
+    },
+    {
+      "url": "https://sweat.com/exercises/dumbbell-step-up"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3201064/"
+    }
+  ],
+  "disputed": [
+    "Which foot steps down first: one guide lowers the trailing foot first, two step down with the leading leg and change sides."
+  ],
+  "open": [
+    "The ball of the left foot moves 9 mm as it leaves the floor (limit 5).",
+    "The end of the loop is 9.7 mm away from its start (limit 1).",
+    "The left foot slides 9.5 mm after it is back on the floor (limit 5).",
+    "While the right foot is in the air the centre of mass is 28 mm outside the left foot, to the right.",
+    "The sources do not say which way the palms face."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

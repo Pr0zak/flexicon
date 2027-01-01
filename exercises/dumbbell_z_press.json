@@ -1,0 +1,68 @@
+{
+  "id": "dumbbell_z_press",
+  "title": "Dumbbell Z press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Sitting on the floor with straight legs and an upright trunk. Both dumbbells go from the shoulders to straight arms overhead, palms facing each other, and come back down.",
+  "catalogs": {},
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae",
+      "latissimus_dorsi",
+      "gluteus_maximus",
+      "deltoid_posterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://puregym.com/exercises/arms-and-shoulders/shoulder-press/z-press"
+    },
+    {
+      "url": "https://barbend.com/z-press/"
+    },
+    {
+      "url": "https://legionathletics.com/z-press"
+    },
+    {
+      "url": "https://gymkee.com/exercises/shoulders/dumbbell-z-press/"
+    }
+  ],
+  "disputed": [
+    "One page sets the feet between hip and shoulder width, another about 60 to 90 cm apart.",
+    "One page allows a slight lean backwards at the top; the others keep the trunk upright."
+  ],
+  "open": [
+    "Only one of the sources gives the palm direction for dumbbells; the figure follows it, palms facing each other.",
+    "Two of the four sources describe the press with a barbell.",
+    "No measured (EMG) study was opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

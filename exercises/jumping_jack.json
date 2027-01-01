@@ -1,0 +1,72 @@
+{
+  "id": "jumping_jack",
+  "title": "Jumping jack",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From standing with the feet together, a jump takes the feet apart while the arms go up over the head. A second jump brings feet and arms back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "jumping-jack"
+    ]
+  },
+  "view": [
+    15,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "iliacus",
+      "psoas_major",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/jumping-jacks"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/cardio/jumping-jack/jumping-jacks"
+    },
+    {
+      "url": "https://www.healthline.com/health/fitness-exercise/jumping-jacks"
+    }
+  ],
+  "disputed": [
+    "How wide the feet land: about hip width, wider than the hips, or wider than the shoulders."
+  ],
+  "open": [
+    "The figure stops for a moment after each landing; the exercise is usually done without a stop."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

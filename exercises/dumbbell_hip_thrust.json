@@ -1,0 +1,69 @@
+{
+  "id": "dumbbell_hip_thrust",
+  "title": "Dumbbell hip thrust",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "The upper back rests on the edge of a bench, both feet stand flat and a dumbbell is held at the front of the hips. The hips rise until the body is level from the shoulders to the knees, then go back down.",
+  "catalogs": {},
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_medius"
+    ],
+    "holds": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_longus",
+      "gracilis",
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/glutes/hip-thrusts/dumbbell-hip-thrust/"
+    },
+    {
+      "url": "https://barbend.com/hip-thrusts/"
+    },
+    {
+      "url": "https://www.strengthlog.com/hip-thrust/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The balance check fails because it does not count the bench as support. The centre of mass is 500 mm behind the feet, towards the bench.",
+    "The dumbbell lies on the lower belly; one source puts it on the hips, just below the pelvis. Lower down it cut into the thighs at the start.",
+    "The plates press 10 mm into the index fingers."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

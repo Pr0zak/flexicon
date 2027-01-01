@@ -1,0 +1,70 @@
+{
+  "id": "dumbbell_halo",
+  "title": "Dumbbell halo",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing. One dumbbell, held in both hands, goes from the chest up to the face, once round the head and back to the front, then round the other way.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-halo"
+    ]
+  },
+  "view": [
+    30,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://experiencelife.lifetime.life/article/break-it-down-the-halo/"
+    },
+    {
+      "url": "https://trainwell.net/exercises/dumbbell-halo"
+    },
+    {
+      "url": "https://www.harvardhealth.org/exercise-and-fitness/coming-full-circle"
+    }
+  ],
+  "disputed": [
+    "One page starts with the dumbbell in front of the chest, another in front of the face.",
+    "The sources set the feet hip-width or shoulder-width apart."
+  ],
+  "open": [
+    "The dumbbell is held upright by its top plate. One source holds it by both ends with the handle level; the others do not say.",
+    "The palms press on the sides of the plate; the fingers do not wrap round it.",
+    "At the sides the middle of the dumbbell is level with the top of the head; the sources do not give a height.",
+    "Two of the three sources describe the movement mainly with a kettlebell, and no measured (EMG) study was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

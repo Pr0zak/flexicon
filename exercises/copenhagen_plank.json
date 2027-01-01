@@ -1,0 +1,64 @@
+{
+  "id": "copenhagen_plank",
+  "title": "Copenhagen plank",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "Side plank on the left forearm with the inner side of the right foot on a bench. The right leg presses into the bench and the hips rise from the floor until the body is one line; the left leg hangs free under the bench.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "copenhagen-plank"
+    ]
+  },
+  "view": [
+    15,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "adductor_longus_r",
+      "adductor_magnus_r",
+      "adductor_brevis_r",
+      "gracilis_r",
+      "pectineus_r"
+    ],
+    "holds": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_abdominis",
+      "gluteus_medius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/copenhagen-plank.md"
+    },
+    {
+      "url": "https://e3rehab.com/blog/copenhagenplanks/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486394"
+    }
+  ],
+  "disputed": [
+    "The knee on the bench (easier), or the foot with the leg straight, as here."
+  ],
+  "open": [
+    "The balance check fails by 434 mm because it does not count the bench as support.",
+    "In the simplified model the supporting forearm sinks 8.5 mm into the floor at the top (limit 8 mm); in the full model it does not.",
+    "The sources do not say which side of the trunk works harder; both sides are marked.",
+    "No source says where the free arm goes; the figure keeps it along the side."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "balance",
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

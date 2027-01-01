@@ -1,0 +1,72 @@
+{
+  "id": "single_arm_press",
+  "title": "Single-arm dumbbell press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the left hand on the hip. The right arm presses a dumbbell from beside the shoulder to overhead, palm forward, and lowers it again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_One-Arm_Shoulder_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "single-arm-dumbbell-overhead-press"
+    ]
+  },
+  "view": [
+    12,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "assists": [
+      "supraspinatus_r",
+      "trapezius_upper_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r",
+      "serratus_anterior_r",
+      "pectoralis_major_clavicular_r"
+    ],
+    "holds": [
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae",
+      "psoas_major",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/single-arm-dumbbell-shoulder-press"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/dumbbell-one-arm-overhead-press/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4590897/"
+    }
+  ],
+  "disputed": [
+    "One page keeps the shoulder blade down; another adds a shrug at the top.",
+    "One page says not to straighten the elbow fully at the top.",
+    "One page allows a slight lean to the other side for balance; the figure stays upright."
+  ],
+  "open": [
+    "The left hand lies flat on the side of the hip with the fingers pointing down; it does not wrap round the hip.",
+    "The measured (EMG) study tested the press with two arms, not with one."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

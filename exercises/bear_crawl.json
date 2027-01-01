@@ -1,0 +1,70 @@
+{
+  "id": "bear_crawl",
+  "title": "Bear crawl",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the hands and the balls of the feet, knees just over the floor. Opposite hand and foot step together, one step forward with each pair and one step back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bear-crawl"
+    ]
+  },
+  "view": [
+    65,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/bear-crawl/"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/break-it-down-the-bear-crawl/"
+    },
+    {
+      "url": "https://www.lesmills.com/us/fit-planet/fitness/bear-crawls"
+    }
+  ],
+  "disputed": [
+    "How high the knees are: 1 to 2 inches, 2 to 3 inches, or only close to the floor."
+  ],
+  "open": [
+    "The figure crawls one step forward with each pair and the same way back, so that it stays in the picture; the exercise goes on in one direction for several steps.",
+    "The knees are close together and the feet wide apart.",
+    "As the right foot steps forward, the thighs press 12 mm into each other.",
+    "The figure ends 7 mm from where it began.",
+    "With one hand and one foot in the air, the weight is up to 2 mm outside the support."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 13,
+    "failed": [
+      "joint limits",
+      "contact with floor and equipment",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

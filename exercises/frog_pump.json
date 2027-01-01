@@ -1,0 +1,61 @@
+{
+  "id": "frog_pump",
+  "title": "Frog pump",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the soles of the feet together and the knees out to the sides. The hips rise until they are straight and come down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "frog-pump"
+    ]
+  },
+  "view": [
+    50,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "gluteus_medius"
+    ],
+    "holds": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "stretched": [
+      "adductor_longus",
+      "adductor_magnus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://macrosinc.net/exercises/glutes/frog-pump/"
+    },
+    {
+      "url": "https://just12reps.com/exercises/frog-pumps-exercise-demo/"
+    }
+  ],
+  "disputed": [
+    "The hips come down to the floor, or only most of the way."
+  ],
+  "open": [
+    "When the hips rise the feet tilt a little: their outer edges move up to 8 mm, the balls of the feet slide 6 mm, and the toes sink up to 12 mm into the floor.",
+    "Both sources are small sites; no measured (EMG) study was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 13,
+    "failed": [
+      "contact with floor and equipment",
+      "feet"
+    ]
+  },
+  "reviews": []
+}

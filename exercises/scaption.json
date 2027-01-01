@@ -1,0 +1,68 @@
+{
+  "id": "scaption",
+  "title": "Dumbbell scaption",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing. Both straight arms rise to shoulder height, about 35 degrees in front of straight out to the sides, with the thumbs up.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Scaption"
+    ]
+  },
+  "view": [
+    20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral",
+      "deltoid_anterior",
+      "supraspinatus"
+    ],
+    "assists": [
+      "serratus_anterior",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "deltoid_posterior"
+    ],
+    "holds": [
+      "rhomboids",
+      "levator_scapulae",
+      "pectoralis_minor"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fit-pro.com/article-permalink-1135.html"
+    },
+    {
+      "url": "https://protocolarchive.com/scaption-raise/"
+    },
+    {
+      "url": "https://www.yourhousefitness.com/blog/exercise-tutorial-dumbbell-scaption"
+    },
+    {
+      "url": "https://www.acefitness.org/certifiednewsarticle/2660/a-commonsense-approach-to-addressing-shoulder-instability/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2140071/"
+    }
+  ],
+  "disputed": [
+    "The sources put the arms 30 to 45 degrees in front of straight out to the sides; the figure uses about 35.",
+    "Two pages keep the elbows straight, one bends them slightly."
+  ],
+  "open": [
+    "The elbows are bent by about 14 degrees all the way."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,83 @@
+{
+  "id": "inchworm",
+  "title": "Inchworm",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From standing the trunk folds forward and the hands go to the floor. They walk out to a plank and back to the feet, and the body stands up again. The feet stay in place.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Inchworm"
+    ]
+  },
+  "view": [
+    70,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/254/inchworms/"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/inchworm-exercise"
+    },
+    {
+      "url": "https://sweat.com/exercises/inchworm.md"
+    }
+  ],
+  "disputed": [
+    "One source adds a push-up in the plank and then walks the feet to the hands; two walk the hands back, as here.",
+    "The knees are slightly bent in two sources and as straight as possible in the third."
+  ],
+  "open": [
+    "The wrists bend 2 degrees past their range as the hands leave the floor, and the thighs press into the belly by 1 degree.",
+    "The ball of a foot slides up to 13 mm during the hand steps, and the figure ends 15 mm from where it began.",
+    "On the way back the figure is up to 13 mm in the floor (limit 8 mm).",
+    "With one hand in the air in the long position, the weight is 2 mm outside the support."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 13,
+    "failed": [
+      "joint limits",
+      "contact with floor and equipment",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

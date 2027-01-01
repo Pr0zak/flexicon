@@ -1,0 +1,67 @@
+{
+  "id": "decline_push_up",
+  "title": "Decline push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "The toes are on a low bench, the hands on the floor a little wider than the shoulders. The straight body goes down until the chest is near the floor and back up to straight arms.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Decline_Push-Up"
+    ],
+    "talktofit-3d-exercises": [
+      "decline-push-up"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "serratus_anterior",
+      "pectoralis_minor"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "biceps_brachii_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/decline-push-up"
+    },
+    {
+      "url": "https://www.strengthlog.com/decline-push-up/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/decline-push-up/"
+    }
+  ],
+  "disputed": [
+    "One source ends with straight arms; another says not to lock the elbows.",
+    "The chest nearly touches the floor in one source; another says as deep as possible."
+  ],
+  "open": [
+    "The wrists bend 2 degrees past their range on the way down and up."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "joint limits"
+    ]
+  },
+  "reviews": []
+}

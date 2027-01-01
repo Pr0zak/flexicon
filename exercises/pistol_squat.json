@@ -1,0 +1,74 @@
+{
+  "id": "pistol_squat",
+  "title": "Pistol squat",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing on the right foot with the left leg straight in front and the arms forward. The hips go down until the right thigh is a little below level, the heel stays on the floor, and the right leg pushes back up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "pistol-squat"
+    ]
+  },
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gastrocnemius_lateral_r",
+      "gastrocnemius_medial_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "gluteus_medius_r",
+      "gluteus_minimus_r",
+      "rectus_abdominis",
+      "rectus_femoris_l",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/pistol-squat/"
+    },
+    {
+      "url": "https://barbend.com/pistol-squat/"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/pistol-squat"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8876880"
+    }
+  ],
+  "disputed": [
+    "How deep: at least past parallel, or until thigh and calf press together.",
+    "Arms forward; a study had them at or out to the sides."
+  ],
+  "open": [
+    "The figure stops with the thigh a little below level, before thigh and calf press together; lower, the thigh runs into the belly of the model.",
+    "At the top the left foot is lower than the hip: the leg points slightly down."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

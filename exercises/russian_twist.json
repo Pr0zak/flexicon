@@ -1,0 +1,58 @@
+{
+  "id": "russian_twist",
+  "title": "Russian twist",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting on the floor, leaning back, knees bent and feet on the floor, the hands together in front of the chest. The trunk turns to one side and then to the other, and the hands go toward each hip.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Russian_Twist"
+    ],
+    "talktofit-3d-exercises": [
+      "bodyweight-russian-twist"
+    ]
+  },
+  "view": [
+    35,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.onepeloton.com/blog/russian-twist"
+    },
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/russian-twist"
+    },
+    {
+      "url": "https://barbend.com/russian-twists"
+    }
+  ],
+  "disputed": [
+    "Feet on the floor, or lifted for a harder version.",
+    "Knees bent, or legs extended."
+  ],
+  "open": [
+    "The palms lie flat against each other; the sources clasp the hands.",
+    "No measured (EMG) study of the version without a weight was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "heel_touches",
+  "title": "Alternate heel touches",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the knees bent, feet flat and apart, the shoulders off the floor. The trunk bends to one side until the hand touches the heel on that side, then to the other side.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Alternate_Heel_Touchers"
+    ]
+  },
+  "view": [
+    0,
+    60
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "assists": [
+      "rectus_abdominis",
+      "intercostals"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "gluteus_maximus",
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/heel-touches"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/heel-touches"
+    },
+    {
+      "url": "https://exercise.com/exercises/alternating-ab-heel-touch"
+    }
+  ],
+  "disputed": [
+    "The upper back stays up between repetitions, or is lowered each time.",
+    "How far apart the feet are, and how far from the hips."
+  ],
+  "open": [
+    "At the touch the fingertips are beside the heel, about 1 cm from the skin."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

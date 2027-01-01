@@ -1,0 +1,88 @@
+{
+  "id": "dumbbell_snatch",
+  "title": "Dumbbell snatch",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "The right hand takes a dumbbell from the floor between the feet and brings it overhead in one pull. It is caught with bent knees, the legs straighten, and it comes down by way of the shoulder.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "single-arm-dumbbell-snatch"
+    ]
+  },
+  "view": [
+    -35,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "trapezius_upper",
+      "deltoid_anterior_r",
+      "deltoid_lateral_r"
+    ],
+    "assists": [
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r",
+      "latissimus_dorsi_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "quadratus_lumborum",
+      "deltoid_posterior_r",
+      "flexor_digitorum_superficialis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.crossfit.com/essentials/the-dumbbell-power-snatch"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/dumbbell-snatch"
+    },
+    {
+      "url": "https://sweat.com/exercises/single-arm-dumbbell-snatch"
+    },
+    {
+      "url": "https://barbend.com/Dumbbell-Snatch/"
+    },
+    {
+      "url": "https://fitnessvolt.com/single-arm-dumbbell-snatch/"
+    }
+  ],
+  "disputed": [
+    "How deep the start is: from knees only slightly bent to thighs about level.",
+    "How wide the feet stand: shoulder width or wider.",
+    "How deep the catch is: soft knees, a partial dip or a squat."
+  ],
+  "open": [
+    "The end of the loop is 2.6 mm away from its start (limit 1).",
+    "The dumbbell is 7 mm above the floor at its lowest point.",
+    "The sources do not say which way the palm faces overhead."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

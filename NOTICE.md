@@ -13,6 +13,7 @@ If you use the data, show this credit where your app lists its licences:
 |---|---|---|
 | The figure, `model/figure.glb` and `model/meta.json`; the solver and checks the pose tools run in | [human-muscle-rig](https://github.com/robin38n/human-muscle-rig) 1.2.0, © 2026 Robin Neubauer. More in [model/NOTICE.md](model/NOTICE.md) | CC BY 4.0 (figure), MIT (code) |
 | The cat-cow movement, and `pipeline/refs/` | human-muscle-rig, unchanged apart from rounding | CC BY 4.0, MIT |
+| The jump in the jumping jack | human-muscle-rig, changed: it starts and ends standing at ease | CC BY 4.0 |
 | Exercise names marked `free-exercise-db` | [free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Unlicense |
 | Exercise names marked `talktofit-3d-exercises`. Only the names; no figures, movements or muscle lists | [TalktoFit 3D Exercises](https://github.com/cihataykas/talktofit-3d-exercises), © 2026 Mustafa Cihat Aykaş | MIT |
 | 3D drawing in the viewer | [three.js](https://threejs.org) | MIT |

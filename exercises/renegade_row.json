@@ -1,0 +1,81 @@
+{
+  "id": "renegade_row",
+  "title": "Renegade row",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "In a high plank with a hand on each dumbbell, one arm pulls its dumbbell up beside the ribs and sets it down again, then the other arm does the same.",
+  "catalogs": {},
+  "view": [
+    60,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower",
+      "trapezius_upper",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "erector_spinae",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/renegade-row/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/back/rows/renegade-row/"
+    },
+    {
+      "url": "https://www.setforset.com/blogs/news/renegade-row"
+    },
+    {
+      "url": "https://www.strengthlog.com/renegade-row/"
+    }
+  ],
+  "disputed": [
+    "How wide the feet stand: from hip width to wider than the shoulders.",
+    "Whether the dumbbell goes to the ribs or towards the hip."
+  ],
+  "open": [
+    "The balance check fails because it does not count the hands on the dumbbells as support. The centre of mass is 758 mm in front of the feet.",
+    "The dumbbells sink 2 mm into the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

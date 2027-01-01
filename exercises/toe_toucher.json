@@ -1,0 +1,61 @@
+{
+  "id": "toe_toucher",
+  "title": "Toe touchers",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the legs straight up. Head, shoulders and upper back come off the floor and both hands reach for the toes; the legs and the lower back stay where they are.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Toe_Touchers"
+    ]
+  },
+  "view": [
+    65,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "transversus_abdominis"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.puregym.com/exercises/abs/toe-touches/"
+    },
+    {
+      "url": "https://kiosk.thegymgroup.com/exercises/abs-and-core-exercises/how-to-do-toe-touches"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/243/vertical-toe-touches/"
+    }
+  ],
+  "disputed": [
+    "Where the arms start: overhead, pointing up beside the legs (as here), or with the hands on the thighs.",
+    "How long the top is held: a short pause, or 5 to 10 seconds."
+  ],
+  "open": [
+    "The legs are straight and vertical; the fingertips reach the middle of the shins and stop about 24 cm short of the toes."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

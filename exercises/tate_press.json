@@ -1,0 +1,65 @@
+{
+  "id": "tate_press",
+  "title": "Tate press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with the arms straight above the chest and the palms facing the feet. The elbows bend, pointing out to the sides, until the inner ends of the dumbbells are just above the chest, and straighten again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Tate_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "tate-press"
+    ]
+  },
+  "view": [
+    30,
+    20
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/tate-press/"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/tate-press/"
+    },
+    {
+      "url": "https://barbend.com/tate-press/"
+    }
+  ],
+  "disputed": [
+    "One page lets the dumbbells touch the chest, one stops just short of it, one holds them above it.",
+    "One page says not to straighten the elbows fully at the top."
+  ],
+  "open": [
+    "The elbows bend only to about 97 degrees, where the dumbbells end about 3.5 cm above the chest.",
+    "The upper arms do not stay quite still: they open outwards by about 30 degrees on the way down, which the sources do not describe.",
+    "No measured (EMG) study was opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
