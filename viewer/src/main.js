@@ -2,6 +2,7 @@
 // Every element the embed does not have is optional here, so an older embed.html keeps working with this file.
 import { Figure, ROLE } from "./figure.js";
 import { glasses, inSeason } from "./newyear.js";
+import { MUSCLES, TYPES, filtered, fits, muscleGroups, sections } from "./browse.js";
 const $ = (id) => document.getElementById(id), q = new URLSearchParams(location.search), embed = document.body.dataset.mode === "embed", root = document.documentElement;
 const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const LABEL = { drives: "Main work", assists: "Helping", holds: "Steadying", stretched: "Stretched" };
@@ -161,20 +162,32 @@ async function pick(id) {
   const ends = $("to0")?.parentElement; if (ends && !embed) ends.style.display = on.steps ? "none" : "";
   $("wait")?.remove();
 }
-let madeOnly = false, told;
-function list() {                           // every exercise in one list from A to Z, made or not, under its first letter
-  const words = $("find").value.toLowerCase().split(/\s+/).filter(Boolean), said = { ready: "no known faults", faults: "small faults listed", redraw: "needs redrawing" };
+let madeOnly = false, told, hits = []; const want = { type: "", muscle: "", bench: "", sort: "" };   // hits: what the list shows, in its order; the arrows beside the picker follow it
+function list() {                           // the exercises that fit the words and the choices, made or not, under their headings
+  const words = $("find").value.toLowerCase().split(/\s+/).filter(Boolean), said = { ready: "no known faults", faults: "small faults listed", redraw: "needs redrawing" }, chosen = filtered(want);
   const text = (e) => (e.status ? [e.title, ...(e.also_called ?? []), e.group, ...Object.values(e.muscle_names)] : [e.title, "not made yet"]).join(" ").toLowerCase();
-  const hit = catalog.all.filter((e) => (!madeOnly || e.status) && words.every((w) => text(e).includes(w))), rows = []; let letter = "";
-  $("count").textContent = `${hit.length} of ${catalog.all.length}`; clearTimeout(told); told = setTimeout(() => { $("live").textContent = hit.length === 1 ? "1 exercise found" : `${hit.length} exercises found`; }, 600);
-  for (const e of hit) {
-    const l = /^[a-z]/i.test(e.title) ? e.title[0].toUpperCase() : "0–9";
-    if (l !== letter) { letter = l; rows.push(el("h3", {}, l, el("span", {}, String(hit.filter((x) => (/^[a-z]/i.test(x.title) ? x.title[0].toUpperCase() : "0–9") === l).length)))); }
-    const a = el("a", { href: "#" + e.id }, mark(e.status ? VIEW_MARK[e.status.view] ?? "info" : "info"), e.title, el("span", { className: "sr" }, ", " + (e.status ? said[e.status.view] ?? e.status.view_text : "not made yet")));
-    current(a, e.id === $("pick").value); rows.push(a);
+  const parts = sections(catalog.all.filter((e) => (!madeOnly || e.status) && fits(e, want) && words.every((w) => text(e).includes(w))), want.sort), rows = []; hits = parts.flatMap(([, es]) => es);
+  $("count").textContent = `${hits.length} of ${catalog.all.length}`; clearTimeout(told); told = setTimeout(() => { $("live").textContent = hits.length === 1 ? "1 exercise found" : `${hits.length} exercises found`; }, 600);
+  for (const [head, es] of parts) {
+    rows.push(el("h3", {}, head, el("span", {}, String(es.length))));
+    for (const e of es) {
+      const a = el("a", { href: "#" + e.id }, mark(e.status ? VIEW_MARK[e.status.view] ?? "info" : "info"), e.title, el("span", { className: "sr" }, ", " + (e.status ? said[e.status.view] ?? e.status.view_text : "not made yet")));
+      current(a, e.id === $("pick").value); rows.push(a);
+    }
   }
   const wanted = $("find").value.trim(), more = el("button", { type: "button", className: "askfor" }, `Ask for “${wanted.slice(0, 60)}”`); more.onclick = () => ask(wanted.slice(0, 80), more);
-  $("list").replaceChildren(...(rows.length ? rows : [el("p", { className: "none" }, `No exercise matches “${wanted}”.`), ...(wanted.length >= 3 && !madeOnly ? [more] : [])]));
+  $("list").replaceChildren(...(rows.length ? rows : [el("p", { className: "none" }, chosen ? `No exercise matches ${wanted ? `“${wanted}” and ` : ""}these filters.` : `No exercise matches “${wanted}”.`), ...(wanted.length >= 3 && !madeOnly && !chosen ? [more] : [])]));
+  for (const s of $("choices").querySelectorAll("select")) s.toggleAttribute("data-set", !!s.value && s.name !== "sort");
+  $("clear").hidden = $("onlymade").hidden = !chosen; $("made").hidden = chosen;   // a filter shows only exercises with a figure, so that button has nothing to add
+  $("browse").toggleAttribute("data-set", chosen || !!words.length); $("browse").setAttribute("aria-label", chosen || words.length ? "Search and filter the exercises. The list is narrowed" : "Search and filter the exercises");
+}
+function choices() {                        // the filters, each with how many exercises it has; the sort order
+  const made = catalog.exercises, count = (test) => made.filter(test).length, fill = (name, first, options) => { const s = $("choices").querySelector(`[name=${name}]`); s.append(new Option(first, ""), ...options.filter(([, , n]) => n !== 0).map(([value, label, n]) => new Option(n == null ? label : `${label} (${n})`, value))); s.onchange = () => { want[name] = s.value; list(); $("list").scrollTop = 0; }; };
+  fill("type", "Equipment", TYPES.map((x) => [x, x, count((e) => e.group === x)]));
+  fill("muscle", "Muscle", MUSCLES.map((x) => [x, x, count((e) => muscleGroups(e).includes(x))]));
+  fill("bench", "Bench", [["yes", "With a bench", count((e) => e.equipment.includes("bench"))], ["no", "No bench", count((e) => !e.equipment.includes("bench"))]]);
+  fill("sort", "Sort: A to Z", [["type", "Sort: equipment"], ["muscle", "Sort: muscle"]]);
+  $("clear").onclick = () => { for (const k of ["type", "muscle", "bench"]) { want[k] = ""; $("choices").querySelector(`[name=${k}]`).value = ""; } list(); $("choices").querySelector("select").focus(); };
 }
 const fail = (e) => { let w = $("wait"); if (!w) { w = el("div", { id: "wait" }); $("c").after(w); } w.setAttribute("role", "alert"); w.dataset.error = "1"; w.textContent = "The 3D figure could not be shown: " + e.message;
   const again = el("button", { type: "button" }, "Try again"); again.onclick = () => { if (!figure || !catalog) return location.reload(); w.removeAttribute("data-error"); w.setAttribute("role", "status"); w.textContent = "Loading the figure…"; open(wanted); }; w.append(again); };
@@ -203,13 +216,13 @@ function page() {                           // everything the embed does not hav
     themed(); };
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", themed); themed();
   $("credit").textContent = catalog.credit; for (const e of catalog.all) $("pick").append(new Option(e.status ? e.title : e.title + " · not made yet", e.id));
-  const go = (id) => { location.hash = id; }, near = (d) => { const all = catalog.all.filter((e) => e.status), i = all.findIndex((e) => e.id === $("pick").value); go(all[(i + d + all.length) % all.length].id); };
+  const go = (id) => { location.hash = id; }, near = (d) => { const some = hits.filter((e) => e.status), all = some.length ? some : catalog.all.filter((e) => e.status), i = all.findIndex((e) => e.id === $("pick").value); go(all[i < 0 ? (d > 0 ? 0 : all.length - 1) : (i + d + all.length) % all.length].id); };
   $("pick").onchange = (e) => go(e.target.value); $("prev").onclick = () => near(-1); $("next").onclick = () => near(1);
   $("askbox").addEventListener("input", () => { $("asksaid").textContent = ""; });
   $("askopen").onclick = askFor; $("asksend").onclick = askSend; $("askclose").onclick = () => $("askbox").close();
   $("fbopen").onclick = () => feedback($("feedback").hidden); $("feedback").addEventListener("input", collected); $("fbsend").onclick = feedbackSend;
   for (const ev of ["pointerdown", "focus", "click"]) $("fbgit").addEventListener(ev, collected);   // the moment is read when the link is used
-  $("find").oninput = list; $("made").onclick = () => { madeOnly = !madeOnly; $("made").setAttribute("aria-pressed", madeOnly); list(); }; list();
+  choices(); $("find").oninput = list; $("made").onclick = () => { madeOnly = !madeOnly; $("made").setAttribute("aria-pressed", madeOnly); list(); }; list();
   const nav = $("find").closest("nav"), browse = (v) => {      // on narrow screens the search and the list open over the page
     if (v === nav.hasAttribute("data-open")) return; nav.toggleAttribute("data-open", v); document.body.toggleAttribute("data-browse", v); $("browse").setAttribute("aria-expanded", v);
     if (v) { $("find").focus(); $("list").querySelector("[aria-current]")?.scrollIntoView({ block: "center" }); } else $("browse").focus({ preventScroll: true }); };

@@ -32,7 +32,13 @@ h1,h2,h3,p,ul,ol,dl{margin:0}
 .skip{position:absolute;left:-999px;top:12px;z-index:5;background:var(--panel);color:var(--ink);padding:10px 14px;border-radius:8px}.skip:focus{left:12px}
 .m,.swatch{forced-color-adjust:none}
 #sources[data-empty]{list-style:none;padding-left:0}
-.filter{display:flex;align-items:center;gap:10px;margin-top:8px;flex:none}.filter button{min-height:36px;padding:0 12px;font-size:.8667rem}.filter span{color:var(--dim);font-size:.8667rem;font-variant-numeric:tabular-nums}
+.filter{min-height:36px;display:flex;align-items:center;gap:10px;margin-top:8px;flex:none}.filter button{min-height:36px;padding:0 12px;font-size:.8667rem}.filter span{white-space:nowrap;color:var(--dim);font-size:.8667rem;font-variant-numeric:tabular-nums}
+.filter #clear{margin-left:auto;padding:0 8px;background:none;border-color:transparent;color:var(--accent);text-decoration:underline}
+.choices{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:8px;flex:none}
+.choices select{width:100%;min-width:0;height:36px;font:inherit;font-size:.8667rem;color:inherit;background:var(--panel);border:1px solid var(--edge);border-radius:8px;padding:0 4px;text-overflow:ellipsis}
+.choices select[data-set]{background:var(--tint);border-color:var(--accent);color:var(--accent);font-weight:600}.choices option{background:var(--panel);color:var(--ink);font-weight:400}
+.only{flex:none;margin-top:6px;color:var(--dim);font-size:.8rem}
+#browse[data-set]{background:var(--tint);border-color:var(--accent);color:var(--accent)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 [hidden]{display:none!important}
@@ -159,7 +165,7 @@ article li+li{margin-top:4px}
   footer{padding-bottom:76px}
   /* the search and the whole list open over the page from the button beside the picker */
   .list[data-open]{position:fixed;inset:0;z-index:4;margin:0;padding:8px 12px max(8px,env(safe-area-inset-bottom));max-height:none;display:flex;flex-direction:column}
-  .list[data-open]>.find{display:block;margin-top:8px}.list[data-open]>.filter{display:flex}.list[data-open]>#list{display:block}.list[data-open]>.key{display:flex}
+  .list[data-open]>.find{display:block;margin-top:8px}.list[data-open]>.filter{display:flex}.list[data-open]>.choices{display:grid}.list[data-open]>.only:not([hidden]){display:block}.choices select{height:44px;font-size:1rem}.list[data-open]>#list{display:block}.list[data-open]>.key{display:flex}
   .list[data-open]>#top{display:none}body[data-browse]{overflow:hidden}
   #browse[aria-expanded=true]{background:var(--tint);border-color:var(--accent);color:var(--accent)}
   html{scroll-padding-top:72px}.role{min-height:44px}
@@ -172,6 +178,7 @@ article li+li{margin-top:4px}
   #play{min-width:0}
   .role{min-height:44px;align-items:center}.swatch{margin-top:0}
 }
+@media(max-width:380px){header h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}   /* the mark stands for the name */
 @media(prefers-reduced-motion:no-preference){button,.button,#list a{transition:background-color .12s,border-color .12s,color .12s}}
 </style></head><body data-mode="page">
 <a class="skip" href="#name">Skip to the exercise</a>
@@ -181,9 +188,11 @@ article li+li{margin-top:4px}
 <main class="layout">
 <nav class="list" aria-label="Exercises">
 <h2 class="sr">Exercises</h2>
-<div class="picker"><button id="prev" class="icon" aria-label="Previous exercise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><select id="pick" aria-label="Exercise"></select><button id="next" class="icon" aria-label="Next exercise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button id="browse" class="icon" aria-label="Search all exercises" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button></div>
+<div class="picker"><button id="prev" class="icon" aria-label="Previous exercise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><select id="pick" aria-label="Exercise"></select><button id="next" class="icon" aria-label="Next exercise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button id="browse" class="icon" aria-label="Search and filter the exercises" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button></div>
 <div class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="find" type="search" placeholder="Find by name or muscle" aria-label="Find an exercise by name or muscle" autocomplete="off"></div>
-<div class="filter"><button id="made" aria-pressed="false">With a 3D figure</button><span id="count"></span></div>
+<div class="choices" id="choices" role="group" aria-label="Filter and sort"><select name="type" aria-label="Equipment or type"></select><select name="muscle" aria-label="Muscle worked or stretched"></select><select name="bench" aria-label="Bench"></select><select name="sort" aria-label="Sort by"></select></div>
+<div class="filter"><button id="made" aria-pressed="false">With a 3D figure</button><span id="count"></span><button id="clear" hidden>Clear</button></div>
+<p class="only" id="onlymade" hidden>Exercises without a 3D figure are left out.</p>
 <div id="list"></div>
 <button id="top" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Top</button>
 <p class="key"><span><span class="m m-dot is-good"></span>No known faults</span><span><span class="m m-tri is-warn"></span>Small faults listed</span><span><span class="m m-dia is-bad"></span>Needs redrawing</span><span><span class="m m-ring is-info"></span>Not made yet</span></p>
