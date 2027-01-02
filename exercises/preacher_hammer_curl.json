@@ -1,0 +1,60 @@
+{
+  "id": "preacher_hammer_curl",
+  "title": "Preacher hammer curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting at a preacher bench with the backs of the upper arms on the sloped pad and the palms facing each other. Both elbows bend until the dumbbells are in front of the shoulders, then straighten slowly; the upper arms stay on the pad.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Preacher_Hammer_Dumbbell_Curl"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-hammer-preacher-curl"
+    ]
+  },
+  "view": [
+    -50,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/dumbbell-hammer-preacher-curl/"
+    },
+    {
+      "url": "https://generationiron.com/preacher-hammer-dumbbell-curl-exercise-guide/"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/1018/dumbbell-one-arm-preacher-hammer-curl"
+    }
+  ],
+  "disputed": [
+    "Two sources are for a seated curl; one has the figure stand behind the bench and curl one arm.",
+    "One source straightens the arms fully at the bottom, another stops just before the elbows lock."
+  ],
+  "open": [
+    "No source gives the slope of the pad or the height of the seat. Here the pad slopes 36 degrees.",
+    "The sources name the forearm only in general; one of the muscles that close the hand is shown for it.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

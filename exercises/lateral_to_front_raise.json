@@ -1,0 +1,58 @@
+{
+  "id": "lateral_to_front_raise",
+  "title": "Lateral raise to front raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell in each hand. Both nearly straight arms rise out to the sides to shoulder height, sweep forward at that height until they point ahead, and go down in front of the thighs.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Side_Laterals_to_Front_Raise"
+    ],
+    "talktofit-3d-exercises": [
+      "lateral-raise-to-front-raise"
+    ]
+  },
+  "view": [
+    25,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "trapezius_upper",
+      "trapezius_middle"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://catalystathletics.com/exercise/826/Dumbbell-Lateral-To-Front-Raise"
+    },
+    {
+      "url": "https://weight-training.wonderhowto.com/how-to/do-dumbbell-lateral-front-raises-195349"
+    },
+    {
+      "url": "https://sweat.com/exercises/front-to-side-raise"
+    }
+  ],
+  "disputed": [
+    "Height: shoulder height in one source, a little above it in another, chin height in a third.",
+    "Way back: down in front, as here, or back out to the sides first.",
+    "One source does the movement in the reverse order, the front first."
+  ],
+  "open": [
+    "The sources speak only of the upper back and neck; the upper and middle trapezius are shown for them.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

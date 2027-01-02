@@ -1,0 +1,76 @@
+{
+  "id": "prone_y_t_raise",
+  "title": "Prone Y and T raise",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying face down with straight arms, thumbs up. The arms lift off the floor in a Y past the head and lower, then move out level with the shoulders and lift and lower in a T. Chest, hips and legs stay down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "prone-y-t-raises"
+    ]
+  },
+  "view": [
+    35,
+    24
+  ],
+  "muscles": {
+    "drives": [
+      "trapezius_lower",
+      "trapezius_middle",
+      "rhomboids",
+      "deltoid_posterior"
+    ],
+    "assists": [
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "latissimus_dorsi",
+      "deltoid_lateral"
+    ],
+    "holds": [
+      "erector_spinae",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://getfitcraft.com/exercises/y-raise"
+    },
+    {
+      "url": "https://getfitcraft.com/exercises/t-raise"
+    },
+    {
+      "url": "https://koi-banjo-52w5.squarespace.com/upper-body-exercises/prone-y-raises-exercise"
+    },
+    {
+      "url": "https://www.fitnesshaeven.com/exercises/resistance-exercises/bodyweight-exercises/dynamic-pulling-exercises/prone-t-raise/"
+    },
+    {
+      "url": "https://postureguymike.com/exercises/prone-t-raise"
+    },
+    {
+      "url": "https://smartworkout.app/en/exercise-library/shoulders/prone-t-raise"
+    }
+  ],
+  "disputed": [
+    "No source describes the two letters as one exercise; each letter has its own sources, and joining them in one clip is a choice made here.",
+    "The thumbs point up, or the palms face down.",
+    "How high the arms go: a few centimetres, to shoulder level, or as high as they can without a shrug."
+  ],
+  "open": [
+    "The hands do not rest on the floor between the lifts: the wrists stay about 10 to 15 cm up.",
+    "In the low position of the Y the thumbs point about 40 degrees away from straight up."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

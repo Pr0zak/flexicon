@@ -1,0 +1,75 @@
+{
+  "id": "one_arm_incline_lateral_raise",
+  "title": "One-arm incline lateral raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on the left side on a sloped bench with the feet on the floor. The nearly straight right arm rises from just above the thigh, in line with the body, until the elbow is level with the shoulder, and goes down again without touching the leg.",
+  "catalogs": {
+    "free-exercise-db": [
+      "One-Arm_Incline_Lateral_Raise"
+    ],
+    "talktofit-3d-exercises": [
+      "single-arm-incline-lateral-raise"
+    ]
+  },
+  "view": [
+    65,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral_r"
+    ],
+    "assists": [
+      "supraspinatus_r",
+      "deltoid_anterior_r",
+      "deltoid_posterior_r",
+      "trapezius_upper_r",
+      "serratus_anterior_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "infraspinatus_r",
+      "teres_minor_r",
+      "subscapularis_r",
+      "flexor_digitorum_superficialis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/428/dumbbell-one-arm-incline-lateral-raise"
+    },
+    {
+      "url": "https://adapt-hub.com/exercises/dumbbell-incline-one-arm-lateral-raise"
+    },
+    {
+      "url": "https://fitliferegime.com/single-arm-lateral-raise-muscle-worked-benefits-tips/"
+    }
+  ],
+  "disputed": [
+    "Bench angle: one source gives 30 to 45 degrees, another 55.",
+    "Top of the lift: until the arm is level with the floor in one source, level with the shoulder in another, pointing at the ceiling in a third."
+  ],
+  "open": [
+    "The feet check fails: the left foot tilts 4.5 degrees (limit 3); the right knee is 184 mm inside its foot (limit 100) and the left 129 mm outside (limit 50), because the legs lie sideways.",
+    "The balance check fails by 418 mm because it does not count the sloped pad as support.",
+    "The left upper arm and armpit sink up to 3.5 cm into the upper end of the pad.",
+    "The left arm hangs down past the upper end of the pad; one source braces the hand on the bench.",
+    "Only the right side is shown."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

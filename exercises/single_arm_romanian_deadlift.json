@@ -1,0 +1,58 @@
+{
+  "id": "single_arm_romanian_deadlift",
+  "title": "Single-arm Romanian deadlift",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing on both feet with a dumbbell in the right hand in front of the thigh and the left arm out to the side. The hips go back with a flat back and softly bent knees until the dumbbell is at the height of the shins, then come forward again. Hips and shoulders stay level.",
+  "catalogs": {},
+  "view": [
+    -50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus"
+    ],
+    "holds": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_abdominis",
+      "latissimus_dorsi_r",
+      "erector_spinae",
+      "flexor_digitorum_superficialis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://thebodyblueprint.com/deadliftromanianonearm/"
+    },
+    {
+      "url": "https://stylist.co.uk/fitness-health/workouts/romanian-deadlift-no-back-pain/475139"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-romanian-deadlift/"
+    }
+  ],
+  "disputed": [
+    "Feet hip width apart in one source, shoulder width in another.",
+    "The free arm goes out to the side, as here, or the hand rests on the hip."
+  ],
+  "open": [
+    "One of the three sources describes the version with two dumbbells.",
+    "No source names the lower back or a forearm muscle; they are shown because the back is held flat and the hand holds the weight.",
+    "No measured (EMG) study of this exercise was found.",
+    "Only the right side is shown."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

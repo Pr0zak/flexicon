@@ -1,0 +1,61 @@
+{
+  "id": "front_raise_and_pullover",
+  "title": "Front raise and pullover",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with the bar on the upper thighs, overhand grip, arms nearly straight. The bar goes in one arc up over the chest and on behind the head, and returns the same way.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "front-raise-and-pullover"
+    ]
+  },
+  "view": [
+    42,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "latissimus_dorsi",
+      "serratus_anterior",
+      "triceps_long"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/162/barbell-front-raise-pullover"
+    },
+    {
+      "url": "https://www.freeworkoutlog.com/exercises/chest/barbell/front-raise-and-pullover"
+    },
+    {
+      "url": "https://liftmanual.com/barbell-front-raise-and-pullover/"
+    }
+  ],
+  "disputed": [
+    "Two sources keep the elbows locked; one keeps a slight bend."
+  ],
+  "open": [
+    "No source says how far down behind the head the bar goes.",
+    "No source names a forearm muscle; one of the muscles that close the hand is shown because the hands hold the weight.",
+    "Two of the three sources share the same wording and may have one origin.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

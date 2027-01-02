@@ -1,0 +1,62 @@
+{
+  "id": "tuck_crunch",
+  "title": "Tuck crunch",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the thighs upright, the shins level and the arms crossed on the chest. The head, the shoulders and the upper back curl up towards the knees while the low back stays down, then lower.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Tuck_Crunch"
+    ]
+  },
+  "view": [
+    75,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "iliacus",
+      "psoas_major",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/tuck-crunch/"
+    },
+    {
+      "url": "https://www.inspireusafoundation.org/?p=7337"
+    },
+    {
+      "url": "https://ca.physitrack.com/home-exercise-video/abdominal-crunch-in-table-top-position"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/90-degree-crunch-on-bench/"
+    }
+  ],
+  "disputed": [
+    "The arms are crossed on the chest, reach towards the feet, or the hands are behind the head.",
+    "One source also lets the legs straighten on the way down."
+  ],
+  "open": [
+    "Halfway up the centre of mass is 88 mm outside the part of the pelvis and low back that is held, towards the head; the back still on the floor is not counted by the check."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

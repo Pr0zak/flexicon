@@ -1,0 +1,76 @@
+{
+  "id": "reverse_lunge_torso_rotation",
+  "title": "Reverse lunge with torso rotation",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "The left foot steps back and the hips sink into a lunge while the arms rise to the front. At the bottom the trunk and the arms turn to the right, over the front leg, and back; then the left foot returns.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Crossover_Reverse_Lunge"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r",
+      "external_oblique_l",
+      "internal_oblique_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "rectus_abdominis"
+    ],
+    "holds": [
+      "external_oblique_r",
+      "internal_oblique_l"
+    ],
+    "stretched": [
+      "iliacus_l",
+      "psoas_major_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/1377/reverse-lunge-with-rotation"
+    },
+    {
+      "url": "https://sweat.com/exercises/reverse-lunge-twist"
+    },
+    {
+      "url": "https://exercise.com/exercises/reverse-lunge-and-twist"
+    },
+    {
+      "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/360/reverse-lunge-with-rotation"
+    }
+  ],
+  "disputed": [
+    "The arms are straight in front, bent in front of the chest, raised with bent elbows, or hold a dumbbell close to the body."
+  ],
+  "open": [
+    "During the step the centre of mass is up to 204 mm behind the front foot; the figure passes through this moment without stopping.",
+    "The shoulders turn about 38 degrees; one source describes a turn of about 90 degrees.",
+    "The back knee stays well above the floor at the bottom: the centre of the joint is 12.5 cm up.",
+    "Only the left leg steps back."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

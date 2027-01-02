@@ -1,0 +1,57 @@
+{
+  "id": "weighted_dead_bug",
+  "title": "Weighted dead bug",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Lying on the back with a dumbbell in each hand, arms straight up and knees bent over the hips. One arm goes back overhead while the opposite leg straightens to just above the floor; both return, then the other side.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dead-bug-weighted"
+    ]
+  },
+  "view": [
+    75,
+    10
+  ],
+  "muscles": {
+    "assists": [
+      "iliacus",
+      "psoas_major"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/dead-bugs-with-dumbbells/"
+    },
+    {
+      "url": "https://runlovers.it/en/?p=100908"
+    },
+    {
+      "url": "https://koi-banjo-52w5.squarespace.com/core-strengthening-exercises/weighted-deadbugs"
+    }
+  ],
+  "disputed": [
+    "One source uses two dumbbells and moves one arm at a time, as here; two hold one weight in both hands and move both arms."
+  ],
+  "open": [
+    "The sources say only 'toward the floor' for the lowest position of arm and leg.",
+    "No source names the hip flexors or a forearm muscle for this version; they are shown because the leg moves and the hands hold the weight.",
+    "No measured (EMG) study of the version with weights was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

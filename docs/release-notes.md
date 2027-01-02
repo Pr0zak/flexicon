@@ -1,13 +1,15 @@
-22 new exercises with dumbbells and body weight.
+22 new exercises with dumbbells, barbell, kettlebells and body weight.
 
 **New**
 
-- **Dumbbell (11):** Zottman preacher curl, one-arm preacher curl, incline hammer curl, seated Arnold press, see-saw press, neutral-grip bench press, single-arm skullcrusher, side plank lateral raise, goblet Bulgarian split squat, deficit Romanian deadlift and farmer's walk.
-- **Body weight (10):** sissy squat, squat to calf raise, single-leg step-down, wall tibialis raise, parallel bar dip, knee raise on dip bars, L-sit on parallel bars, decline reverse crunch, lying leg raise on a bench and handstand push-up.
-- **Stretches (1):** half-kneeling hip flexor stretch.
+- **Dumbbell (9):** preacher hammer curl, standing concentration curl, one-arm incline lateral raise, lateral raise to front raise, single-arm Romanian deadlift, heel-elevated front squat, superman, weighted dead bug and devil press.
+- **Barbell (2):** front raise and pullover, and reverse-grip bench press.
+- **Kettlebell (1):** walking lunge.
+- **Body weight (10):** standing hip abduction, jump squat, step-up with knee raise, reverse lunge with torso rotation, tuck crunch, decline oblique crunch, scissor kick, prone Y and T raise, Pilates swan and rolling like a ball.
 
 **Good to know**
 
-- 17 of the 22 new figures pass every model check. The weakest is the farmer's walk, with 12 of 17. Each record gives its faults with their measurements.
-- Cow face pose is still on the planned list: the model's hips do not turn far enough to show it properly.
+- 12 of the 22 new figures pass every model check. The weakest are the devil press and the kettlebell walking lunge, with 11 of 17. Each record gives its faults with their measurements.
+- In the devil press the chest stays 8 cm above the floor; the sources lower it all the way.
+- No source describes the Y and the T raise as one exercise. The figure shows one after the other.
 - None of the 22 new figures has had a second review yet.

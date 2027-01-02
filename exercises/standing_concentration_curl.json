@@ -1,0 +1,73 @@
+{
+  "id": "standing_concentration_curl",
+  "title": "Standing concentration curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing bent forward at the hips with the left hand on the left thigh. The right upper arm hangs straight down and stays there while the elbow bends and brings the dumbbell up towards the shoulder.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Concentration_Curl"
+    ]
+  },
+  "view": [
+    -40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "assists": [
+      "brachialis_r"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis_r",
+      "erector_spinae",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.gymstreak.com/exercises/standing-concentration-curl"
+    },
+    {
+      "url": "https://rep-stack.com/exercises/standing-concentration-curl/"
+    },
+    {
+      "url": "https://fitnitapp.com/exercises/standing-concentration-curl"
+    },
+    {
+      "url": "https://barbend.com/Concentration-Curl"
+    },
+    {
+      "url": "https://www.fitmetrics.ch/en/exercise/6522abac99b98-standing-concentration-curl-on-bench"
+    },
+    {
+      "url": "https://www.acefitness.org/continuing-education/prosource/research-special-issue-2015/5319/ace-study-reveals-best-biceps-exercises/"
+    }
+  ],
+  "disputed": [
+    "Two sources let the arm hang free, as here; one braces the upper arm against the inner thigh and one against a flat bench.",
+    "The free hand goes out to the side for balance, or on the knee or a bench."
+  ],
+  "open": [
+    "No source says how far to bend forward. Here the trunk leans about 49 degrees.",
+    "No source states the grip for the standing version; the palm faces up here, as in the seated one.",
+    "The measured (EMG) study tested only the seated version.",
+    "The sources name the forearm only in general; one of the muscles that close the hand is shown for it, and the lower back because of the bent position.",
+    "Only the right side is shown."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

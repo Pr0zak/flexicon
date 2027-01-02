@@ -1,0 +1,63 @@
+{
+  "id": "reverse_grip_bench_press",
+  "title": "Reverse-grip bench press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with the palms turned towards the face. Both hands lower the bar from above the shoulders to the lower chest, elbows near the trunk, and press it back up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "reverse-grip-barbell-bench-press"
+    ]
+  },
+  "view": [
+    40,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/fitness/reverse-grip-bench-press"
+    },
+    {
+      "url": "https://www.strengthlog.com/reverse-grip-bench-press/"
+    },
+    {
+      "url": "https://generationiron.com/reverse-grip-bench-press-bodybuilding/"
+    }
+  ],
+  "disputed": [
+    "Grip: wider than the shoulders in one source, shoulder width in another.",
+    "The bar comes down to the lower chest, to just above the lower end of the breastbone, or just to the chest.",
+    "The arms end straight or keep a slight bend."
+  ],
+  "open": [
+    "There is no rack; the bar starts in the hands above the shoulders.",
+    "The result of the measured (EMG) study is known only through one of the sources; the study itself could not be opened."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

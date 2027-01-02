@@ -1,0 +1,82 @@
+{
+  "id": "kettlebell_walking_lunge",
+  "title": "Kettlebell walking lunge",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Walking forward in long steps with a kettlebell in each hand at the sides. In every step both knees bend until the front thigh is about level, then the rear leg comes through into the next step.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-walking-lunges"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_medius",
+      "gluteus_minimus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major",
+      "trapezius_upper",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://exercise.com/exercises/double-kettlebell-walking-lunge"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/lunge-walk-with-kettlebells"
+    },
+    {
+      "url": "https://strongandfit.com/blogs/news/kettlebell-walking-lunge"
+    },
+    {
+      "url": "https://www.coachweb.com/bodyweight-exercises/6349/how-to-do-walking-lunges"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The contact check fails because the figure walks: it ends 177 cm ahead of where it began, so the picture jumps back when it repeats.",
+    "The contact check also finds the toes up to 14 mm in the floor (limit 8), a planted foot up to 12.5 mm off its place and the rear heel 9.4 mm off the floor as it lifts (limit 5).",
+    "The feet check fails: the left foot slides 11.6 mm as it leaves the floor and stands 7 mm above the floor as the other foot is let go (limit 5 mm each).",
+    "The balance check fails: the weight is up to 41 cm in front of the supporting foot while the other foot swings forward, as in walking.",
+    "The joint limits check fails by at most 1.0 degree, at the ankles and the shins.",
+    "The planted feet turn up to 11 degrees on the floor while the heel lifts or comes down.",
+    "The sources do not say which foot steps first; here it is the right.",
+    "No source names the neck part of the trapezius or a forearm muscle; they are shown because the arms carry the weights.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 11,
+    "failed": [
+      "joint limits",
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

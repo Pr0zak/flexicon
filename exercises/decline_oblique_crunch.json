@@ -1,0 +1,74 @@
+{
+  "id": "decline_oblique_crunch",
+  "title": "Decline oblique crunch",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "Lying head down on a sloped bench with the shins held over its raised end, hands beside the head. The head and the upper back curl up and turn left, the right elbow towards the left knee, then lower.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Decline_Oblique_Crunch"
+    ]
+  },
+  "view": [
+    60,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique_r",
+      "internal_oblique_l",
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique_l",
+      "internal_oblique_r"
+    ],
+    "holds": [
+      "iliacus",
+      "psoas_major",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/303/decline-oblique-crunch"
+    },
+    {
+      "url": "https://fitnessvolt.com/decline-crunch/"
+    },
+    {
+      "url": "https://www.exerciselibrary.com/exercise/decline-bench-oblique-crunch/"
+    },
+    {
+      "url": "https://www.fittr.com/exercise-video/sidetwistingoblique-crunches-on-a-decline-bench-hands-crossed-in-front-of-the-body-232/"
+    },
+    {
+      "url": "https://www.gymstreak.com/exercises/decline-oblique-crunches"
+    },
+    {
+      "url": "https://thefitizen.com/exercise/decline-oblique-crunch"
+    }
+  ],
+  "disputed": [
+    "The hands are beside or behind the head, across the chest, or one is by the head and the other on the thigh.",
+    "The sides alternate, or one side is finished first.",
+    "The trunk turns on the way up, or only at the top."
+  ],
+  "open": [
+    "The centre of mass is 524 mm outside the held shins, towards the low end of the bench; the back on the bench is not counted by the check.",
+    "The slope of the bench is 30 degrees; it does not come from the sources.",
+    "Only the turn to the left is shown, and the right elbow stays well short of the left knee."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

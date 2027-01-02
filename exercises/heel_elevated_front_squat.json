@@ -1,0 +1,71 @@
+{
+  "id": "heel_elevated_front_squat",
+  "title": "Heel-elevated dumbbell front squat",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the heels on a low board and the balls of the feet on the floor, one end of a dumbbell at each shoulder. The hips and knees bend until the thighs are about level, with the trunk nearly upright, then straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "heel-elevated-dumbbell-front-squat"
+    ]
+  },
+  "view": [
+    45,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "gluteus_maximus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessdocumentation.com/exercises/dumbbell-front-squat-heels-elevated"
+    },
+    {
+      "url": "https://budy.fit/exercises/dumbbell-elevated-heel-front-squat"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/heel-elevated-dumbbell-squat"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820588/"
+    }
+  ],
+  "disputed": [
+    "One source holds one dumbbell level across the upper chest; another uses two dumbbells. The figure holds two, as in the dumbbell front squat."
+  ],
+  "open": [
+    "The balance check fails: on the way down the weight is up to 51 mm behind the feet.",
+    "At the bottom the trunk leans about 16 degrees forward.",
+    "The ends of the dumbbells do not rest on the shoulders, and the palms are 20 degrees off the intended direction.",
+    "No source for the dumbbell version gives a height for the heels. Here they are about 3.5 cm up.",
+    "The measured (EMG) study used a barbell.",
+    "Muscles other than the front of the thighs rest on two short pages; the front of the shoulder is shown because the arms are held up."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

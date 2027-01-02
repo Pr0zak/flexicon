@@ -1,0 +1,63 @@
+{
+  "id": "rolling_like_a_ball",
+  "title": "Rolling like a ball",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Sitting curled up with the hands on the lower legs and the feet off the floor. The rounded body rolls back onto the upper back without the head touching the floor, then rolls up again to balance just behind the sit bones.",
+  "catalogs": {},
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "transversus_abdominis",
+      "gluteus_maximus"
+    ],
+    "holds": [
+      "iliacus",
+      "psoas_major",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "stretched": [
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.peakpilates.com/blogs/theteaser/movementofthemonth-rolling-like-a-ball"
+    },
+    {
+      "url": "https://sworkit.com/?p=1079"
+    },
+    {
+      "url": "https://uk.physitrack.com/home-exercise-video/pilates-rolling-like-a-ball"
+    },
+    {
+      "url": "https://www.dummies.com/article/body-mind-spirit/physical-health-well-being/exercise-movement/pilates/how-to-do-the-pilates-rolling-like-a-ball-exercise-205311"
+    }
+  ],
+  "disputed": [
+    "The hands hold the ankles, the lower legs, or the front of the knees."
+  ],
+  "open": [
+    "While rolling the centre of mass is up to 86 mm outside the one point that is held, towards the head; the figure is moving and the rest of the back on the floor is not counted by the check.",
+    "The shape of the body does not change at all during the roll.",
+    "The head stays clear of the floor; how far back to roll is judged from the texts, which give no angle."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

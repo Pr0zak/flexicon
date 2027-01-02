@@ -1,0 +1,62 @@
+{
+  "id": "dumbbell_superman",
+  "title": "Dumbbell superman",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Lying face down with the arms straight past the head and a light dumbbell in each hand. Arms, chest and straight legs lift off the floor together, stay up for about two seconds and go down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-superman"
+    ]
+  },
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae"
+    ],
+    "assists": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.liftosaur.com/exercises/dumbbell-superman"
+    },
+    {
+      "url": "https://loadmuscle.com/exercises/dumbbell-superman"
+    },
+    {
+      "url": "https://www.trainwell.net/exercises/dumbbell-superman-hold"
+    }
+  ],
+  "disputed": [
+    "One source does it on the floor, as here; two do it on a bench.",
+    "One bench version moves only the arms; the others lift the legs as well.",
+    "The palms face each other in one source; the others do not say. Here they face down."
+  ],
+  "open": [
+    "No source gives a height for the lift.",
+    "No source names the front of the shoulder or a forearm muscle; they are shown because the arms hold the weight up.",
+    "No measured (EMG) study of the version with dumbbells was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

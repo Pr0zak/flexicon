@@ -1,0 +1,72 @@
+{
+  "id": "pilates_swan",
+  "title": "Pilates swan",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying face down with the forehead close to the floor and the palms beside the head. The arms press until they are almost straight while head, chest and belly rise in a long arch; the front of the hips and the legs stay down.",
+  "catalogs": {},
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae"
+    ],
+    "assists": [
+      "gluteus_maximus",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "transversus_abdominis"
+    ],
+    "stretched": [
+      "rectus_abdominis",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://complete-pilates.co.uk/?p=2025"
+    },
+    {
+      "url": "https://www.peakpilates.com/blogs/theteaser/exercise-spotlight-swan-i-neck-roll-1"
+    },
+    {
+      "url": "https://www.dummies.com/article/how-to-do-the-pilates-rising-swan-exercise-205312"
+    },
+    {
+      "url": "https://www.healthline.com/health/fitness/pilates-exercises"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/swan-dive-pilates"
+    }
+  ],
+  "disputed": [
+    "How high the chest goes: two sources keep the elbows bent, two also show a full version with straight arms.",
+    "Where the hands are: under the shoulders, beside the chest, or by the ears.",
+    "The legs are parallel, or turned out with the heels towards each other.",
+    "The names swan and swan dive are used for the same movement by some; the rocking dive is not shown here."
+  ],
+  "open": [
+    "At the top the elbows are about 18 degrees short of straight.",
+    "The hands are about 20 cm in front of the shoulders at the top; the sources place them differently."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

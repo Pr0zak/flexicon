@@ -1,0 +1,80 @@
+{
+  "id": "jump_squat",
+  "title": "Jump squat",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with the feet about shoulder-width apart. The hips sink into a squat as the arms go back, then the legs drive the body off the floor with the arms overhead. The feet land softly on bent knees.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Freehand_Jump_Squat"
+    ],
+    "talktofit-3d-exercises": [
+      "jump-squats"
+    ]
+  },
+  "view": [
+    40,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/jump-squat/"
+    },
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/squat-jump"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/legs/quad-exercises/squats/squat-jumps/"
+    },
+    {
+      "url": "https://www.nike.com/a/jump-squat-benefits"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/squat-jumps"
+    }
+  ],
+  "disputed": [
+    "How deep the squat goes: a quarter or half squat, or thighs level and lower.",
+    "The arms stay at the sides, are held in front of the chest, or swing back and then up.",
+    "Which part of the foot lands first: the balls of the feet, the middle of the foot, or the toes and then the heels."
+  ],
+  "open": [
+    "The trunk leans about 40 degrees forward at the bottom, with the thighs nearly level; the sources give no angle.",
+    "The arm swing follows one way the sources describe; others keep the arms still."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

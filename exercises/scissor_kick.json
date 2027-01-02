@@ -1,0 +1,70 @@
+{
+  "id": "scissor_kick",
+  "title": "Scissor kick",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the arms beside the hips and both straight legs raised at 45 degrees. The legs open, close and cross over each other, first with the right leg on top, then with the left.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Scissor_Kick"
+    ]
+  },
+  "view": [
+    35,
+    22
+  ],
+  "muscles": {
+    "drives": [
+      "iliacus",
+      "psoas_major",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ],
+    "assists": [
+      "gluteus_medius",
+      "rectus_femoris"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.setforset.com/blogs/news/scissor-kicks"
+    },
+    {
+      "url": "https://www.runnersworld.co.za/workouts/spice-up-your-core-workouts-with-scissor-kicks/"
+    },
+    {
+      "url": "https://www.healthline.com/health/scissor-kicks"
+    },
+    {
+      "url": "https://sweat.com/exercises/scissor-kick"
+    }
+  ],
+  "disputed": [
+    "Two movements have this name: two sources cross the legs sideways as shown, the other two move them up and down in turn.",
+    "How high the legs are: about 45 degrees, or 15 to 30 cm above the floor.",
+    "The head stays down, or head and shoulders are lifted."
+  ],
+  "open": [
+    "Shown as the crossing version, the legs between about 33 and 53 degrees up; the version that moves the legs up and down is not shown.",
+    "While the legs cross, one is raised higher than the other so that they pass freely."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

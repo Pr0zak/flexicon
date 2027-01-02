@@ -1,0 +1,87 @@
+{
+  "id": "devil_press",
+  "title": "Devil press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "With the hands on two dumbbells on the floor the feet jump back to a plank for a push-up, the chest going down between the dumbbells. The feet jump in outside the dumbbells, which swing back between the legs and go up overhead in one movement as the figure stands up. They go back down the same way.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "devil-press"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "pectoralis_major_sternocostal",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "trapezius_upper",
+      "trapezius_middle",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "erector_spinae",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/devils-press"
+    },
+    {
+      "url": "https://barbend.com/devils-press/"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/devil-press-exercise"
+    }
+  ],
+  "disputed": [
+    "Where the feet land: between the dumbbells in one source, outside them in two.",
+    "One source pushes up from the knees.",
+    "One source also allows a clean and a separate press; the others bring the dumbbells overhead in one movement, as here."
+  ],
+  "open": [
+    "At the bottom of the push-up the chest stays about 8 cm above the floor; the sources lower the body to the floor.",
+    "The balance check fails by 814 mm because it does not count the hands on the dumbbells as support.",
+    "The feet check fails: a foot slides 6.4 mm as it lands (limit 5), and while the dumbbells go back down the right knee is 104 mm inside the foot (limit 100).",
+    "The contact check fails: the figure ends 1.8 mm from where it began (limit 1).",
+    "The joint limits check fails: the ankles bend 3.5 degrees too far for a moment as the feet jump back, and the forearms press 11 mm into the thighs as the dumbbells swing back.",
+    "The dumbbells pass up to 8 mm into the thighs as they come forward, and sink up to 4 mm into the floor.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 11,
+    "failed": [
+      "joint limits",
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}
