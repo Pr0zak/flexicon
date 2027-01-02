@@ -1,0 +1,67 @@
+{
+  "id": "suspension_squat_row",
+  "title": "Suspension squat row",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Facing the anchor in a squat with long arms, sitting back against the straps. The legs push up while the elbows go back, to standing with a small lean back and the hands beside the ribs, then the body goes down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-squat-row"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "latissimus_dorsi"
+    ],
+    "assists": [
+      "trapezius_middle",
+      "rhomboids",
+      "deltoid_posterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://theprehabguys.com/vimeo-video/squat-to-row-trx/"
+    },
+    {
+      "url": "https://suspensionexercise.co.nz/exercises/trx-squat-row"
+    },
+    {
+      "url": "https://gofitify.com/exercises/trx/squat-row"
+    }
+  ],
+  "disputed": [
+    "Whether the arms help to stand up, or pull only after the legs."
+  ],
+  "open": [
+    "No source gives the direction of the palms. Here they face each other.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 344 mm behind the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

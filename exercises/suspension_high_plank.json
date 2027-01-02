@@ -1,0 +1,63 @@
+{
+  "id": "suspension_high_plank",
+  "title": "Suspension high plank",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "On straight arms with both feet in the loops and the knees on the floor. The knees lift, the body is held in one straight line from head to heels, then the knees go down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-high-plank"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "gluteus_maximus",
+      "iliacus",
+      "psoas_major",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/trx-straight-arm-suspended-plank"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/pros/expert-articles/5693/7-trx-plank-variations-for-a-stronger-core/"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/trx-suspension-planks/"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/trx-workout"
+    }
+  ],
+  "disputed": [
+    "How high the loops hang: at the middle of the calf, or about 30 cm above the floor."
+  ],
+  "open": [
+    "The sources hold the position, one of them for 8 to 10 seconds. Here it is held for 3.5 seconds.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 359 mm towards the feet from the hands."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

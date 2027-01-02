@@ -1,0 +1,86 @@
+{
+  "id": "suspension_assisted_lateral_lunge",
+  "title": "Suspension assisted lateral lunge",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Facing the anchor with a handle in each hand. The right foot steps wide to the side and the hips go back and down over it, the left leg stays straight and both feet are flat. Then the right leg pushes the body back to standing.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-assisted-lateral-lunge"
+    ]
+  },
+  "view": [
+    0,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r"
+    ],
+    "holds": [
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ],
+    "stretched": [
+      "adductor_magnus_l",
+      "adductor_longus_l",
+      "gracilis_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://exercises.virtuagym.com/exercise/suspension-trainer-side-lunge/"
+    },
+    {
+      "url": "https://fitnesskar.com/en/exercises/1243-suspender-side-lunge"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/83/trx-reg-assisted-side-lunge-with-arm-raise/"
+    },
+    {
+      "url": "https://greatist.com/fitness/effective-trx-exercises"
+    },
+    {
+      "url": "https://trxtraining.com/blogs/news/inner-leg-exercises"
+    }
+  ],
+  "disputed": [
+    "Whether the arms stay in front, as here, or go up and wide.",
+    "Whether the palms face the floor, as here, or each other.",
+    "Whether the feet start together or at shoulder width."
+  ],
+  "open": [
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The stretch on the inside of the straight leg is taken from a page about the same lunge without straps.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 376 mm to the right of the left foot, just before the right foot lands.",
+    "The feet check fails: the straight left leg slopes, so its knee is 208 mm inside the foot (the limit is 100 mm).",
+    "At the bottom the bent knee is at 115 degrees and the trunk leans about 25°.",
+    "Only the right leg steps."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 14,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

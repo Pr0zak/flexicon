@@ -1,0 +1,68 @@
+{
+  "id": "suspension_kneeling_triceps_extension",
+  "title": "Suspension kneeling triceps extension",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Kneeling upright with the anchor behind and the arms straight in front, level with the floor. The body tips forward from the knees in one line while only the elbows bend and the head comes between the forearms, then the arms straighten and push it back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-kneeling-triceps-extension"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://ca.physitrack.com/home-exercise-video/trx-kneeling-tricep-press"
+    },
+    {
+      "url": "https://www.480fit.com/5-insanely-effective-trx-exercises-for-upper-body/"
+    },
+    {
+      "url": "https://greatist.com/fitness/effective-trx-exercises"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/bodyweight-arm-exercises"
+    },
+    {
+      "url": "https://fitfatherproject.com/trx-tricep-extension"
+    }
+  ],
+  "disputed": [
+    "Which way the person faces: two sources say towards the anchor. Here the back is to the anchor.",
+    "Whether the palms face down, as here, or up."
+  ],
+  "open": [
+    "The direction used here, with the back to the anchor, is our reading of the movement: only then do the straps carry the lean towards the floor.",
+    "Two of the sources describe the standing version; the steadying muscles are taken from one of them.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 344 mm in front of the knees.",
+    "No source gives the angle of the body in degrees. Here it starts about 10° from upright and ends at about 42°."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

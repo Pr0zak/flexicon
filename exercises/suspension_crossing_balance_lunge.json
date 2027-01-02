@@ -1,0 +1,61 @@
+{
+  "id": "suspension_crossing_balance_lunge",
+  "title": "Suspension crossing balance lunge",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Facing the anchor on the right leg, the left knee raised in front. The hips go down on the right leg while the left leg reaches back and across behind it without touching the floor, then the right leg stands up and the left knee comes forward again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-crossing-balance-lunge"
+    ]
+  },
+  "view": [
+    50,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_r"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/train/the-trx-crossing-balance-lunge"
+    },
+    {
+      "url": "https://au.physitrack.com/home-exercise-video/suspension-crossing-balance-lunge"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/pros/expert-articles/5797/trx-metabolic-blast-workout/"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/82/trx-reg-assisted-cross-over-lunge-with-arm-raise/"
+    }
+  ],
+  "disputed": [
+    "Whether the free foot stays off the floor, as here, or touches it.",
+    "Whether the movement starts with the knee raised, as here, or on both feet."
+  ],
+  "open": [
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The sources name only the glutes and the abdominal muscles. The thigh of the standing leg works as well but is not coloured.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 182 mm behind the standing foot.",
+    "At the bottom the standing knee is at 96 degrees and the trunk leans 14°.",
+    "Only the right leg is shown as the standing leg."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

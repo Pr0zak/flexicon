@@ -1,0 +1,80 @@
+{
+  "id": "snatch_pull",
+  "title": "Snatch pull",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "With the wide grip of the snatch the legs lift the bar from the floor, then hips and knees straighten fast. The figure rises on to its toes and shrugs with long arms, so the bar stops at the hips; then it goes back to the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "snatch-pull"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "trapezius_upper",
+      "trapezius_middle"
+    ],
+    "holds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "rectus_abdominis",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.catalystathletics.com/exercise/97/Snatch-Pull/"
+    },
+    {
+      "url": "https://store.torokhtiy.com/blogs/guides/snatch-pull"
+    },
+    {
+      "url": "https://1rm.fit/exercises/snatch_pull"
+    },
+    {
+      "url": "https://www.kovofitness.com/exercises/snatch-pull"
+    },
+    {
+      "url": "https://jssm.org/jssm-22-778.xml-Fulltext"
+    }
+  ],
+  "disputed": [
+    "The heels: up on to the toes, a natural rise, or flat.",
+    "The elbows at the top: straight, slightly bent, or pointing up."
+  ],
+  "open": [
+    "The bar sinks up to 13 mm into the front of the hips at the top.",
+    "The elbows keep a bend of 20 degrees all the way, and the hands turn up to 10 degrees off the line of the bar.",
+    "The measured (EMG) study covers the snatch pull from the hang, not from the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

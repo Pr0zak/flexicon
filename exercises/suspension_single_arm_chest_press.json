@@ -1,0 +1,65 @@
+{
+  "id": "suspension_single_arm_chest_press",
+  "title": "Suspension single-arm chest press",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning forward with the anchor behind, the left foot in front and the one handle in the right hand, the arm straight in front of the chest. The elbow bends until the chest is beside the hand while the shoulders stay square, then the arm presses the body away.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-single-arm-chest-press"
+    ]
+  },
+  "view": [
+    -62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal_r",
+      "pectoralis_major_clavicular_r"
+    ],
+    "assists": [
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r",
+      "deltoid_anterior_r"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/91/trx-reg-single-arm-chest-press/"
+    },
+    {
+      "url": "https://trxtraining.com/blogs/news/trx-chest-press"
+    },
+    {
+      "url": "https://fitnesskar.com/en/exercises/1235-suspender-one-arm-chest-press"
+    }
+  ],
+  "disputed": [
+    "Whether one foot is in front of the other, as here, or both stand side by side.",
+    "Whether the elbow bends as in a press, as here, or the arm opens out to the side almost straight."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 19° from upright and ends at 29°.",
+    "No source says where the free arm goes. Here it hangs beside the body.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 30 mm to the right of the feet.",
+    "At the start the strap runs about 2 mm from the right forearm."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,62 @@
+{
+  "id": "suspension_i_raise",
+  "title": "Suspension I raise",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back from the straps in one straight line, the arms straight in front with the palms down. The straight arms go up until they are beside the ears and the body comes more upright, then they come down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-i-raise"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "serratus_anterior",
+      "rhomboids"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainingbodyweight.com/trx-deltoid-fly-i-y-t-w-m/"
+    },
+    {
+      "url": "https://www.fitmetrics.ch/en/exercise/6733d72ab43e7-trx-i-raise"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-shoulder-exercises"
+    }
+  ],
+  "disputed": [
+    "Which part of the deltoid does the work: the front or the rear.",
+    "One source has the arms overhead at the start, which does not fit the raise it describes."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 22° from upright and ends close to upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 249 mm behind the feet."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

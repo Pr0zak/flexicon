@@ -1,0 +1,77 @@
+{
+  "id": "split_squat_isometric_hold",
+  "title": "Split squat hold",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "The right foot is ahead, the left behind on the ball of the foot, the arms hang at the sides. The hips go straight down until the rear knee is just above the floor and stay there, still, for four seconds before they rise.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "split-squat-isometric-hold"
+    ]
+  },
+  "view": [
+    65,
+    4
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "rectus_abdominis",
+      "tensor_fasciae_latae_r",
+      "quadratus_lumborum"
+    ],
+    "stretched": [
+      "iliacus_l",
+      "psoas_major_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://movekit.com/exercises/split-squat-isometric-hold"
+    },
+    {
+      "url": "https://www.getfitapp.ai/exercises/split-squat-iso-hold/"
+    },
+    {
+      "url": "https://gegnsgym.com/exercise/isometric-split-squat-hold/"
+    },
+    {
+      "url": "http://www.saptstrength.com/blog/2011/09/30/breaking-down-the-split-squat-iso-hold"
+    }
+  ],
+  "disputed": [
+    "The rear knee: hovering just above the floor, or touching it lightly first.",
+    "The hands: at the sides or at the chest.",
+    "Length of the hold: 5 to 15 seconds, or 20 to 45."
+  ],
+  "open": [
+    "The clip holds the low position for four seconds; the sources hold it for 5 to 45 seconds.",
+    "Only the right leg is shown in front.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

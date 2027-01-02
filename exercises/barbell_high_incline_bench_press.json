@@ -1,0 +1,64 @@
+{
+  "id": "barbell_high_incline_bench_press",
+  "title": "Barbell high-incline bench press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell",
+    "bench"
+  ],
+  "movement": "On a bench with a steep back, about 60 degrees up, both hands lower the bar from above the shoulders to the upper chest and press it straight back up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-high-incline-bench-press"
+    ]
+  },
+  "view": [
+    40,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": []
+  },
+  "sources": [
+    {
+      "url": "https://movekit.com/exercises/barbell-high-incline-bench-press"
+    },
+    {
+      "url": "https://blog.myarsenalstrength.com/high-incline-press-for-shoulders"
+    },
+    {
+      "url": "https://barbell-logic.com/the-incline-bench-press-gym-shorts-how-to/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7579505/"
+    }
+  ],
+  "disputed": [
+    "What counts as a high incline: about 60 degrees in one source, anything from 30 to 60 in two others.",
+    "The top: elbows locked or slightly bent."
+  ],
+  "open": [
+    "The balance check fails because it does not count the sloped back rest as support. The centre of mass is 4.5 mm behind the feet and the seat.",
+    "The sources for the steep angle are thin: only one opened page describes the barbell press at about 60 degrees alone. Two others give 30 to 60 degrees for the incline press in general, and the measured (EMG) study includes 60 degrees as one of five angles.",
+    "At the top the elbows keep a bend of about 24 degrees.",
+    "There is no rack; the bar starts in the hands above the shoulders."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

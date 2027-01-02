@@ -1,0 +1,81 @@
+{
+  "id": "suspension_sprinter_start",
+  "title": "Suspension sprinter start",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning forward with the back to the anchor, the straps under the arms and the handles beside the chest, in one straight line on the balls of the feet. The left foot steps back and the hips sink, then the right leg pushes and the left knee drives up in front.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-sprinter-start"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r",
+      "iliacus_l",
+      "psoas_major_l"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/train/trx-sprinter-start-with-chris-frankel"
+    },
+    {
+      "url": "https://www.trxtraining.com/train/trx-sprinter-start-exercise"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/blog/5931/trx-leg-exercises/"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/trx-sprinter-start"
+    },
+    {
+      "url": "https://fourfourtwo.com/performance/training/7-trx-exercises-a-total-body-workout"
+    }
+  ],
+  "disputed": [
+    "Which leg is called the working one: the pages mean the leg that steps, here the drive of the standing leg is coloured.",
+    "Whether a small hop follows the drive. Here there is none."
+  ],
+  "open": [
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 596 mm in front of the feet.",
+    "The feet check fails: the ball of the left foot slides 24 mm as it comes down behind (the limit is 5 mm).",
+    "The straps run about 1 to 3 mm from the forearms.",
+    "No source gives the angle of the body in degrees. Here it leans 45° from upright.",
+    "Only the left knee drives forward."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 14,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

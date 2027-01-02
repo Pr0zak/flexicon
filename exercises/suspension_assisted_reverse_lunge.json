@@ -1,0 +1,83 @@
+{
+  "id": "suspension_assisted_reverse_lunge",
+  "title": "Suspension assisted reverse lunge",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Facing the anchor with a handle in each hand. The left foot steps straight back onto its ball and the hips go down until both knees are near 90°, while the arms straighten and rise along the straps. The right leg pushes up and the left foot comes back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-assisted-reverse-lunge"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "gluteus_medius_r"
+    ],
+    "stretched": [
+      "iliacus_l",
+      "psoas_major_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://workoutlabs.com/exercise-guide/trx-reverse-lunges-lunges/"
+    },
+    {
+      "url": "https://gymtrack.io/exercises/reverse-lunge-trx"
+    },
+    {
+      "url": "https://www.fitmetrics.ch/en/exercise/6733d72b3a53e-trx-reverse-lunge"
+    },
+    {
+      "url": "https://www.yourhousefitness.com/blog/exercise-tutorial-trx-reverse-lunge"
+    },
+    {
+      "url": "https://barbend.com/best-lunge-variations/"
+    }
+  ],
+  "disputed": [
+    "How much the hands do: only keep the balance, or help to pull the body up.",
+    "Whether the rear knee touches the floor or stops above it.",
+    "Whether the elbows are bent at the start, as here, or the arms are straight."
+  ],
+  "open": [
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The sources name the hip flexors without saying what they do. They are shown as stretched on the side of the rear leg.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 207 mm behind the front foot.",
+    "At the bottom the front knee is at 104 degrees and the rear knee at 82 degrees.",
+    "Only the left leg steps back."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

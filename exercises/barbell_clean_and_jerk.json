@@ -1,0 +1,98 @@
+{
+  "id": "barbell_clean_and_jerk",
+  "title": "Barbell clean and jerk",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "The bar goes from the floor to the front of the shoulders, caught in a full squat. The figure stands up, dips, drives the bar overhead and lands with the right foot ahead and the left behind; the feet come together and the bar goes back down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-clean-and-jerk"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "erector_spinae",
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "trapezius_upper",
+      "trapezius_middle",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "pectoralis_major_clavicular"
+    ],
+    "holds": [
+      "latissimus_dorsi",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "gluteus_medius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/clean-and-jerk/"
+    },
+    {
+      "url": "https://breakingmuscle.com/clean-and-jerk/"
+    },
+    {
+      "url": "https://www.gymshark.com/blog/article/clean-and-jerk-how-to"
+    },
+    {
+      "url": "https://barbend.com/clean-and-jerk-guide/"
+    }
+  ],
+  "disputed": [
+    "The jerk: three sources land with one foot ahead and one behind; one describes landing in a half squat.",
+    "One source opens the grip on the shoulders before the jerk; the others do not mention it."
+  ],
+  "open": [
+    "The balance check fails: while the front foot steps back after the jerk, the centre of mass is up to 391 mm in front of the rear foot, the only one on the floor.",
+    "The contact check fails: as the heels come off the floor in the clean the toes slip 6.9 mm for a moment (limit 5), and the figure ends 6.6 mm from where it began (limit 1).",
+    "The feet check fails: the left foot lifts 6.5 mm as the jerk begins and slides 7.8 mm as the bar goes back to the floor (limit 5); the knees come 102 mm inside the line of the feet (limit 100).",
+    "The bar sinks up to 11 mm into the thighs as it leaves them, tilts up to 3 degrees in the jerk, and the hands turn up to 13 degrees off its line.",
+    "The feet stay in place in the clean. In the bottom of the squat the trunk leans 36 degrees forward.",
+    "No source says which foot goes forward in the jerk; the figure uses the right one.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

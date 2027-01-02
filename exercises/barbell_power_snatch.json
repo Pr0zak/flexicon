@@ -1,0 +1,90 @@
+{
+  "id": "barbell_power_snatch",
+  "title": "Barbell power snatch",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "With a wide grip the bar goes from the floor to overhead in one movement. The figure catches it on straight arms with the knees only partly bent, the thighs well above level; then it stands up and lowers the bar.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-power-snatch"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "erector_spinae"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "trapezius_upper",
+      "trapezius_middle"
+    ],
+    "holds": [
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "latissimus_dorsi",
+      "rectus_abdominis",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/power-snatch/"
+    },
+    {
+      "url": "https://us.humankinetics.com/blogs/excerpt/how-to-perform-a-power-snatch"
+    },
+    {
+      "url": "https://store.torokhtiy.com/blogs/exercises/power-snatch"
+    },
+    {
+      "url": "https://www.trainheroic.com/blog/power-snatch/"
+    },
+    {
+      "url": "https://jssm.org/jssm-22-778.xml-Fulltext"
+    }
+  ],
+  "disputed": [
+    "Width of the feet at the start: hip width or shoulder width.",
+    "Depth of the catch: knees slightly bent, or down to a half squat with the hips no lower than the knees."
+  ],
+  "open": [
+    "The contact check fails: as the heels come off the floor the toes slip 7.6 mm for a moment (limit 5).",
+    "The feet check fails: while the bar is lowered to the floor the left foot lifts 7.2 mm (limit 5).",
+    "The feet stay in place; one source lets them land wider.",
+    "The bar presses 3 mm into the front of the hips, and the hands turn up to 22 degrees off its line.",
+    "The measured (EMG) study covers the power snatch from the hang, not from the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 13,
+    "failed": [
+      "contact with floor and equipment",
+      "feet"
+    ]
+  },
+  "reviews": []
+}

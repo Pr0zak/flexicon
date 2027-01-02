@@ -12,7 +12,7 @@
 
 | With dumbbells | With a barbell | With a kettlebell | With a band | On a suspension trainer | With body weight | Yoga and stretching | 3D figures made | Planned |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| 135 | 58 | 30 | 20 | 23 | 102 | 81 | **449** | 475 |
+| 135 | 64 | 30 | 20 | 35 | 106 | 81 | **471** | 453 |
 
 <!-- /counts -->
 

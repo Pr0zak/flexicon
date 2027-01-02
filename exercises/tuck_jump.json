@@ -1,0 +1,77 @@
+{
+  "id": "tuck_jump",
+  "title": "Tuck jump",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A short dip with the arms going back, then a jump straight up with the arms swinging forward. At the top both knees come up toward the chest; the legs open again and the feet land softly on bent knees.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "tuck-jump"
+    ]
+  },
+  "view": [
+    60,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "iliacus",
+      "psoas_major"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "rectus_abdominis",
+      "deltoid_anterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/180/tuck-jump/"
+    },
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/tuck-jump"
+    },
+    {
+      "url": "https://puregym.com/exercises/plyometrics/jumps/tuck-jumps"
+    },
+    {
+      "url": "https://barbend.com/tuck-jumps"
+    }
+  ],
+  "disputed": [
+    "The landing: middle of the foot first, or the balls of the feet.",
+    "Depth of the dip: a slight bend of the knees, or down until the heels are about to lift."
+  ],
+  "open": [
+    "At the top the thighs rise only 12 degrees above level, so the knees stay well below the chest.",
+    "The clip shows one jump, then a pause.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,82 @@
+{
+  "id": "box_jump",
+  "title": "Box jump",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A short squat with the arms going back, then the legs drive the body up as the arms swing forward. Both feet land whole on a box on bent knees; the figure stands up and steps back down, one foot after the other.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "box-jump"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "iliacus",
+      "psoas_major",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/115/box-jumps/"
+    },
+    {
+      "url": "https://www.nasm.org/resource-center/exercise-library/box-jumps"
+    },
+    {
+      "url": "https://www.healthline.com/health/fitness-exercise/box-jump"
+    },
+    {
+      "url": "https://puregym.com/exercises/plyometrics/jumps/box-jumps"
+    }
+  ],
+  "disputed": [
+    "Width of the feet: together, hip width or shoulder width.",
+    "Height of the box: 15 to 30 cm in one source, 30 to 45 cm or more in the others.",
+    "The landing: middle of the foot first, or the balls of the feet first."
+  ],
+  "open": [
+    "The contact check fails: as the heels come off the floor before the jump the toes slip 8.5 mm for a moment (limit 5), and the figure ends 8.2 mm from where it began (limit 1).",
+    "The feet check fails: after the step down the left foot slides 6.6 mm (limit 5).",
+    "The balance check fails: while the left foot takes the weight on the floor, the centre of mass is 4.7 mm outside the feet, to the right.",
+    "The box is 28 cm high. In the air the feet rise about 35 cm above it, more than the jump needs.",
+    "No source says which foot steps down first; the figure uses the left one.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "suspension_feet_elevated_push_up",
+  "title": "Suspension feet-elevated push-up",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "In a straight plank on the hands with both feet in the loops. The elbows bend until the chest is just above the floor, then the arms press the straight body up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-feet-elevated-push-up"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/89/trx-reg-suspended-push-up/"
+    },
+    {
+      "url": "https://greatist.com/fitness/effective-trx-exercises"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/trx-workout"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10516423/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 359 mm towards the feet from the hands."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

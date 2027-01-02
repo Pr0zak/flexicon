@@ -1,0 +1,88 @@
+{
+  "id": "walking_lunge_with_twist",
+  "title": "Walking lunge with twist",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Two lunges moving forward with both arms straight ahead at chest height. At the bottom of each lunge the chest and the arms turn over the front leg and back; then the rear leg comes through into the next step.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "walking-lunge-with-twist"
+    ]
+  },
+  "view": [
+    35,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "rectus_abdominis",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ],
+    "holds": [
+      "deltoid_anterior"
+    ],
+    "stretched": [
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.greatist.com/health/walking-lunges"
+    },
+    {
+      "url": "https://www.onepeloton.com/blog/how-to-do-walking-lunge"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/walking-lunge-with-weighted-twist/"
+    },
+    {
+      "url": "https://sweat.com/exercises/walking-lunge-twist"
+    }
+  ],
+  "disputed": [
+    "Direction of the turn: toward the front leg in most sources, away from it in one.",
+    "The arms: straight ahead, or bent with the hands at the chest.",
+    "Some sources hold a medicine ball or a dumbbell; one allows empty hands."
+  ],
+  "open": [
+    "The figure ends 1.76 m ahead of where it began. When the clip repeats, it jumps back to the start; it does not walk back.",
+    "The balance check fails by 346 mm: before the front foot lands, the weight is already ahead of the rear foot, as in any large step.",
+    "The feet check fails by 43 mm: the rear foot is close to the floor as it begins to swing forward. It turns about 11 degrees as it leaves the floor.",
+    "At the bottom the rear knee stops about 8 cm above the floor. The chest and the arms turn 38 degrees.",
+    "The arms hang about 14 degrees below level.",
+    "After each lunge the figure passes through a tall stance on one foot without a stop.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

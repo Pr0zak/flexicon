@@ -1,0 +1,88 @@
+{
+  "id": "barbell_snatch",
+  "title": "Barbell snatch",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "With a wide grip the bar goes from the floor to overhead in one movement. The legs lift it past the knees, hips and knees straighten fast, and the figure drops under it into a deep squat with straight arms; then it stands up and lowers the bar.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-snatch"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "erector_spinae"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "trapezius_upper",
+      "trapezius_middle"
+    ],
+    "holds": [
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "rectus_abdominis",
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/snatch/"
+    },
+    {
+      "url": "https://www.catalystathletics.com/exercise/58/Snatch/"
+    },
+    {
+      "url": "https://www.crossfit.com/essentials/the-snatch"
+    },
+    {
+      "url": "https://fitnessvolt.com/snatch-exercise-guide/"
+    }
+  ],
+  "disputed": [
+    "Width of the feet in the catch: between hip and shoulder width, or only slightly wider than the hips.",
+    "Two sources let the feet leave the floor during the pull; the others only say that they move."
+  ],
+  "open": [
+    "The contact check fails: as the heels come off the floor the toes slip 7.4 mm for a moment (limit 5).",
+    "The feet check fails: while the bar is lowered to the floor the left foot lifts 6.3 mm (limit 5).",
+    "The feet stay in place; some sources move them apart for the catch.",
+    "In the deep squat the trunk leans 38 degrees forward and the thighs stop level with the floor.",
+    "The elbows keep a bend of about 20 degrees overhead, and the hands turn up to 19 degrees off the line of the bar.",
+    "The bar presses 1 mm into the shins on the way down.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "contact with floor and equipment",
+      "feet"
+    ]
+  },
+  "reviews": []
+}

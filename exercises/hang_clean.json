@@ -1,0 +1,84 @@
+{
+  "id": "hang_clean",
+  "title": "Hang clean",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "From just above the knees the legs and hips straighten fast and throw the bar up close to the body. The elbows turn under it and the front of the shoulders catches it as the figure sinks into a full front squat; then it stands up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "hang-clean"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "trapezius_upper",
+      "trapezius_middle"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "deltoid_anterior",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/exercises/hang-clean/"
+    },
+    {
+      "url": "https://barbend.com/hang-clean/"
+    },
+    {
+      "url": "https://www.strengthlog.com/hang-clean/"
+    },
+    {
+      "url": "https://www.coachweb.com/exercises/full-body-workouts/211/hang-clean"
+    }
+  ],
+  "disputed": [
+    "Height of the bar at the start: just above the knees, level with them, or in front of the thighs.",
+    "The feet stay in place in one source and move out to a squat stance in another.",
+    "Many people use the name for a catch with the knees only slightly bent."
+  ],
+  "open": [
+    "The contact check fails: as the heels come off the floor the toes slip 5.8 mm for a moment (limit 5).",
+    "The bar sinks up to 10 mm into the upper arms when it lies on the shoulders, and the hands turn up to 12 degrees off its line.",
+    "In the bottom of the squat the trunk leans about 34 degrees forward and the elbows point down and forward, not straight ahead.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "contact with floor and equipment"
+    ]
+  },
+  "reviews": []
+}

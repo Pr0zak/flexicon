@@ -1,0 +1,68 @@
+{
+  "id": "suspension_single_arm_biceps_curl",
+  "title": "Suspension single-arm biceps curl",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Standing with the right side towards the anchor and leaning away from it in one straight line, the right arm straight out to the side at shoulder height. The elbow bends and the body comes upright towards the hand, then the arm straightens again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-single-arm-biceps-curl"
+    ]
+  },
+  "view": [
+    0,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "assists": [
+      "brachialis_r",
+      "brachioradialis_r"
+    ],
+    "holds": [
+      "deltoid_lateral_r",
+      "gluteus_maximus",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/train/5-trx-bicep-exercises-you-should-be-doing-daily"
+    },
+    {
+      "url": "https://fitfatherproject.com/trx-single-bicep-curl"
+    },
+    {
+      "url": "https://lyfta.app/exercise/suspension-one-arm-biceps-curl-6dd"
+    },
+    {
+      "url": "https://gofitify.com/exercises/trx/one-arm-bicep-curl"
+    }
+  ],
+  "disputed": [
+    "Which way the person stands: with the side to the anchor, as here, or facing it with the arm straight in front."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 21° from upright and ends close to upright.",
+    "No source says where the free arm goes in this version. Here it hangs beside the body.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 213 mm to the left of the feet.",
+    "The feet check fails: the body leans sideways in one line, so the right knee is 134 mm inside its foot (the limit is 100 mm) and the left knee 99 mm outside (the limit is 50 mm)."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 14,
+    "failed": [
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

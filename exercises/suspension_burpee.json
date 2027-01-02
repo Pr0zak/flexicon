@@ -1,0 +1,78 @@
+{
+  "id": "suspension_burpee",
+  "title": "Suspension burpee",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Standing on the right leg with the left foot behind in the loop. The hands go to the floor, the right foot jumps back beside the left one, a push-up follows, the right foot jumps in again and the right leg jumps up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-burpee"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ],
+    "assists": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.sundried.com/blogs/training/113542405-trx-burpee"
+    },
+    {
+      "url": "https://www.endurancemag.com/?p=6401"
+    },
+    {
+      "url": "https://www.yahoo.com/news/nail-next-trx-trainer-workout-111900920.html"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/pros/expert-articles/5797/trx-metabolic-blast-workout/"
+    }
+  ],
+  "disputed": [
+    "Whether the push-up is part of the movement, as here, or can be left out.",
+    "How high the loop hangs: at the middle of the calf, or about 30 cm above the floor."
+  ],
+  "open": [
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 378 mm towards the feet from the hands while the right foot is in the air.",
+    "The figure ends 5 mm from where it began; 1 mm is allowed.",
+    "The feet check fails: the right foot is still close to the floor as it starts to jump back and slides 17 mm (the limit is 5 mm).",
+    "The right foot turns out by a further 7 degrees as the hips go down.",
+    "The distance from the anchor to the loop changes between 170 and 180 cm, most of it during the jump. A real strap keeps its length.",
+    "The chest stops a few centimetres above the floor.",
+    "Only the right leg jumps."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}
