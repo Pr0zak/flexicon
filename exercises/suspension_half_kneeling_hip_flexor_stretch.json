@@ -1,0 +1,62 @@
+{
+  "id": "suspension_half_kneeling_hip_flexor_stretch",
+  "title": "Suspension half-kneeling hip flexor stretch",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "On the left knee with the back to the anchor, the left foot hanging in the loops behind and the right foot flat in front. The hips move forward with the trunk upright until the front of the left hip and thigh is stretched. The stretch is held, then the hips go back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-half-kneeling-hip-flexor-stretch"
+    ]
+  },
+  "view": [
+    68,
+    8
+  ],
+  "muscles": {
+    "holds": [
+      "gluteus_maximus_l"
+    ],
+    "stretched": [
+      "iliacus_l",
+      "psoas_major_l",
+      "rectus_femoris_l",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://purefitnesswi.com/wellness-wednesday-training-with-a-trx/"
+    },
+    {
+      "url": "https://ellymcguinness.com/blog/trx-leg-exercises/"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/hip-mobility-exercises"
+    }
+  ],
+  "disputed": [
+    "What the hands do: they are free, as here, or hold the handles overhead with the elbows bent."
+  ],
+  "open": [
+    "Two sources put the rear foot in the straps. The third, which names the buttock of the kneeling side as holding the pelvis, shows the same stretch without straps.",
+    "The stretch is held for 3 seconds here; the sources say about 30 seconds.",
+    "No source says where free hands go. Here they rest on the front thigh.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the loops as support and finds the weight up to 336.4 mm behind the parts on the floor."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

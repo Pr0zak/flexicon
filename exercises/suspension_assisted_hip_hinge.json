@@ -1,0 +1,64 @@
+{
+  "id": "suspension_assisted_hip_hinge",
+  "title": "Suspension assisted hip hinge",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Standing in front of the anchor with the handles at chest height and the elbows bent. The hips go back and the flat back tips forward until it is nearly level while the arms reach out along the straps, then the hips come forward again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-assisted-hip-hinge"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "adductor_magnus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.dvidshub.net/video/551166/trx-hip-hinge"
+    },
+    {
+      "url": "https://athlemove.com/exercises/trx-hip-hinge"
+    },
+    {
+      "url": "https://fitnesskar.com/en/exercises/1268-suspender-hip-hinge"
+    },
+    {
+      "url": "https://www.24hourfitness.com/24life/fitness/2018/hip-mobility-and-hamstring-stretches-with-trx"
+    }
+  ],
+  "disputed": [
+    "How wide the feet stand: at hip to shoulder width, as here, or wider than the shoulders.",
+    "Whether the elbows are bent at the start, as here, or the arms are straight throughout.",
+    "Whether the palms face the floor, as here, or each other."
+  ],
+  "open": [
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,86 @@
+{
+  "id": "skater_bound",
+  "title": "Skater bound",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From a bent right leg the figure pushes off sideways and lands on the left foot, with the right leg crossing behind and the arms swinging across the front. After a short pause it bounds back to the right.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "skater-bound"
+    ]
+  },
+  "view": [
+    10,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_r",
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gluteus_medius_r"
+    ],
+    "assists": [
+      "adductor_magnus_l",
+      "adductor_longus_l",
+      "gracilis_l"
+    ],
+    "holds": [
+      "gluteus_maximus_l",
+      "gluteus_medius_l",
+      "rectus_femoris_l",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l",
+      "biceps_femoris_long_l",
+      "biceps_femoris_short_l",
+      "semitendinosus_l",
+      "semimembranosus_l",
+      "rectus_abdominis",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://experiencelife.lifetime.life/article/the-skater-jump/"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/skate-jumps"
+    },
+    {
+      "url": "https://sweat.com/exercises/lateral-bound.md"
+    },
+    {
+      "url": "https://www.builtlean.com/speed-skaters-exercise/"
+    }
+  ],
+  "disputed": [
+    "The arms: swinging freely, driving, or hands on the hips.",
+    "The rear foot: off the floor, or a light touch with the toes.",
+    "A pause after each landing, or none.",
+    "The sources do not say on which side the inner thighs work; the side shown is a reading."
+  ],
+  "open": [
+    "The balance check fails by 403 mm: at take-off the weight is already far to the side of the pushing foot, as in any sideways jump.",
+    "The bound is about 1.05 m wide and the trunk leans about 30 degrees forward; the sources leave both open.",
+    "Small plates on the floor mark where the feet land.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

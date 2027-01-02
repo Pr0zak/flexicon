@@ -1,0 +1,78 @@
+{
+  "id": "walking_knee_hugs",
+  "title": "Walking knee hugs",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing on the left leg, both hands draw the right knee up toward the chest. The right foot then steps forward and the left knee is drawn up in the same way. The trunk stays upright.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "walking-knee-hugs"
+    ]
+  },
+  "view": [
+    60,
+    5
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "gluteus_medius_l",
+      "gluteus_minimus_l",
+      "gastrocnemius_medial_l",
+      "gastrocnemius_lateral_l",
+      "soleus_l",
+      "rectus_femoris_l",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l"
+    ],
+    "stretched": [
+      "gluteus_maximus_r",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://uhhospitals.org/blog/articles/2023/07/dynamic-stretching-how-to-properly-warm-up-for-exercise"
+    },
+    {
+      "url": "https://exercise.com/exercises/walking-knee-hug"
+    },
+    {
+      "url": "https://www.onepeloton.com/en-GB/blog/stretches-before-running-on-treadmill"
+    },
+    {
+      "url": "https://www.yourhousefitness.com/blog/knee-to-chest-stretch-walking-knee-hugs"
+    }
+  ],
+  "disputed": [
+    "The hands: on the knee, or on the shin just below it.",
+    "Length of the hold: about one second or about three.",
+    "The sources name the muscles without a side or a role; those of the standing leg are shown as holding."
+  ],
+  "open": [
+    "The figure ends 94 cm ahead of where it began. When the clip repeats, it jumps back to the start; it does not walk back.",
+    "The feet check fails: the swinging foot slides 6.5 mm just above the floor, and the standing foot rolls 3.5 degrees as the weight moves onto it.",
+    "The balance check fails: just before a step lands, the weight is 4 mm outside the edge of the standing foot.",
+    "The palms stay 1 to 2.5 cm in front of the shin while the knee is held.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

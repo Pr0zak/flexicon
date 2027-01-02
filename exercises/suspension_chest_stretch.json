@@ -1,0 +1,56 @@
+{
+  "id": "suspension_chest_stretch",
+  "title": "Suspension chest stretch",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Standing with the back to the anchor and the right foot in front, a handle in each hand beside the body. The arms rise out to the sides into a T while the hips move forward and the chest lifts. The stretch is held, then the body goes back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-chest-stretch"
+    ]
+  },
+  "view": [
+    40,
+    8
+  ],
+  "muscles": {
+    "stretched": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/trx-pec-stretch"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/suspension-chest-stretch-%25281%252f2%2529"
+    },
+    {
+      "url": "https://healthandfitnesshunger.wordpress.com/2016/01/14/trx-exercises-to-enhance-mobility-and-flexibilit/"
+    },
+    {
+      "url": "https://www.nourishingmoves.com/nourishing-moves/2018/2/4/trx-suspension-warm-up-routine"
+    }
+  ],
+  "disputed": [
+    "Whether the trunk stays upright, as here, or leans forward into the stretch.",
+    "Whether the arms only open to the sides, as here, or also go overhead."
+  ],
+  "open": [
+    "The stretch is held for 3 seconds here; one source says 20 to 30 seconds.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

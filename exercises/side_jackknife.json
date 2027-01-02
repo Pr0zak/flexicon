@@ -1,0 +1,64 @@
+{
+  "id": "side_jackknife",
+  "title": "Side jackknife",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the left side with the left arm on the floor in front and the right hand behind the head. The straight right leg and the shoulders rise together toward each other, then go back down.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Side_Jackknife"
+    ]
+  },
+  "view": [
+    20,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique_r",
+      "internal_oblique_r"
+    ],
+    "assists": [
+      "rectus_abdominis",
+      "quadratus_lumborum_r",
+      "psoas_major_r",
+      "iliacus_r",
+      "rectus_femoris_r"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "erector_spinae",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/side-jackknife/"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/side-jackknife/"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/344/side-jacknife"
+    }
+  ],
+  "disputed": [
+    "The lower arm: straight out in front on the floor, along the floor, or on the waist.",
+    "How high the leg goes: one source asks for a side bend of 20 to 30 degrees, another for the leg straight into the air.",
+    "One source gives the sides of hands and legs the other way round."
+  ],
+  "open": [
+    "The leg rises about 34 degrees and the trunk bends about 26 degrees to the side; only one source gives an angle.",
+    "The clip shows the right side only.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

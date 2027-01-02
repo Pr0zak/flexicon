@@ -1,0 +1,72 @@
+{
+  "id": "single_leg_balance",
+  "title": "Single-leg balance",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing on the right leg with the left foot lifted about 12 cm off the floor. The hips stay level and the trunk upright for four seconds.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "single-leg-balance"
+    ]
+  },
+  "view": [
+    35,
+    5
+  ],
+  "muscles": {
+    "drives": [],
+    "assists": [],
+    "holds": [
+      "gluteus_medius_r",
+      "gluteus_maximus_r",
+      "tensor_fasciae_latae_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r",
+      "tibialis_anterior_r",
+      "tibialis_posterior_r",
+      "fibularis_longus_r",
+      "fibularis_brevis_r",
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "erector_spinae",
+      "pelvic_floor"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/exerciselibrary/112/single-leg-stand"
+    },
+    {
+      "url": "https://www.hingehealth.com/resources/articles/single-leg-balance"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12416692"
+    }
+  ],
+  "disputed": [
+    "The lifted foot: a few centimetres off the floor, or the heel up at the buttock and held by the hand.",
+    "The arms: free, one arm out to the side, or crossed on the shoulders."
+  ],
+  "open": [
+    "The figure shows only the right leg; the exercise is done on both."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

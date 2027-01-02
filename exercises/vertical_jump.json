@@ -1,0 +1,78 @@
+{
+  "id": "vertical_jump",
+  "title": "Vertical jump",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "The arms go up, then swing down and back as the knees bend into a shallow dip. The legs drive the body straight up with the arms reaching overhead and the legs straight, and the feet land softly on the same spot.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "vertical-jump"
+    ]
+  },
+  "view": [
+    50,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "assists": [
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://us.humankinetics.com/blogs/excerpt/vertical-jump"
+    },
+    {
+      "url": "https://ca.physitrack.com/home-exercise-video/countermovement-jump-%2528arm-swing%2529---shallow"
+    },
+    {
+      "url": "https://www.healthline.com/health/exercise-fitness/how-to-jump-higher"
+    },
+    {
+      "url": "https://www.puregym.com/blog/jump-higher/"
+    },
+    {
+      "url": "https://sites.nd.edu/biomechanics-in-the-wild/2022/05/03/which-body-mechanics-help-you-jump-higher/"
+    }
+  ],
+  "disputed": [
+    "The start: arms raised overhead first, or only drawn back in the dip.",
+    "Depth of the dip: shallow in one source; another reports higher jumps with the knees bent past 90 degrees.",
+    "The sources name the core and the arm swing without every muscle; the muscles shown are a reading of those words."
+  ],
+  "open": [
+    "The flight takes half a second, which raises the body about 31 cm; the sources give no height for a shallow dip.",
+    "The trunk leans about 24 degrees forward in the dip; the sources give no angle.",
+    "A small plate on the floor marks the landing spot.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

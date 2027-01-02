@@ -1,0 +1,64 @@
+{
+  "id": "seated_spinal_twist",
+  "title": "Seated spinal twist",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "Sitting upright on a bench with both feet on the floor and the hands crossed on the upper chest. The chest turns to the right, the head turns last, and the hips keep facing forward. The turn is held for three seconds.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dancers_Stretch"
+    ]
+  },
+  "view": [
+    30,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae"
+    ],
+    "assists": [
+      "rectus_abdominis"
+    ],
+    "holds": [],
+    "stretched": [
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://workoutlabs.com/exercise-guide/seated-lumbar-rotations-chair-twists"
+    },
+    {
+      "url": "https://www.ummhealth.org/health-library/back-exercises-seated-rotation"
+    },
+    {
+      "url": "https://au.physitrack.com/home-exercise-video/seated-trunk-rotation-stretch"
+    },
+    {
+      "url": "https://gofitify.com/exercises/yoga/seated-spinal-twist"
+    }
+  ],
+  "disputed": [
+    "The arms: hands crossed on the upper chest, arms folded, or one hand on the shoulder with the other arm reaching back.",
+    "One chair source names the lower back first and the abdominal muscles second; the side abdominal muscles as stretched come from a page about the floor version.",
+    "The sources name no side for any muscle."
+  ],
+  "open": [
+    "The figure sits on a flat bench; the sources use a chair.",
+    "The chest turns about 36 degrees; the sources give no angle.",
+    "The clip turns to the right only; the sources turn to both sides.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,72 @@
+{
+  "id": "suspension_chest_fly",
+  "title": "Suspension chest fly",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning forward on the straps in one straight line with the anchor behind, the arms in front and the palms facing each other. The nearly straight arms open wide to the sides while the body sinks, then they close again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-chest-fly"
+    ]
+  },
+  "view": [
+    35,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "pectoralis_minor"
+    ],
+    "holds": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-chest-fly"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://hortonbarbell.com/trx-chest-fly-how-to-muscles-worked-benefits/"
+    },
+    {
+      "url": "https://fitnesskar.com/en/exercises/1185-trx-chest-fly"
+    },
+    {
+      "url": "https://www.fitfatherproject.com/trx-chest-fly/"
+    }
+  ],
+  "disputed": [
+    "Whether the palms face each other, as here, or the floor.",
+    "Whether the whole body is one straight line, as here, or bends a little at the hips."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 33° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 468.8 mm in front of the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

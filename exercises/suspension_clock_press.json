@@ -1,0 +1,57 @@
+{
+  "id": "suspension_clock_press",
+  "title": "Suspension clock press",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning forward on the straps in one straight line with the anchor behind and both arms straight in front. One elbow bends as in a press while the other arm goes out to the side nearly straight. Both arms come back, then the sides change over.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-clock-press"
+    ]
+  },
+  "view": [
+    30,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/blogs/news/these-3-trx-moves-are-exclusive-to-the-straps"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://greatist.com/fitness/effective-trx-exercises"
+    }
+  ],
+  "disputed": [
+    "Whether the arms start straight and the body sinks, as here, or the body stays low with the elbows bent and only one arm at a time goes out."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 23° from upright.",
+    "One source turns one palm down and the other in from the start. Here both palms start facing down, and the palm of the arm that goes out turns to the front.",
+    "The sources also name the core, without saying which muscles.",
+    "Only two publishers describe this exercise.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 305.2 mm in front of the feet."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

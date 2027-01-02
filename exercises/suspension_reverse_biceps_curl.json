@@ -1,0 +1,67 @@
+{
+  "id": "suspension_reverse_biceps_curl",
+  "title": "Suspension reverse biceps curl",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back from the straps in one straight line, the arms straight in front of the shoulders and the palms down. Only the elbows bend: the hands come towards the head with the palms turned away from it, and the body rises with them.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-reverse-biceps-curl"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "brachialis",
+      "brachioradialis",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/78/trx-reg-biceps-curl"
+    },
+    {
+      "url": "https://criticalbody.com/trx-reverse-curl/"
+    },
+    {
+      "url": "https://www.fitmetrics.ch/en/exercise/6733d72a006c1-trx-reverse-curl"
+    }
+  ],
+  "disputed": [
+    "Whether the elbows are held in front of the chest, as here, or beside the ribs.",
+    "Whether the handles start above head height, at chest height or at the waist.",
+    "Whether the feet stand side by side, as here, or one in front of the other."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 31° from upright.",
+    "One source says forearm extensors without naming them. The three wrist extensors are this catalogue's reading.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 397.9 mm behind the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,75 @@
+{
+  "id": "suspension_assisted_jump_squat",
+  "title": "Suspension assisted jump squat",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Standing in front of the anchor with the handles at chest height. The hips go back and down into a squat, then the legs push the body off the floor while the hands stay on the taut straps. The landing is soft, on bent knees.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-assisted-jump-squat"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://exercise.com/exercises/trx-squat-jump"
+    },
+    {
+      "url": "https://theprehabguys.com/vimeo-video/jump-squat-trx/"
+    },
+    {
+      "url": "https://suspensionexercise.com.au/trx-jump-squat"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    }
+  ],
+  "disputed": [
+    "Whether the calves and the hamstrings help: one source names them, the others name only the thighs and the buttocks."
+  ],
+  "open": [
+    "No source says how deep the squat is. Here the thighs stop just above level.",
+    "One source starts with the body leaning back by about 15° and the handles at the waist. Here it stands upright with the handles at chest height.",
+    "No source says what the arms do during the jump. Here the hands stay in front of the chest and pull the straps only taut.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 20.4 mm behind the feet.",
+    "Just before the landing the straps are up to 5 cm shorter than in the rest of the movement, for about a tenth of a second."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

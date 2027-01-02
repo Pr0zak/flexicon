@@ -1,0 +1,62 @@
+{
+  "id": "suspension_assisted_single_leg_hinge",
+  "title": "Suspension assisted single-leg hinge",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Standing on the right leg in front of the anchor with long arms and the left foot just off the floor. The trunk tips forward over the right hip and the left leg goes straight back until both are nearly level, then the body comes up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-assisted-single-leg-hinge"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_r",
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ],
+    "assists": [
+      "adductor_magnus_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "gluteus_medius_r",
+      "external_oblique",
+      "latissimus_dorsi",
+      "soleus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://theprehabguys.com/vimeo-video/single-leg-rdl-trx/"
+    },
+    {
+      "url": "https://athlemove.com/exercises/trx-single-leg-deadlift"
+    },
+    {
+      "url": "https://kustomkitgymequipment.com/blogs/news/trx-exercises/"
+    }
+  ],
+  "disputed": [
+    "Whether the free foot starts just off the floor, as here, or with the knee raised in front."
+  ],
+  "open": [
+    "One source starts with the handles at waist height. Here they start a little higher, 113 cm above the floor.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

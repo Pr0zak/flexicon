@@ -1,0 +1,64 @@
+{
+  "id": "suspension_inverted_shoulder_press",
+  "title": "Suspension inverted shoulder press",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "The hands on the floor and both feet in the loops behind, the hips high above the shoulders. The elbows bend until the head is just above the floor with the trunk still close to upright, then the arms press the body up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-inverted-shoulder-press"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "trapezius_upper",
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.myworkouts.io/exercise/suspension-inverted-shoulder-press/43561"
+    },
+    {
+      "url": "https://www.cubancardio.com/suspension-training-trx"
+    },
+    {
+      "url": "https://www.suspensionrevolutionreview.org/upper-body-trx-shoulder-workouts/"
+    }
+  ],
+  "disputed": [
+    "Whether both feet hang in the straps, as here, or only one while the other leg is free."
+  ],
+  "open": [
+    "No source says how high the loops hang. Here they are 60 cm above the floor, higher than in the other figures with the feet in the straps.",
+    "The sources say shoulders and traps without naming the parts. The front and side of the shoulder and the upper part of the trapezius are this catalogue's reading.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the loops as support and finds the weight up to 185.2 mm in front of the hands."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

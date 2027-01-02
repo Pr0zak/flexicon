@@ -1,0 +1,75 @@
+{
+  "id": "windmills",
+  "title": "Windmills",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with the feet wide and both arms out to the sides. The trunk folds and turns until the right hand is at the left foot and the left arm points up, comes back to standing, and then goes to the other side.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Windmills"
+    ]
+  },
+  "view": [
+    20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique_r"
+    ],
+    "assists": [
+      "rectus_abdominis",
+      "external_oblique_l"
+    ],
+    "holds": [
+      "erector_spinae",
+      "trapezius_middle"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "gluteus_maximus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sworkit.com/?p=904"
+    },
+    {
+      "url": "https://bodbot.com/Exercises/1046/Windmills"
+    },
+    {
+      "url": "https://woman.thenest.com/standing-toetouch-exercises-9642.html"
+    },
+    {
+      "url": "https://flexor.app/exercises/toe-touch-twist"
+    },
+    {
+      "url": "https://www.sportsrec.com/what-exercise-is-the-toe-touch-cross-over.html"
+    }
+  ],
+  "disputed": [
+    "Width of the feet: hip width, shoulder width, or wider.",
+    "The hand goes to the inside of the foot in one source; the others only name the foot.",
+    "The sources name the side abdominal muscles without a side; the right one is shown as the main one for the right hand to the left foot."
+  ],
+  "open": [
+    "The fingertips stop about 3 cm above the floor beside the inside of the foot; they do not touch the foot.",
+    "The knees stay straight; the sources allow a slight bend or do not say.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

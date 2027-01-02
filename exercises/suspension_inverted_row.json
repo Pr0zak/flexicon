@@ -1,0 +1,74 @@
+{
+  "id": "suspension_inverted_row",
+  "title": "Suspension inverted row",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Hanging face up under the anchor with long arms, the legs straight and the heels on the floor, the body close to level. The elbows bend close to the body and lift the chest to the hands in one straight line, then the body goes down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-inverted-row"
+    ]
+  },
+  "view": [
+    -62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "trapezius_middle",
+      "deltoid_posterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "rhomboids"
+    ],
+    "assists": [
+      "teres_major",
+      "brachialis",
+      "brachioradialis",
+      "trapezius_lower"
+    ],
+    "holds": [
+      "erector_spinae",
+      "infraspinatus",
+      "teres_minor"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/suspension-inverted-row/"
+    },
+    {
+      "url": "https://www.asep.org/asep/asep/JEPonlineDecember2013_Snarr_Esco.pdf"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10516423/"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-inverted-row"
+    },
+    {
+      "url": "https://thrivept.net/exercises/suspension-trainer-inverted-row"
+    }
+  ],
+  "disputed": [
+    "Whether the legs are straight with the heels down, as here, or the knees are bent with flat feet.",
+    "Whether the palms face each other, as here, or the feet, as in the two measured studies."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 77° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 882.7 mm from the heels, towards the head."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

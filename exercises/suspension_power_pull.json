@@ -1,0 +1,67 @@
+{
+  "id": "suspension_power_pull",
+  "title": "Suspension power pull",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back from the straps on wide feet with the one handle in the right hand beside the ribs and the left arm reaching up to the anchor. The right arm straightens while the trunk turns to the left and the left arm sweeps out and back towards the floor, then the right arm pulls the body up and round again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-power-pull"
+    ]
+  },
+  "view": [
+    -64,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi_r",
+      "rhomboids_r",
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "assists": [
+      "deltoid_posterior_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/blogs/news/5-trx-exercises-for-a-stronger-back-2"
+    },
+    {
+      "url": "https://www.trxtraining.com/blogs/news/trx-exercises"
+    },
+    {
+      "url": "https://greatist.com/fitness/effective-trx-exercises"
+    },
+    {
+      "url": "https://trainright.com/strength-training-trx-workout-cts/"
+    }
+  ],
+  "disputed": [
+    "Where the elbow is at the top: beside the ribs, as here, or raised at chest height."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 12° from upright.",
+    "One source names the trapezius without its parts. The middle and lower parts are this catalogue's reading.",
+    "The source also names the core, without saying which muscles besides the obliques.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 494.4 mm behind the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

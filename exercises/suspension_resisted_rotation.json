@@ -1,0 +1,66 @@
+{
+  "id": "suspension_resisted_rotation",
+  "title": "Suspension resisted rotation",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back from the straps with straight arms and both hands together in front of the chest. The trunk turns to the left and the hands go round with it while the hips stay in front and the body rises a little. It comes back to the middle and turns to the right.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-resisted-rotation"
+    ]
+  },
+  "view": [
+    62,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique"
+    ],
+    "assists": [
+      "latissimus_dorsi",
+      "deltoid_posterior",
+      "rectus_abdominis"
+    ],
+    "holds": [
+      "erector_spinae",
+      "gluteus_maximus",
+      "gluteus_medius",
+      "rectus_femoris",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://athlemove.com/exercises/trx-torso-rotation"
+    },
+    {
+      "url": "https://greatist.com/fitness/effective-trx-exercises"
+    },
+    {
+      "url": "https://www.military.com/military-fitness/equipment/trx-move-2---resisted-torso-rotation"
+    }
+  ],
+  "disputed": [
+    "Whether the body faces the anchor, as here, or stands side-on to it and turns towards it with the arms pressed out, as the one page with this exact name describes.",
+    "Whether the feet stand at hip width, as here, or wide."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 29° from upright.",
+    "The muscles come from one source. It names the deltoids without saying which part; the rear part is this catalogue's reading.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 368.3 mm behind the feet."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,70 @@
+{
+  "id": "pogo_hops",
+  "title": "Pogo hops",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Small quick hops on the balls of the feet with the hands on the hips. The knees stay nearly straight, the ankles do the work and the heels never touch the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "pogo-hops"
+    ]
+  },
+  "view": [
+    60,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus"
+    ],
+    "holds": [
+      "tibialis_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://support.runna.com/en/articles/7978978-pogo-jumps-exercise-tutorial"
+    },
+    {
+      "url": "https://www.garagestrength.com/blogs/news/pogo-jump"
+    },
+    {
+      "url": "https://www.nifs.org/blog/warming-up-for-vertical-and-broad-jumps-with-pogo-jumps"
+    },
+    {
+      "url": "https://exercise.com/exercises/stiff-legged-ankle-hop"
+    }
+  ],
+  "disputed": [
+    "The arms: hands on the hips or arms at the sides.",
+    "The knees: slightly bent or straight.",
+    "Height: low and close to the floor, or as high as possible."
+  ],
+  "open": [
+    "Each hop is about 6 cm high and the knees bend about 10 degrees at most; the sources give no numbers.",
+    "A small plate on the floor marks the landing spot.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

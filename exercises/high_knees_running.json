@@ -1,0 +1,79 @@
+{
+  "id": "high_knees_running",
+  "title": "High knees",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Running on the spot with each knee lifted to hip height. The opposite arm swings forward with each knee, and the feet land on their balls.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "high-knees-running"
+    ]
+  },
+  "view": [
+    60,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "iliacus_r",
+      "psoas_major_r",
+      "rectus_femoris_r",
+      "gastrocnemius_medial_l",
+      "gastrocnemius_lateral_l",
+      "soleus_l",
+      "gluteus_maximus_l"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "vastus_lateralis_l",
+      "vastus_medialis_l",
+      "vastus_intermedius_l",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/fitness/high-knees-benefits"
+    },
+    {
+      "url": "https://www.lesmills.com/fit-planet/fitness/high-knee-runs"
+    },
+    {
+      "url": "https://marathonhandbook.com/high-knees-exercise-guide/"
+    }
+  ],
+  "disputed": [
+    "Height of the knee: hip height, slightly above the waist, or toward the chest."
+  ],
+  "open": [
+    "The balance check fails by 17 mm: the weight stays near the middle while the feet land a little to each side, as in running.",
+    "Each step takes 0.4 seconds; the sources only ask for a quick pace.",
+    "The heel stays off the floor in every step; the sources ask for a landing on the balls of the feet.",
+    "Small plates on the floor mark where the feet land.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}
