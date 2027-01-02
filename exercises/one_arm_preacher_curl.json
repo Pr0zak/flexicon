@@ -1,0 +1,62 @@
+{
+  "id": "one_arm_preacher_curl",
+  "title": "One-arm preacher curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting with the back of the right upper arm on a sloped pad, palm up. Only the elbow bends, from nearly straight until the dumbbell is at the height of the shoulder.",
+  "catalogs": {
+    "free-exercise-db": [
+      "One_Arm_Dumbbell_Preacher_Curl"
+    ]
+  },
+  "view": [
+    -50,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/single-arm-preacher-curl"
+    },
+    {
+      "url": "https://catalystathletics.com/exercise/889/Single-Arm-Dumbbell-Preacher-Curl/"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/one-arm-dumbbell-preacher-curl/"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/109/dumbbell-one-arm-preacher-curl"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737788/"
+    }
+  ],
+  "disputed": [
+    "Whether it is done sitting, or standing behind the pad with one foot ahead."
+  ],
+  "open": [
+    "The palm is up to 12 degrees off the intended direction.",
+    "No source says where the free hand goes. Here it lies on the left thigh.",
+    "One source gives the slope of the pad as 45 degrees. Here it is 36 degrees.",
+    "The sources name the forearm only in general; one of the muscles that close the hand is shown for it.",
+    "Only the right side is shown."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,83 @@
+{
+  "id": "farmers_walk",
+  "title": "Farmer's walk",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Walking forward with a dumbbell in each hand, arms straight at the sides and the trunk upright. Four steps; the last one brings the feet together.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-farmer-carry"
+    ]
+  },
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "trapezius_upper",
+      "trapezius_middle",
+      "erector_spinae",
+      "deep_spinal_muscles",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "deltoid_lateral"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/nutrition/farmers-walk-benefits"
+    },
+    {
+      "url": "https://www.strengthlog.com/farmers-walk/"
+    },
+    {
+      "url": "https://www.gymshark.com/blog/article/guide-to-the-farmers-carry"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11042841"
+    }
+  ],
+  "disputed": [
+    "Whether the steps are short and quick or slow and even."
+  ],
+  "open": [
+    "The contact check fails because the figure ends 1.49 m ahead of where it began; when the animation repeats it jumps back. During the steps a foot also goes up to 8 mm into the floor.",
+    "The feet check fails by 24 mm: it counts a foot that is just leaving the floor as standing on it.",
+    "The balance check fails by 214 mm: in the middle of a step the weight is behind the foot that carries it.",
+    "The sources walk for a distance; the figure shows only four steps.",
+    "The figure begins with the dumbbells already in the hands; picking them up from the floor is not shown."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 12,
+    "failed": [
+      "contact with floor and equipment",
+      "feet",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

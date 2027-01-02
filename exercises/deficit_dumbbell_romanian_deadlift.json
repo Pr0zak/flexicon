@@ -1,0 +1,73 @@
+{
+  "id": "deficit_dumbbell_romanian_deadlift",
+  "title": "Deficit dumbbell Romanian deadlift",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing on a low platform with a dumbbell in each hand, palms to the legs. The hips go back with a flat back and slightly bent knees, the dumbbells go down beside the legs, and the hips come forward again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "deficit-dumbbell-romanian-deadlift"
+    ]
+  },
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ],
+    "holds": [
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus",
+      "rectus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://movekit.com/exercises/deficit-dumbbell-romanian-deadlift"
+    },
+    {
+      "url": "https://www.getpawer.app/exercises/deficit-dumbbell-romanian-deadlift"
+    },
+    {
+      "url": "https://strongineering.com/exercises/deficit-dumbbell-romanian-deadlift"
+    }
+  ],
+  "disputed": [
+    "Whether the dumbbells go down to about the height of the platform or past its edge.",
+    "Whether the knees keep the same bend or bend a little more on the way down."
+  ],
+  "open": [
+    "The dumbbells stop about 9 cm above the top of the platform; two sources lower them past its edge.",
+    "At the bottom the trunk is 8 degrees past level.",
+    "The knees bend from 10 degrees at the top to 41 degrees at the bottom; one source keeps the same bend throughout.",
+    "Balance is checked only at the start.",
+    "No source gives the height of the platform. Here it is 5 cm.",
+    "All three sources are exercise libraries.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "sissy_squat",
+  "title": "Sissy squat",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "The heels rise and the knees go far forward while the thighs and the trunk lean back in one line and the arms rise in front. Then the legs straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "sissy-squat"
+    ]
+  },
+  "view": [
+    60,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "holds": [
+      "gluteus_maximus",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae",
+      "iliacus",
+      "psoas_major"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/sissy-squat/"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/sissy-squat"
+    },
+    {
+      "url": "https://legionathletics.com/sissy-squat"
+    }
+  ],
+  "disputed": [
+    "Whether the heels are off the floor from the start or rise as the knees bend, as here.",
+    "Both arms free in front, as here, or one hand on a support."
+  ],
+  "open": [
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

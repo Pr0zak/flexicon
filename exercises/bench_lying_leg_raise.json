@@ -1,0 +1,65 @@
+{
+  "id": "bench_lying_leg_raise",
+  "title": "Lying leg raise on a bench",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with the hands round its end behind the head. Both straight legs rise from the height of the bench until they point up, then sink again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Flat_Bench_Lying_Leg_Raise"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "iliacus",
+      "psoas_major",
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "sartorius",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "quadratus_lumborum"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/lying-leg-raise.md"
+    },
+    {
+      "url": "https://fitnessvolt.com/?p=37624"
+    },
+    {
+      "url": "https://exercise.com/exercises/flat-bench-lying-leg-raise"
+    },
+    {
+      "url": "https://fitfatherproject.com/lying-leg-raises"
+    }
+  ],
+  "disputed": [
+    "Where the hands are: at the end of the bench behind the head, as here, at its sides or under the buttocks.",
+    "Whether the knees are straight, as here, or slightly bent.",
+    "How low the legs go: to the height of the bench, as here, or below it.",
+    "Whether the hips lift off the bench at the top; here they stay down."
+  ],
+  "open": [
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

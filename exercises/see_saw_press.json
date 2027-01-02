@@ -1,0 +1,65 @@
+{
+  "id": "see_saw_press",
+  "title": "See-saw press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell at each shoulder, palms facing each other. One arm presses up while the other comes down, and the trunk leans away from the arm that presses.",
+  "catalogs": {
+    "free-exercise-db": [
+      "See-Saw_Press_Alternating_Side_Press"
+    ]
+  },
+  "view": [
+    10,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "trapezius_upper"
+    ],
+    "holds": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/444/dumbbell-see-saw-press"
+    },
+    {
+      "url": "https://fitloop.app/exercises/see-saw-press-alternating-side-press"
+    },
+    {
+      "url": "https://www.fitnessai.com/exercise/dumbbell-seesaw-press"
+    },
+    {
+      "url": "https://www.getfitapp.ai/exercises/dumbbell-seesaw-press/"
+    }
+  ],
+  "disputed": [
+    "Whether the trunk leans away from the pressing arm, towards it, or stays upright.",
+    "Whether the palms stay turned inwards or turn forward at the top.",
+    "Whether the arms cross on the way, or one returns to the shoulder before the other starts."
+  ],
+  "open": [
+    "No source says how far the trunk leans. Here the line from the hips to the neck leans about 9 degrees.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

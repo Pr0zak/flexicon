@@ -1,20 +1,13 @@
-23 new exercises with a barbell, kettlebells and body weight, and a redesigned viewer.
+22 new exercises with dumbbells and body weight.
 
 **New**
 
-- **Barbell (10):** box squat, Zercher squat, step-up with knee drive, deficit deadlift, deficit Romanian deadlift, decline bench press, behind-the-neck press, JM press, rear delt row and wrist curl.
-- **Kettlebell (6):** bench press, front raise, shrug, calf raise, alternating curtsy lunge and goblet squat prying hold.
-- **Body weight (6):** L-sit pull-up, parallel bar support hold, decline crunch, deficit reverse lunge, front-foot-elevated split squat and squat to stand.
-- **Dumbbell (1):** Cuban press.
-
-**Viewer**
-
-- The list can be filtered by equipment, muscle and bench, and sorted by name, equipment or muscle. A muscle can also be picked on a small body map.
-- Each exercise in the list shows its main muscle. The checks, the muscles and the feedback button are redrawn.
-- The embedded view looks and works as before.
+- **Dumbbell (11):** Zottman preacher curl, one-arm preacher curl, incline hammer curl, seated Arnold press, see-saw press, neutral-grip bench press, single-arm skullcrusher, side plank lateral raise, goblet Bulgarian split squat, deficit Romanian deadlift and farmer's walk.
+- **Body weight (10):** sissy squat, squat to calf raise, single-leg step-down, wall tibialis raise, parallel bar dip, knee raise on dip bars, L-sit on parallel bars, decline reverse crunch, lying leg raise on a bench and handstand push-up.
+- **Stretches (1):** half-kneeling hip flexor stretch.
 
 **Good to know**
 
-- 16 of the 23 new figures pass every model check. The weakest is the barbell step-up with knee drive, with 14 of 17. Each record gives its faults with their measurements.
-- Two are marked as not confirmed: only one publisher describes the knee drive, and only two pages describe the prying hold.
-- None of the 23 new figures has had a second review yet.
+- 17 of the 22 new figures pass every model check. The weakest is the farmer's walk, with 12 of 17. Each record gives its faults with their measurements.
+- Cow face pose is still on the planned list: the model's hips do not turn far enough to show it properly.
+- None of the 22 new figures has had a second review yet.

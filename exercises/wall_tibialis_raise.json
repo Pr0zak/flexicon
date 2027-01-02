@@ -1,0 +1,56 @@
+{
+  "id": "wall_tibialis_raise",
+  "title": "Wall tibialis raise",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing with the hips and the back against a wall and the heels about 30 cm in front of it. The toes and the front of both feet lift as high as they go while the heels stay down, then they sink slowly.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "tibialis-raise"
+    ]
+  },
+  "view": [
+    70,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "tibialis_anterior"
+    ],
+    "holds": [
+      "fibularis_longus",
+      "fibularis_brevis",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/tibialis-raise/"
+    },
+    {
+      "url": "https://www.hingehealth.com/resources/articles/tibialis-raises/"
+    },
+    {
+      "url": "https://getfitcraft.com/guides/tibialis-raise"
+    }
+  ],
+  "disputed": [
+    "How far the heels are from the wall: from 15 to 30 cm or more.",
+    "Whether the calves work too: one source says so, one says they do not."
+  ],
+  "open": [
+    "Balance: the centre of mass is up to 143.6 mm behind the feet. The body leans on the wall, which the check does not count as support.",
+    "No measured (EMG) study was looked for."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

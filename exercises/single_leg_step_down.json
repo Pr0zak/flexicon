@@ -1,0 +1,65 @@
+{
+  "id": "single_leg_step_down",
+  "title": "Single-leg step-down",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Standing on the right foot at the front edge of a low box, the hands on the hips and the left leg free in front. The right knee and hip bend until the left heel touches the floor, then the right leg pushes up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "single-leg-step-down"
+    ]
+  },
+  "view": [
+    60,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ],
+    "holds": [
+      "gluteus_medius_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.healthline.com/health/fitness-nutrition/step-down-guide"
+    },
+    {
+      "url": "https://www.catalystathletics.com/exercise/579/Step-Down/"
+    },
+    {
+      "url": "https://www.ummhealth.org/health-library/leg-and-knee-exercises-lateral-step-downs"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3537460/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8130717/"
+    }
+  ],
+  "disputed": [
+    "Whether the free leg goes down in front, as here, or beside the box.",
+    "How high the box is: from 8 to 30 cm; the figure uses 16."
+  ],
+  "open": [],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,70 @@
+{
+  "id": "decline_reverse_crunch",
+  "title": "Decline reverse crunch",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "Lying on a sloped bench with the head at the high end, the hands on the sides of the bench, the knees bent and the feet in the air. The pelvis rolls up off the bench and the knees come to the chest, then it rolls down again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Decline_Reverse_Crunch"
+    ]
+  },
+  "view": [
+    60,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_femoris",
+      "iliacus",
+      "psoas_major",
+      "sartorius",
+      "tensor_fasciae_latae"
+    ],
+    "holds": [
+      "latissimus_dorsi"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/65/decline-reverse-crunch"
+    },
+    {
+      "url": "https://athlemove.com/exercises/decline-reverse-crunch"
+    },
+    {
+      "url": "https://lifttrackapp.com/exercises/reverse-crunch-on-a-bench/"
+    },
+    {
+      "url": "https://bearly.fit/exercise/decline_reverse_crunch"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:16649890%20AND%20SRC:MED&resultType=core&format=json"
+    }
+  ],
+  "disputed": [
+    "How steep the bench is: 10 to 20 degrees in one source, 30 degrees in the study; the figure uses 20.",
+    "Where the hands hold: the sides of the bench beside the head, as here, or its top end above the head.",
+    "Whether the knees stay bent, as here, or the legs straighten between repetitions."
+  ],
+  "open": [
+    "Balance: the centre of mass is up to 144.7 mm outside the support, towards the head. The check does not count the bench as support."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

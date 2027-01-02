@@ -1,0 +1,57 @@
+{
+  "id": "handstand_push_up",
+  "title": "Handstand push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "In a handstand with the back towards a wall and the heels on it. The elbows bend until the top of the head is just above the floor in front of the hands, then the arms straighten again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Handstand_Push-Ups"
+    ]
+  },
+  "view": [
+    125,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "trapezius_upper"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "gluteus_maximus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/handstand-push-up"
+    },
+    {
+      "url": "https://fitnessvolt.com/handstand-pushup-guide/"
+    },
+    {
+      "url": "https://www.nike.com/a/how-to-do-handstand-pushups"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

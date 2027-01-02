@@ -1,0 +1,66 @@
+{
+  "id": "neutral_grip_bench_press",
+  "title": "Neutral-grip dumbbell bench press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench, palms facing each other. The dumbbells come down to the sides of the chest with the elbows close to the body, then go up until the arms are straight.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Bench_Press_with_Neutral_Grip"
+    ],
+    "talktofit-3d-exercises": [
+      "neutral-grip-dumbbell-bench-press"
+    ]
+  },
+  "view": [
+    40,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/neutral-grip-dumbbell-bench-press/"
+    },
+    {
+      "url": "https://exercise.com/exercises/neutral-grip-dumbbell-bench-press"
+    },
+    {
+      "url": "https://us.humankinetics.com/blogs/excerpt/how-to-perform-a-dumbbell-bench-press"
+    },
+    {
+      "url": "https://learn.athleanx.com/articles/dumbbell-bench-press"
+    }
+  ],
+  "disputed": [
+    "Whether the front of the shoulder works less than usual or much more."
+  ],
+  "open": [
+    "One of the sources describes this grip on a sloped bench.",
+    "The sources name the forearms only in general; one of the muscles that close the hand is shown for them.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

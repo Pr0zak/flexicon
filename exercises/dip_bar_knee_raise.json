@@ -1,0 +1,60 @@
+{
+  "id": "dip_bar_knee_raise",
+  "title": "Knee raise on dip bars",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Held on straight arms between two parallel bars with the legs hanging. Both bent knees rise towards the chest and the pelvis rolls back a little, then the legs sink again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dip-bar-knee-raise"
+    ]
+  },
+  "view": [
+    60,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major"
+    ],
+    "holds": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.caliverse.app/exercises/knee-raises-on-dip-bar-115"
+    },
+    {
+      "url": "https://www.getliftsmith.com/exercises/parallel-bar-knee-raise/"
+    },
+    {
+      "url": "https://kysero.io/exercise-library/dip-bar-knee-raise/"
+    },
+    {
+      "url": "https://www.calixpert.com/exercises/dip-bar-leg-raises"
+    }
+  ],
+  "disputed": [
+    "How high the knees go: until the thighs are level, or on towards the chest as here."
+  ],
+  "open": [
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

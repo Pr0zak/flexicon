@@ -1,0 +1,69 @@
+{
+  "id": "side_plank_lateral_raise",
+  "title": "Side plank lateral raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "In a side plank on the left forearm, the body in one line. The right arm lifts a dumbbell from the hip until the arm points straight up, and lowers it again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "side-plank-lateral-raise"
+    ]
+  },
+  "view": [
+    20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral_r"
+    ],
+    "assists": [
+      "trapezius_upper_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r"
+    ],
+    "holds": [
+      "external_oblique_l",
+      "internal_oblique_l",
+      "gluteus_medius_l",
+      "serratus_anterior_l",
+      "iliacus_l",
+      "psoas_major_l",
+      "gluteus_maximus",
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://movekit.com/exercises/side-plank-lateral-raise"
+    },
+    {
+      "url": "https://blog.weightlossmadepractical.com/side-plank-lateral-raises/"
+    },
+    {
+      "url": "https://www.gayofitnessacademy.com/know-your-exercise-part-7-side-plank-dumbbell-lateral-raises/"
+    }
+  ],
+  "disputed": [
+    "Whether the feet are stacked or stand apart on the floor."
+  ],
+  "open": [
+    "The left palm stays about 4 cm above the floor; the forearm carries the weight.",
+    "The figure is already in the side plank when the movement starts; lifting the hips is not shown.",
+    "The upper foot is held just above the lower one instead of resting on it.",
+    "The sources do not say which side holds the plank; the lower side is coloured.",
+    "Only the right arm is shown.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

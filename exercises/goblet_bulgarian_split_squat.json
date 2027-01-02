@@ -1,0 +1,80 @@
+{
+  "id": "goblet_bulgarian_split_squat",
+  "title": "Goblet Bulgarian split squat",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Holding one upright dumbbell against the chest with both hands, the top of the left foot on a bench behind. The right leg bends until its thigh is about level, then straightens.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-goblet-bulgarian-split-squat"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r",
+      "adductor_magnus_r",
+      "adductor_longus_r",
+      "gracilis_r",
+      "gastrocnemius_lateral_r",
+      "gastrocnemius_medial_r",
+      "soleus_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.kovofitness.com/exercises/dumbbell-goblet-bulgarian-split-squat"
+    },
+    {
+      "url": "https://hortonbarbell.com/goblet-bulgarian-split-squat-how-to-benefits/"
+    },
+    {
+      "url": "https://exercise.com/exercises/goblet-bulgarian-split-squat"
+    },
+    {
+      "url": "https://sweat.com/exercises/goblet-bulgarian-split-squat"
+    }
+  ],
+  "disputed": [
+    "Whether the rear foot rests on its top or on the ball of the foot."
+  ],
+  "open": [
+    "The balance check fails by 206 mm because it does not count the bench as support.",
+    "The rear knee stops about 6 cm above the floor.",
+    "At the bottom the rear toes are just under 2 cm above the bench; the instep rests on it.",
+    "The fingers do not wrap round the dumbbell.",
+    "One source shows it with a kettlebell.",
+    "Only the version with the right foot in front is shown.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

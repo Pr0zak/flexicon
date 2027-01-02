@@ -1,0 +1,65 @@
+{
+  "id": "parallel_bar_l_sit",
+  "title": "L-sit on parallel bars",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Held on straight arms between two parallel bars with the legs hanging. Both straight legs rise until they are level and are held there, then they sink again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "l-sit-hold-parallel-bars"
+    ]
+  },
+  "view": [
+    60,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "latissimus_dorsi",
+      "trapezius_lower",
+      "deltoid_anterior",
+      "pectoralis_major_sternocostal"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/l-sit/"
+    },
+    {
+      "url": "https://fitnessvolt.com/l-sit-exercise-guide/"
+    },
+    {
+      "url": "https://www.strengthlog.com/l-sit/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The hold lasts 3 seconds here; the sources give 5 to 30 seconds.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

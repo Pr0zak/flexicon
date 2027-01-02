@@ -1,0 +1,60 @@
+{
+  "id": "single_arm_skullcrusher",
+  "title": "Single-arm skullcrusher",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with the right arm straight up, palm turned inwards. Only the elbow bends until the dumbbell is beside the head, then straightens. The left hand steadies the right upper arm.",
+  "catalogs": {},
+  "view": [
+    -55,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "assists": [
+      "anconeus_r"
+    ],
+    "holds": [
+      "deltoid_anterior_r",
+      "pectoralis_major_sternocostal_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/lying-one-arm-dumbbell-triceps-extension/"
+    },
+    {
+      "url": "https://fitnessvolt.com/single-arm-skull-crusher/"
+    },
+    {
+      "url": "https://kaizer.app/en/exercises/rompe-craneos-unilateral-con-mancuerna"
+    },
+    {
+      "url": "https://www.fitnessai.com/exercise/one-arm-lying-dumbbell-tricep-extension"
+    }
+  ],
+  "disputed": [
+    "Whether the palm faces inwards or towards the feet.",
+    "Whether the dumbbell goes to the ear on the same side or to the opposite shoulder.",
+    "Whether the elbow stops at a right angle or bends further."
+  ],
+  "open": [
+    "The dumbbell ends beside the top of the head, a little past the ear; the elbow is bent to 60 degrees.",
+    "Only the right side is shown.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

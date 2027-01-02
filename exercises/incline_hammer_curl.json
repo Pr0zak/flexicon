@@ -1,0 +1,70 @@
+{
+  "id": "incline_hammer_curl",
+  "title": "Incline hammer curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Leaning back on a sloped bench with the arms hanging down, palms facing each other. Only the elbows bend, and the palms stay turned inwards.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Incline_Hammer_Curls"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-incline-hammer-curl"
+    ]
+  },
+  "view": [
+    45,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "assists": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "flexor_carpi_radialis",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://athlemove.com/exercises/dumbbell-incline-hammer-curl"
+    },
+    {
+      "url": "https://www.strongermobileapp.com/exercises/dumbbell-incline-hammer-curl"
+    },
+    {
+      "url": "https://www.fitmetrics.ch/en/exercise/6733d729ecebc-incline-hammer-curls"
+    },
+    {
+      "url": "https://generationiron.com/incline-hammer-curl-exercise-guide/"
+    }
+  ],
+  "disputed": [
+    "Whether the biceps or the two muscles beside it do most of the work.",
+    "One source also describes the elbows at the sides instead of hanging behind the trunk."
+  ],
+  "open": [
+    "The balance check fails by 25 mm because it does not count the sloped backrest as support.",
+    "The small of the back stays about 2 cm off the backrest.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,68 @@
+{
+  "id": "zottman_preacher_curl",
+  "title": "Zottman preacher curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting with the backs of both upper arms on a sloped pad. The dumbbells go up with the palms up, the forearms turn at the top, and the dumbbells come down with the palms down.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Zottman_Preacher_Curl"
+    ]
+  },
+  "view": [
+    65,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://athlemove.com/exercises/dumbbell-zottman-preacher-curl"
+    },
+    {
+      "url": "https://thefitizen.com/exercise/zottman-preacher-curl"
+    },
+    {
+      "url": "https://fitnitapp.com/exercises/zottman-preacher-curl"
+    },
+    {
+      "url": "https://fitnessai.com/exercise/zottman-preacher-curl"
+    },
+    {
+      "url": "https://liftmanual.com/dumbbell-one-arm-zottman-preacher-curl/"
+    }
+  ],
+  "disputed": [
+    "Whether the elbows are fully straight at the bottom or stay slightly bent."
+  ],
+  "open": [
+    "The palms are up to 11 degrees off the intended direction.",
+    "No source gives the slope of the pad. Here it is 36 degrees.",
+    "Two of the sources share most of their wording and count as one; one source describes the version with one arm.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

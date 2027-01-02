@@ -1,0 +1,65 @@
+{
+  "id": "squat_to_calf_raise",
+  "title": "Squat to calf raise",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A squat until the thighs are about level, with the arms rising in front. Back in standing, the heels lift and the body rises onto the balls of both feet, then the heels sink again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "squat-to-calf-raise"
+    ]
+  },
+  "view": [
+    60,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "gastrocnemius_lateral",
+      "gastrocnemius_medial",
+      "soleus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://support.runna.com/en/articles/7990558-bodyweight-squat-to-calf-raise-exercise-tutorial"
+    },
+    {
+      "url": "https://gymkee.com/exercises/quadriceps/squat-to-calf-raise/"
+    },
+    {
+      "url": "https://www.weglow.app/exercises/squat-to-calf-raise-715"
+    }
+  ],
+  "disputed": [
+    "Whether the heels rise in standing after the squat, as here, or at the bottom of the squat.",
+    "Whether the arms reach forward, as here, or are crossed on the chest."
+  ],
+  "open": [
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,62 @@
+{
+  "id": "seated_arnold_press",
+  "title": "Seated Arnold press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting against an upright pad with the dumbbells in front of the shoulders, palms to the body. The arms go up and the palms turn forward on the way, until the arms are straight overhead.",
+  "catalogs": {},
+  "view": [
+    30,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_posterior",
+      "pectoralis_major_clavicular",
+      "trapezius_upper"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/seated-arnold-press.md"
+    },
+    {
+      "url": "https://legionathletics.com/arnold-press"
+    },
+    {
+      "url": "https://barbend.com/arnold-press/"
+    },
+    {
+      "url": "https://webmd.com/fitness-exercise/how-to-do-dumbbell-arnold-press"
+    },
+    {
+      "url": "https://www.strengthlog.com/arnold-press"
+    }
+  ],
+  "disputed": [
+    "Whether the back rests on an upright pad, or the figure sits on a flat bench without support.",
+    "Whether the arms end fully or almost straight.",
+    "Whether the dumbbells start at the height of the chest, the shoulders or the face."
+  ],
+  "open": [
+    "One of the sources does not say whether the press is done sitting or standing.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

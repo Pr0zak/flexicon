@@ -1,0 +1,52 @@
+{
+  "id": "kneeling_hip_flexor_stretch",
+  "title": "Half-kneeling hip flexor stretch",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Kneeling on the right knee with the left foot flat in front and both hands on the left thigh. The hips move forward while the trunk stays upright, and the front of the right hip is stretched.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Kneeling_Hip_Flexor"
+    ]
+  },
+  "view": [
+    60,
+    5
+  ],
+  "muscles": {
+    "holds": [
+      "gluteus_maximus_r",
+      "rectus_abdominis"
+    ],
+    "stretched": [
+      "iliacus_r",
+      "psoas_major_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/142/kneeling-hip-flexor-stretch/"
+    },
+    {
+      "url": "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.hip-flexor-stretch-kneeling.hw208017"
+    },
+    {
+      "url": "https://au.physitrack.com/home-exercise-video/half-kneeling-hip-flexor-stretch"
+    }
+  ],
+  "disputed": [
+    "Upright with the hands on the front thigh, as here, or a longer stride with both hands on the floor."
+  ],
+  "open": [
+    "The stretch is held for 3 seconds here; the sources give 15 to 45 seconds."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}
