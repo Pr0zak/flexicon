@@ -43,16 +43,26 @@
     }
   ],
   "disputed": [
-    "Whether the lower back is a main or a helping muscle."
+    "Whether the lower back is a main or a helping muscle.",
+    "How much the knees bend: almost straight in one source, slightly bent in the other. Here they bend by about 25 degrees.",
+    "Which way the palms face: one page has them facing the body, as here; TalktoFit's related lifts have them facing the thighs."
   ],
   "open": [
-    "The dumbbells stop at about knee height."
+    "The dumbbells stop just below the knees; one source goes to about mid-shin or slightly above."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

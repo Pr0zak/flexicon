@@ -1,0 +1,76 @@
+{
+  "id": "dumbbell_lying_pronation",
+  "title": "Lying pronation",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on the left side on a flat bench, the right upper arm along the side, the elbow bent to 90 degrees. The right hand holds the dumbbell at the thumb end of the handle. Only the forearm turns: the thumb goes from pointing at the ceiling over towards the head and down until it points at the floor, lifting the long end of the dumbbell, and slowly back.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Lying_Pronation"
+    ]
+  },
+  "view": [
+    60,
+    18
+  ],
+  "muscles": {
+    "drives": [
+      "pronator_teres_r",
+      "pronator_quadratus_r"
+    ],
+    "assists": [
+      "flexor_carpi_radialis_r",
+      "anconeus_r"
+    ],
+    "holds": [
+      "flexor_digitorum_superficialis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lying_Pronation.json"
+    },
+    {
+      "url": "https://weighttraining.guide/exercises/lying-dumbbell-pronation"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/377/dumbbell-pronation-side-lying"
+    },
+    {
+      "url": "https://fitnessvolt.com/dumbbell-lying-pronation/"
+    }
+  ],
+  "disputed": [
+    "Which arm: the upper one in weighttraining.guide and jefit.com, as here; fitnessvolt.com and the photos of free-exercise-db use the lower arm, lying on the bench.",
+    "What moves: the text of free-exercise-db describes a turn of the whole arm at the shoulder, which does not fit its own photos; the other sources turn only the forearm.",
+    "The muscles: fitnessvolt.com names the rotator cuff, which does not fit its steps; weighttraining.guide names the two pronators."
+  ],
+  "open": [
+    "The dumbbell in the pictures has two equal ends; it is held at one end of the handle, as weighttraining.guide allows. The sources prefer one loaded on one side only.",
+    "The balance check fails: the centre of mass is up to 27 mm off the support it counts, towards the back; the body lies on the bench along its whole side.",
+    "The lower legs reach past the end of the bench.",
+    "No source names a grip muscle; one is shown because the hand holds the weight.",
+    "No measured (EMG) study is among the sources.",
+    "Only the right arm is shown."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

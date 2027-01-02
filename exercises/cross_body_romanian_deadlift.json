@@ -1,0 +1,82 @@
+{
+  "id": "cross_body_romanian_deadlift",
+  "title": "Cross-body Romanian deadlift",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing on both feet with a dumbbell in the right hand in front of the thigh. The hips go back with a flat back and softly bent knees while the chest turns a little to the left and the dumbbell comes down across the body, in front of the left knee; then the hips come forward and the trunk turns back. The hips stay square.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-cross-body-romanian-deadlift"
+    ]
+  },
+  "view": [
+    -40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "external_oblique",
+      "internal_oblique",
+      "rectus_abdominis",
+      "latissimus_dorsi_r",
+      "flexor_digitorum_superficialis_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://athlemove.com/exercises/dumbbell-cross-body-romanian-deadlift"
+    },
+    {
+      "url": "https://workoutroutines.org/exercises/dumbbell-cross-body-romanian-deadlift/"
+    },
+    {
+      "url": "https://www.peakbff.com/exercises/dumbbell-cross-body-romanian-deadlift"
+    },
+    {
+      "url": "https://kraftlift.com/exercises/dumbbell-cross-body-romanian-deadlift/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/d_hinge.py"
+    }
+  ],
+  "disputed": [
+    "One leg or two: kraftlift.com uses the name for a hinge on one leg; the other sources keep both feet down, as here.",
+    "The turn of the chest: athlemove.com and TalktoFit turn it towards the other foot, as here; workoutroutines.org and peakbff.com do not describe a turn.",
+    "How deep: athlemove.com goes down to the left foot with the trunk almost level; in TalktoFit, as here, the dumbbell stops in front of the knee with the trunk about 27 degrees above level.",
+    "The free arm: athlemove.com sweeps it up and back; in TalktoFit it hangs. Here it hangs, a little out and back, clear of the dumbbell."
+  ],
+  "open": [
+    "At the bottom the handle tilts about 25 degrees, because the arm slants across the body and the wrist stays straight; it does so in TalktoFit too.",
+    "The written sources are weak: exercise libraries of apps and sites, without a named author or references.",
+    "No measured (EMG) study of this exercise was found.",
+    "No source names the adductors, the wide back muscle or a forearm muscle; they are taken from the ordinary one-arm version.",
+    "Only the right side is shown."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

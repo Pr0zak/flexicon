@@ -62,7 +62,7 @@
   "open": [
     "The right foot stays on the bench for the whole loop; stepping up from the floor and the right foot's step down are not shown. One of the sources keeps the foot there between repetitions; the instruction pages of the others step back down.",
     "The end of the loop is 3.6 mm away from its start (limit 1).",
-    "The balance check fails: at the start the centre of mass is 3.4 mm inside the edge of the support, on the right (it must be 10 mm inside).",
+    "The balance check fails: at the start the centre of mass is 3.6 mm outside the edge of the support, on the right (it must be 10 mm inside).",
     "Seen from the front, the right knee is up to 3.7 cm outside the line from hip to ankle at the start, and the left knee 4.3 cm inside it for a moment as the left foot rises.",
     "Balance is not checked for the part of the movement near the top, about 2.8 seconds.",
     "The trunk leans forward up to about 25 degrees while the left foot leaves the floor; one source asks for an upright trunk.",
@@ -84,7 +84,7 @@
       "by": "ai",
       "model": "Gemini",
       "round": 1,
-      "verdict": "wrong"
+      "verdict": "minor"
     }
   ]
 }

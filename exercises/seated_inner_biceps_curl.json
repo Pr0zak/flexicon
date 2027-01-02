@@ -1,0 +1,67 @@
+{
+  "id": "seated_inner_biceps_curl",
+  "title": "Seated inner biceps curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting on the end of a flat bench, a dumbbell hanging on each side, palms to the body. The elbows stay beside the trunk while the forearms curl up and out to the sides and the palms turn up; the dumbbells end outside the shoulders, at shoulder height.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_Dumbbell_Inner_Biceps_Curl"
+    ]
+  },
+  "view": [
+    20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_short",
+      "biceps_brachii_long"
+    ],
+    "assists": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Dumbbell_Inner_Biceps_Curl.json"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/366/Dumbbell-Seated-Inner-Biceps-Curl"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/seated-inner-bicep-curl/"
+    }
+  ],
+  "disputed": [
+    "When the palms turn: during the curl in free-exercise-db and jefit.com, as here; exercise.com turns them out first and then curls."
+  ],
+  "open": [
+    "No source gives the angle; here the forearms point about 55 degrees out to the sides.",
+    "The wording on jefit.com is very close to free-exercise-db, so the two are not independent.",
+    "The sources name only the biceps; the other muscles are taken from the standing version.",
+    "No measured (EMG) study is among the sources."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

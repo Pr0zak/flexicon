@@ -56,13 +56,22 @@
   "open": [
     "Only two instruction pages could be opened, and no measured (EMG) study of this exercise was found.",
     "The left hand lies flat on the bench; one source grips its edge.",
-    "Only one source says which way the palm faces; the figure follows it with the palm inward."
+    "Only one source says which way the palm faces; the figure follows it with the palm inward.",
+    "One source lists the triceps and all three parts of the shoulder muscle but does not say in which arm they work. They are coloured on the rowing arm; the supporting arm is not coloured."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

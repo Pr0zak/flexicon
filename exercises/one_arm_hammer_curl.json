@@ -1,0 +1,69 @@
+{
+  "id": "one_arm_hammer_curl",
+  "title": "One-arm hammer curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell hanging at the right side, palm to the body; the left arm hangs free. The right forearm rises in front of the body until the dumbbell is near the shoulder, the palm turned in all the way and the upper arm beside the trunk, and goes back down slowly.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-standing-single-arm-hammer-curl"
+    ]
+  },
+  "view": [
+    -35,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "brachioradialis_r",
+      "brachialis_r"
+    ],
+    "assists": [
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "holds": [
+      "deltoid_anterior_r",
+      "flexor_digitorum_superficialis_r",
+      "flexor_digitorum_profundus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/1026/Dumbbell-One-Arm-Standing-Hammer-Curl"
+    },
+    {
+      "url": "https://barbend.com/hammer-curls/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
+    }
+  ],
+  "disputed": [
+    "How high: barbend.com stops the one-arm curl at a 90-degree elbow; jefit.com and TalktoFit go on to the shoulder, as here.",
+    "The free hand: on the hip or loose at the side; here it hangs, as in TalktoFit.",
+    "Which elbow bender does the most work: jefit.com names the biceps first and the forearm second."
+  ],
+  "open": [
+    "No measured (EMG) study of the one-arm version is among the sources.",
+    "No source names the muscles that hold the shoulder and the grip; they are shown because the hand holds the weight.",
+    "Only the right side is shown."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

@@ -63,8 +63,9 @@
   ],
   "open": [
     "The heels stay on the floor; two sources also extend the ankles.",
-    "At the top the dumbbells are held about 1 cm above the shoulders instead of resting on them.",
-    "At the top the elbows point mostly down and only a little forward."
+    "At the top the dumbbells are held about 1 cm off the shoulders instead of resting on them.",
+    "At the top the upper arms are about 40 degrees forward of straight down, so the elbows are in front of the body but still point down.",
+    "On the way down the elbows go out to the sides so that the dumbbells stay near the body. The opened sources do not say how the elbows move on the way down."
   ],
   "verification": "details_differ",
   "checks": {
@@ -78,7 +79,7 @@
       "by": "ai",
       "model": "Gemini",
       "round": 1,
-      "verdict": "wrong"
+      "verdict": "minor"
     }
   ]
 }

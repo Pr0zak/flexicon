@@ -1,0 +1,80 @@
+{
+  "id": "one_arm_palm_in_press",
+  "title": "One-arm palm-in press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell in front of the right shoulder, palm turned in, elbow pointing down; the left arm hangs free. The right arm presses the dumbbell up until it is over the shoulder with the arm almost straight, the palm turned in all the way, and lowers it again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Palm-In_One-Arm_Dumbbell_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-single-arm-neutral-overhead-press"
+    ]
+  },
+  "view": [
+    -35,
+    5
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior_r",
+      "deltoid_lateral_r",
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "assists": [
+      "supraspinatus_r",
+      "trapezius_upper_r",
+      "trapezius_middle_r",
+      "trapezius_lower_r",
+      "serratus_anterior_r",
+      "pectoralis_major_clavicular_r"
+    ],
+    "holds": [
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Palm-In_One-Arm_Dumbbell_Press.json"
+    },
+    {
+      "url": "https://www.jefit.com/my-jefit/exercises/1114/dumbbell-one-arm-hammer-shoulder-press"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/h_press.py"
+    }
+  ],
+  "disputed": [
+    "The free hand: free-exercise-db holds on to an incline bench with it; in TalktoFit it hangs, as here.",
+    "How low: free-exercise-db lowers to a 90-degree elbow with an upright forearm; in TalktoFit, as here, the dumbbell comes down to the front of the shoulder."
+  ],
+  "open": [
+    "At the start the handle tilts about 10 degrees, the front end down.",
+    "The sources name only the shoulders and the triceps; the assisting and holding muscles are taken from the one-arm press with the palm forward.",
+    "No measured (EMG) study is among the sources.",
+    "Only the right side is shown."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

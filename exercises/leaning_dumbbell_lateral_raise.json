@@ -65,7 +65,7 @@
       "by": "ai",
       "model": "Gemini",
       "round": 1,
-      "verdict": "ok"
+      "verdict": "minor"
     }
   ]
 }

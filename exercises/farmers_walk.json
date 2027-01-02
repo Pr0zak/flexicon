@@ -66,16 +66,15 @@
     "Whether the steps are short and quick or slow and even."
   ],
   "open": [
-    "The contact check fails because the figure ends 1.49 m ahead of where it began; when the animation repeats it jumps back. During the steps a foot also goes up to 8 mm into the floor.",
-    "The feet check fails by 24 mm: it counts a foot that is just leaving the floor as standing on it.",
-    "The balance check fails by 214 mm: in the middle of a step the weight is behind the foot that carries it.",
-    "Seen from the front, the knee of the leg that swings forward is up to 5.5 cm inside the line from hip to ankle; in TalktoFit the knees stay on the line or outside it.",
+    "The contact check fails because the figure ends 1.52 m ahead of where it began; when the animation repeats it jumps back. During the steps a foot also goes up to 7 mm into the floor.",
+    "The feet check fails by 23 mm: it counts a foot that is just leaving the floor as standing on it.",
+    "The balance check fails by 192 mm: in the middle of a step the weight is behind the foot that carries it.",
     "The sources walk for a distance; the figure shows only four steps.",
     "The figure begins with the dumbbells already in the hands; picking them up from the floor is not shown."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 12,
     "failed": [
       "contact with floor and equipment",
@@ -83,5 +82,13 @@
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

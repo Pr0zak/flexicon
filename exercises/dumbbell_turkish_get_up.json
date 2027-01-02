@@ -89,13 +89,13 @@
     "One source lets the bent knee fall across as the body comes up; the others keep that foot planted, as shown."
   ],
   "open": [
-    "The feet check fails: the left foot slides up to 48 mm (limit 5) while it is not held, as its heel turns over the tucked toes on the way up from and down to the knee.",
-    "The balance check fails by up to 49 cm, because it counts only the right foot where the left hand, the left knee or the left toes also carry weight.",
+    "The feet check fails: the left foot slides up to 53 mm (limit 5) while it is not held, as its heel turns over the tucked toes on the way up from and down to the knee.",
+    "The balance check fails by up to 54 cm, because it counts only the right foot where the left hand, the left knee or the left toes also carry weight.",
     "The left foot turns up to 11 degrees as it is set down beside the right foot.",
-    "The supporting left arm is bent up to 24 degrees while it carries the body.",
     "Only the right side is shown.",
-    "The contact check fails on the simplified body: lying down, it sinks 9.6 mm into the floor (limit 8).",
-    "While the left hand carries the body, the trunk drops further to the side than in TalktoFit (pelvis up to 103 degrees from upright, there 87), and the left elbow bends only to 107 degrees on the way up (there 84), so the support on the forearm is barely shown."
+    "The contact check fails on the simplified body: lying down, it sinks 10.4 mm into the floor (limit 8).",
+    "While the left hand carries the body, the trunk leans up to about 71 degrees from upright, in TalktoFit 61. In the support on the forearm the left elbow bends to 95 degrees, there 84.",
+    "The head turns to the dumbbell until the body is upright on the knee; in TalktoFit it faces forward once the hips are up."
   ],
   "verification": "agree",
   "checks": {
@@ -113,7 +113,7 @@
       "by": "ai",
       "model": "Gemini",
       "round": 1,
-      "verdict": "wrong"
+      "verdict": "minor"
     }
   ]
 }
