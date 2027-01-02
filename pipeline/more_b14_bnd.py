@@ -52,14 +52,14 @@ def add(L):
             "points": {**side("knee", .10, 0, 0), **side("instep", .10, .008, None), "hipmid": [0, None, -.066]}, "faces": {"palm_face": palm, "palm_face_l": palm}, "bone": {**two("upper_arm", "forearm", ua), **two("forearm", "hand", fa)}}
     run(n, [(0, "low"), (.3, "low"), (.95, "half", 1), (1.6, "top"), (2.0, "top"), (2.8, "half", 1), (3.6, "low")], 1.8, band=dict(kind="tube", post=[0, 1.58, 1.10], tall=1.66, push=[0, 1, 0], over=AROUND))
 
-    # ---- leg curl: face down, a mini loop round both ankles; the left leg stays down and holds it, the right knee bends
+    # ---- leg curl: face down, the forehead on the hands; a band fixed low behind the feet goes round both ankles, both knees bend together
     n = "band_leg_curl"; REST = {"hips_front": fl}; SPOTS = {"belly": ["pelvis", [0, .12, .172]], **{f"toetop_{x}": [f"toes_{x}", [0, .008, .028]] for x in "rl"}}
-    for k, bend in (("low", 2), ("half", 48), ("top", 92)):
-        pose(f"{n}_{k}", None, S({**FLAT, "root": {"flexion": 88}, "spine": {"flexion": -2}, "neck": {"flexion": 12}, "upper_arm": {"flexion": 14, "abduction": 10, "rotation": -10}, "forearm": {"flexion": 6}, "radius": {"supination": -20}, "hand": {"flexion": 0}, "thigh": {"flexion": 3, "abduction": 2}, "shin_l": {"flexion": 2}, "shin_r": {"flexion": bend}, "foot_l": {"dorsiflexion": -58}, "foot_r": {"dorsiflexion": -58 + bend / 2}, "toes": {"extension": -28}}), hold={**REST, "toes": fl} if k == "low" else REST, reach=[])
-        G[f"{n}_{k}"] = {"free": {**ARMS, "thigh": ["flexion"]}, "spots": SPOTS, "spread": .05, "palms": 20, "limits": 1, "margin": 3, "bones": 20, "within": {"thigh": 10}, "faces": {"palm_face": [0, -1, 0], "palm_face_l": [0, -1, 0]}, "bone": {**two("upper_arm", "hand", [.14, -.2, -1])},
-            "points": {"belly": [0, 0, None], **side("flat_palm", .27, .006, None), "toetop_l": [None, .004, None], }, "even": True}
+    for k, bend in (("low", 4), ("half", 54), ("top", 106)):
+        pose(f"{n}_{k}", None, S({**FLAT, "root": {"flexion": 88}, "spine": {"flexion": -2}, "neck": {"flexion": 2}, "scapula": {"elevation": 4}, "upper_arm": {"flexion": 0, "abduction": 134, "rotation": 55}, "forearm": {"flexion": 95}, "radius": {"supination": -130}, "hand": {"flexion": 0}, "thigh": {"flexion": 3, "abduction": 4}, "shin": {"flexion": bend}, "foot": {"dorsiflexion": -58}, "toes": {"extension": -28 if k == "low" else 0}}), hold={**REST, "toes": fl} if k == "low" else REST, reach=[])
+        G[f"{n}_{k}"] = {"free": {**ARMS, "thigh": ["flexion"]}, "spots": SPOTS, "spread": .04, "palms": 12, "limits": 1, "margin": 4, "floor": .5, "sink": 2, "bones": 40, "within": {"thigh": 10, "upper_arm": 40, "forearm": 30, "radius": 50, "hand": 60}, "faces": {"palm_face": [0, -1, 0], "palm_face_l": [0, -1, 0]}, "bone": {**two("upper_arm", "forearm", [.72, .10, .69]), **two("forearm", "hand", [-.70, -.28, .60])},
+            "points": {"belly": [0, 0, None], **(side("toetop", None, .004, None) if k == "low" else {})}, "even": True}
     P[n + "_go"] = {**P[n + "_low"], "hold": REST}; G[n + "_go"] = {"same": n + "_low"}
-    run(n, [(0, "low"), (.3, "go"), (.9, "half", 1), (1.5, "top"), (1.9, "top"), (2.7, "half", 1), (3.5, "go")], 1.7, band={"kind": "mini", "round": ("foot", "shin"), "up": .085})
+    run(n, [(0, "low"), (.3, "go"), (.9, "half", 1), (1.5, "top"), (1.9, "top"), (2.7, "half", 1), (3.5, "go")], 1.7, band={"kind": "mini", "round": ("foot", "shin"), "up": .085, "post": [0, .14, -.62], "tall": .24})
 
     # ---- wood chopper: a loop fixed high on the left; both hands on its end go down across the body to the right hip with nearly straight arms, the trunk turns, the feet stay
     n = "band_wood_chopper"; SHARE = (2.5, 3.5, 6, 12, 10)
@@ -111,18 +111,18 @@ def add(L):
     clip(n, [(t, n + k[len("forward_lunge"):], *w) for t, k, *w in C["forward_lunge"]["keys"]], M["forward_lunge"]["mid"], ["both"], loop=True, nopin=True)
 
     # ---- leaning side raise: the left hand holds a pole, the whole body leans away from it; the right arm goes from hanging straight down to shoulder height
-    n = "leaning_dumbbell_lateral_raise"; LEAN = 12; POLE = (.47, 1.365, .12); s, c = sin(radians(LEAN)), cos(radians(LEAN))
+    n = "leaning_dumbbell_lateral_raise"; LEAN = 12; POLE = (.36, 1.345, .13); s, c = sin(radians(LEAN)), cos(radians(LEAN))
     SETUPS["b14bnd_pole"] = {"props": [{"id": "pole", "kind": "box", "at": [POLE[0], 1.0, POLE[2] + .009], "size": [.022, 2.0, .022], "finish": "steel", "edge": .010}, {"id": "pole_base", "kind": "box", "at": [POLE[0] + .10, .015, POLE[2]], "size": [.34, .03, .40], "finish": "steel", "edge": .005}]}
     for k, a, ua, fa, palm in (("low", arm(2, -6, 0, 8, -85, -4), [.03, -1, .02], [.0, -1, .12], [-1, 0, 0]), ("half", arm(8, 32, 0, 12, -110), [.78, -.72, .12], [.74, -.72, .24], [-.68, -.72, 0]), ("top", arm(12, 76, 0, 14, -150), [1, -.02, .20], [1, -.04, .30], [0, -1, 0])):
-        m = f"{n}_{k}"; pose(m, "bar_grip", {"root": {"side_bend": -8, "flexion": 1}, "spine": {"side_bend": -1.6}, "neck": {"side_bend": 1}, **one(a, "r"), **one(arm(15, 86, 60, 30, -120), "l"), "thigh": {"flexion": 4, "rotation": 4}, "shin": {"flexion": 4}, "foot_r": {"dorsiflexion": 1, "inversion": LEAN}, "foot_l": {"dorsiflexion": 1, "inversion": -LEAN}}, setup="b14bnd_pole", hold=FEET, reach=[])
+        m = f"{n}_{k}"; pose(m, "bar_grip", {"root": {"side_bend": -8, "flexion": 1}, "spine": {"side_bend": -1.6}, "neck": {"side_bend": 1}, **one(a, "r"), **one(arm(5, 48, 40, 85, -120), "l"), "thigh": {"flexion": 4, "rotation": 4}, "shin": {"flexion": 4}, "foot_r": {"dorsiflexion": 1, "inversion": LEAN}, "foot_l": {"dorsiflexion": 1, "inversion": -LEAN}}, setup="b14bnd_pole", hold=FEET, reach=[])
         G[m] = {"free": {**ARMS, **LEGS3B, "shin": ["flexion"], "root": ["side_bend"], "spine": ["side_bend"]}, "within": {"root": 3, "shin": 14, "forearm_r": 8, **{f"spine_0{i}": 2 for i in range(1, 6)}}, "spread": .03, "bones": 50, "palms": 15, "soles": 60, "limits": 1, "margin": 3, "spots": {**HUBS, "hipmid": ["pelvis", [0, 0, 0]]},
             "points": {"heel_r": [.0, 0, 0], "ball_r": [-.01, 0, .137], "heel_l": [.14, 0, 0], "ball_l": [.15, 0, .137], "hub_l": list(POLE), "hipmid": [.08 - s * .89, None, .03]}, "meet": {"bar_l>hub_l": [0, -.2, 0]},
             "faces": {"sole_r": UP, "sole_l": UP, "palm_face": [-palm[0], *palm[1:]], "palm_face_l": [0, -.28, 1]}, "bone": {"spine_01>neck_01": [-.27, 1, .10], "upper_arm_r>forearm_r": [-ua[0], *ua[1:]], "forearm_r>hand_r": [-fa[0], *fa[1:]]}}
     run(n, [(0, "low"), (.3, "low"), (1.0, "half", 1), (1.7, "top"), (2.0, "top"), (2.9, "half", 1), (3.8, "low")], 1.85, ["r"], setup="b14bnd_pole")
 
-    # ---- one-arm upright row: the right hand from the front of the thigh close to the trunk up to the collarbone, the elbow leads; the left hand on the hip
-    n = "dumbbell_one_arm_upright_row"
-    for k, el, a, ua, fa, palm in (("low", 0, arm(16, 0, 0, 12, -150), [.085, -1, .22], [-.01, -1, .30], [0, 0, -1]), ("q1", 3, arm(15, 30, -16, 42, -150), [.48, -1, .22], [-.28, -1, .34], [0, -.05, -1]), ("half", 6, arm(14, 56, -30, 76, -150), [.86, -.58, .22], [-.55, -.82, .46], [0, -.15, -1]), ("top", 10, arm(12, 82, -45, 108, -150), [1, .14, .24], [-.80, -.42, .58], [0, -.25, -1])):
-        m = f"{n}_{k}"; pose(m, None, {**fingers("r", GRIP), **fingers("l", FLAT), **LEGS, **one({**a, "scapula": {"elevation": el}}, "r"), **one(ONHIP, "l")}, hold=FEET, reach=["thigh"])
-        arms(m, ua, fa, palm, palms=20, limits=1, margin=4, spots=CREST, meet={"flat_palm_l>crest_l": [0, 0, 0]}); G[m]["bone"].pop("forearm_l>hand_l"); G[m]["bone"]["upper_arm_l>forearm_l"] = [.72, -.62, -.30]; G[m]["faces"]["palm_face_l"] = [-1, -.2, 0]
+    # ---- one-arm upright row: the right hand from the front of the thigh up beside the chest, the elbow leads to shoulder height and the forearm hangs from it; the left arm hangs
+    n = "dumbbell_one_arm_upright_row"; LOOSE = {f"{f}_0{i}": {"flexion": v} for f in ("index", "middle", "ring", "little") for i, v in ((1, 12), (2, 18), (3, 10))}; IDLE = {"upper_arm": {"flexion": 3, "abduction": 12}, "forearm": {"flexion": 14}, "radius": {"supination": -85}}
+    for k, el, a, ua, fa, palm in (("low", 0, arm(16, 0, 0, 12, -150), [.085, -1, .26], [-.03, -1, .34], [0, 0, -1]), ("q1", 2, arm(15, 30, -16, 42, -150), [.56, -.85, .28], [-.20, -1, .34], [0, 0, -1]), ("half", 4, arm(14, 56, -30, 76, -150), [.88, -.42, .25], [-.34, -1, .28], [0, 0, -1]), ("top", 7, arm(12, 82, -45, 110, -150), [1, .06, .24], [-.44, -1, .22], [0, 0, -1])):
+        m = f"{n}_{k}"; pose(m, None, {**fingers("r", GRIP), **fingers("l", LOOSE), **LEGS, **one({**a, "scapula": {"elevation": el}}, "r"), **one(IDLE, "l")}, hold=FEET, reach=["thigh"])
+        arms(m, ua, fa, palm, palms=20, limits=1, margin=4); G[m]["bone"] |= {"upper_arm_l>forearm_l": [.29, -1, .06], "forearm_l>hand_l": [.18, -1, .28]}; G[m]["faces"]["palm_face_l"] = [-1, 0, 0]
     run(n, [(0, "low"), (.3, "low"), (.75, "q1", 1), (1.1, "half", 1), (1.6, "top"), (1.95, "top"), (2.55, "half", 1), (3.0, "q1", 1), (3.5, "low")], 1.8, ["r"])

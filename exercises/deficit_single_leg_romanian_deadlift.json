@@ -1,0 +1,75 @@
+{
+  "id": "deficit_single_leg_romanian_deadlift",
+  "title": "Single-leg Romanian deadlift from a block",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing on the right leg on a low block, a dumbbell in each hand, the left foot off the floor. The trunk tips forward from the hip with a flat back while the left leg goes straight back, then both return.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "single-leg-dumbbell-romanian-deadlift-deficit"
+    ]
+  },
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus_r",
+      "biceps_femoris_long_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ],
+    "assists": [
+      "erector_spinae",
+      "adductor_magnus_r",
+      "gluteus_medius_r"
+    ],
+    "holds": [
+      "external_oblique",
+      "internal_oblique",
+      "trapezius_middle",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://barbend.com/single-leg-romanian-deadlift/"
+    },
+    {
+      "url": "https://www.strengthlog.com/single-leg-romanian-deadlift/"
+    },
+    {
+      "url": "https://legionathletics.com/rdl-variations/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/d_hinge.py"
+    }
+  ],
+  "disputed": [
+    "The weight: a dumbbell in each hand in TalktoFit, as here; the published pages also show one dumbbell or a barbell."
+  ],
+  "open": [
+    "The block is 11 cm high.",
+    "No published page describes the version on one leg and on a block; it is put together from both and from TalktoFit.",
+    "Only the right leg is shown.",
+    "No measured (EMG) study of the version on a block was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

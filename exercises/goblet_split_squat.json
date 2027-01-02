@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "The right foot stays ahead and the left behind on the ball of the foot, one upright dumbbell at the chest. The hips go straight down until the rear knee is near the floor and rise again.",
+  "movement": "The right foot stays ahead and the left behind on the ball of the foot, one upright dumbbell at the chest. The hips go straight down until the rear knee is near the floor and rise again until the front knee is only slightly bent.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-goblet-split-squat"
@@ -55,23 +55,33 @@
     },
     {
       "url": "https://barbend.com/split-squat-variations/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
-    "Rear knee: to the floor in one source, just above it in another."
+    "Rear knee: to the floor in one source, just above it in another.",
+    "The top: the figure follows TalktoFit and keeps both knees bent (about 150 and 127 degrees). Weighttraining.guide straightens both legs."
   ],
   "open": [
-    "At the bottom the front knee is at 95 degrees and the rear knee at 79 degrees.",
-    "The rear knee stops 9 cm above the floor.",
+    "At the bottom the front knee is at 79 degrees and the rear knee at 71 degrees; the front thigh is 10 degrees short of level. The middle of the rear knee stays 11 cm above the floor.",
     "Only the version with the right foot ahead is shown.",
-    "The fingers do not wrap round the dumbbell.",
     "No measured (EMG) study of the goblet version was found."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

@@ -53,6 +53,9 @@
     },
     {
       "url": "https://koreascience.kr/article/JAKO202112354514607.page"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/m_core.py"
     }
   ],
   "disputed": [
@@ -60,11 +63,12 @@
     "One source names only the abdominal muscles; another adds shoulders, chest, hips and legs."
   ],
   "open": [
-    "The hips rise about 8 cm and the knee swings out about 16 cm to the side while the leg passes under the body, so that the knee clears the floor; the sources do not describe this."
+    "The hips rise about 10 cm and the knee swings out about 10 cm to the side while the leg passes under the body, so that the knee clears the floor; the pages do not describe this.",
+    "Healthline keeps the hips in line with the shoulders. Here they are at shoulder height or a little above while a knee is forward."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },

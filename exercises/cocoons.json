@@ -1,0 +1,64 @@
+{
+  "id": "cocoons",
+  "title": "Cocoons",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying long on the back with the arms overhead. The trunk curls up while the knees come to the chest and the hands swing forward to the shins, then the body opens out again with the heels just off the floor.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Cocoons"
+    ]
+  },
+  "view": [
+    75,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "iliacus",
+      "psoas_major"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "holds": [
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://liftmanual.com/cocoons/"
+    },
+    {
+      "url": "https://www.gymstreak.com/exercises/cocoons"
+    },
+    {
+      "url": "https://musclebooster.welltech.com/exercises/cocoons/"
+    }
+  ],
+  "disputed": [
+    "The arms wrap round the knees or only reach to them.",
+    "The heels hover just off the floor or the legs lie down between repetitions."
+  ],
+  "open": [
+    "As the trunk leaves the floor and comes back to it the weight is only 1.5 mm inside the support, towards the head; at least 10 mm is expected.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

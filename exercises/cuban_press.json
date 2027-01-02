@@ -46,6 +46,9 @@
     },
     {
       "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/i_raise.py"
     }
   ],
   "disputed": [

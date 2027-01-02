@@ -1,0 +1,77 @@
+{
+  "id": "two_arm_triceps_kickback",
+  "title": "Two-arm dumbbell kickback",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing bent forward from the hips with soft knees and a flat back, a dumbbell in each hand. The upper arms stay beside the trunk while both elbows straighten and bend.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-tricep-kickback"
+    ]
+  },
+  "view": [
+    -80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "anconeus"
+    ],
+    "holds": [
+      "deltoid_posterior",
+      "latissimus_dorsi",
+      "erector_spinae",
+      "trapezius_middle",
+      "rhomboids"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/standing-two-arm-dumbbell-kickback"
+    },
+    {
+      "url": "https://www.sweat.com/exercises/standing-bent-over-two-arm-dumbbell-triceps-extension"
+    },
+    {
+      "url": "https://gymgeek.com/exercises/arms/tricep-kickbacks/"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension.json"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
+    }
+  ],
+  "disputed": [
+    "The published pages bend the trunk until it is about level; the figure stays about 24 degrees above level, as TalktoFit does.",
+    "weighttraining.guide and gymgeek.com allow the elbows above the line of the trunk."
+  ],
+  "open": [
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

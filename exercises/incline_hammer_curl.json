@@ -47,6 +47,9 @@
     },
     {
       "url": "https://generationiron.com/incline-hammer-curl-exercise-guide/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [
@@ -54,17 +57,25 @@
     "One source also describes the elbows at the sides instead of hanging behind the trunk."
   ],
   "open": [
-    "The balance check fails by 25 mm because it does not count the sloped backrest as support.",
-    "The small of the back stays about 2 cm off the backrest.",
+    "The balance check fails by 79 mm because it does not count the sloped backrest as support.",
+    "The head is bent forward 18 degrees; in TalktoFit 34.",
     "No measured (EMG) study of this exercise was found."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

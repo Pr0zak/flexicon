@@ -5,7 +5,7 @@
   "equipment": [
     "bodyweight"
   ],
-  "movement": "Standing. The left foot steps straight back onto the ball of the foot and both knees bend to about a right angle, then the right leg pushes up and the left foot returns.",
+  "movement": "Standing. The left foot steps straight back onto the ball of the foot and both knees bend a little past a right angle, then the right leg pushes up and the left foot returns.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "bodyweight-reverse-lunge"
@@ -54,25 +54,34 @@
     },
     {
       "url": "https://www.mdpi.com/2076-3417/14/24/11480"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
-    "Length of the step: about 60 cm in one source, one leg length in another."
+    "Length of the step: about 60 cm in one source, one leg length in another.",
+    "Step and knees: the figure follows TalktoFit, with a shorter step and both knees closer than a right angle. Peloton has both knees at about 90 degrees, and the measured study 90 to 100."
   ],
   "open": [
-    "The balance check fails by 230 mm: just before the rear foot lands, the weight is already behind the front foot.",
-    "At the bottom the front knee is at 104 degrees and the rear knee at 82 degrees.",
-    "The rear knee stops 10 cm above the floor.",
+    "At the bottom the front knee is at 80 degrees and the rear knee at 67 degrees; the front thigh is 10 degrees short of level. The middle of the rear knee stays 11 cm above the floor.",
+    "The arms hang at the sides; TalktoFit holds the hands together at the chest, two of the other sources put them on the hips.",
     "Only the left leg steps back.",
-    "The arms hang at the sides; two of the sources put the hands on the hips."
+    "Seen from the front, every knee stays within 3 cm of the line from hip to ankle. The hips go 11 cm to the side, over the standing foot, while the other foot is in the air; in TalktoFit they stay in the middle."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2026-12-31",
-    "passed": 16,
-    "failed": [
-      "balance"
-    ]
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
 }

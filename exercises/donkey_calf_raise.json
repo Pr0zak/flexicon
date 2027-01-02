@@ -6,7 +6,7 @@
     "bodyweight",
     "bench"
   ],
-  "movement": "Bent forward at the hips with the forearms on a high bench and the balls of the feet on a block. The heels drop below the block, then rise as high as they go; the hips stay over the feet.",
+  "movement": "Bent forward at the hips with the hands on a high bench and the balls of the feet on a block. The heels drop below the block, then rise as high as they go; the trunk keeps its slope and the hips stay over the feet.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "bodyweight-donkey-calf-raise"
@@ -40,20 +40,24 @@
     },
     {
       "url": "https://gymnation.com/exercise-library/donkey-calf-raise"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/e_glutes.py"
     }
   ],
   "disputed": [
     "The trunk is level with the floor in one source and leans only slightly in another.",
-    "The knees are straight in one source and slightly bent in another."
+    "The knees are straight in one source and slightly bent in another.",
+    "Support: StrengthLog allows hands or forearms. TalktoFit uses the hands, as shown."
   ],
   "open": [
-    "The balance check fails by 331 mm, because it does not know that the bench carries the forearms.",
-    "The trunk is about 18 degrees above level with the heels down and 6 degrees with the heels up.",
+    "The balance check fails by 473 mm, because it does not know that the bench carries the hands.",
+    "The trunk stays about 10 to 12 degrees above level.",
     "The heels drop about 4 cm below the top of the block."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"

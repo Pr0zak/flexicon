@@ -5,7 +5,7 @@
   "equipment": [
     "band"
   ],
-  "movement": "Face down on the floor with a short loop band round both ankles. The left leg stays down and holds the band, the right knee bends and brings the heel towards the buttock.",
+  "movement": "Face down on the floor, a band round both ankles and fixed to a low post behind the feet. Both knees bend and bring the heels towards the buttocks, then lower again.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "band-leg-curl"
@@ -17,15 +17,15 @@
   ],
   "muscles": {
     "drives": [
-      "biceps_femoris_long_r",
-      "biceps_femoris_short_r",
-      "semitendinosus_r",
-      "semimembranosus_r"
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
     ],
     "assists": [
-      "gastrocnemius_medial_r",
-      "gastrocnemius_lateral_r",
-      "sartorius_r"
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "sartorius"
     ],
     "holds": [
       "gluteus_maximus"
@@ -43,22 +43,25 @@
     },
     {
       "url": "https://workoutlabs.com/exercise-guide/standing-supported-resistance-band-hamstring-curls/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/c_legs.py"
     }
   ],
   "disputed": [
     "Whether it is done lying or standing.",
-    "Whether one leg bends or both, and whether the band is fixed to something behind the feet."
+    "PureGym bends one leg at a time with a short band round both ankles. TalktoFit, and as far as the texts tell SetForSet and Liftosaur, fix the band behind the feet and bend both legs, as shown."
   ],
   "open": [
-    "No source says how tight the band is at the start. Here it grows from 62 cm to 131 cm, which is 2.1 times as long.",
+    "No source says how tight the band is at the start. Here it grows from 70 cm to 114 cm, which is 1.6 times as long.",
     "One source bends the foot up. Here it points back.",
-    "No source for the lying version gives the bend of the knee in degrees. Here it stops at about a right angle.",
-    "The sources do not say where the hands lie.",
+    "No page for the lying version gives the bend of the knee in degrees. Here it stops at about a right angle.",
+    "The pages do not say where the hands lie. Here they are beside the head.",
     "No measured (EMG) study of this exercise was opened."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },

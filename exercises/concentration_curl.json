@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Sitting on a bench end, leaning forward, one elbow braced on the inside of the thigh. The forearm rises to the shoulder.",
+  "movement": "Sitting on a bench end, leaning forward with a straight back, one elbow braced on the inside of the thigh and the other hand on the other thigh. The forearm rises to the shoulder.",
   "catalogs": {
     "free-exercise-db": [
       "Concentration_Curls"
@@ -51,20 +51,31 @@
     },
     {
       "url": "https://www.acefitness.org/education-and-resources/professional/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [
     "One source calls the brachialis the main muscle instead of the biceps."
   ],
   "open": [
-    "The trunk leans about 43 degrees forward with a rounded back; the sources give no angle, and three ask for a straight back or shoulders that are not rounded.",
+    "The trunk leans about 46 degrees forward; the pages give no angle.",
     "The bench is 38 cm high, lower than most."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

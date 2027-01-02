@@ -1,0 +1,66 @@
+{
+  "id": "wrist_curl_over_bench_palms_down",
+  "title": "Wrist curl over a bench, palms down",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Kneeling at the side of a flat bench, the forearms across it, palms down, the hands past its far edge. Only the wrists bend: the backs of the hands rise from hanging to as high as the wrists allow.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench"
+    ]
+  },
+  "view": [
+    40,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris"
+    ],
+    "assists": [
+      "extensor_digitorum"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/123/dumbbell-wrist-curl-palms-down"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/29/wrist-curl-extension/"
+    },
+    {
+      "url": "https://generationiron.com/wrist-curl-over-bench-exercise-guide/"
+    },
+    {
+      "url": "https://www.crossfit.com/essentials/wrist-musculature-part-2"
+    }
+  ],
+  "disputed": [
+    "The top: back to where it started in one source, as high as possible in the others."
+  ],
+  "open": [
+    "The sources do not say how the hips are held; here the figure sits back towards its heels with the knees under the bench.",
+    "One source describes the exercise with a barbell.",
+    "No measured (EMG) study is among the sources."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

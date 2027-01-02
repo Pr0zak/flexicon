@@ -46,6 +46,9 @@
     },
     {
       "url": "https://www.gayofitnessacademy.com/know-your-exercise-part-7-side-plank-dumbbell-lateral-raises/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/m_core.py"
     }
   ],
   "disputed": [
@@ -57,13 +60,22 @@
     "The upper foot is held just above the lower one instead of resting on it.",
     "The sources do not say which side holds the plank; the lower side is coloured.",
     "Only the right arm is shown.",
-    "No measured (EMG) study of this exercise was found."
+    "No measured (EMG) study of this exercise was found.",
+    "At the bottom the arm is held 8 degrees below level, so that the dumbbell stays in front of the hip; in TalktoFit 12 degrees."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
 }

@@ -6,11 +6,7 @@
     "bodyweight"
   ],
   "movement": "Lying face down with straight arms, thumbs up. The arms lift off the floor in a Y past the head and lower, then move out level with the shoulders and lift and lower in a T. Chest, hips and legs stay down.",
-  "catalogs": {
-    "talktofit-3d-exercises": [
-      "prone-y-t-raises"
-    ]
-  },
+  "catalogs": {},
   "view": [
     35,
     24

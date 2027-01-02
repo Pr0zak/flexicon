@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "From a half squat with the dumbbells near the knees, the legs straighten and the dumbbells move to the front of the shoulders. Shown slowly.",
+  "movement": "From a half squat with the dumbbells at the knees, the hips and knees straighten, the shoulders shrug and the elbows rise. The elbows then turn under, the knees dip a little, and the dumbbells arrive at the front of the shoulders. The legs straighten, and the dumbbells are lowered close to the body to the half squat. Shown slowly.",
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Clean"
@@ -58,16 +58,27 @@
     }
   ],
   "disputed": [
-    "How deep to catch: from a slight knee bend to a full squat."
+    "How deep to catch: from a slight knee bend to a full squat.",
+    "Where the dumbbells start: on the floor, at mid-shin, or between mid-thigh and the knees, as here."
   ],
   "open": [
-    "The plates overlap the shins by up to 2 mm on the way up."
+    "The heels stay on the floor; two sources also extend the ankles.",
+    "At the top the dumbbells are held about 1 cm above the shoulders instead of resting on them.",
+    "At the top the elbows point mostly down and only a little forward."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
 }

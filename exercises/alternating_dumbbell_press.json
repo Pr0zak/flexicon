@@ -1,0 +1,79 @@
+{
+  "id": "alternating_dumbbell_press",
+  "title": "Alternating dumbbell press",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell beside each shoulder, palms forward. The right arm presses up and comes back while the left waits at its shoulder, then the left arm does the same.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Alternating_Dumbbell_Press"
+    ],
+    "talktofit-3d-exercises": [
+      "standing-alternating-dumbbell-overhead-press"
+    ]
+  },
+  "view": [
+    15,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "trapezius_upper",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://catalystathletics.com/exercise/797/Alternating-Dumbbell-Press/"
+    },
+    {
+      "url": "https://barbend.com/alternating-dumbbell-press/"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Alternating_Dumbbell_Press.json"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-shoulder-press/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/h_press.py"
+    }
+  ],
+  "disputed": [
+    "On catalystathletics.com the second arm starts while the first comes down; in TalktoFit and free-exercise-db it waits, as here."
+  ],
+  "open": [
+    "At the top the elbow is at 163 degrees, straighter than in TalktoFit (147).",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

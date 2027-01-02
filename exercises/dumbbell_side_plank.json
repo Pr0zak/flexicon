@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Lying on the right side on the right forearm, the left foot on the right, a dumbbell held on the upper hip with the left hand. The hips lift off the floor until the body is one line, stay there, and lower again.",
+  "movement": "On the right forearm with the elbow under the shoulder, the left foot on the right, the left arm holding a dumbbell straight up. The hips stay off the floor and the body stays in one line for the whole hold.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-side-plank"
@@ -44,25 +44,32 @@
     },
     {
       "url": "https://www.mindcorefitness.com/exercises/side-plank-dumbbell-hold"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/m_core.py"
     }
   ],
   "disputed": [
-    "The dumbbell rests on the upper hip, as here, or is held up with a straight arm."
+    "The dumbbell rests on the upper hip, or is held up with a straight arm, as here and in TalktoFit."
   ],
   "open": [
-    "The feet check fails: the supporting foot moves 5.5 mm while the hips lift (limit 5).",
     "The upper foot is held just above the lower one instead of resting on it.",
-    "The left elbow points up and behind the back.",
     "Only the right side is shown.",
     "No measured (EMG) study of the weighted version was found."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
-    "passed": 15,
-    "failed": [
-      "feet"
-    ]
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

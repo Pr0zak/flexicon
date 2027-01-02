@@ -5,7 +5,7 @@
   "equipment": [
     "barbell"
   ],
-  "movement": "Standing with the bar on the top of the back. Hips and knees bend together until the thighs are a little below level; the figure stays still there for two and a half seconds, then stands up.",
+  "movement": "Standing with the bar on the top of the back. Hips and knees bend together until the thighs are a little above level; the figure stays still there for two and a half seconds, then stands up.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "pause-squat"
@@ -50,23 +50,36 @@
     },
     {
       "url": "https://www.strongerbyscience.com/implementing-paused-squats/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/a_squat.py"
     }
   ],
   "disputed": [
     "Length of the pause: from 1 second to 2 or 3 seconds, later up to 10.",
-    "Depth: thighs level or slightly below, or as deep as possible."
+    "Depth: the figure follows TalktoFit, where the thighs stop a little above level. BarBend says level or slightly below, StrengthLog as deep as good form allows, Stronger by Science full depth."
   ],
   "open": [
+    "At the bottom the thighs are 8 degrees above level and the trunk leans about 36 degrees forward.",
     "The bar presses 1 mm into the neck while the figure stands.",
     "The sources do not say how wide the feet stand; the figure uses the stance of the back squat.",
     "The wrists are bent back about 100 degrees to reach the bar.",
-    "No measured (EMG) study of the paused squat was found."
+    "No measured (EMG) study of the paused squat was found.",
+    "The elbows are wider apart than in TalktoFit: about 34 against 25 percent of the body height."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

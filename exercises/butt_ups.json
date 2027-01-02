@@ -1,0 +1,68 @@
+{
+  "id": "butt_ups",
+  "title": "Butt-ups",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From a plank on the forearms and toes the hips rise up and back while the legs stay straight, then lower again until the body is one straight line. Forearms and toes stay in place.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Butt-Ups"
+    ]
+  },
+  "view": [
+    80,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "serratus_anterior",
+      "pectoralis_major_sternocostal",
+      "tensor_fasciae_latae"
+    ],
+    "stretched": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://liftmanual.com/butt-ups/"
+    },
+    {
+      "url": "https://athlemove.com/exercises/butt-up"
+    },
+    {
+      "url": "https://www.getfitapp.ai/exercises/plank-to-hip-raise/"
+    },
+    {
+      "url": "https://forteapp.co/exercises/butt-ups"
+    }
+  ],
+  "disputed": [
+    "The glutes hardly work in one source and are a main muscle in another."
+  ],
+  "open": [
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

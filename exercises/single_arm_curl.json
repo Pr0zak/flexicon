@@ -34,6 +34,9 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [
@@ -41,15 +44,21 @@
     "The elbow stays still in one source and moves slightly forward at the top in another."
   ],
   "open": [
-    "No opened source shows the curl with only one dumbbell; they hold two and curl one arm at a time.",
-    "At the top the dumbbell is tilted, its outer end higher.",
-    "At the start the inner plates overlap the thigh by 1 mm."
+    "No opened source shows the curl with only one dumbbell; they hold two and curl one arm at a time."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

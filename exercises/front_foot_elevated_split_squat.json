@@ -5,7 +5,7 @@
   "equipment": [
     "bodyweight"
   ],
-  "movement": "The right foot is flat on a low platform, the left foot behind on the floor. The hips go straight down until the right knee is fully bent and the left knee is near the floor, then rise; the feet stay where they are.",
+  "movement": "The right foot is flat on a low platform, the left foot behind on the floor. The hips go straight down until the right hip is below the knee and the left knee is near the floor, then rise; the feet stay where they are.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "front-foot-elevated-split-squat"
@@ -46,6 +46,9 @@
     },
     {
       "url": "https://www.physitrack.com/es/exercise-library/how-to-perform-the-front-foot-elevated-split-squat-exercise"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
@@ -53,20 +56,27 @@
     "Height of the platform: about 5 to 13 cm, or just enough for a full knee bend."
   ],
   "open": [
-    "The balance check fails by 429 mm because it does not count the foot on the platform.",
-    "The platform is 8 cm high.",
-    "The toes of the left foot go up to 5 mm into the floor at the bottom.",
-    "The middle of the left knee stays 12 cm above the floor.",
+    "The balance check fails by 298 mm because it does not count the foot on the platform.",
+    "The platform is 12 cm high, near the top of the range in the sources; TalktoFit has about 14 cm.",
+    "At the bottom the front knee is at 63 degrees and the rear knee at 70 degrees. The middle of the left knee stays 11 cm above the floor.",
     "Only the right foot is in front.",
     "No measured (EMG) study of this exercise was found."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

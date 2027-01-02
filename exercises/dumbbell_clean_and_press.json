@@ -63,6 +63,9 @@
     },
     {
       "url": "https://fitnessvolt.com/33142/dumbbell-clean-and-press/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/n_power.py"
     }
   ],
   "disputed": [
@@ -70,15 +73,23 @@
     "One source dips the knees a little before the press; another presses with the arm alone, as shown."
   ],
   "open": [
-    "A dumbbell plate is 3 mm inside the right shin near the end of the way down.",
+    "A dumbbell plate overlaps the right shin by up to 1.5 mm near the floor.",
     "Only the right arm is shown.",
     "No measured (EMG) study of the single-arm dumbbell clean and press was found."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

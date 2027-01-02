@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with a dumbbell in each hand held overhead on straight arms. The hips and knees bend until the thighs are level with the floor and straighten again, while the arms stay in line with the trunk.",
+  "movement": "Standing with a dumbbell in each hand held overhead on straight arms. The hips and knees bend until the thighs are a little above level and straighten again, while the arms stay nearly upright, so that the dumbbells remain above the shoulders and the middle of the feet.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-overhead-squat"
@@ -55,20 +55,32 @@
     },
     {
       "url": "https://experiencelife.lifetime.life/article/overhead-squat/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/a_squat.py"
     }
   ],
   "disputed": [
-    "How deep the squat goes: thighs level with the floor, hips below the knees, or as deep as heels and arms allow.",
-    "One source holds a single dumbbell in both hands, and one describes the exercise with a barbell."
+    "One source holds a single dumbbell in both hands, and one describes the exercise with a barbell.",
+    "Depth: the figure follows TalktoFit, where the thighs stop a little above level. WorkoutLabs has them level, Liftosaur the hips below the knees, Trainwell a deep squat, and Experience Life as deep as heels and arms allow."
   ],
   "open": [
+    "At the bottom the thighs are 8 degrees above level and the trunk leans 19 degrees forward; the arms tip about 8 degrees forward.",
     "No measured (EMG) study of the overhead squat with two dumbbells was found."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing, the dumbbells beside the head with the palms facing each other and the elbows a little in front of the shoulders. Both arms press straight up and come back down.",
+  "movement": "Standing, the dumbbells in front of the shoulders with the palms facing each other and the elbows pointing down and forward. Both arms press straight up and come back down.",
   "catalogs": {
     "free-exercise-db": [
       "Standing_Palms-In_Dumbbell_Press"
@@ -54,18 +54,31 @@
     },
     {
       "url": "https://www.trainfulldepth.com/library/neutral-grip-dumbbell-shoulder-press"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/h_press.py"
     }
   ],
-  "disputed": [],
+  "disputed": [
+    "One page (trainfulldepth.com) locks the elbows at the top; the figure keeps a bend of about 25 degrees."
+  ],
   "open": [
     "One of the three sources does not say whether the press is done standing or seated.",
     "No measured (EMG) study of this grip was opened."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

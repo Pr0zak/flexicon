@@ -13,6 +13,7 @@ META = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "
 HOLDS = {n: m.get("bells", []) for n, m in META.items()}
 PALM = {"r": [-.0247, -.0639, .0456], "l": [.0247, -.0639, .0456]}
 ALONG = {"r": [.971254, .229864, .06188], "l": [-.971254, .229864, .06188]}
+HELD = {s: [p + .010 * a for p, a in zip(PALM[s], ALONG[s])] for s in "rl"}  # the middle of the closed hand, where the middle of a dumbbell in one hand goes: PALM, the rig's own palm point, is 10 mm nearer to the thumb. The same number is in recentre.py
 FLAT = {"r": [-.0015, -.0361, .0323], "l": [.0015, -.0361, .0323]}
 OUT = {"r": [.162, .26, .952], "l": [-.162, .26, .952]}
 
@@ -108,7 +109,7 @@ def kettle(which, spec, world, at, fps, skin_at, owner):
     return out, note
 
 # ---- resistance band. `band` in the clip's settings: {"kind": "tube" (a handle in each hand), "loop" (a long loop, one end in each hand), "neck" (a long loop under the feet and round the back of the neck, held in front of the shoulders),
-#   "through" (a long loop from a post between the legs to both hands) or "mini" (round both legs: "round" the joints of the lower and upper end, "up" metres above the lower one),
+#   "through" (a long loop from a post between the legs to both hands) or "mini" (round both legs: "round" the joints of the lower and upper end, "up" metres above the lower one; with "post" a tube from there to the ring),
 #   "feet": which feet stand on it, "sole": it lies on the soles of raised feet, not under them, "post": [x, y, z] where it is fixed, "hands": which hands hold it, "near": the parts to measure its distance from, "push": the way (x away from the middle) it gives way where a straight line would cut the body, "over": the parts it lies on}
 TUBE, LOOP, MINI = {"radius": .006}, {"radius": .005}, {"width": .05, "thick": .004}
 GRIP, STRAP, NECK = {"radius": .0145}, {"radius": .0035}, .12  # the handle, its strap, and from the grip to where the strap meets the tube
@@ -188,7 +189,12 @@ def band(spec, world, at, fps, skin_at, owner):
                 q = np.array([(c[s] - o) @ x, (c[s] - o) @ y])
                 for a in way + more: v = np.array([np.cos(a), np.sin(a)]); g = N @ v; d = min((k - N @ q)[g > 1e-9] / g[g > 1e-9]); p = q + d * v; ring.append(o + p[0] * x + p[1] * y)
             out.append(ring)
-        P = smooth(out).transpose(1, 0, 2); return [{"size": MINI, "closed": True, "path": P}], "band: " + said(length(P, True))
+        P = smooth(out).transpose(1, 0, 2); lines = [{"size": MINI, "closed": True, "path": P}]
+        if spec.get("post"):  # from there one tube to the ring, between the legs on their back side
+            A, B = np.array(spec["post"], float), (P[0] + P[-1]) / 2; near = 9
+            for f in range(0, F, 5): D = skin_at(f) - A; L = np.linalg.norm(B[f] - A); u = (B[f] - A) / L; t = D @ u; near = min(near, np.linalg.norm(D - t[:, None] * u, axis=1)[(t > 0) & (t < L)].min())
+            Q = np.array([np.tile(A, (F, 1)), B]); return lines + [{"size": TUBE, "closed": False, "path": Q}], "band: " + said(length(Q)) + f"; nearest skin {near*1000:.0f} mm; the ring is at {B[0].round(2).tolist()} at the start"
+        return lines, "band: " + said(length(P, True))
     size = TUBE if kind == "tube" else LOOP; r = size["radius"]; post = spec.get("post"); feet = "" if post else spec.get("feet", "rl"); hands = spec.get("hands", "rl"); X0 = skin_at(0); edge = {}; sole = []
     for s in feet:  # where it comes out from under the arch of the foot, on both sides
         B = lambda j, o: world[0, at[f"{j}_{s}"], :3, 3] + world[0, at[f"{j}_{s}"], :3, :3] @ np.array(o); heel, ball = B("foot", [.0056 if s == "r" else -.0056, -.0592, -.0243]), B("toes", [0, -.014, 0]); go = (ball - heel) * [1, 0, 1]; go = unit(go); across = np.array([go[2], 0, -go[0]]); mid = (heel + ball) / 2
@@ -286,10 +292,10 @@ def main(src, dst):
                 elif side == "bar":  # through both hands; `slant`: how far a hand is turned away from the bar
                     r, l = H("r", PALM["r"]), H("l", PALM["l"]); pos, axis = (r + l) / 2, unit(l - r)
                     slant = max(slant, *(float(np.degrees(np.arccos(min(1, abs(unit(R(s) @ ALONG[s]) @ axis))))) for s in "rl"))
-                else: pos, axis = H(side, PALM[side]), unit(R(side) @ ALONG[side])
+                else: pos, axis = H(side, HELD[side]), unit(R(side) @ ALONG[side])
                 if isinstance(spec.get("ground"), list):  # it lies on the floor and moves only while a hand has it: [side, from, to]
                     t = f / c["fps"]; h, a0, b0 = next((g for g in spec["ground"] if t <= g[2]), spec["ground"][-1]); k = int(round(min(max(t, a0), b0) * c["fps"]))
-                    R = lambda s, k=k: world[k, at["hand_" + s], :3, :3]; pos = world[k, at["hand_" + h], :3, 3] + R(h) @ np.array(PALM[h]); axis = unit(R(h) @ ALONG[h])
+                    R = lambda s, k=k: world[k, at["hand_" + s], :3, :3]; pos = world[k, at["hand_" + h], :3, 3] + R(h) @ np.array((HELD if len({g[0] for g in spec["ground"]}) == 1 else PALM)[h]); axis = unit(R(h) @ ALONG[h])  # from hand to hand: on the palm point, or it would jump
                     if f and axis @ held < 0: axis = -axis  # both ends are alike: the other hand must not turn it round
                     held = axis
                 if spec.get("ground"): axis = unit(np.array([axis[0], 0, axis[2]])); pos = np.array([pos[0], size["head"], pos[2]])  # it slides on the floor

@@ -1,0 +1,68 @@
+{
+  "id": "one_arm_reverse_wrist_curl",
+  "title": "Seated one-arm wrist curl, palm down",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting at the end of a bench and leaning forward, the right forearm on the thigh, palm down, the hand past the knee. Only the wrist bends: the dumbbell goes from below the wrist to above it.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl"
+    ]
+  },
+  "view": [
+    -60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "extensor_carpi_radialis_longus_r",
+      "extensor_carpi_radialis_brevis_r",
+      "extensor_carpi_ulnaris_r"
+    ],
+    "assists": [
+      "extensor_digitorum_r"
+    ],
+    "holds": [
+      "flexor_carpi_radialis_r",
+      "flexor_carpi_ulnaris_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl.json"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/381/Dumbbell-One-Arm-Seated-Reverse-Wrist-Curl"
+    },
+    {
+      "url": "https://www.strengthlog.com/dumbbell-wrist-extension/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "TalktoFit shows this with both hands; its position and range are used for one hand. The free hand on the left thigh is an assumption.",
+    "Only the right side is shown.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

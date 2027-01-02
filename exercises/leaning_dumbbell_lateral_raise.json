@@ -37,24 +37,35 @@
     },
     {
       "url": "https://fitnessvolt.com/leaning-lateral-raise/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/i_raise.py"
     }
   ],
   "disputed": [
     "Whether the dumbbell stops at shoulder height or goes higher."
   ],
   "open": [
-    "The balance check fails by 78 mm to the right: the check does not count the hand on the pole, which carries the lean.",
-    "The sources do not give the height of the hand on the pole. Here it is at the height of the shoulder.",
-    "No source says how far the body leans. Here it is about 12 degrees.",
+    "The balance check fails by 82 mm to the right: the check does not count the hand on the pole, which carries the lean.",
+    "The pages do not give the height of the hand on the pole. Here it is about 9 cm below the shoulder, with the elbow bent.",
+    "No page says how far the body leans. Here it is about 15 degrees.",
     "No measured (EMG) study of this exercise was opened."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Holding one upright dumbbell against the chest with both hands, the top of the left foot on a bench behind. The right leg bends until its thigh is about level, then straightens.",
+  "movement": "Holding one upright dumbbell against the chest with both hands, the top of the left foot on a bench close behind. The hips go straight down until the right thigh is about level, then the right leg straightens.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-goblet-bulgarian-split-squat"
@@ -54,27 +54,36 @@
     },
     {
       "url": "https://sweat.com/exercises/goblet-bulgarian-split-squat"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
     "Whether the rear foot rests on its top or on the ball of the foot."
   ],
   "open": [
-    "The balance check fails by 206 mm because it does not count the bench as support.",
-    "The rear knee stops about 6 cm above the floor.",
-    "At the bottom the rear toes are just under 2 cm above the bench; the instep rests on it.",
-    "The fingers do not wrap round the dumbbell.",
+    "The balance check fails by 165 mm because it does not count the bench as support.",
+    "The rear knee stops well above the floor.",
     "One source shows it with a kettlebell.",
     "Only the version with the right foot in front is shown.",
     "No measured (EMG) study of this exercise was found."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

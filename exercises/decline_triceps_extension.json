@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Lying head-down on a sloped bench with the legs held by pads, the arms straight up and the palms facing each other. Only the elbows bend, until the dumbbells are beside the head, and straighten again.",
+  "movement": "Lying head-down on a sloped bench with the legs held by pads, the arms up, leaning a little towards the head, and the palms facing each other. Only the elbows bend, until the dumbbells are beside the head, and straighten again.",
   "catalogs": {
     "free-exercise-db": [
       "Decline_Dumbbell_Triceps_Extension"
@@ -41,22 +41,34 @@
     },
     {
       "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/f_bench.py"
     }
   ],
   "disputed": [
-    "Whether the dumbbells come down beside the ears or towards the forehead."
+    "Whether the dumbbells come down beside the ears or towards the forehead.",
+    "Whether the upper arms stand vertical, as liftmanual.com and fitnessprogramer.com say, or lean towards the head; the figure leans them 20 to 25 degrees."
   ],
   "open": [
-    "The balance check fails: it puts the weight 499 mm off the support, for it does not count the bench and the rollers.",
+    "The balance check fails by 486 mm because it does not count the bench and the rollers as support.",
     "No measured (EMG) study was opened for this exercise."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

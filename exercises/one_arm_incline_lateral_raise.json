@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Lying on the left side on a sloped bench with the feet on the floor. The nearly straight right arm rises from just above the thigh, in line with the body, until the elbow is level with the shoulder, and goes down again without touching the leg.",
+  "movement": "Lying on the left side on a sloped bench with the feet on the floor, the left upper arm beyond the upper end of the bench and the left forearm in front of the face. The nearly straight right arm rises from just above the thigh, in line with the body, until it is square to the sloped trunk, and goes down again without touching the leg.",
   "catalogs": {
     "free-exercise-db": [
       "One-Arm_Incline_Lateral_Raise"
@@ -49,27 +49,40 @@
     },
     {
       "url": "https://fitliferegime.com/single-arm-lateral-raise-muscle-worked-benefits-tips/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/i_raise.py"
     }
   ],
   "disputed": [
     "Bench angle: one source gives 30 to 45 degrees, another 55.",
-    "Top of the lift: until the arm is level with the floor in one source, level with the shoulder in another, pointing at the ceiling in a third."
+    "Top of the lift: until the arm is level with the floor in one source, level with the shoulder in another, pointing at the ceiling in a third. The figure stops with the arm square to the trunk, about 45 degrees above level.",
+    "Where the lower arm goes: one page braces the hand on the bench, the figure has it in front of the face."
   ],
   "open": [
-    "The feet check fails: the left foot tilts 4.5 degrees (limit 3); the right knee is 184 mm inside its foot (limit 100) and the left 129 mm outside (limit 50), because the legs lie sideways.",
-    "The balance check fails by 418 mm because it does not count the sloped pad as support.",
-    "The left upper arm and armpit sink up to 3.5 cm into the upper end of the pad.",
-    "The left arm hangs down past the upper end of the pad; one source braces the hand on the bench.",
-    "Only the right side is shown."
+    "The feet check fails: the left foot tilts 6 degrees (limit 3); the right knee is 209 mm inside its foot (limit 100) and the left 139 mm outside (limit 50), because the legs lie sideways.",
+    "The balance check fails by 478 mm because it does not count the sloped pad as support.",
+    "The left shoulder blade and armpit sink up to 2.9 cm into the upper end of the pad.",
+    "The left hand is free in front of the face; it does not support the head.",
+    "Only the right side is shown.",
+    "The left leg is bent, about 154 degrees at the knee, and steps back behind the right one."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 14,
     "failed": [
       "feet",
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

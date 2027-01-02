@@ -9,7 +9,11 @@
     "bodyweight"
   ],
   "movement": "Kneeling upright, the hands go to the back of the pelvis. The chest lifts, the hips move slightly forward and the back bends, with the hands staying on the back of the pelvis.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "abdominals-stretch-variation-two"
+    ]
+  },
   "view": [
     80,
     6

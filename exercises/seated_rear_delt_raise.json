@@ -42,20 +42,31 @@
     },
     {
       "url": "https://atletiq.com/en/exercises/226"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/i_raise.py"
     }
   ],
   "disputed": [
     "The dumbbells start below the chest in one source and behind the calves in another."
   ],
   "open": [
-    "No measured (EMG) study could be opened for this exercise.",
-    "The trunk leans 27 degrees over level; one source has it nearly level."
+    "The trunk leans about 65 degrees forward, as in TalktoFit; one source has it nearly level.",
+    "No measured (EMG) study could be opened for this exercise."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

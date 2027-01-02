@@ -1,0 +1,78 @@
+{
+  "id": "single_leg_hop",
+  "title": "Single-leg hop",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Hops on the right leg, landing on the ball of the foot on the same spot with a knee that gives on landing. The left foot is held off the floor behind the body and the bent arms swing a little.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "single-leg-hop"
+    ]
+  },
+  "view": [
+    60,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ],
+    "assists": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r",
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ],
+    "holds": [
+      "gluteus_medius_r",
+      "fibularis_longus_r",
+      "tibialis_anterior_r",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://athlemove.com/exercises/single-leg-hop"
+    },
+    {
+      "url": "https://www.kovofitness.com/exercises/single-leg-hopping"
+    },
+    {
+      "url": "https://myhep.io/exercise-library/how-to-perform-the-single-leg-hops"
+    },
+    {
+      "url": "https://runayo.com/en/exercises/single-leg-hops"
+    },
+    {
+      "url": "https://ijspt.scholasticahq.com/article/94610-quadriceps-and-hamstrings-activation-peaks-earlier-as-athletes-repeatedly-hop-but-there-are-differences-depending-on-acl-reconstruction-technique"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/n_power.py"
+    }
+  ],
+  "disputed": [
+    "The free leg is bent behind the body, or its knee swings up to hip height on each hop.",
+    "The arms hang at the sides, are bent as in running, or lift out for balance.",
+    "The pages describe a small hop without a number; the figure hops 14 cm high, as TalktoFit does.",
+    "Runayo keeps the standing knee nearly straight and Kovo bends it slightly; the figure dips further on landing, as TalktoFit and Athlemove do."
+  ],
+  "open": [
+    "Each hop lifts the foot 14 cm with a third of a second in the air, as in TalktoFit; no opened page gives a height."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

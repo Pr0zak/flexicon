@@ -117,26 +117,26 @@ def add(L):
     up = [(0, "hang"), (.3, "hang"), (.75, "rise", 1), (1.2, "row"), (1.45, "row"), (1.8, "t1", 1), (2.05, "t2", 1), (2.3, "t3", 1), (2.7, "goal"), (2.95, "goal"), (3.4, "press", 1), (3.9, "top"), (4.3, "top")]
     run(n, up + [(round(8.2 - t, 2), *w) for t, *w in up[1:-2][::-1]] + [(8.2, "hang")], 2.2, dumb)
 
-    # ---- decline crunch: a bench that falls 30 degrees towards the head, the shins over its raised end; only the head and the upper back curl up
-    n = "decline_crunch"; TILT = 30
+    # ---- decline crunch: a bench that falls 17 degrees towards the head, the shins over its raised end; only the head and the upper back curl up
+    n = "decline_crunch"; TILT = 17
     PLACES["b17ket_hips"] = {"joint": "pelvis", "at": [0, 0, -.10]}; PLACES["b17ket_loin"] = {"joint": "pelvis", "at": [0, .15, -.10]}  # the pelvis stays where the first key put it
     NOD = L["NOD"]; EARS = {**FLAT, "upper_arm": {"flexion": 91, "abduction": 50, "rotation": -30}, "forearm": {"flexion": 130}, "radius": {"supination": -60}, "hand": {"flexion": -12}}
-    for k, bow, nod in (("low", (0, 0, 0, 0, 0), 1), ("q1", (0, 0, 1, 5, 5), 5), ("half", (0, 0, 3, 8, 9), 8), ("top", (0, 1, 5, 12, 13), 9)):
+    for k, bow, nod in (("low", (0, 0, 0, 0, 0), 1), ("q1", (0, 1, 3, 5, 5), 4), ("half", (0, 3, 7, 10, 10), 6), ("top", (1, 6, 11, 14, 14), 7)):
         root = -90 - TILT; a = radians(root + sum(bow)); ahead, upw = (-sin(a), cos(a)), (cos(a), sin(a)); elbow = [.65 * p + .15 * q for p, q in zip(ahead, upw)]; h = radians(root + sum(bow) + 3 * nod); ear = [.06 * sin(h), -.06 * cos(h)]
-        key(f"{n}_{k}", {"root": {"flexion": root}, **{f"spine_0{i + 1}": {"flexion": v} for i, v in enumerate(bow)}, **NOD(nod), "thigh": {"flexion": 5, "abduction": 8, "rotation": 5}, "shin": {"flexion": 84}, "foot": {"dorsiflexion": 5}, **EARS}, base=None, hold={}, free=dict(ARMS), spread=.05, palms=4, bones=20, within={"hand": 20, "upper_arm": 50, "radius": 70}, faces=palms([-1, 0, 0]),
+        key(f"{n}_{k}", {"root": {"flexion": root}, **{f"spine_0{i + 1}": {"flexion": v} for i, v in enumerate(bow)}, **NOD(nod), "thigh": {"flexion": 24, "abduction": 8, "rotation": 5}, "shin": {"flexion": 88}, "foot": {"dorsiflexion": 5}, **EARS}, base=None, hold={}, free=dict(ARMS), spread=.05, palms=4, bones=20, within={"hand": 20, "upper_arm": 50, "radius": 70}, faces=palms([-1, 0, 0]),
             meet={"fingertip_r>head_side_r": [-.012, *ear], "fingertip_l>head_side_l": [.012, *ear]}, bone=both("upper_arm", "forearm", [.85, *elbow]))
         P[f"{n}_{k}"].pop("reach"); P[f"{n}_{k}"]["hold"] = {"b17ket_hips": PIN, "b17ket_loin": PIN}
         for q in ("limits", "margin"): G[f"{n}_{k}"].pop(q)
     run(n, [(0, "low"), (.3, "low"), (.7, "q1", 1), (1.1, "half", 1), (1.6, "top"), (2.3, "top"), (2.8, "half", 1), (3.2, "q1", 1), (3.8, "low")], 1.95, lowest=.30, slopes=[{"tilt": TILT, "size": [.28, .07, 1.26], "on": ["pelvis", "spine_01", "spine_02", "spine_03", "spine_04", "spine_05"], "along": -.125}], pads=[["shin", [0, -.33, .087]], ["shin", [0, -.107, -.138]]])
 
-    # ---- prying hold: a deep squat with the kettlebell at the chest and the elbows inside the knees; at the bottom they push the knees apart, let go and push again
+    # ---- prying hold, as in TalktoFit: down in a deep squat with the kettlebell at the chest and the elbows inside the knees; the hips shift from side to side and back, the feet and the trunk stay
     n = "goblet_squat_prying_hold"
     def chest(y, z): return {f"{k}_{x}": ["spine_05", [m * .085, y - .93 * d, z + .37 * d]] for x, m in (("r", -1), ("l", 1)) for k, d in (("grip", 0), ("end", .2))}  # a hand on each side of the handle, the ball below
-    ELBOWS = {"elbow_r": ["forearm_r", [0, 0, 0]], "elbow_l": ["forearm_l", [0, 0, 0]]}; HANDS = {f"{a}_{x}>{b}_{x}": [0, 0, 0] for x in "rl" for a, b in (("hub", "grip"), ("bar", "end"))}
-    for k, tip, bow, leg, hips, knee, elbow, up, com in (("stand", 2, 0, (5, 5, 2, 9, 20), None, None, (.235, None), .05, .085), ("25", 8, 0, (34, 36, 14, 18, 24), .82, .20, (.235, None), .06, .085), ("50", 18, 2, (64, 64, 22, 24, 26), .70, .25, (.225, None), .08, .085), ("85", 30, 6, (96, 98, 32, 28, 26), .53, .29, (.205, None), .12, .08),
-                                                         ("low", 42, 12, (119, 132, 37, 32, 26), .318, .30, (.19, .467), .14, .105), ("out", 42, 12, (119, 133, 37, 36, 26), .305, .325, (.215, .46), .14, .115)):
-        key(f"{n}_{k}", {**stand(tip - bow, *leg, twist=-22), **L["back"](bow), "neck": {"flexion": -tip / 4}, **arm(30 + tip, 6, -18, 118, -52, -1, 30), "scapula": {"protraction": -4, "elevation": -4}}, feet(.165, 32, tip, com, knee=(knee, None) if knee else None, hips=hips), {"free": dict(ARMS), "spots": {**HUBS, **chest(up, .225), **ELBOWS}, "meet": HANDS, "points": side("elbow", *elbow, None)}, weigh=3, within={"root": 4, "shin": 22, "thigh": 30, "upper_arm": 40, "forearm": 30, "hand": 45})
-    run(n, [(0, "stand"), (.3, "stand"), (.7, "25", 1), (1.1, "50", 1), (1.65, "85", 1), (2.4, "low"), (2.7, "low"), (3.3, "out"), (3.7, "out"), (4.3, "low"), (4.9, "out"), (5.3, "out"), (5.9, "low"), (6.55, "85", 1), (7.0, "50", 1), (7.35, "25", 1), (7.8, "stand")], 3.5, ["kettle_horns"], ball="under")
+    HANDS = {f"{a}_{x}>{b}_{x}": [0, 0, 0] for x in "rl" for a, b in (("hub", "grip"), ("bar", "end"))}
+    for k, x in (("mid", 0), ("r1", -.018), ("right", -.036), ("l1", .018), ("left", .036)):
+        m = f"{n}_{k}"; key(m, {**stand(24, 102, 118, 36, 34, 26, twist=-22), "neck": {"flexion": -6}, **arm(52, 6, -18, 118, -52, -1, 30), "scapula": {"protraction": -4, "elevation": -4}}, feet(.20, 24, 24, None, hips=.435), {"free": {**ARMS, "root": ["flexion", "side_bend"]}, "spots": {**HUBS, **chest(.05, .245)}, "meet": HANDS}, weigh=3, within={"root": 4, "shin": 22, "thigh": 30, "upper_arm": 40, "forearm": 30, "hand": 45})
+        g = G[m]; g["even"] = x == 0; g["points"] = {**g["points"], "hipmid": [x, .435, None]}; g["bone"] = {**g["bone"], "spine_01>neck_01": [-.9 * x, cos(radians(24)), sin(radians(24))], "thigh_r>shin_r": [-.72, -.07, 1], "thigh_l>shin_l": [.72, -.07, 1]}; g["com"] = [x * .6, .10]
+    run(n, [(0, "mid"), (.1, "mid"), (.6, "r1", 1), (1.2, "right"), (1.5, "right"), (2.1, "r1", 1), (2.6, "mid", 1), (3.1, "l1", 1), (3.7, "left"), (4.0, "left"), (4.6, "l1", 1), (5.2, "mid")], 1.35, ["kettle_horns"], ball="under")
 
     # ---- squat to stand: fold and take hold of the toes, sink into a deep squat between the arms, lift the hips again, let go and stand up
     n = "bodyweight_squat_to_stand"; HOOK = {f"{f}_0{i}": {"flexion": v} for f in ("index", "middle", "ring", "little") for i, v in ((1, 10), (2, 30), (3, 20))}

@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with the dumbbells in front of the thighs, palms facing back. The elbows lead up and out to the sides until the dumbbells are at chest height, then lower.",
+  "movement": "Standing with the dumbbells in front of the thighs, palms facing back. The elbows lead up and out to the sides with the forearms hanging below them, until the dumbbells are at chest height, then lower.",
   "catalogs": {
     "free-exercise-db": [
       "Standing_Dumbbell_Upright_Row"
@@ -40,6 +40,9 @@
     },
     {
       "url": "https://barbend.com/upright-row-dumbbell"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/i_raise.py"
     }
   ],
   "disputed": [
@@ -48,13 +51,22 @@
     "The sources list the muscles without ranking them; main and helping roles here follow the source that says the shoulders and the trapezius do most of the work."
   ],
   "open": [
-    "No measured (EMG) study was opened for this exercise."
+    "No measured (EMG) study was opened for this exercise.",
+    "The elbows bend to 73 degrees at the top; in TalktoFit 58. Bent further, the dumbbells would go into the chest."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

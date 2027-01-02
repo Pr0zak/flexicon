@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with a dumbbell resting on each shoulder. The knees stay slightly bent, the hips push back and the trunk tips forward until it is nearly level, then the hips straighten.",
+  "movement": "Standing with one dumbbell held upright at the chest in both hands. The knees bend a little as the hips push back and the trunk tips forward with a straight back, then the hips straighten.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-good-morning"
@@ -51,22 +51,33 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4304869/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/d_hinge.py"
     }
   ],
   "disputed": [
-    "Dumbbells: one on each shoulder, or one held in both hands below the neck.",
+    "Dumbbells: one held in both hands below the neck, as here and in TalktoFit, or one on each shoulder.",
+    "Depth: the trunk stops about 25 degrees short of level, as in TalktoFit; the published pages go until it is nearly level.",
     "Knees: softly bent all the way, or bent only while lowering."
   ],
   "open": [
-    "The rear end of each dumbbell sits on top of the shoulder; the source has it behind the shoulder.",
-    "No opened source gives the palm direction; palms facing each other is an assumption.",
+    "A plate overlaps a finger by 7 mm.",
     "The measured (EMG) study used a barbell."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "equipment": [
     "bodyweight"
   ],
-  "movement": "Standing. The right foot takes a large step forward and both knees bend until the rear knee is near the floor, then the front leg pushes back to standing.",
+  "movement": "Standing. The right foot steps forward and both knees bend until the rear knee is near the floor, then the front leg pushes back to standing. The left foot then does the same.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "forward-lunge"
@@ -17,16 +17,16 @@
   ],
   "muscles": {
     "drives": [
-      "rectus_femoris_r",
-      "vastus_lateralis_r",
-      "vastus_medialis_r",
-      "vastus_intermedius_r",
-      "gluteus_maximus_r"
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
     ],
     "assists": [
-      "adductor_magnus_r",
-      "soleus_r",
-      "biceps_femoris_long_r"
+      "adductor_magnus",
+      "soleus",
+      "biceps_femoris_long"
     ],
     "holds": [
       "rectus_abdominis",
@@ -42,26 +42,37 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8136561/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
-    "Trunk: one source leans it slightly forward from the hips, another keeps it upright."
+    "Trunk: one source leans it slightly forward from the hips, another keeps it upright.",
+    "Step and knees: the figure follows TalktoFit, with a shorter step and both knees closer than a right angle. ACE and weighttraining.guide take a large step; the measured study steps about 79 cm, the figure about 64 cm."
   ],
   "open": [
-    "The balance check fails by 316 mm: just before the front foot lands, the weight is already ahead of the rear foot, as in any large step.",
-    "At the bottom the front knee is at 101 degrees and the rear knee at 84 degrees.",
-    "The rear knee stops 9 cm above the floor.",
-    "Only the right leg steps.",
+    "The balance check fails by 265 mm: at the bottom it finds the weight in front of the foot it counts, the rear one.",
+    "At the bottom the front knee is at 79 degrees and the rear knee at 68 degrees; the front thigh is 10 degrees short of level. The middle of the rear knee stays 12 cm above the floor.",
     "The feet start hip-width apart; one source starts with the feet together.",
-    "The opened pages do not say where the empty arms go; the figure lets them hang."
+    "The opened pages do not say where the empty arms go; the figure lets them hang.",
+    "Seen from the front, every knee stays within 3 cm of the line from hip to ankle. The hips go only 3 cm to the side during the step, so the weight is not over the standing foot while the other one is in the air; TalktoFit does the same."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Lying on the floor with the knees bent and the feet flat. The dumbbells go from where the upper arms rest on the floor to straight arms above the chest.",
+  "movement": "Lying on the floor with the knees bent, the feet flat and the head on the floor. The dumbbells go from where the upper arms rest on the floor to above the chest; at the top the elbows stay a little bent.",
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Floor_Press"
@@ -40,21 +40,34 @@
     },
     {
       "url": "https://barbend.com/floor-press/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/f_bench.py"
     }
   ],
   "disputed": [
+    "At the top the elbows stay a little bent in TalktoFit, as here; the published pages straighten the arms.",
     "One source bends the knees with the feet flat; the other allows straight or bent legs.",
     "One source calls the chest and the front of the shoulder the main muscles and the triceps secondary; the other names the chest and the triceps."
   ],
   "open": [
+    "The buttocks stay about 2 cm above the floor.",
     "The opened sources do not give the grip or the elbow angle; the figure uses the grip of the bench press, elbows about 45 degrees from the body.",
     "Only two sources could be opened, and one describes the barbell version and says the dumbbell steps are nearly the same."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

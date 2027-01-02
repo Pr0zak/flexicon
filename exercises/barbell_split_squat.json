@@ -5,7 +5,7 @@
   "equipment": [
     "barbell"
   ],
-  "movement": "The bar on the top of the back, the right foot ahead and the left behind on the ball of the foot. The feet stay in place while the hips go straight down until the rear knee is near the floor and rise again.",
+  "movement": "The bar on the top of the back, the right foot ahead and the left behind on the ball of the foot. The feet stay in place while the hips go straight down until the rear knee is near the floor and rise again until the knees are only a little bent.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "barbell-split-squat"
@@ -56,25 +56,37 @@
     },
     {
       "url": "https://www.mdpi.com/2411-5142/9/2/68"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
-    "How much the rear leg works: two guides say mostly the front leg, a measured study found high values in the rear thigh."
+    "How much the rear leg works: two guides say mostly the front leg, a measured study found high values in the rear thigh.",
+    "The knees at the bottom: the figure follows TalktoFit, with both knees closer than a right angle (82 and 73 degrees). BarBend has both at about 90."
   ],
   "open": [
-    "At the bottom the front knee is at 91 degrees and the rear knee at 76 degrees.",
-    "The rear knee stops about 7 cm above the floor.",
-    "The bar tilts up to 0.7 degrees during the movement.",
+    "At the bottom the front knee is at 82 degrees and the rear knee at 73 degrees; the front thigh is 12 degrees short of level. The middle of the rear knee stays 12 cm above the floor.",
+    "The bar tilts up to 0.5 degrees during the movement.",
     "Only the version with the right foot ahead is shown.",
     "No source says on which side the calves and hamstrings work; here they are given to the front leg.",
     "Two of the sources describe the exercise with dumbbells.",
-    "The wrists are bent back about 100 degrees to reach the bar."
+    "The wrists are bent back about 100 degrees to reach the bar.",
+    "The elbows are wider apart than in TalktoFit: about 34 against 25 percent of the body height."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

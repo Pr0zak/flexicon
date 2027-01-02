@@ -1,0 +1,65 @@
+{
+  "id": "alternate_biceps_curl",
+  "title": "Alternate dumbbell curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell in each hand, palms to the thighs. One elbow bends while the palm turns up, then the arm goes down and the palm turns back; the other arm follows.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Alternate_Bicep_Curl"
+    ]
+  },
+  "view": [
+    25,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sweat.com/exercises/alternating-dumbbell-curl"
+    },
+    {
+      "url": "https://barbend.com/alternating-biceps-curls/"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Alternate_Bicep_Curl.json"
+    }
+  ],
+  "disputed": [
+    "The turn of the palm is a step of its own in free-exercise-db and sweat.com; barbend.com only mentions it."
+  ],
+  "open": [
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

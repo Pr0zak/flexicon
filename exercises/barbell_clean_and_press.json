@@ -1,0 +1,93 @@
+{
+  "id": "barbell_clean_and_press",
+  "title": "Barbell clean and press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "The bar goes from the floor to the front of the shoulders, caught with the knees partly bent. The figure stands up, then presses the bar overhead with still, straight legs, brings it back to the shoulders and lowers it to the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-clean-and-press"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "trapezius_upper",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "latissimus_dorsi",
+      "rhomboids",
+      "pectoralis_major_clavicular",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "erector_spinae",
+      "deltoid_posterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/barbell-clean-and-press/"
+    },
+    {
+      "url": "https://store.torokhtiy.com/blogs/guides/clean-and-press-exercise"
+    },
+    {
+      "url": "https://sweat.com/exercises/barbell-clean-press"
+    },
+    {
+      "url": "https://www.setforset.com/blogs/news/strict-press"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23096062%20AND%20SRC:MED&resultType=core&format=json"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/n_power.py"
+    }
+  ],
+  "disputed": [
+    "The depth of the catch: knees partly bent in TalktoFit, as here, or a full squat in some sources.",
+    "The press: with straight knees in TalktoFit and here; sweat.com bends the knees to start it."
+  ],
+  "open": [
+    "The contact check fails: as the bar is pulled from the floor to the hips the toes slip 6.5 mm (limit 5).",
+    "The feet check fails: at the same moment the left foot rolls 4.2 degrees (limit 3).",
+    "The bar presses 7 mm into the shins while it is lowered to the floor, and the hands turn up to 11 degrees off its line.",
+    "At the start the trunk leans 64 degrees forward; TalktoFit shows 51.",
+    "As the bar turns over at the chest the elbows stay wider apart than in TalktoFit.",
+    "The sources also name the core without saying which muscles; they are not marked.",
+    "The measured (EMG) study compares shoulder presses, not the clean, and only its abstract was read."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 13,
+    "failed": [
+      "contact with floor and equipment",
+      "feet"
+    ]
+  },
+  "reviews": []
+}

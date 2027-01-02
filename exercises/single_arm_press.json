@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with the left hand on the hip. The right arm presses a dumbbell from beside the shoulder to overhead, palm forward, and lowers it again.",
+  "movement": "Standing with the left hand on the hip. The right arm presses a dumbbell from just above the shoulder, elbow pointing down, to overhead, palm forward, and lowers it again.",
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_One-Arm_Shoulder_Press"
@@ -51,6 +51,9 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4590897/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/h_press.py"
     }
   ],
   "disputed": [
@@ -64,9 +67,17 @@
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing. The right arm curls its dumbbell across the chest towards the left shoulder, the palm facing the body. The left arm hangs.",
+  "movement": "Standing with a dumbbell in each hand. One arm at a time curls its dumbbell across the chest towards the other shoulder, the palm facing the body, while the other arm hangs.",
   "catalogs": {
     "free-exercise-db": [
       "Cross_Body_Hammer_Curl"
@@ -20,15 +20,15 @@
   ],
   "muscles": {
     "drives": [
-      "brachioradialis_r",
-      "brachialis_r",
-      "biceps_brachii_long_r"
+      "brachioradialis",
+      "brachialis",
+      "biceps_brachii_long"
     ],
     "assists": [
-      "biceps_brachii_short_r"
+      "biceps_brachii_short"
     ],
     "holds": [
-      "flexor_digitorum_superficialis_r"
+      "flexor_digitorum_superficialis"
     ]
   },
   "sources": [
@@ -40,20 +40,30 @@
     },
     {
       "url": "https://www.myprotein.com/thezone/training/cross-body-hammer-curl-preparation-technique-recovery/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [
     "The sources name the brachioradialis or the biceps as the main muscle."
   ],
   "open": [
-    "Only the right arm curls; the sources alternate the arms.",
-    "At the top the hand is in front of the breastbone, not at the left shoulder."
+    "At the top the hand is in front of the chest, about 7 cm to the side of the middle, not at the other shoulder."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

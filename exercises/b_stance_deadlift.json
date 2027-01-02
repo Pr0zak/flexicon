@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with the left foot a little behind the right, on its ball, and a dumbbell in each hand. The hips push back and the trunk tips forward over the right leg, then the hips straighten.",
+  "movement": "Standing with the left foot a little behind the right, on its ball with the heel high, and a dumbbell in each hand. The hips push back, both knees bend a little and the trunk tips forward over the right leg, then the hips straighten.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "kickstand-dumbbell-romanian-deadlift"
@@ -41,8 +41,6 @@
       "trapezius_lower",
       "latissimus_dorsi",
       "deltoid_posterior",
-      "biceps_brachii_long",
-      "biceps_brachii_short",
       "flexor_digitorum_superficialis"
     ]
   },
@@ -58,6 +56,9 @@
     },
     {
       "url": "https://www.onepeloton.com/blog/single-leg-deadlift"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/d_hinge.py"
     }
   ],
   "disputed": [
@@ -65,13 +66,22 @@
   ],
   "open": [
     "Only the right leg is shown as the working leg.",
+    "At the lowest point the right knee is 5.3 cm inside the line from hip to ankle, seen from the front; in TalktoFit it is 2.8 cm outside.",
     "No measured (EMG) study of the B-stance deadlift was found."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

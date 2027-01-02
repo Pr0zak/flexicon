@@ -65,7 +65,7 @@ def add(L):
         P[b] = dict(P[a]); g = dict(G[a])
         if "like" in g: g["like"] = [f"{i}_low", g["like"][1]]
         G[b] = g
-    for n in names: take(f"sit_up_{n}", f"{i}_{n}")
+    for n in names: take(f"part_sit_up_{n}", f"{i}_{n}")
     n = f"{i}_part"; A, Z = (P[f"{i}_{k}"]["angles"] for k in ("q1", "q2")); u = .1  # between two poses of the sit-up
     P[n] = {**P[f"{i}_q2"], "angles": {j: {k: round(A[j].get(k, 0) + (v - A[j].get(k, 0)) * u, 2) for k, v in d.items()} for j, d in Z.items()}}
     a, b = G[f"{i}_q1"], G[f"{i}_q2"]; mix = lambda p, q: {k: [x if x is None else x + (y - x) * u for x, y in zip(p[k], q[k])] for k in q}

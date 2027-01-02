@@ -1,0 +1,70 @@
+{
+  "id": "dumbbell_seated_full_lateral_raise",
+  "title": "Seated full lateral raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting upright at the end of a flat bench, a dumbbell hanging on each side. Both arms rise out to the sides and go on until the dumbbells are over the head; on the way the palms turn forward. The arms come down the same way.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-seated-full-lateral-raise"
+    ]
+  },
+  "view": [
+    25,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_lateral",
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "trapezius_lower",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://catalystathletics.com/exercise/865/Overhead-Lateral-Raise/"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/arms-and-shoulders/lateral-raises/seated-lateral-raise/"
+    },
+    {
+      "url": "https://gravitus.com/guides/exercises/seated-lateral-raise/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4495440"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/i_raise.py"
+    }
+  ],
+  "disputed": [
+    "The two sources for the seated raise stop at shoulder height; the one that goes on to overhead stands."
+  ],
+  "open": [
+    "No opened page describes this exact exercise, sitting and up to overhead: the way of the arms comes from a page on the standing raise, the seat from two pages on the seated raise to shoulder height.",
+    "No source says whether the dumbbells meet at the top; here they stay apart.",
+    "The measured (EMG) study covers raising the arm overhead on hands and knees, not this exercise.",
+    "One source also names the upper back and the neck, without saying which muscles; they are not marked."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

@@ -48,26 +48,37 @@
     },
     {
       "url": "https://strongineering.com/exercises/deficit-dumbbell-romanian-deadlift"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/d_hinge.py"
     }
   ],
   "disputed": [
-    "Whether the dumbbells go down to about the height of the platform or past its edge.",
+    "How low the dumbbells go: in TalktoFit, as here, they stop below the knees, about 28 cm above the platform; the published pages go down to the platform or past its edge.",
     "Whether the knees keep the same bend or bend a little more on the way down."
   ],
   "open": [
-    "The dumbbells stop about 9 cm above the top of the platform; two sources lower them past its edge.",
-    "At the bottom the trunk is 8 degrees past level.",
-    "The knees bend from 10 degrees at the top to 41 degrees at the bottom; one source keeps the same bend throughout.",
+    "At the bottom the trunk leans 78 degrees forward, as in TalktoFit.",
+    "The knees bend from 8 degrees at the top to 34 degrees at the bottom; one source keeps the same bend throughout.",
+    "The published pages give no height for the platform. Here it is 5 cm; in TalktoFit 10 cm.",
+    "The published pages are all exercise libraries.",
     "Balance is checked only at the start.",
-    "No source gives the height of the platform. Here it is 5 cm.",
-    "All three sources are exercise libraries.",
-    "No measured (EMG) study of this exercise was found."
+    "No measured (EMG) study of this exercise was found.",
+    "At the bottom the handles are 19 cm ahead of the ankles, over the front of the feet."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

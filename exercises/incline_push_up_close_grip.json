@@ -1,0 +1,79 @@
+{
+  "id": "incline_push_up_close_grip",
+  "title": "Close-grip incline push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight",
+    "bench"
+  ],
+  "movement": "The hands are close together on a bench, about 20 cm apart, the feet on the floor. The straight body goes down until the chest is just over the bench, with the elbows beside the ribs, and back up until the arms are almost straight.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Incline_Push-Up_Close-Grip"
+    ],
+    "talktofit-3d-exercises": [
+      "close-grip-incline-push-up"
+    ]
+  },
+  "view": [
+    65,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "pectoralis_major_sternocostal"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "infraspinatus",
+      "pectoralis_minor"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://liftmanual.com/incline-close-grip-push-up/"
+    },
+    {
+      "url": "https://www.drfitology.com/exercises/triceps/incline-close-grip-push-up"
+    },
+    {
+      "url": "https://www.kovofitness.com/exercises/incline-close-grip-push-up"
+    },
+    {
+      "url": "https://exercise.com/exercises/incline-plyometric-close-grip-push-up"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792988/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4732391"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/g_push.py"
+    }
+  ],
+  "disputed": [
+    "The gap between the hands: thumbs touching, 15 to 30 cm, or up to shoulder width.",
+    "The chest touches the bench or stops just above it.",
+    "Lift Manual locks the arms straight at the top; the figure keeps them slightly bent, as TalktoFit and Dr Fitology do."
+  ],
+  "open": [
+    "The two measured (EMG) studies are of push-ups on the floor, not on a bench."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

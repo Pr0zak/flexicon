@@ -1,0 +1,66 @@
+{
+  "id": "front_raise_overhead",
+  "title": "Straight-arm front raise to overhead",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell in each hand in front of the thighs, palms towards them. The nearly straight arms rise to the front in one arc until they point up beside the head, and go down the same way.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head"
+    ]
+  },
+  "view": [
+    50,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "deltoid_lateral",
+      "serratus_anterior",
+      "trapezius_upper",
+      "trapezius_lower",
+      "coracobrachialis",
+      "biceps_brachii_short"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head.json"
+    },
+    {
+      "url": "https://doctoryessis.com/2013/01/01/dumbbell-front-arm-raise/"
+    }
+  ],
+  "disputed": [
+    "The grip: palms to the thighs at the start in free-exercise-db, as here; doctoryessis.com prefers the palms facing each other when the arms go overhead."
+  ],
+  "open": [
+    "The muscles that hold the trunk are not named in the sources.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

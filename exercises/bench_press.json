@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Lying on a flat bench. The dumbbells go from beside the chest to above it, elbows about 50 degrees from the body.",
+  "movement": "Lying on a flat bench, palms facing the feet. The dumbbells go from beside the chest, elbows below the level of the bench top, to above it.",
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Bench_Press"
@@ -45,31 +45,28 @@
     },
     {
       "url": "https://www.strengthlog.com/dumbbell-chest-press/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/f_bench.py"
     }
   ],
   "disputed": [
-    "Whether the front of the shoulder is a main or a helping muscle."
+    "Whether the front of the shoulder is a main or a helping muscle.",
+    "Whether the arms end straight or with a slight bend at the top; the figure keeps a bend of about 27 degrees."
   ],
   "open": [],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
   "reviews": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "by": "ai",
       "model": "Gemini",
       "round": 1,
-      "verdict": "minor"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
       "verdict": "ok"
     }
   ]

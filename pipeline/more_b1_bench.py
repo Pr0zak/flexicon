@@ -15,12 +15,13 @@ def add(L):
     arms("seated_shrug_low", [.31, -1, .0], [.28, -1, .10], [-1, 0, 0]); arms("seated_shrug_top", [.38, -1, .0], [.35, -1, .10], [-1, 0, 0])
     clip("seated_shrug", [(0, "seated_shrug_low"), (.3, "seated_shrug_low"), (1.2, "seated_shrug_top"), (1.9, "seated_shrug_top"), (3.0, "seated_shrug_low")], 1.55, BOTH, loop=True, setup="shrug_bench")
 
-    # ---- spider curl: chest on a bench at 45 degrees, the upper arms hang straight down and stay there
-    pose("spider_curl_low", "bar_grip", {**P["chest_low"]["angles"], "root": {"flexion": 45}, "upper_arm": {"flexion": 46, "abduction": 4}, "radius": {"supination": -15}, "scapula": {"protraction": 8}}, hold={"ball": fl})
-    pose("spider_curl_top", "spider_curl_low", {"upper_arm": {"flexion": 46, "abduction": 6, "rotation": 8}, "forearm": {"flexion": 120}})
-    arms("spider_curl_low", [.20, -1, .0], [.24, -1, .08], [0, 0, 1]); arms("spider_curl_top", [.20, -1, .02], [.34, .60, .80], [0, .80, -.60])
-    clip("spider_curl", [(0, "spider_curl_low"), (.3, "spider_curl_low"), (1.5, "spider_curl_top"), (1.8, "spider_curl_top"), (3.5, "spider_curl_low")], 1.65, BOTH, loop=True)
-    M["spider_curl"]["slopes"] = [{"tilt": 45, "size": [.26, .07, .80], "on": L["BACK"], "along": -.15}]
+    # ---- spider curl: chest on a bench at 45 degrees, the thighs on both sides of it, knees bent and the toes on the floor; the upper arms hang straight down and stay there
+    pose("spider_curl_low", "bar_grip", {**P["chest_low"]["angles"], "root": {"flexion": 45}, "thigh": {"flexion": 61.6, "abduction": 17.1, "rotation": 10.1}, "shin": {"flexion": 88.7, "rotation": -28}, "foot": {"dorsiflexion": 37, "inversion": 33}, "toes": {"extension": 43}, "upper_arm": {"flexion": 46, "abduction": 4}, "radius": {"supination": -15}, "scapula": {"protraction": 8}}, hold={"ball": fl})
+    for k, bend in (("half", 78), ("top", 128)): pose(f"spider_curl_{k}", "spider_curl_low", {"upper_arm": {"flexion": 50, "abduction": 5, "rotation": 4}, "forearm": {"flexion": bend}})
+    for k, ua, fa, palm in (("low", [.14, -1, .05], [.16, -1, .14], [-.28, 0, .96]), ("half", [.14, -1, .10], [.14, -.12, 1], [-.28, .96, .12]), ("top", [.14, -1, .14], [.10, .66, .75], [-.28, .72, -.63])):
+        arms(f"spider_curl_{k}", ua, fa, palm, palms=12, limits=1, margin=4, within={"hand": 20}, spots={"hub_r": ["hand_r", [-.0247, -.0639, .0456]], "hub_l": ["hand_l", [.0247, -.0639, .0456]], "bar_r": ["hand_r", [.1696, -.0179, .0580]], "bar_l": ["hand_l", [-.1696, -.0179, .0580]]}, meet={"bar_r>hub_r": [.2, 0, 0], "bar_l>hub_l": [-.2, 0, 0]})
+    clip("spider_curl", [(0, "spider_curl_low"), (.3, "spider_curl_low"), (.95, "spider_curl_half", 1), (1.6, "spider_curl_top"), (1.9, "spider_curl_top"), (2.8, "spider_curl_half", 1), (3.6, "spider_curl_low")], 1.75, BOTH, loop=True)
+    M["spider_curl"]["slopes"] = [{"tilt": 45, "size": [.26, .07, .62], "on": L["BACK"], "along": -.06}]
 
     # ---- split squat, the top of the left foot on a bench behind: the hips go straight down until the rear knee is near the floor
     F = .163; B = F - .78; TOPS = .42  # the front heel, the toes of the rear foot, the height of the bench
@@ -37,15 +38,15 @@ def add(L):
     path = [(.3, "top"), (.62, "q0", 1), (.9, "q1", 1), (1.3, "half", 1), (1.8, "q3", 1), (2.3, "low")]
     clip("bulgarian_split_squat", [(0, "bulgarian_split_squat_top")] + [(t, "bulgarian_split_squat_" + p, *w) for t, p, *w in path + [(round(4.9 - t, 2), p, *w) for t, p, *w in path[::-1]]], 2.45, BOTH, loop=True, setup="split_bench")
 
-    # ---- twist with one dumbbell: leaning back, knees bent, feet off the floor; the trunk turns and takes the dumbbell to either hip
+    # ---- twist with one dumbbell: leaning back, knees bent, feet off the floor; the trunk turns and takes the dumbbell, held out on long arms, past either knee
     PLACES["hip"] = {"joint": "pelvis", "at": [-.0873, -.0435, .0419]}; PIN = {"pin": True}  # as in the sitting poses: the hip joints stay where they are
     HIPS = {f"hip_{x}": ["pelvis", [m * .0873, -.0435, .0419]] for x, m in (("r", -1), ("l", 1))}
     SHARE = {"spine_01": 2.5, "spine_02": 3.5, "spine_03": 5.5, "spine_04": 16, "spine_05": 12.5}  # a full turn of the trunk to one side, over the vertebrae
-    for n, turn, hand, abd, rot in (("mid", 0, [.07, .55, .13], 12, -20), ("half_r", -.55, None, 0, -20), ("half_l", .55, None, 0, -20), ("r", -1, [-.33, .36, .07], 0, -20), ("l", 1, [.33, .36, .07], 0, -20)):
+    for n, turn, hand, abd, rot in (("mid", 0, [.07, .65, .23], 6, -20), ("half_r", -.55, None, 0, -20), ("half_l", .55, None, 0, -20), ("r", -1, [-.28, .52, .17], 0, -20), ("l", 1, [.28, .52, .17], 0, -20)):
         k = "dumbbell_russian_twist_" + n; m = (turn > 0) - (turn < 0)
         pose(k, None, {**FLAT, "root": {"flexion": -43}, **{j: {"flexion": 2, "rotation": v * turn} for j, v in SHARE.items()}, "neck_01": {"flexion": 6, "rotation": 6 * turn}, "neck_02": {"flexion": 6, "rotation": 8 * turn}, "head": {"flexion": 4, "rotation": 8 * turn},
-             "thigh": {"flexion": 91, "abduction": 1}, "shin": {"flexion": 78}, "foot": {"dorsiflexion": -4}, "upper_arm": {"flexion": 36, "abduction": abd, "rotation": rot}, "forearm": {"flexion": 70}, "radius": {"supination": -60}, "hand": {"flexion": -30}}, hold={"hip": PIN})
-        if hand is None: hand = [.19 * m, .54, .11]
+             "thigh": {"flexion": 91, "abduction": 1}, "shin": {"flexion": 78}, "foot": {"dorsiflexion": -4}, "upper_arm": {"flexion": 50, "abduction": abd, "rotation": rot}, "forearm": {"flexion": 36}, "radius": {"supination": -60}, "hand": {"flexion": -40}}, hold={"hip": PIN})
+        if hand is None: hand = [.16 * m, .63, .215]
         x = abs(hand[0]) if n == "mid" else .07; at = [0 if n == "mid" else hand[0], *hand[1:]]
         c, s = __import__("math").cos(turn * .9), __import__("math").sin(turn * .9)  # the hands turn with the chest
         G[k] = {"free": {**ARMS, "hand": ["flexion", "deviation"], "scapula": ["protraction"], "thigh": ["flexion", "abduction", "rotation"], "shin": ["flexion"]}, "spread": .03, "palms": 25, "bones": 40, "trunk": 1, "clear": 8, "limits": .5, "within": {"scapula": 16, "thigh": 15, "shin": 15}, "spots": HIPS,

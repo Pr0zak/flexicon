@@ -6,13 +6,10 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "The pullover with the elbows almost straight.",
+  "movement": "Upper back across a bench, the hips level with the shoulders and the elbows almost straight, a dumbbell held over the chest in both hands. The arms go down behind the head until they are about level with the trunk.",
   "catalogs": {
     "free-exercise-db": [
       "Straight-Arm_Dumbbell_Pullover"
-    ],
-    "talktofit-3d-exercises": [
-      "dumbbell-pullover"
     ]
   },
   "view": [
@@ -54,19 +51,32 @@
     },
     {
       "url": "https://en.wikipedia.org/wiki/Pullover_(exercise)"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/f_bench.py"
     }
   ],
   "disputed": [
-    "Most sources call the chest the main muscle; one calls the back (latissimus) the main muscle."
+    "Most sources call the chest the main muscle; one calls the back (latissimus) the main muscle.",
+    "Lying across the bench, as here, or along it with the whole back and the head supported and the elbows bending more, as in TalktoFit."
   ],
   "open": [
-    "The fingers do not wrap round the dumbbell, and one plate overlaps a hand by 3 mm."
+    "The fingers do not wrap round the dumbbell, and one plate overlaps a hand by 6 mm.",
+    "The head is not supported: it is past the edge of the bench."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing. From in front of the shoulders with the palms facing the body, both dumbbells go overhead while the palms turn to face forward, and turn back on the way down.",
+  "movement": "Standing. From in front of the shoulders with the palms facing the body, both dumbbells go overhead, the elbows staying a little bent, while the palms turn to face forward, and turn back on the way down.",
   "catalogs": {
     "free-exercise-db": [
       "Arnold_Dumbbell_Press"
@@ -50,18 +50,31 @@
     },
     {
       "url": "https://weighttraining.guide/exercises/arnold-press/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/h_press.py"
     }
   ],
   "disputed": [
     "Two sources allow or show the version on a bench; this figure stands.",
-    "One source straightens the arms fully at the top; another keeps a slight bend."
+    "One source straightens the arms fully at the top; another keeps a slight bend; the figure keeps a bend of about 28 degrees."
   ],
-  "open": [],
+  "open": [
+    "On the way the palms are up to 24 degrees off the intended direction."
+  ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

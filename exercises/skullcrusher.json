@@ -6,10 +6,13 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Lying on a flat bench with the arms straight above the shoulders, palms facing each other. The elbows bend until the dumbbells are beside the head while the upper arms stay still, and straighten again.",
+  "movement": "Lying on a flat bench with the head on it, the arms up and leaning a little towards the head, palms facing each other. The elbows bend until the dumbbells are beside the head while the upper arms stay still, and straighten again.",
   "catalogs": {
     "free-exercise-db": [
       "Lying_Dumbbell_Tricep_Extension"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-skullcrusher"
     ]
   },
   "view": [
@@ -32,21 +35,33 @@
     },
     {
       "url": "https://barbend.com/dumbbell-skull-crusher/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/f_bench.py"
     }
   ],
   "disputed": [
+    "The upper arms lean about 14 degrees towards the head in TalktoFit, as here; the published pages start with the arms straight above the shoulders.",
     "Where the dumbbells end: behind the head in one source, close to the forehead in the other."
   ],
   "open": [
+    "The dumbbells end beside the top of the head, elbows bent to 69 degrees.",
     "The opened sources do not give the palm direction; the figure holds the palms facing each other.",
-    "The dumbbells end beside the top of the head, elbows bent to 59 degrees.",
     "Only two sources could be opened."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

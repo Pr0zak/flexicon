@@ -5,7 +5,7 @@
   "equipment": [
     "bodyweight"
   ],
-  "movement": "The right foot is ahead, the left behind on the ball of the foot, the arms hang at the sides. The hips go straight down until the rear knee is just above the floor and stay there, still, for four seconds before they rise.",
+  "movement": "The right foot is ahead, the left behind on the ball of the foot, the hands on the hips. The hips go straight down until the rear knee is just above the floor and stay there, still, for four seconds before they rise.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "split-squat-isometric-hold"
@@ -55,23 +55,37 @@
     },
     {
       "url": "http://www.saptstrength.com/blog/2011/09/30/breaking-down-the-split-squat-iso-hold"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
     "The rear knee: hovering just above the floor, or touching it lightly first.",
-    "The hands: at the sides or at the chest.",
-    "Length of the hold: 5 to 15 seconds, or 20 to 45."
+    "Length of the hold: 5 to 15 seconds, or 20 to 45.",
+    "The hands: on the hips in the figure, as in TalktoFit. Movekit and GetFit have them at the sides or at the chest.",
+    "The front shin: in the figure it leans a little forward, as in TalktoFit. Sapt Strength keeps it vertical."
   ],
   "open": [
+    "At the bottom the front knee is at 82 degrees and the rear knee at 73 degrees; the front thigh is 12 degrees short of level. The middle of the rear knee stays 12 cm above the floor.",
+    "The figure also shows the way down and up; TalktoFit shows only the hold.",
     "The clip holds the low position for four seconds; the sources hold it for 5 to 45 seconds.",
     "Only the right leg is shown in front.",
     "No measured (EMG) study is cited for this exercise."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

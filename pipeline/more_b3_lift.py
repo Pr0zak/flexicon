@@ -79,7 +79,7 @@ def add(L):
     one = lambda t, x: [(t, n + "both"), *[(round(t + u, 2), f"{n}{k}_{x}", *w) for u, k, *w in ((.45, "set"), (.5, "free"), (.8, "lift", 1), (1.05, "pull", 1), (1.45, "top"), (1.75, "top"), (2.2, "pull", 1), (2.5, "lift", 1), (2.85, "free"), (2.9, "set"))]]
     clip("renegade_row", [*one(0, "r"), *one(3.3, "l"), (6.6, n + "both")], 1.6, BOTH, loop=True, nopin=True)
 
-    # ---- snatch with the right arm: from the floor between the feet in one pull to overhead, caught with bent knees, then up; down by way of the shoulder
+    # ---- snatch with the right arm: from between the shins in one pull close to the body, the elbow high, to overhead, caught with bent knees, then up; down by way of the shoulder
     n = "dumbbell_snatch_"; H, BH = .19, .239; LOOSE = {f"{f}_0{i}": {"flexion": v} for f in ("index", "middle", "ring", "little") for i, v in ((1, 12), (2, 18), (3, 10))}
     HANG = {"ua": [.34, -1, -.10], "fa": [.24, -1, .14]}
     def snatch(k, tip, th, sh, ft, arm, goal, ua=None, fa=None, palm=(-.28, 0, -1), hips=None, com=.075, lua=None, lfa=None, shoulder=0, line=None, side_bend=(), **more):
@@ -94,6 +94,7 @@ def add(L):
     bell = lambda x, y, z: {"handle_r": [x, y, z], "end_r": [None if x is None else x - .1, y, z]}
     LONG = {"upper_arm": {"flexion": 50, "abduction": -10}, "forearm": {"flexion": 4}, "radius": {"supination": -152}}
     LUA, LFA = [.75, -.75, -.20], [.40, -.75, .70]
+    n = "dumbbell_snatch_floor_"  # the earlier start, with the dumbbell on the floor: only the clean and press is made from it
     snatch("low", 49, 130, 104, 24, {**LONG, "upper_arm": {"flexion": 54, "abduction": -12}}, bell(-.01, .058, .12), hips=.44, com=.085, side_bend=(0, -3, -4, -4, -3), lua=LUA, lfa=LFA, elbow=6, reachout=23, line=[.62, -.05, 1], limits=.5, margin=3, deep=14)
     snatch("knee", 42, 82, 62, 16, LONG, bell(-.02, .36, .21), hips=.66, lua=LUA, lfa=LFA, elbow=6, reachout=8, line=[.50, -.75, 1], limits=1, margin=5)
     snatch("hip", 20, 34, 26, 8, {**LONG, "upper_arm": {"flexion": 26, "abduction": -4}}, bell(-.05, None, .29), hips=.84, ua=[.0, -1, .26], elbow=6, line=[.35, -2, 1], limits=1, margin=5)
@@ -107,6 +108,20 @@ def add(L):
     snatch("half", 1, 6, 5, 1, {"upper_arm": {"flexion": 84, "abduction": 22, "rotation": 40}, "forearm": {"flexion": 100}, "radius": {"supination": -150}}, {}, ua=[-.55, .0, .80], fa=[.0, 1, -.02], palm=(-.28, 0, 1))
     snatch("rack", 1, 6, 5, 1, {"upper_arm": {"flexion": 24, "abduction": 20, "rotation": 20}, "forearm": {"flexion": 138}, "radius": {"supination": -150}}, {}, ua=[-.36, -1, .30], fa=[-.06, 1, .16], palm=(-.28, .1, 1))
     snatch("swing", 3, 10, 9, 2, {"upper_arm": {"flexion": 14, "abduction": 8}, "forearm": {"flexion": 80}, "radius": {"supination": -155}}, {}, ua=[-.22, -1, .12], fa=[.06, -.12, 1], palm=(-.28, -1, -.12))
+    n = "dumbbell_snatch_"; LUA, LFA = [.42, -1, -.05], [.26, -1, .28]; H, BH = .174, .209
+    snatch("low", 53, 124, 98, 18, {**LONG, "upper_arm": {"flexion": 54, "abduction": -12}}, bell(-.03, .29, .25), hips=.55, com=.085, lua=LUA, lfa=LFA, elbow=6, reachout=6, line=[.37, -.23, 1], limits=1, margin=4)
+    snatch("knee", 42, 90, 68, 16, LONG, bell(-.04, .45, .27), hips=.68, lua=LUA, lfa=LFA, elbow=6, reachout=3, line=[.37, -.65, 1], limits=1, margin=5)
+    snatch("hip", 20, 34, 26, 8, {**LONG, "upper_arm": {"flexion": 26, "abduction": -4}}, bell(-.05, None, .29), hips=.84, ua=[.0, -1, .26], elbow=6, line=[.35, -2, 1], limits=1, margin=5)
+    HIGH = {"upper_arm": {"flexion": 84, "abduction": 22, "rotation": 40}, "forearm": {"flexion": 100}, "radius": {"supination": -150}}
+    snatch("pull", 1, 5, 4, 0, {"upper_arm": {"flexion": 30, "abduction": 75, "rotation": -30}, "forearm": {"flexion": 100}, "radius": {"supination": -150}}, {}, ua=[-.9, .02, .36], fa=[.34, -1, .24], shoulder=14)
+    snatch("whip", 1, 10, 10, 3, {"upper_arm": {"flexion": 30, "abduction": 100, "rotation": -5}, "forearm": {"flexion": 110}, "radius": {"supination": -150}}, {}, ua=[-.85, .45, .30], fa=[.78, .10, .50], palm=(-.20, -1, .15), shoulder=10)
+    snatch("turn", 3, 22, 26, 9, HIGH, {}, ua=[-.68, .72, .26], fa=[.30, 1, -.04], palm=(-.28, 0, 1), hips=.84, line=[.35, -2, 1])
+    AIR = {"upper_arm": {"flexion": 168, "abduction": 8, "rotation": 30}, "forearm": {"flexion": 5}, "radius": {"supination": -150}}
+    snatch("catch", 9, 50, 54, 17, AIR, {}, ua=[-.14, 1, .03], fa=[.0, 1, .0], palm=(-.28, 0, 1), hips=.765, shoulder=8, elbow=6, line=[.76, -1.25, 1])
+    snatch("top", 1, 5, 4, 1, AIR, {}, ua=[-.12, 1, .03], fa=[.0, 1, .0], palm=(-.28, 0, 1), shoulder=8, elbow=6)
+    snatch("half", 1, 6, 5, 1, {"upper_arm": {"flexion": 84, "abduction": 22, "rotation": 40}, "forearm": {"flexion": 100}, "radius": {"supination": -150}}, {}, ua=[-.74, .36, .42], fa=[.30, 1, -.18], palm=(-.28, 0, 1))
+    snatch("rack", 1, 6, 5, 1, {"upper_arm": {"flexion": 24, "abduction": 20, "rotation": 20}, "forearm": {"flexion": 138}, "radius": {"supination": -150}}, {}, ua=[-.36, -1, .30], fa=[-.06, 1, .16], palm=(-.28, .1, 1))
+    snatch("swing", 3, 10, 9, 2, {"upper_arm": {"flexion": 14, "abduction": 8}, "forearm": {"flexion": 80}, "radius": {"supination": -155}}, {}, ua=[-.48, -1, .05], fa=[.42, -.35, .80], palm=(-.28, -1, -.25))
     clip("dumbbell_snatch", [(t, n + k, *w) for t, k, *w in ((0, "low"), (.4, "low"), (.8, "knee", 1), (1.1, "hip", 1), (1.35, "pull", 1), (1.55, "whip", 1), (1.72, "turn", 1), (2.0, "catch"), (2.1, "catch"), (2.6, "top"), (3.3, "top"), (3.75, "half", 1), (4.15, "rack", 1), (4.6, "swing", 1), (4.95, "hip", 1), (5.35, "knee", 1), (5.9, "low"))], 2.9, ["r"], loop=True)
 
     # ---- windmill: the dumbbell stays above the right shoulder, the hips go back to the right, the trunk tips to the left and the left hand slides down the left leg
@@ -128,8 +143,8 @@ def add(L):
     # ---- bench dip: hands on the front edge of the bench behind, legs out in front on the heels; the elbows bend straight back
     CURLED = {f"{f}_0{i}": {"flexion": v} for f in ("index", "middle", "ring", "little") for i, v in ((1, 38), (2, 34), (3, 20))}
     n = "bench_dip_"; E = -.345; T2 = .43; SETUPS["b3l_dip"] = across(E - .15, T2, .30)
-    for k, root, ua, el, th, sh, y, z, pro in (("top", -8, -4, 4, 60, 4, .47, .225, -2), ("q1", -4, -30, 32, 66, 10, .405, .20, -4), ("half", 0, -48, 56, 70, 14, .34, .18, -6), ("q3", 5, -66, 76, 75, 18, .275, .16, -8), ("low", 10, -82, 92, 82, 22, .215, .145, -9)):
-        pose(n + k, None, {**CURLED, "root": {"flexion": root}, "neck": {"flexion": -root / 2}, "thigh": {"flexion": th, "abduction": 1, "rotation": 4}, "shin": {"flexion": sh}, "foot": {"dorsiflexion": 4}, "scapula": {"protraction": pro}, "upper_arm": {"flexion": ua, "abduction": 8, "rotation": -20}, "forearm": {"flexion": el}, "radius": {"supination": -140}, "hand": {"flexion": -85}}, setup="b3l_dip", hold={"flat_palm": {"prop": "pad"}, **{f"b3l_edge_{x}": {"prop": "pad", "face": "front"} for x in "rl"}, "heel": fl}, reach=[])
+    for k, root, ua, el, th, sh, y, z, pro in (("top", -5, -40, 56, 66, 26, .425, .20, -3), ("q1", -3, -44, 58, 72, 32, .39, .20, -4), ("half", 0, -56, 72, 80, 42, .33, .205, -6), ("q3", 2, -68, 88, 90, 52, .27, .205, -8), ("low", 5, -84, 108, 99, 62, .195, .205, -9)):
+        pose(n + k, None, {**CURLED, "root": {"flexion": root}, "neck": {"flexion": -root / 2}, "thigh": {"flexion": th, "abduction": 1, "rotation": 4}, "shin": {"flexion": sh}, "foot": {"dorsiflexion": -38}, "scapula": {"protraction": pro}, "upper_arm": {"flexion": ua, "abduction": 8, "rotation": -20}, "forearm": {"flexion": el}, "radius": {"supination": -140}, "hand": {"flexion": -85}}, setup="b3l_dip", hold={"flat_palm": {"prop": "pad"}, **{f"b3l_edge_{x}": {"prop": "pad", "face": "front"} for x in "rl"}, "heel": fl}, reach=[])
         G[n + k] = {"free": {**ARMS, "scapula": ["protraction", "elevation"], "thigh": ["flexion", "abduction"], "shin": ["flexion"], "foot": ["dorsiflexion"], "root": ["flexion"]}, "within": {"scapula": 5, "root": 6, "shin": 25, "foot": 12}, "spread": .03, "palms": 30, "bones": 30, "even": True, "limits": .5, "spots": {**HIPMID, **EDGE},
-                    "points": {**side("flat_palm", .20, T2 + .002, None), **side("edge", None, None, E), **side("heel", .09, 0, E + .965), "hipmid": [0, y, E + z]}, "faces": {"palm_face": DOWN, "palm_face_l": DOWN}, "bone": {**two("hand", "middle_01", .05, -.05, 1)}}
+                    "points": {**side("flat_palm", .20, T2 + .002, None), **side("edge", None, None, E), **side("heel", .09, 0, E + .93), "hipmid": [0, y, E + z]}, "faces": {"palm_face": DOWN, "palm_face_l": DOWN}, "bone": {**two("hand", "middle_01", .05, -.05, 1)}}
     clip("bench_dip", [(t, n + k, *w) for t, k, *w in ((0, "top"), (.3, "top"), (.75, "q1", 1), (1.1, "half", 1), (1.45, "q3", 1), (1.9, "low"), (2.15, "low"), (2.6, "q3", 1), (2.9, "half", 1), (3.2, "q1", 1), (3.7, "top"))], 2.0, loop=True, setup="b3l_dip")

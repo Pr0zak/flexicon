@@ -1,0 +1,71 @@
+{
+  "id": "dumbbell_incline_front_raise",
+  "title": "Incline front raise, face down",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Kneeling face down with the chest on a sloped bench, a dumbbell in each hand, palms facing each other. The nearly straight arms rise from hanging down to level in front of the head, then go back down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-incline-front-raise"
+    ]
+  },
+  "view": [
+    65,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "pectoralis_major_clavicular",
+      "serratus_anterior",
+      "trapezius_lower",
+      "trapezius_middle"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/prone-incline-dumbbell-front-raise"
+    },
+    {
+      "url": "https://liftmanual.com/dumbbell-incline-front-raise/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/i_raise.py"
+    }
+  ],
+  "disputed": [
+    "The position: free-exercise-db, jefit.com, generationiron.com and fitnessvolt.com use this name for a raise lying back on the bench, face up.",
+    "The grip: palms facing each other in TalktoFit, as here; palms down on weighttraining.guide, palms back on liftmanual.com.",
+    "The top: shoulder height on liftmanual.com, head height on weighttraining.guide."
+  ],
+  "open": [
+    "The balance check fails by 224 mm because it does not count the sloped pad as support.",
+    "The heels are less raised than in TalktoFit (23 against 44 degrees).",
+    "The pad presses 9 mm into the upper arms.",
+    "The published pages do not say how the legs are placed; the bent knees follow TalktoFit, the low seat under them is an addition.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

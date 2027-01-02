@@ -1,4 +1,5 @@
 """Lunges: forward, reverse, goblet reverse, goblet split squat and sideways with dumbbells."""
+from math import cos, radians, sin
 
 def add(L):
     P, G = (L[k] for k in ("P", "G"))
@@ -73,8 +74,8 @@ def add(L):
     key(n + "low", "cup", ON3, leg(94, 94, 2), leg(-4, 92, 22, 65), 4, {**apart, **TRACK, "knee_l": [.085, .09, None]}, TIP, [0, None], [0, None, -.375], lean=.05)
     clip("goblet_split_squat", [(0, n + "top"), (.3, n + "go"), (.8, n + "q1", 1), (1.2, n + "half", 1), (1.6, n + "q3", 1), (2.1, n + "low"), (2.4, n + "low"), (2.9, n + "q3", 1), (3.3, n + "half", 1), (3.7, n + "q1", 1), (4.2, n + "go")], 2.25, ["both"], loop=True, nopin=True)
 
-    # ---- sideways: the right foot steps out, the hips go back over it, the left leg stays straight and both feet flat and forward
-    n = "dumbbell_lateral_lunge_"; ON = {"heel_l": PIN, "ball_l": PIN, "over_foot_l": PIN}; ON4 = {"heel_l": PIN, "ball_l": PIN, "ball_r": PIN}; X = .70
+    # ---- sideways with the left leg straight and two dumbbells: no exercise of its own, the suspension trainer version in more_b21_sus.py starts from these poses
+    n = "straight_side_lunge_"; ON = {"heel_l": PIN, "ball_l": PIN, "over_foot_l": PIN}; ON4 = {"heel_l": PIN, "ball_l": PIN, "ball_r": PIN}; X = .70
     lay = at("l", (W, .002, 0), (B, 0, .137)); out = {**lay, **at("r", (X, .002, 0), (X + .04, 0, .137))}
     wide = lambda r, l, z: {"upper_arm_r>forearm_r": [-r, -1, z], "forearm_r>hand_r": [-r, -1, z + .08], "upper_arm_l>forearm_l": [l, -1, z], "forearm_l>hand_l": [l, -1, z + .08]}
     key(n + "stand", "bells", FEET, S0, S0, 1, {**lay, **at("r", (W, .002, 0), (B, 0, .137))}, SOLES, [0, .07], straight="rl"); again(n + "go", n + "stand", ON)
@@ -87,4 +88,20 @@ def add(L):
     for m, a, b, c, ab, root, hips, lean in (("q1", 52, 44, 20, 28, 18, [-.38, None, -.08], .32), ("half", 72, 64, 30, 33, 27, [-.44, None, -.15], .5)):
         key(n + m, "bells", ON4, leg(a, b, 14, ab=20), leg(c, 5, 6, ab=ab), root, {**out, "knee_r": [-X + (.13 if m == "q1" else .09), None, None]}, SOLES, [None, .07], hips, straight="l", lean=lean, bone=wide(.32, .19, .05), within={"shin_l": 4}, **SAFE)
     key(n + "low", "bells", ON4, leg(94, 84, 16, ab=18), leg(40, 5, 6, ab=38), 36, {**out, "knee_r": [-X + .07, None, None]}, SOLES, [None, .07], [-.473, None, -.235], straight="l", lean=.95, bone=wide(.32, -.10, .12), within={"shin_l": 4}, **SAFE)
-    there_and_back("dumbbell_lateral_lunge", [(0, "stand"), (.3, "go"), (.8, "shift"), (.97, "off", 1), (1.15, "lift"), (1.48, "reach", 1), (1.73, "near", 1), (1.87, "land"), (2.17, "q1", 1), (2.47, "half", 1), (2.87, "low")], 3.12, BOTH)
+
+    # ---- sideways: the left leg bends while the right foot steps out, then the hips go back and down between the feet, both feet flat; one upright dumbbell at the chest
+    n = "dumbbell_lateral_lunge_"; ON = {"heel_l": PIN, "ball_l": PIN, "over_foot_l": PIN}; ON4 = {"heel_l": PIN, "ball_l": PIN, "ball_r": PIN}; X = .62
+    lay = at("l", (W, .002, 0), (B, 0, .137)); out = {**lay, **at("r", (X, .002, 0), (X + .033, 0, .133))}
+    CHESTED = {"bone": two("upper_arm", "forearm", .38, -1, .16), "spots": {"hipmid": ["pelvis", [0, 0, 0]], "chest_r": ["spine_05", [-.085, -.02, .285]], "chest_l": ["spine_05", [.085, -.02, .285]]}}  # the hands a little lower than in the other lunges, so that the elbows hang beside the ribs
+    def sway(m, hold, right, left, root, points, flat, com, hips=None, bone={}, **more): key(n + m, "cup", hold, right, left, root, points, flat, com, hips, lean=sin(radians(root)) / cos(radians(root)), **{**CHESTED, "bone": {**CHESTED["bone"], **bone}}, **more)
+    sway("stand", FEET, S0, S0, 1, {**lay, **at("r", (W, .002, 0), (B, 0, .137))}, SOLES, [0, .07], straight="rl"); again(n + "go", n + "stand", ON)
+    sway("shift", ON, S0, S0, 1, {**lay, **at("r", (W, .002, 0), (B, 0, .137))}, SOLES, [.09, .07], straight="rl")
+    sway("off", ON, leg(14, 24, 2, ab=-4), leg(8, 12, 4), 2, {**lay, **at("r", (W, .03, 0), (B, .025, .137))}, SOLES, [.09, .07])
+    sway("lift", ON, leg(28, 46, 2, ab=8), leg(18, 26, 8), 4, {**lay, **at("r", (.10, .10, -.01), (.115, .09, .127))}, SOLES, [.09, .07])
+    sway("reach", ON, leg(36, 40, 2, ab=26), leg(34, 48, 14, ab=6), 8, {**lay, **at("r", (.38, .09, 0), (.40, .085, None))}, ("sole_l",), [.075, .07], [.03, None, None])
+    sway("near", ON, leg(40, 32, 8, ab=34), leg(52, 62, 18, ab=10), 17, {**lay, **at("r", (X - .01, .045, 0), (X + .02, None, None))}, SOLES, [.03, .07], [-.03, .735, None], limits=1, margin=7)
+    for m, h in (("land", ON4), ("push", ON)): sway(m, h, leg(42, 34, 8, ab=34), leg(56, 64, 18, ab=14), 18, out, SOLES, [-.03, .07], [-.065, .735, None], weigh=2, **SAFE)
+    for m, a, b, c, d, ab, root, hips in (("q1", 60, 56, 64, 70, 20, 21, [-.16, .71, None]), ("half", 76, 74, 72, 73, 27, 26, [-.26, .655, None]), ("q3", 90, 90, 80, 74, 33, 31, [-.35, .605, None])):
+        sway(m, ON4, leg(a, b, 16, ab=22), leg(c, d, 18, ab=ab), root, out, SOLES, [None, .07], hips, weigh=2, **SAFE)
+    sway("low", ON4, leg(104, 104, 20, ab=16), leg(86, 74, 16, ab=38), 35, out, SOLES, [None, .07], [-.38, .57, None], weigh=1.5, **SAFE)
+    there_and_back("dumbbell_lateral_lunge", [(0, "stand"), (.3, "go"), (.8, "shift"), (.97, "off", 1), (1.2, "lift", 1), (1.6, "reach", 1), (1.9, "near", 1), (2.05, "land"), (2.35, "q1", 1), (2.6, "half", 1), (2.85, "q3", 1), (3.2, "low")], 3.45, ["both"])

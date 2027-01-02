@@ -10,7 +10,11 @@
     "bodyweight"
   ],
   "movement": "On hands and knees. The back rounds with the chin in, then sinks with the head lifted.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "cat-camel"
+    ]
+  },
   "view": [
     -62,
     8

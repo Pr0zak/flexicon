@@ -112,7 +112,7 @@ def add(L):
         key(f"{n}_{k}", {"root": {"flexion": root}, **curl(bow, turn), **NOD(nod, look), "thigh": {"flexion": 5, "abduction": 8, "rotation": 5}, "shin": {"flexion": 84}, "foot": {"dorsiflexion": 5}, "upper_arm": {"flexion": 91, "abduction": 50, "rotation": -30}, "forearm": {"flexion": 130}, "radius": {"supination": -60}, "hand": {"flexion": -12}},
             {"b17ket_hips": PIN, "b17ket_loin": PIN}, free=dict(ARMS), spread=.05, bones=20, within={"hand": 20, "upper_arm": 50, "radius": 70}, spots=EARS, meet={"fingertip_r>ear_r": [0, 0, 0], "fingertip_l>ear_l": [0, 0, 0]}, bone={"upper_arm_r>forearm_r": way(-1), "upper_arm_l>forearm_l": way(1)})
         for q in ("limits", "margin"): G[f"{n}_{k}"].pop(q)
-    run(n, [(0, "low"), (.3, "low"), (.7, "q1", 1), (1.1, "half", 1), (1.65, "top"), (2.3, "top"), (2.85, "half", 1), (3.3, "q1", 1), (3.9, "low")], 1.95, nopin=False, **deepcopy({k: v for k, v in M["decline_crunch"].items() if k in ("lowest", "slopes", "pads")}))
+    run(n, [(0, "low"), (.3, "low"), (.7, "q1", 1), (1.1, "half", 1), (1.65, "top"), (2.3, "top"), (2.85, "half", 1), (3.3, "q1", 1), (3.9, "low")], 1.95, nopin=False, lowest=.30, slopes=[{"tilt": TILT, "size": [.28, .07, 1.26], "on": ["pelvis", "spine_01", "spine_02", "spine_03", "spine_04", "spine_05"], "along": -.125}], pads=[["shin", [0, -.33, .087]], ["shin", [0, -.107, -.138]]])
 
     # ======== face down
     TIPTOP = {"belly": ["pelvis", [0, .12, .172]], **{f"toetop_{x}": [f"toes_{x}", [0, .008, .028]] for x in "rl"}}; PRONE = {"shin": {"flexion": 2}, "foot": {"dorsiflexion": -58}, "toes": {"extension": -28}}

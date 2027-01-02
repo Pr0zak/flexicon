@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing on a step on the ball of the right foot, the left foot behind the right ankle, a dumbbell in the right hand and the left hand on a post. The right heel rises from below the edge of the step to as high as it goes.",
+  "movement": "Standing on a step on the ball of the right foot, the left knee bent so that the left foot is off the step behind, a dumbbell in the right hand and the left hand on a post. The right heel rises from below the edge of the step to as high as it goes.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-single-leg-calf-raise"
@@ -44,12 +44,16 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3445221/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/e_glutes.py"
     }
   ],
   "disputed": [
     "Step or flat floor: two sources use a step or platform, one allows both.",
     "One source uses one dumbbell and a support for the free hand; the others hold two dumbbells.",
-    "One source names the tibialis posterior as the main muscle; the others name the calf."
+    "One source names the tibialis posterior as the main muscle; the others name the calf.",
+    "The free leg: here its knee is bent by about 65 degrees, as in TalktoFit."
   ],
   "open": [
     "One source asks for a slightly bent knee; here it is nearly straight.",
@@ -57,9 +61,17 @@
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

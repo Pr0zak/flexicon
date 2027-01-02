@@ -1,0 +1,61 @@
+{
+  "id": "lying_supine_curl",
+  "title": "Lying dumbbell curl on a flat bench",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying face up on a flat bench, the arms beside it and lower than the bench, palms facing each other. The elbows bend and the palms turn up on the way, while the upper arms stay where they are.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Lying_Supine_Dumbbell_Curl"
+    ]
+  },
+  "view": [
+    -60,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Supine_Dumbbell_Curl.json"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/272/dumbbell-bicep-curl-supine"
+    }
+  ],
+  "disputed": [
+    "jefit.com first raises the arms level with the chest and curls from there; free-exercise-db keeps them low, as the figure does."
+  ],
+  "open": [
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

@@ -229,7 +229,7 @@ def add(L):
     out_back(n, [(0, "stand"), (.3, "go"), (.8, "shift"), (1.05, "peel", 1), (1.35, "pass", 1), (1.65, "reach", 1), (1.92, "near", 1), (2.07, "land"), (2.32, "q1", 1), (2.57, "half", 1), (2.82, "q3", 1), (3.12, "low")], 3.37, A, S)
 
     # ---- lateral lunge: the straps carry a part of the weight, so the hips go further back and the trunk stays more upright than without them
-    n = "suspension_assisted_lateral_lunge"; A = [-.28, HIGH, 1.30]; S = frame(n, -.28, 1.30, (0, 1)); O_ = (.088, 0, .024); old = "dumbbell_lateral_lunge"; rope = 1.34; T = lambda d: sin(radians(d)) / cos(radians(d))
+    n = "suspension_assisted_lateral_lunge"; A = [-.28, HIGH, 1.30]; S = frame(n, -.28, 1.30, (0, 1)); O_ = (.088, 0, .024); old = "straight_side_lunge"; rope = 1.34; T = lambda d: sin(radians(d)) / cos(radians(d))
     X = .66; HIP = {"stand": (-.087, .882, .054), "shift": (.018, .875, .055), "off": (.0145, .876, .040), "lift": (.014, .877, .025), "reach": (-.0365, .881, .033), "near": (-.356, .828, -.0265), "land": (-.368, .820, -.0295)}  # the middle between the hips, from the ankle of the left foot
     for k, D, tip, hips in (("stand", 36, 1, None), ("shift", 36, 1, None), ("off", 36, 1, None), ("lift", 36, 2, None), ("reach", 36, 4, None), ("near", 30, 6, None), ("land", 30, 8, None), ("q1", 24, 13, (-.37, .775, -.10)), ("half", 14, 19, (-.42, .715, -.205)), ("q3", 8, 22, (-.444, .678, -.265)), ("low", None, 25, (-.455, .655, -.31))):
         m = f"{n}_{k}"; hips = hips or add3(HIP[k], O_); borrow(m, f"{old}_{dict(q3='low').get(k, k)}", tip, T(tip), {"hipmid": list(hips)}, soles=250); G[m].pop("com", None); g = G[m]["points"]; G[m]["spots"]["hipmid"] = HIPS["hipmid"]; P[m]["angles"]["shin_l"] = {"flexion": 3}; G[m]["within"]["shin_l"] = 4

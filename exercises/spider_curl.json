@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Chest and stomach on a bench sloped at 45 degrees, the arms hanging straight down, palms forward. Both elbows bend and bring the dumbbells up to the shoulders while the upper arms stay still.",
+  "movement": "Chest and stomach on a bench sloped at 45 degrees, the knees bent on either side of it and the toes on the floor. The arms hang straight down, palms forward. Both elbows bend and bring the dumbbells up to the shoulders while the upper arms stay still.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "spider-curl"
@@ -36,22 +36,34 @@
     },
     {
       "url": "https://www.puregym.com/exercises/arms-and-shoulders/bicep-curl/spider-curls/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [],
   "open": [
-    "The balance check fails by 524 mm because it does not count the bench as support.",
+    "The balance check fails by 329 mm because it does not count the bench as support.",
     "No measured (EMG) study was found for this exercise.",
-    "The sources do not describe the feet; the figure stands on its toes.",
-    "At the top the palms are 16° off, and the forearms flare out a little to clear the bench."
+    "The pages do not describe the feet; the figure has bent knees and stands on its toes.",
+    "At the top the palms are 13° off.",
+    "The edge of the sloped pad presses 11 mm into the right thigh."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

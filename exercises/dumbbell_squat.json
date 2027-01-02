@@ -51,6 +51,9 @@
     },
     {
       "url": "https://barbend.com/dumbbell-squat/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/a_squat.py"
     }
   ],
   "disputed": [
@@ -59,14 +62,21 @@
   ],
   "open": [
     "The squat stops with the thighs about level, the least depth the sources give.",
-    "The plates overlap the thighs by up to 6 mm on the way down and up.",
     "No measured (EMG) study was opened for this exercise."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

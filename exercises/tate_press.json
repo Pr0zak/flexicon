@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Lying on a flat bench with the arms straight above the chest and the palms facing the feet. The elbows bend, pointing out to the sides, until the inner ends of the dumbbells are just above the chest, and straighten again.",
+  "movement": "Lying on a flat bench with the arms up above the chest, elbows slightly bent, and the palms facing the feet. The elbows bend to about 70 degrees, pointing out to the sides, until the inner ends of the dumbbells are above the chest, and straighten again.",
   "catalogs": {
     "free-exercise-db": [
       "Tate_Press"
@@ -44,6 +44,9 @@
     },
     {
       "url": "https://barbend.com/tate-press/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/f_bench.py"
     }
   ],
   "disputed": [
@@ -51,15 +54,23 @@
     "One page says not to straighten the elbows fully at the top."
   ],
   "open": [
-    "The elbows bend only to about 97 degrees, where the dumbbells end about 3.5 cm above the chest.",
-    "The upper arms do not stay quite still: they open outwards by about 30 degrees on the way down, which the sources do not describe.",
+    "The upper arms do not stay still: they open outwards by about 55 degrees on the way down, which the pages do not describe.",
+    "At the bottom the palms are 27° off.",
     "No measured (EMG) study was opened for this exercise."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

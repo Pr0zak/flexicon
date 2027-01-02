@@ -1,0 +1,60 @@
+{
+  "id": "pronated_triceps_extension",
+  "title": "Lying triceps extension, palms to the feet",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with a dumbbell in each hand, arms up, palms turned to the feet. Only the elbows bend until the dumbbells are just behind the top of the head, then straighten.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Tricep_Extension_-Pronated_Grip"
+    ]
+  },
+  "view": [
+    -55,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "anconeus"
+    ],
+    "holds": []
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Tricep_Extension_-Pronated_Grip.json"
+    },
+    {
+      "url": "https://www.kovofitness.com/exercises/dumbbell-pronate-grip-triceps-extension"
+    }
+  ],
+  "disputed": [
+    "One page lowers the dumbbells to the ears, the other towards the forehead."
+  ],
+  "open": [
+    "No measured (EMG) study of this exercise was found.",
+    "The elbows bend to about 60 degrees; the dumbbells stop just behind the top of the head, not at the ears or the forehead."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
+}

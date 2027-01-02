@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with one upright dumbbell held at the chest. The hips and knees bend into a deep squat and straighten again.",
+  "movement": "Standing with one upright dumbbell held at the chest, the feet a little wider than the hips and turned out. The hips and knees bend until the thighs are just above level, with a straight back, and straighten again.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-goblet-squat"
@@ -40,19 +40,31 @@
     },
     {
       "url": "https://www.strengthlog.com/goblet-squat/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/a_squat.py"
     }
   ],
   "disputed": [
-    "Whether the inner thighs are main or helping muscles."
+    "Whether the inner thighs are main or helping muscles.",
+    "Depth: the figure follows TalktoFit, where the thighs stop a little above level. NASM says about level, or deeper; StrengthLog says as deep as possible."
   ],
   "open": [
-    "The fingers do not wrap round the dumbbell."
+    "At the bottom the knees are at 62 degrees, the thighs 6 degrees above level, and the trunk leans 23 degrees forward."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

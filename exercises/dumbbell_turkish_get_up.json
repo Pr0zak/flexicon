@@ -93,16 +93,27 @@
     "The balance check fails by up to 49 cm, because it counts only the right foot where the left hand, the left knee or the left toes also carry weight.",
     "The left foot turns up to 11 degrees as it is set down beside the right foot.",
     "The supporting left arm is bent up to 24 degrees while it carries the body.",
-    "Only the right side is shown."
+    "Only the right side is shown.",
+    "The contact check fails on the simplified body: lying down, it sinks 9.6 mm into the floor (limit 8).",
+    "While the left hand carries the body, the trunk drops further to the side than in TalktoFit (pelvis up to 103 degrees from upright, there 87), and the left elbow bends only to 107 degrees on the way up (there 84), so the support on the forearm is barely shown."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 13,
     "failed": [
+      "contact with floor and equipment",
       "feet",
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
 }

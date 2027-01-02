@@ -1,0 +1,64 @@
+{
+  "id": "standing_dumbbell_twist",
+  "title": "Standing dumbbell twist",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with soft knees, one dumbbell held upright close in front of the chest, both hands round its upper end. The trunk turns to the right, back through the middle and to the left, and the head turns with it; hips and feet keep facing forward.",
+  "catalogs": {},
+  "view": [
+    25,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "assists": [
+      "rectus_abdominis",
+      "deep_spinal_muscles"
+    ],
+    "holds": [
+      "transversus_abdominis",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainwell.net/exercises/dumbbell-trunk-rotation"
+    },
+    {
+      "url": "https://www.yahoo.com/lifestyle/forget-russian-twists-3-standing-060154313.html"
+    },
+    {
+      "url": "https://www.liveleantv.com/how-to-do-a-speed-dumbbell-torso-twist/"
+    }
+  ],
+  "disputed": [
+    "The speed: a pause of two seconds at each side on trainwell.net, fast turns on liveleantv.com."
+  ],
+  "open": [
+    "No source says how far the trunk turns. Here it turns 38 degrees to each side.",
+    "The sources name the abdominal muscles and the obliques; the arm, shoulder and deep back muscles shown are inferred.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

@@ -9,7 +9,11 @@
     "bodyweight"
   ],
   "movement": "Lying on the back with the feet flat. The hips rise until the body is one line from the knees to the shoulders.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "glute-bridge"
+    ]
+  },
   "view": [
     68,
     10

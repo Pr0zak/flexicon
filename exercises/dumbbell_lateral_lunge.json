@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with a dumbbell in each hand. The right foot takes a large step to the side, the hips go back and the right knee bends while the left leg stays straight, then the right leg pushes back to standing.",
+  "movement": "Standing with one dumbbell held upright at the chest in both hands. The right foot takes a step to the side, the hips move over the right leg and go back and down, its knee over the foot and the trunk leaning forward, while the left knee bends less. Then the right leg pushes back to standing.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-lateral-lunge"
@@ -49,29 +49,38 @@
     },
     {
       "url": "https://www.acefitness.org/resources/everyone/exercise-library/50/side-lunge/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
-    "Dumbbells: hanging on either side of the bent leg, at the sides, or one held at the chest.",
+    "Trailing leg: the published pages keep it straight; here its knee bends too, as in TalktoFit.",
+    "Dumbbells: one held at the chest, as here, or two hanging on either side of the bent leg or at the sides.",
     "Trunk: upright in one source, leaning slightly forward in two."
   ],
   "open": [
-    "The balance check fails by 365 mm: just before the right foot lands, the weight is already outside the left foot.",
-    "The feet check fails: the straight left leg slopes, so its knee is 225 mm inside the foot (the limit is 100 mm).",
-    "The dumbbells stop about 43 cm above the floor; one source brings them to just above it.",
-    "At the bottom the bent knee is at 114 degrees and stays 7 cm inside the heel.",
-    "The right foot is turned out about 17 degrees; the sources keep both feet pointing forward.",
+    "The feet check fails: the left leg slopes, so its knee is up to 257 mm inside its foot (limit 100 mm), as in TalktoFit, and the left foot rolls up to 7.7 degrees onto its inner edge at the bottom (limit 3).",
+    "The balance check fails by up to 430 mm at the bottom, because it does not count the rolled left foot.",
     "Only the right leg steps.",
     "No measured (EMG) study of the lateral lunge was found."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 14,
     "failed": [
       "feet",
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

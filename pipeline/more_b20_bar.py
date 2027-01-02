@@ -66,11 +66,11 @@ def add(L):
         a = radians(turn); key(f"{n}_{m}", {**EASY, **arm(6 + turn / 25, 2, -4, turn - 8, 0, -18)}, onbar(W, -1, on=["spine_05", [0, -.19 - .30 * cos(a), .045 + .30 * sin(a)]]), toward([.18 if turn < 40 else .14, -1, .20] if turn < 100 else [.19, -1, .27]), bones=25, spread=.03, margin=2, within={"upper_arm": 14, "forearm": 20, "hand": 20, "radius": 12})
     run(n, [*CURL[:2], (.44, "q0", 1), *CURL[2:-1], (3.53, "q0", 1), CURL[-1]], 1.8)
 
-    # ---- pause squat: the back squat a little deeper, and at the bottom the figure stays still
+    # ---- pause squat: the back squat, and at the bottom the figure stays still
     n = "pause_squat"; RACK = {**arm(-13.4, 20.6, 89.1, 109.8, -96.9, 8.1, -102), "scapula": {"protraction": -8}}
-    for k, tip, leg, line in (("stand", 4, (8, 4, 2, 10, 18), None), ("25", 11, (34, 32, 12, 18, 18), [.9, -3.3, 1]), ("50", 22, (69, 58, 18, 22, 18), [.58, -1.0, 1]), ("85", 33, (100, 96, 31, 26, 18), [.55, -.40, 1]), ("low", 38, (126, 126, 37, 24, 18), [.56, .08, 1])):
-        key(f"{n}_{k}", {**stand(tip, *leg, twist=-14), "neck": {"flexion": -tip / 3}, **RACK}, feet(.155, 12.5, tip, .10, line), within={"root": 1}, weigh=3, margin=3)
-    run(n, [(0, "stand"), (.3, "stand"), (.65, "25", 1), (.98, "50", 1), (1.5, "85", 1), (2.2, "low"), (4.7, "low"), (5.1, "85", 1), (5.4, "50", 1), (5.65, "25", 1), (6.05, "stand")], 3.5)
+    for k, tip, leg, line in (("stand", 4, (8, 4, 2, 12, 18), None), ("50", 24, (64, 62, 22, 26, 18), [.66, -1.12, 1]), ("85", 34, (92, 94, 32, 30, 18), [.50, -.50, 1]), ("low", 41, (113, 114, 36, 30, 18), [.52, -.20, 1])):
+        key(f"{n}_{k}", {**stand(tip, *leg, twist=-16), "neck": {"flexion": -tip / 3}, **RACK}, feet(.162, 22.5, tip, .085 if k == "50" else .105, line), within={"root": 1}, weigh=3, margin=3)
+    run(n, [(0, "stand"), (.3, "stand"), (.98, "50", 1), (1.5, "85", 1), (2.2, "low"), (4.7, "low"), (5.1, "85", 1), (5.4, "50", 1), (6.05, "stand")], 3.5)
 
     # ---- Kroc row: both feet down, the right one behind, the left hand on a pad at hip height; the right arm rows a dumbbell, hips and trunk help a little
     n = "kroc_row"; H = .66; HX, HZ, ON0 = .20, .40, .859; SETUPS["b20bar_rest"] = {"props": [box("pad", [HX, H - .035, HZ + ON0 + .20], [.28, .07, .50], .02, "rubber"), *(box(f"leg_{i}", [HX, (H - .07) / 2, HZ + ON0 + z], [.05, H - .07, .05]) for i, z in (("a", .04), ("b", .36))), *(box(f"foot_{i}", [HX, .02, HZ + ON0 + z], [.34, .04, .06]) for i, z in (("a", .04), ("b", .36)))]}

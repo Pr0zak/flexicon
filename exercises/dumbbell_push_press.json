@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with the dumbbells at the shoulders, palms facing each other. The knees dip a little with the trunk upright, the legs straighten, and the arms finish the press overhead.",
+  "movement": "Standing with the dumbbells at the shoulders, palms facing forward and the elbows out beside the trunk. The knees dip a little with the trunk upright, the legs straighten, and the arms finish the press overhead with the elbows a little bent.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-push-press"
@@ -64,22 +64,33 @@
     },
     {
       "url": "https://www.catalystathletics.com/exercise/87/Push-Press/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/h_press.py"
     }
   ],
   "disputed": [
-    "Palms facing each other in one source, forward in another.",
+    "Palms facing each other in one source, forward in another; the figure has them forward.",
     "The dip bends only the knees in one source, knees and hips in another.",
-    "Two of the sources describe the barbell version."
+    "Two of the sources describe the barbell version.",
+    "One page (liftosaur.com) finishes with the arms fully extended; the figure keeps a bend of about 26 degrees."
   ],
   "open": [
-    "At the start the ends of the dumbbells are 2 to 3 cm above the shoulders.",
     "No measured (EMG) study was found for this exercise."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

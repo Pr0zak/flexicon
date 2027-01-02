@@ -38,15 +38,15 @@ def add(L):
     cross("top", -103, (10, 6, 6, 15, 15), (3, 4, 6, 15, 12), 9, 6, 110, 108, -15, [.05, None, None], {**SEAT, **ONE})
     clip(i, [(0, first), (.3, i + "_go"), (.7, i + "_off", 1), (1.15, i + "_mid", 1), (1.7, i + "_top"), (2.1, i + "_top"), (2.65, i + "_mid", 1), (3.1, i + "_off", 1), (3.6, i + "_go"), (3.8, first)], 1.9, loop=True, nopin=True)
 
-    # ---- donkey calf raise: hinged at the hips with the forearms on a high bench, the balls of the feet on a block
-    i = "donkey_calf_raise"; TOP, D = .81, .79; Z = .57 + D; post = lambda k, x, z: {"id": k, "kind": "box", "at": [x, (TOP - .07) / 2, z], "size": [.05, TOP - .07, .05], "finish": "steel", "edge": .005}
+    # ---- donkey calf raise: hinged at the hips with the hands on a high bench, the balls of the feet on a block
+    i = "donkey_calf_raise"; TOP, D = .78, .79; Z = .57 + D; post = lambda k, x, z: {"id": k, "kind": "box", "at": [x, (TOP - .07) / 2, z], "size": [.05, TOP - .07, .05], "finish": "steel", "edge": .005}
     SETUPS[i] = {"props": [{"id": "block", "kind": "box", "at": [0, .05, .254 + D], "size": [.46, .10, .20], "finish": "wood", "edge": .005}, {"id": "pad", "kind": "box", "at": [0, TOP - .035, Z + .15], "size": [.74, .07, .40], "finish": "rubber", "edge": .02},
         post("leg_a", .30, Z + .02), post("leg_b", -.30, Z + .02), post("leg_c", .30, Z + .28), post("leg_d", -.30, Z + .28)]}
-    for n, root, foot, toe, heel in (("low", 70, 26, -8, .062), ("mid", 76, -4, 12, .12), ("top", 82, -26, 32, .185)):
-        pose(f"{i}_{n}", None, {**FLAT, "root": {"flexion": root}, **spine((3, 3, 3, 3, 3)), "neck": {"flexion": -5}, "upper_arm": {"flexion": root + 10, "abduction": 0, "rotation": -4}, "forearm": {"flexion": 85}, "radius": {"supination": -160}, "hand": {"flexion": -4},
-            "thigh": {"flexion": root + 2, "abduction": -1, "rotation": 0}, "shin": {"flexion": 4}, "foot": {"dorsiflexion": foot}, "toes": {"extension": toe}}, **(dict(setup=i, hold={"ball": {"prop": "block"}, "forearm": {"prop": "pad"}}) if n == "low" else dict(hold={"ball": PIN, "forearm": PIN})), reach=[])
-        G[f"{i}_{n}"] = {"free": {**ARM, "scapula": ["protraction"], "root": ["flexion"], "thigh": ["flexion", "abduction", "rotation"], "foot": ["dorsiflexion", "inversion"]}, "spread": .05, "palms": 20, "faces": PALMS, "bones": 40, "even": True, "limits": 1, "margin": 3, "spots": MIDDLE, "within": {"root": 8, "thigh": 20, "foot": 12, "scapula": 8, "hand": 15},
-            "bone": {**two("forearm", "hand", -.10, .0, 1), **ahead(-5)}, "points": {**side("forearm", .18, TOP + .004, Z), **side("flat_palm", None, TOP + .005, None), "middle": [0, None, D + .03], **side("ball", .085, .10, .16 + D), **side("heel", .05, heel, None)}}
+    for n, root, foot, toe, heel, bend in (("low", 78, 26, -8, .062, 96), ("mid", 79, -6, 16, .13, 82), ("top", 80, -34, 42, .205, 68)):
+        pose(f"{i}_{n}", None, {**FLAT, "root": {"flexion": root}, "neck": {"flexion": -5}, "upper_arm": {"flexion": root + 14, "abduction": 34, "rotation": -20}, "forearm": {"flexion": bend}, "radius": {"supination": -130}, "hand": {"flexion": -50},
+            "thigh": {"flexion": root + 2, "abduction": -1, "rotation": 0}, "shin": {"flexion": 4}, "foot": {"dorsiflexion": foot}, "toes": {"extension": toe}}, **(dict(setup=i, hold={"ball": {"prop": "block"}, "flat_palm": {"prop": "pad"}}) if n == "low" else dict(hold={"ball": PIN, "flat_palm": PIN})), reach=[])
+        G[f"{i}_{n}"] = {"free": {**ARM, "scapula": ["protraction"], "root": ["flexion"], "thigh": ["flexion", "abduction", "rotation"], "foot": ["dorsiflexion", "inversion"]}, "spread": .05, "palms": 50, "faces": PALMS, "bones": 40, "even": True, "limits": 1, "margin": 3, "spots": MIDDLE, "within": {"root": 8, "thigh": 20, "foot": 12, "scapula": 8, "hand": 35},
+            "bone": {**two("upper_arm", "forearm", .55, -.75, .10), **ahead(-5)}, "points": {**side("flat_palm", .19, TOP + .003, Z + .19), "middle": [0, None, D + .05], **side("ball", .085, .10, .185 + D), **side("heel", .05, heel, None)}}
     clip(i, [(0, i + "_low"), (.4, i + "_low"), (1.0, i + "_mid", 1), (1.6, i + "_top"), (2.2, i + "_top"), (3.0, i + "_mid", 1), (3.8, i + "_low")], 1.9, loop=True, setup=i)
 
     # ---- squat thrust: the burpee without its push-up and without its jump

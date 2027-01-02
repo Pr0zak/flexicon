@@ -1,0 +1,76 @@
+{
+  "id": "dumbbell_reverse_lunge",
+  "title": "Dumbbell reverse lunge",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with a dumbbell at each side. The left foot steps straight back onto its ball while the weight stays on the right foot, and both knees bend until the rear knee is near the floor; then the right leg pushes up and the foot returns. The other leg follows.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Rear_Lunge"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-reverse-lunge"
+    ]
+  },
+  "view": [
+    65,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "adductor_magnus",
+      "soleus",
+      "biceps_femoris_long"
+    ],
+    "holds": [
+      "erector_spinae",
+      "flexor_digitorum_superficialis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/reverse-dumbbell-lunge/"
+    },
+    {
+      "url": "https://www.liftosaur.com/exercises/dumbbell-reverse-lunge"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Rear_Lunge.json"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
+    }
+  ],
+  "disputed": [
+    "The front knee: free-exercise-db keeps the shin upright; in TalktoFit and here the knee goes forward."
+  ],
+  "open": [
+    "At the bottom the front knee is at 78 degrees, in TalktoFit at 64. The middle of the rear knee stays 8 cm above the floor.",
+    "While a foot is in the air, its knee is for a moment up to 3 cm outside the line from hip to ankle.",
+    "No measured (EMG) study of the reverse lunge with dumbbells is among the sources."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

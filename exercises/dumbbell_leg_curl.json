@@ -29,13 +29,7 @@
     ],
     "holds": [
       "gluteus_maximus",
-      "soleus",
-      "iliacus",
-      "psoas_major",
-      "rectus_femoris",
-      "vastus_lateralis",
-      "vastus_medialis",
-      "vastus_intermedius"
+      "soleus"
     ]
   },
   "sources": [
@@ -53,6 +47,9 @@
     },
     {
       "url": "https://www.puregym.com/exercises/legs/hamstring-exercises/hamstring-curls/dumbbell-hamstring-curl/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/c_legs.py"
     }
   ],
   "disputed": [
@@ -60,15 +57,21 @@
     "Four sources use a bench, one the floor."
   ],
   "open": [
-    "The contact check fails on the simplified model only: it sinks up to 8.6 mm into the bench (limit 8)."
+    "The hands rest beside the bench instead of gripping it."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
-    "passed": 16,
-    "failed": [
-      "contact with floor and equipment"
-    ]
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

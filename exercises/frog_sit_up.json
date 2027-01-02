@@ -1,0 +1,65 @@
+{
+  "id": "frog_sit_up",
+  "title": "Frog sit-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "Lying on the back with the soles together and the knees wide, the arms overhead. The trunk curls up until it sits and the hands reach the toes, then lowers again. The legs stay as they are.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Frog_Sit-Ups"
+    ]
+  },
+  "view": [
+    50,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique",
+      "iliacus",
+      "psoas_major"
+    ],
+    "holds": [
+      "adductor_longus",
+      "adductor_brevis",
+      "pectineus",
+      "adductor_magnus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://liftmanual.com/frog-sit-up/"
+    },
+    {
+      "url": "https://www.sweat.com/exercises/frog-sit-up"
+    },
+    {
+      "url": "https://www.ellim.app/exercises/frog-sit-up"
+    }
+  ],
+  "disputed": [
+    "A full sit-up in two sources; in one only until the shoulder blades are off the floor.",
+    "The arms start overhead, along the body or crossed on the chest.",
+    "How much the hip flexors work."
+  ],
+  "open": [
+    "On the way down the weight is for a moment 16 mm outside the support, towards the head; at least 10 mm inside is expected.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

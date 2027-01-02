@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Lying on the back with the knees bent and the feet flat, a dumbbell held across the chest with both hands. The trunk curls up from the head down until it is almost upright near the thighs, then lowers again.",
+  "movement": "Lying on the back with the knees bent and the feet flat, one dumbbell held in front of the chest with both hands. The trunk rolls up from the head down until it is almost upright near the thighs, then lowers again.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-situp"
@@ -41,24 +41,34 @@
     },
     {
       "url": "https://sweat.com/exercises/weighted-sit-up"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/m_core.py"
     }
   ],
   "disputed": [
-    "Two sources keep the weight on the chest, as here; one presses it overhead on the way up."
+    "Two sources keep the weight on the chest; here it is held a little in front of it, as in TalktoFit. One source presses it overhead on the way up."
   ],
   "open": [
-    "The balance check fails: on the way down, as the low back reaches the floor, the weight is only 0.8 mm inside the support (at least 10 mm is expected), towards the head.",
-    "For a moment on the way up the body sinks 5.4 mm into the floor.",
-    "The sources do not say which way the dumbbell lies; here it lies across the chest with a hand on each end.",
+    "The balance check fails by 21 mm: on the way down, as the low back reaches the floor, the weight is towards the head.",
+    "A plate overlaps a hand by 7 mm at the start.",
     "No measured (EMG) study of the weighted sit-up was found."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

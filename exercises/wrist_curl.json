@@ -6,10 +6,13 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Sitting at the end of a bench, forearms on the thighs, palms up, hands past the knees. Only the wrists bend: the dumbbells go from below the wrists to as high as the wrists allow.",
+  "movement": "Sitting at the end of a bench, leaning forward with the elbows on the thighs just behind the knees and the forearms level, reaching out past the knees, palms up. Only the wrists bend: the dumbbells go from below the wrists to as high as the wrists allow.",
   "catalogs": {
     "free-exercise-db": [
       "Seated_Dumbbell_Palms-Up_Wrist_Curl"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-wrist-curl"
     ]
   },
   "view": [
@@ -37,22 +40,37 @@
     },
     {
       "url": "https://puregym.com/exercises/arms-and-shoulders/forearm-and-grip-exercises/wrist-curls"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [
-    "Two sources let the dumbbell roll out to the fingers at the bottom; the figure keeps a closed grip."
+    "Two sources let the dumbbell roll out to the fingers at the bottom; the figure keeps a closed grip.",
+    "StrengthLog lays the forearms along the thighs, and BarBend has the hands hang just over the knees; in TalktoFit, as here, only the elbows are at the knees and the forearms reach about 24 cm past them.",
+    "PureGym kneels behind a bench with the forearms on it; the figure sits, as in TalktoFit."
   ],
   "open": [
-    "The sources do not give wrist angles; the figure goes from 52 degrees bent back to 58 degrees curled.",
+    "The trunk leans 51 degrees forward (TalktoFit 46), so that the elbows reach the thighs; the published pages say nothing about the trunk.",
+    "The sources do not give wrist angles; the figure goes from 52 degrees bent back to 45 degrees curled.",
     "No measured (EMG) study is among the sources.",
-    "The trunk leans about 43 degrees forward with a rounded back; the sources say nothing about the trunk.",
-    "The bench is 38 cm high, lower than most."
+    "The bench is 38 cm high, lower than most.",
+    "The dumbbells are level to within about 3 degrees.",
+    "The elbows press up to 9 mm into the thighs."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

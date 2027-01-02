@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Lying on a flat bench, palms facing each other. The dumbbells come down to the sides of the chest with the elbows close to the body, then go up until the arms are straight.",
+  "movement": "Lying on a flat bench, palms facing each other. The dumbbells come down to the sides of the chest with the elbows close to the body, then go up until the arms are nearly straight.",
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Bench_Press_with_Neutral_Grip"
@@ -46,10 +46,14 @@
     },
     {
       "url": "https://learn.athleanx.com/articles/dumbbell-bench-press"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/f_bench.py"
     }
   ],
   "disputed": [
-    "Whether the front of the shoulder works less than usual or much more."
+    "Whether the front of the shoulder works less than usual or much more.",
+    "One page (exercise.com) has the arms straight at the top; the figure keeps a bend of about 24 degrees."
   ],
   "open": [
     "One of the sources describes this grip on a sloped bench.",
@@ -58,9 +62,17 @@
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

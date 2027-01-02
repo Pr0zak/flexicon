@@ -34,10 +34,17 @@ def add(L):
     curled("crunch_off", "crunch_low", -97.4, (5, 3, 1, 6, 6), 5, 50); curled("crunch_mid", "crunch_low", -99.3, (7, 3, 2, 12, 12), 8, 52, LOW); curled("crunch_top", "crunch_low", -102, (9, 4, 3, 15, 15), 9, 54, LOW)
     clip("crunch", [(0, "crunch_low"), (.3, "crunch_low"), (.7, "crunch_off", 1), (1.1, "crunch_mid", 1), (1.5, "crunch_top"), (2.0, "crunch_top"), (2.5, "crunch_mid", 1), (3.0, "crunch_off", 1), (3.6, "crunch_low")], 1.75, loop=True, nopin=True)
 
-    curled("sit_up_low", "sit_up_low", -96, (5, 2, 0, 0, 0), 2, 48); G["sit_up_low"]["points"] |= side("knee", .135, None, None)
-    ups = (("sit_up_off", -97, (5, 3, 1, 6, 6), 7, 50), ("sit_up_q1", -101, (9, 4, 3, 15, 15), 13, 54), ("sit_up_q2", -88, (17, 17, 17, 14, 14), 18, 60, LOW), ("sit_up_mid", -66, (17, 17, 17, 14, 14), 12, 70, LOW), ("sit_up_q3", -38, (12, 12, 12, 10, 9), 6, 95, LOW), ("sit_up_top", -22, (11, 11, 11, 8, 7), 3, 110, {"seat": fl}))
-    for n, *v in ups: curled(n, "sit_up_low", *v)
-    clip("sit_up", [(0, "sit_up_low"), (.3, "sit_up_low"), (.6, "sit_up_off", 1), (.9, "sit_up_q1", 1), (1.2, "sit_up_q2", 1), (1.5, "sit_up_mid", 1), (1.9, "sit_up_q3", 1), (2.4, "sit_up_top"), (2.8, "sit_up_top"), (3.4, "sit_up_q3", 1), (3.9, "sit_up_mid", 1), (4.3, "sit_up_q2", 1), (4.7, "sit_up_q1", 1), (5.1, "sit_up_off", 1), (5.6, "sit_up_low")], 2.6, loop=True, nopin=True)
+    # the strongly rounded way up, which only the 3/4 sit-up uses (more_b7_core.py)
+    curled("part_sit_up_low", "part_sit_up_low", -96, (5, 2, 0, 0, 0), 2, 48); G["part_sit_up_low"]["points"] |= side("knee", .135, None, None)
+    ups = (("part_sit_up_off", -97, (5, 3, 1, 6, 6), 7, 50), ("part_sit_up_q1", -101, (9, 4, 3, 15, 15), 13, 54), ("part_sit_up_q2", -88, (17, 17, 17, 14, 14), 18, 60, LOW), ("part_sit_up_mid", -66, (17, 17, 17, 14, 14), 12, 70, LOW), ("part_sit_up_q3", -38, (12, 12, 12, 10, 9), 6, 95, LOW), ("part_sit_up_top", -22, (11, 11, 11, 8, 7), 3, 110, {"seat": fl}))
+    for n, *v in ups: curled(n, "part_sit_up_low", *v)
+    # the trunk rounds first, then comes up nearly straight; the elbows stay out to the sides, a little above the shoulders
+    def wide(n, root, spine, nod, *v):
+        curled(n, "sit_up_low", root, spine, nod, *v); a = math.radians(root + sum(spine)); G[n]["bone"] = {f"upper_arm_{x}>forearm_{x}": [m * .85, *(.25 * p + .68 * q for p, q in zip((-math.sin(a), math.cos(a)), (math.cos(a), math.sin(a))))] for x, m in (("r", -1), ("l", 1))}
+    wide("sit_up_low", -96, (5, 2, 0, 0, 0), 2, 48); G["sit_up_low"]["points"] |= side("knee", .135, None, None)
+    for n, *v in (("sit_up_off", -97, (4, 2, 1, 5, 5), 5, 50), ("sit_up_q1", -99, (7, 5, 4, 9, 9), 7, 54), ("sit_up_q2", -93, (11, 10, 9, 9, 9), 8, 60, LOW), ("sit_up_mid", -70, (11, 10, 9, 8, 8), 7, 70, LOW), ("sit_up_q3", -38, (7, 7, 6, 5, 5), 4, 95, LOW), ("sit_up_top", -22, (4, 4, 4, 3, 2), 3, 110, {"seat": fl})): wide(n, *v)
+    clip("sit_up", [(0, "sit_up_low"), (.3, "sit_up_low"), (.6, "sit_up_off", 1), (.9, "sit_up_q1", 1), (1.2, "sit_up_q2", 1), (1.5, "sit_up_mid", 1), (1.9, "sit_up_q3", 1), (2.4, "sit_up_top"), (2.8, "sit_up_top"), (3.4, "sit_up_q3", 1), (3.9, "sit_up_mid", 1), (4.3, "sit_up_q2", 1), (4.7, "sit_up_q1", 1), (5.1, "sit_up_off", 1), (5.6, "sit_up_end")], 2.6, loop=True, nopin=True)
+    P["sit_up_end"] = {**P["sit_up_low"], "hold": {"back": fl, **FEET}}; G["sit_up_end"] = {"same": "sit_up_low"}  # ends where it began
 
     # ---- reverse crunch: the pelvis rolls up off the floor, the knees come to the chest
     L["PLACES"]["b2core_nape"] = {"joint": "spine_05", "at": [0, .08, -.09], "facing": [0, 0, -1]}; STAY = {"back": fl, "b2core_nape": {"pin": True}}

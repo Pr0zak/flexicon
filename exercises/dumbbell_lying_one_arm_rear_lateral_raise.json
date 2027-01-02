@@ -1,0 +1,79 @@
+{
+  "id": "dumbbell_lying_one_arm_rear_lateral_raise",
+  "title": "Lying one-arm rear lateral raise",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on the left side along a flat bench, hips and knees bent, the head on the left arm. The right arm, almost straight, goes from in front of the chest up until it points at the ceiling, and comes back down slowly.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Lying_One-Arm_Rear_Lateral_Raise"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-lying-single-arm-rear-lateral-raise"
+    ]
+  },
+  "view": [
+    60,
+    18
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_posterior_r"
+    ],
+    "assists": [
+      "deltoid_lateral_r",
+      "trapezius_middle_r",
+      "rhomboids_r",
+      "infraspinatus_r",
+      "teres_minor_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jefit.com/exercises/33/dumbbell-one-arm-lateral-raise-prone"
+    },
+    {
+      "url": "https://fitnessvolt.com/24057/lying-dumbbell-one-arm-rear-lateral-raise/"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/lying-one-arm-rear-lateral-raise"
+    },
+    {
+      "url": "https://www.sweat.com/exercises/rear-lateral-raise"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/i_raise.py"
+    }
+  ],
+  "disputed": [
+    "The position: on the side on a flat bench in TalktoFit, as here. jefit.com, fitnessvolt.com and exercise.com describe it face down with the chest on a sloped bench (15 to 45 degrees), the arm rising from hanging to shoulder height.",
+    "One source names the side of the shoulder as the target, another the back of it."
+  ],
+  "open": [
+    "The balance check fails: the centre of mass is up to 29 mm off the support it counts, towards the back; the body lies on the bench along its whole side.",
+    "The lower legs reach past the end of the bench.",
+    "The muscles come from the pages that describe the exercise face down.",
+    "One source names the trapezius without saying which part; the middle part is marked.",
+    "No measured (EMG) study is among the sources."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

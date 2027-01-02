@@ -9,6 +9,9 @@
   "catalogs": {
     "free-exercise-db": [
       "Jackknife_Sit-Up"
+    ],
+    "talktofit-3d-exercises": [
+      "v-up"
     ]
   },
   "view": [

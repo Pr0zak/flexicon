@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with the feet wide apart, one dumbbell held upright at the chest in both hands. The hips sink over the right foot and the right knee bends fully, while the left leg stays straight. Then the right leg pushes back to the middle.",
+  "movement": "Standing with the feet wide apart, one dumbbell held upright at the chest in both hands. The hips sink over the right foot and the right knee bends fully, the trunk leaning forward but not to the side, while the left leg stays long with a slightly bent knee. Then the right leg pushes back to the middle.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-cossack-squat"
@@ -56,27 +56,38 @@
     },
     {
       "url": "https://fitnessprogramer.com/exercise/dumbbell-cossack-squat/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
-  "disputed": [],
+  "disputed": [
+    "The left leg: the published pages keep it straight; here its knee bends by about 25 degrees at the bottom, as in TalktoFit when the right leg works. The much smaller left knee angle that a comparison shows (53 degrees) is its other side: TalktoFit changes legs, this figure does not."
+  ],
   "open": [
-    "The feet check fails: in the wide stance the legs slant, so the right knee is up to 162 mm inside the foot (the limit is 100 mm).",
-    "The balance check fails by 9.1 mm: the weight is behind the feet on the way up. The check does not count the dumbbell held in front.",
-    "The right knee bends to an inside angle of 70 degrees; the sources go as low as possible.",
-    "The trunk leans 30 degrees forward at the bottom; the sources ask for a raised chest.",
+    "The feet check fails: in the wide stance the right knee is up to 164 mm inside the foot (limit 100 mm), and at the bottom the right foot rolls by 4.2 degrees (limit 3).",
+    "The balance check fails by 701 mm at the bottom: it counts only the left foot there, because the right foot rolls, and the weight is over the right foot.",
+    "At most, a plate overlaps a finger by 5 mm.",
     "The left foot turns onto its heel; no source says what that foot does.",
-    "At the bottom the fingers overlap the plate by 5 mm, and the dumbbell is about 3 cm further from the chest than at the start.",
     "Only the right side is shown.",
     "No measured (EMG) study was found."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 14,
     "failed": [
       "feet",
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
 }

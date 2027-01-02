@@ -41,16 +41,16 @@ def add(L):
         return {"free": {**ARMS, **LEGS3B, "root": ["flexion"]}, "within": {"root": 5, "forearm": 25}, "spread": .03, "soles": 40, "weigh": 3, "bones": 60, "bone": b, "faces": {"sole_r": UP, "sole_l": UP}, "com": [None, com],
                 "points": {"heel_r": [-half, 0, 0], "heel_l": [half, 0, 0], "ball_r": [-half - toe, 0, None], "ball_l": [half + toe, 0, None]}, **more}
     lean = lambda v, d: [v[0], v[1] * cos(radians(d)) - v[2] * sin(radians(d)), v[1] * sin(radians(d)) + v[2] * cos(radians(d))]  # a direction given for an upright trunk, tipped forward with it
-    def squat(ex, arms, depths):  # the arms keep the same angles to the trunk all the way, so the bar lies still on the body
+    def squat(ex, arms, depths, half=.155, toe=.030, twist=-14, **own):  # the arms keep the same angles to the trunk all the way, so the bar lies still on the body
         for m, (tip, th, sh, ft, ab, line) in depths.items():
-            k = f"{ex}_{m}"; g = legs(.155, .030, tip, line, within={"root": 1}, even=True, limits=1, margin=3); g["free"] = {**LEGS3B, "root": ["flexion"]}; G[k] = g
-            pose(k, "bar_grip", {"root": {"flexion": tip}, "neck": {"flexion": -tip / 3}, "thigh": {"flexion": th, "abduction": ab, "rotation": 18}, "shin": {"flexion": sh, "rotation": -14 if line else 0}, "foot": {"dorsiflexion": ft}, **arms}, hold=FEET, reach=["thigh"])
-        clip(ex, [(t, f"{ex}_{m}", *p) for t, m, *p in TIMES], 2.35, ["bar"], loop=True)
+            k = f"{ex}_{m}"; g = legs(half, toe, tip, line, within={"root": 1}, even=True, limits=1, margin=3, **{**own, **({"com": own["com"] - .02} if own and m == "50" else {})}); g["free"] = {**LEGS3B, "root": ["flexion"]}; G[k] = g
+            pose(k, "bar_grip", {"root": {"flexion": tip}, "neck": {"flexion": -tip / 3}, "thigh": {"flexion": th, "abduction": ab, "rotation": 18}, "shin": {"flexion": sh, "rotation": twist if line else 0}, "foot": {"dorsiflexion": ft}, **arms}, hold=FEET, reach=["thigh"])
+        clip(ex, [(t, f"{ex}_{m}", *p) for t, m, *p in TIMES if m in depths], 2.35, ["bar"], loop=True)
     TIMES = [(0, "stand"), (.3, "stand"), (.65, "25", 1), (.98, "50", 1), (1.5, "85", 1), (2.2, "low"), (2.5, "low"), (3.0, "85", 1), (3.4, "50", 1), (3.68, "25", 1), (4.1, "stand")]
 
-    # ---- back squat: the bar on the top of the back, held wider than the shoulders
+    # ---- back squat: the bar on the top of the back, held wider than the shoulders. Stance, lean, depth and line of the knees as in TalktoFit: the thighs stop a little above level, the knees stay out over the toes
     squat("barbell_squat", {**arm(-13.4, 20.6, 89.1, 109.8, -96.9, 8.1, -102), "scapula": {"protraction": -8}},
-          {"stand": (4, 8, 4, 2, 10, None), "25": (11, 34, 32, 12, 18, [.9, -3.3, 1]), "50": (23, 69, 58, 18, 22, [.58, -1.0, 1]), "85": (35, 100, 96, 31, 26, [.55, -.42, 1]), "low": (42, 129, 120, 35, 24, [.56, .04, 1])})
+          {"stand": (4, 8, 4, 2, 12, None), "50": (24, 64, 62, 22, 26, [.66, -1.12, 1]), "85": (34, 92, 94, 32, 30, [.50, -.50, 1]), "low": (41, 113, 114, 36, 30, [.52, -.20, 1])}, half=.162, toe=.054, twist=-16, com=.105)
 
     # ---- front squat: the bar on the front of the shoulders, the elbows forward, the wrists bent back
     squat("barbell_front_squat", {**arm(68.5, 4.4, 51.6, 123.4, -119, -5.4, -110), "scapula": {"protraction": 16, "elevation": 10}},

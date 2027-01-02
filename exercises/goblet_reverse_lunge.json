@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with one upright dumbbell held at the chest. The left foot steps back and both knees bend to about a right angle, then the right leg pushes up and the left foot returns.",
+  "movement": "Standing with one upright dumbbell held at the chest. The left foot steps back and both knees bend a little past a right angle, then the right leg pushes up and the left foot returns. The right foot then does the same.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-goblet-reverse-lunge"
@@ -17,19 +17,19 @@
   ],
   "muscles": {
     "drives": [
-      "rectus_femoris_r",
-      "vastus_lateralis_r",
-      "vastus_medialis_r",
-      "vastus_intermedius_r",
-      "gluteus_maximus_r"
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
     ],
     "assists": [
-      "biceps_femoris_long_r",
-      "biceps_femoris_short_r",
-      "semitendinosus_r",
-      "semimembranosus_r",
-      "adductor_magnus_r",
-      "soleus_r",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "soleus",
       "gastrocnemius_lateral",
       "gastrocnemius_medial"
     ],
@@ -38,8 +38,8 @@
       "gluteus_medius"
     ],
     "stretched": [
-      "iliacus_l",
-      "psoas_major_l"
+      "iliacus",
+      "psoas_major"
     ]
   },
   "sources": [
@@ -54,28 +54,35 @@
     },
     {
       "url": "https://weighttraining.guide/exercises/rear-lunge/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
     "Weight: the two pages for this exercise hold a kettlebell; the figure holds a dumbbell.",
-    "Feet at the start: hip width, or a little wider than the shoulders."
+    "Feet at the start: hip width, or a little wider than the shoulders.",
+    "Step and knees: the figure follows TalktoFit, with a shorter step and both knees closer than a right angle. Sweat and Peloton have both knees at about 90 degrees."
   ],
   "open": [
-    "The balance check fails by 210 mm: just before the rear foot lands, the weight is already behind the front foot.",
-    "At the bottom the front knee is at 104 degrees and the rear knee at 82 degrees.",
-    "The rear knee stops 10 cm above the floor.",
-    "Only the left leg steps back.",
+    "At the bottom the front knee is at 80 degrees and the rear knee at 67 degrees; the front thigh is 10 degrees short of level. The middle of the rear knee stays 11 cm above the floor.",
     "No opened page shows this lunge with a dumbbell; the grip is taken from the goblet split squat.",
-    "The fingers do not wrap round the dumbbell.",
-    "No measured (EMG) study of the goblet version was found."
+    "No measured (EMG) study of the goblet version was found.",
+    "Seen from the front, every knee stays within 3 cm of the line from hip to ankle. The hips go 11 cm to the side, over the standing foot, while the other foot is in the air; in TalktoFit they stay in the middle."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
-    "passed": 16,
-    "failed": [
-      "balance"
-    ]
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

@@ -1,0 +1,78 @@
+{
+  "id": "dumbbell_feet_elevated_glute_bridge",
+  "title": "Dumbbell feet-elevated glute bridge",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on the back on the floor with the heels on a box, knees bent, one dumbbell across the hips with a hand on each end. The hips rise until the body is almost one line from the shoulders to the knees, and lower.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-feet-elevated-glute-bridge"
+    ]
+  },
+  "view": [
+    68,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_medius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.girlsgonestrong.com/videos/strength-training/feet-elevated-glute-bridge/"
+    },
+    {
+      "url": "https://fitnessdocumentation.com/exercises/glute-bridge-both-feet-on-bench"
+    },
+    {
+      "url": "https://www.healthline.com/health/fitness-exercise/glute-bridge-variations"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5534144"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/d_hinge.py"
+    }
+  ],
+  "disputed": [
+    "The support of the feet: a 30 cm box in TalktoFit, as here; a flat bench on girlsgonestrong.com and fitnessdocumentation.com.",
+    "The top: TalktoFit stops a little short of straight hips, as here; girlsgonestrong.com asks for a straight line from the knees to the shoulders.",
+    "Only the heels on the support, or the backs of the feet as well."
+  ],
+  "open": [
+    "The balance check fails: the centre of mass is up to 321 mm off the support it counts, towards the feet; the box under the heels is not counted.",
+    "The plates press 13 mm into the front of the hips.",
+    "The box is 30 cm high. At the top the trunk rises 27 degrees and the knees are bent to about 90 degrees.",
+    "No opened page describes this exact exercise: two describe the bridge with the feet on a bench but without a weight, one puts a weight on the hips in the bridge on the floor. The movement with the dumbbell follows TalktoFit.",
+    "One source says to brace the core without naming muscles; none are marked.",
+    "The measured (EMG) study covers bridges on one leg with the foot on the floor."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "one_arm_supinated_triceps_extension",
+  "title": "One-arm lying triceps extension, palm to the head",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying on a flat bench with the right arm straight up, palm turned to the head. Only the elbow bends until the dumbbell is just behind the top of the head, then straightens. The left hand steadies the right upper arm.",
+  "catalogs": {
+    "free-exercise-db": [
+      "One_Arm_Supinated_Dumbbell_Triceps_Extension"
+    ]
+  },
+  "view": [
+    -55,
+    12
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long_r",
+      "triceps_lateral_r",
+      "triceps_medial_r"
+    ],
+    "assists": [
+      "anconeus_r"
+    ],
+    "holds": []
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Arm_Supinated_Dumbbell_Triceps_Extension.json"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/239/dumbbell-one-arm-tricep-extension-supinated"
+    }
+  ],
+  "disputed": [
+    "jefit.com says the palm faces the floor, although it calls the grip supinated; the figure turns the palm to the head."
+  ],
+  "open": [
+    "Only the right side is shown.",
+    "No measured (EMG) study of this exercise was found.",
+    "The left hand is 2 to 3 cm from the arm it steadies.",
+    "The elbow bends to about 57 degrees, so the dumbbell stops behind the top of the head."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

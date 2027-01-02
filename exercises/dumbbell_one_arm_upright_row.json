@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with the left hand on the hip and a dumbbell in the right hand in front of the thigh, palm to the body. The elbow leads up and out to the side and the dumbbell stays close to the trunk until it is at the height of the collarbone.",
+  "movement": "Standing with a dumbbell in the right hand in front of the thigh, palm to the body, the left arm hanging. The elbow leads up and out to the side until it is level with the shoulder; the forearm hangs from it and the dumbbell is beside the lower chest.",
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_One-Arm_Upright_Row"
@@ -38,19 +38,31 @@
     },
     {
       "url": "https://www.onepeloton.com/blog/upright-rows"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/i_raise.py"
     }
   ],
   "disputed": [
-    "Whether the dumbbell stops at the chest, the collarbone or the chin."
+    "How high the dumbbell goes: in TalktoFit, as here, the elbow stops at shoulder height and the dumbbell at the lower chest; the published pages name the chest, the collarbone or the chin.",
+    "The free arm hangs in TalktoFit, as here; a hand on the hip is also used."
   ],
   "open": [
     "No measured (EMG) study of this exercise was opened."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

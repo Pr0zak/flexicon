@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Sitting with the back against an upright pad, a dumbbell beside each ear, palms forward. Both arms press up until they are straight above the shoulders and come down again.",
+  "movement": "Sitting with the back against an upright pad, a dumbbell beside each shoulder, palms forward. Both arms press up until they are nearly straight above the shoulders and come down again.",
   "catalogs": {
     "free-exercise-db": [
       "Seated_Dumbbell_Press"
@@ -44,20 +44,33 @@
     },
     {
       "url": "https://breakingmuscle.com/the-overhead-press-the-difference-between-seated-standing-dumbbell-and-barbell/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/h_press.py"
     }
   ],
   "disputed": [
     "The pad is at 80 to 90 degrees in one source and at 75 in another; the figure has 80.",
-    "Lowering to the ears or chin, or down to the shoulders."
+    "Lowering to the ears or chin, or down to the shoulders, as the figure does.",
+    "One page (gymadapt.com) presses until the arms are straight, another stops before the elbows lock; the figure keeps a bend of about 38 degrees."
   ],
   "open": [
-    "The measured study was read in a published summary; the paper itself could not be opened."
+    "The measured study was read in a published summary; the paper itself could not be opened.",
+    "The lower back is about 13 mm off the pad."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

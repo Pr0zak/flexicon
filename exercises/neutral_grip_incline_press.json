@@ -1,0 +1,66 @@
+{
+  "id": "neutral_grip_incline_press",
+  "title": "Incline dumbbell press, palms in",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying back on a sloped bench with a dumbbell in each hand, palms facing each other. The dumbbells go from straight arms above the shoulders down beside the chest, where the elbows are about 45 degrees from the trunk, and back up.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Incline_Dumbbell_Bench_With_Palms_Facing_In"
+    ]
+  },
+  "view": [
+    45,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Bench_With_Palms_Facing_In.json"
+    },
+    {
+      "url": "https://fitnessvolt.com/incline-dumbbell-bench-press-chest/"
+    }
+  ],
+  "disputed": [
+    "The elbows: square to the trunk in free-exercise-db, about 45 degrees from it on fitnessvolt.com, as here."
+  ],
+  "open": [
+    "The balance check fails by 71 mm because it does not count the bench as support.",
+    "The seat presses up to 12 mm into the thighs and the backrest 13 mm into the back.",
+    "Between the top and the bottom the dumbbells move up to 7 cm towards the feet and back.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
+}

@@ -9,7 +9,11 @@
     "bodyweight"
   ],
   "movement": "Lying face down with the forearms on the floor. The chest lifts until the elbows are under the shoulders; hips and legs stay on the floor.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "abdominals-stretch-variation-three"
+    ]
+  },
   "view": [
     80,
     6

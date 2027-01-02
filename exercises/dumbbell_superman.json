@@ -40,6 +40,9 @@
     },
     {
       "url": "https://www.trainwell.net/exercises/dumbbell-superman-hold"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/e_glutes.py"
     }
   ],
   "disputed": [
@@ -48,15 +51,25 @@
     "The palms face each other in one source; the others do not say. Here they face down."
   ],
   "open": [
-    "No source gives a height for the lift.",
+    "Only TalktoFit shows a height for the lift; here the wrists are about 48 cm and the ankles about 35 cm above the floor at the top.",
+    "The feet are more pointed than in TalktoFit.",
     "No source names the front of the shoulder or a forearm muscle; they are shown because the arms hold the weight up.",
-    "No measured (EMG) study of the version with dumbbells was found."
+    "No measured (EMG) study of the version with dumbbells was found.",
+    "At the start the chest and the legs lie on the floor; the arms are held level about 10 cm above it."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

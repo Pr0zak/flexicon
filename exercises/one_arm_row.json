@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Right knee and hand on a bench, back about level. The left arm pulls one dumbbell from hanging straight up to the side of the body.",
+  "movement": "Right knee and hand on a bench, back about level, the left knee and the right elbow a little bent. The left arm pulls one dumbbell from hanging straight up to the side of the body.",
   "catalogs": {
     "free-exercise-db": [
       "One-Arm_Dumbbell_Row"
@@ -53,6 +53,9 @@
     },
     {
       "url": "https://weighttraining.guide/exercises/bent-over-dumbbell-row/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/k_rows.py"
     }
   ],
   "disputed": [
@@ -63,17 +66,17 @@
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
   "reviews": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "by": "ai",
       "model": "Gemini",
       "round": 1,
-      "verdict": "minor"
+      "verdict": "ok"
     }
   ]
 }

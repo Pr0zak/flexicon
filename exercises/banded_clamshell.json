@@ -5,7 +5,7 @@
   "equipment": [
     "band"
   ],
-  "movement": "Lying on the left side with bent knees and a mini loop band just above them. The right knee opens upward while the feet stay together and the pelvis stays still.",
+  "movement": "Lying on the left side with bent knees and a mini loop band just above them. The right knee opens upward while the heels stay close together and the pelvis stays still.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "banded-clamshell"
@@ -49,19 +49,24 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372021/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/e_glutes.py"
     }
   ],
   "disputed": [
-    "The knees are bent to 90 degrees in one source and to 45 degrees in another."
+    "The knees are bent to 90 degrees in one source and to 45 degrees in another.",
+    "How far the knee opens: NASM and Healthline as high as it goes without the hips moving, PureGym only a small way. TalktoFit opens it wide, as shown."
   ],
   "open": [
-    "No source gives the bend of the hips. Here they are bent by about 40 degrees, which brings the heels close to in line with the hips.",
-    "The right knee rises by 17 to 18 cm. One source gives 20 to 25 cm between the knees, one a small range.",
-    "The band grows from 73 cm to 99 cm, 1.4 times as long."
+    "No page gives the bend of the hips. Here they are bent by about 40 degrees, which brings the heels close to in line with the hips.",
+    "The right knee rises by 29 cm. One source gives 20 to 25 cm between the knees, one a small range.",
+    "The right foot lifts about 6 cm off the left one at the top.",
+    "The band grows from 73 cm to 120 cm, 1.6 times as long."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },

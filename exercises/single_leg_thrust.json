@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Upper back against a bench, one foot flat, the other leg straight, a dumbbell on the hips. The hips rise until the body is level.",
+  "movement": "Upper back against a bench, one foot flat, the other leg held out with a slightly bent knee, a dumbbell across the crease of the hips. The hips rise from low beside the bench until the trunk and the thigh are in one line.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-single-leg-hip-thrust"
@@ -56,22 +56,34 @@
     },
     {
       "url": "https://fitnessvolt.com/barbell-one-leg-hip-thrust-glutes"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/d_hinge.py"
     }
   ],
   "disputed": [
-    "The free leg may be bent or straight."
+    "The free leg may be bent or straight; here its knee is slightly bent, as in TalktoFit."
   ],
   "open": [
-    "The dumbbell overlaps the right thigh by 11 mm at the start.",
-    "The balance check fails because it does not count the bench or rail as support."
+    "The balance check fails by 433 mm because it does not count the bench as support.",
+    "The head is not supported: it is past the edge of the bench.",
+    "A plate overlaps a finger by 3 mm."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

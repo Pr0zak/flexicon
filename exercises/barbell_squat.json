@@ -5,7 +5,7 @@
   "equipment": [
     "barbell"
   ],
-  "movement": "Standing with the bar on the top of the back (high bar). Hips and knees bend together until the thighs are about level, then straighten again; the heels stay down.",
+  "movement": "Standing with the bar on the top of the back (high bar). Hips and knees bend together until the thighs are a little above level, then straighten again; the heels stay down.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "barbell-squat"
@@ -47,23 +47,35 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7831128/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/a_squat.py"
     }
   ],
   "disputed": [
-    "Depth: knees bent at least 90 degrees, hips below the knees, or as deep as possible.",
     "Feet shoulder-width apart or a little wider.",
-    "Whether the hamstrings do meaningful work; they are left out here."
+    "Whether the hamstrings do meaningful work; they are left out here.",
+    "Depth: the figure follows TalktoFit, where the thighs stop a little above level. The pages ask for knees bent at least 90 degrees (the figure reaches 63), hips below the knees, or as deep as possible."
   ],
   "open": [
-    "At the bottom the hips are level with the knees; two of the sources go lower.",
-    "At the bottom the trunk leans about 40 degrees forward.",
-    "The wrists are bent back about 100 degrees to reach the bar."
+    "At the bottom the thighs are 8 degrees above level; two of the sources go lower.",
+    "At the bottom the trunk leans about 36 degrees forward.",
+    "The wrists are bent back about 100 degrees to reach the bar.",
+    "The elbows are wider apart than in TalktoFit: about 34 against 25 percent of the body height."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
 }

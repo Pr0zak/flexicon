@@ -15,11 +15,11 @@ def add(L):
 
     # ---- Arnold press: palms to the face at the bottom, to each other half way, forward at the top; the elbows travel out as the palms turn
     n = "arnold_press_"
-    key(n + "low", arm(42, 2, 4, 132, -14), [.06, -.80, .62], [.05, 1, .10], [0, 0, -1], bar=[-1, 0, 0])
-    key(n + "q1", arm(58, 20, 20, 122, -35), [.42, -.42, .80], [.02, 1, .04], [-.7, 0, -.7], bar=[-.7, 0, .7])
-    key(n + "mid", arm(55, 50, 45, 105, -75), [.75, -.05, .62], [.0, 1, .03], [-1, 0, 0], bar=[0, 0, 1])
-    key(n + "q3", arm(45, 100, 62, 75, -115), [.72, .48, .42], [-.08, 1, .02], [-.7, 0, .7], bar=[.7, 0, .7])
-    key(n + "top", arm(30, 160, 70, 6, -150), [.18, 1, .04], [.06, 1, .0], [0, 0, 1], bar=[1, 0, 0])
+    key(n + "low", arm(27, 4, 0, 135, -14), [.14, -.90, .42], [-.10, .93, .36], [0, 0, -1], bar=[-1, 0, 0])
+    key(n + "q1", arm(58, 20, 20, 122, -35), [.56, -.66, .46], [-.14, .97, .14], [-.7, 0, -.7], bar=[-.7, 0, .7])
+    key(n + "mid", arm(35, 70, 50, 105, -75), [.86, -.10, .42], [-.14, .98, -.06], [-1, 0, 0], bar=[0, 0, 1])
+    key(n + "q3", arm(45, 100, 62, 75, -115), [.78, .56, .26], [-.38, .91, -.12], [-.7, 0, .7], bar=[.7, 0, .7])
+    key(n + "top", arm(35, 152, 70, 24, -150), [.24, .97, .07], [-.18, 1, -.05], [0, 0, 1], bar=[1, 0, 0], points={"hub_r": [-.147, None, None], "hub_l": [.147, None, None]})
     clip(n[:-1], [(0, n + "low"), (.3, n + "low"), (.75, n + "q1", 1), (1.15, n + "mid", 1), (1.55, n + "q3", 1), (2.1, n + "top"), (2.5, n + "top"), (3.1, n + "q3", 1), (3.6, n + "mid", 1), (4.1, n + "q1", 1), (4.6, n + "low")], 2.3, BOTH, loop=True)
 
     # ---- Zottman curl: up with the palms up, a turn at the top, down with the palms down, a turn back at the bottom
@@ -32,18 +32,20 @@ def add(L):
 
     # ---- reverse curl: palms back at the bottom, and away from the body at the top
     n = "reverse_curl_"
-    key(n + "low", arm(8, 2, 2, 10, -150), [.15, -1, .20], [.12, -1, .32], [-.2, 0, -1], bar=[1, 0, -.2])
+    key(n + "low", arm(8, 2, 2, 10, -150), [.18, -1, .21], [.14, -1, .34], [-.2, 0, -1], bar=[1, 0, -.2])
     key(n + "half", arm(6, 4, 4, 82, -150), [.15, -1, .06], [.10, -.04, 1], [0, -1, -.04], bar=[1, 0, 0])
     key(n + "top", arm(8, 5, 6, 128, -150), [.15, -1, .06], [.08, .84, .54], [0, -.54, .84], bar=[1, 0, 0])
     clip(n[:-1], [(0, n + "low"), (.3, n + "low"), (.9, n + "half", 1), (1.5, n + "top"), (1.9, n + "top"), (2.75, n + "half", 1), (3.6, n + "low")], 1.7, BOTH, loop=True)
 
-    # ---- cross-body curl with the right arm: the dumbbell goes up across the chest towards the left shoulder, palm to the body; the left one hangs
+    # ---- cross-body curl, one arm after the other: the elbow moves a little forward and the dumbbell goes up across the chest towards the other shoulder, palm to the body; the other one hangs
     n = "cross_body_curl_"; right = lambda f, ab, rot, elbow, dev: {**SIDE, **{f"{j}_r": {k: v - SIDE.get(j, {}).get(k, 0) for k, v in a.items()} for j, a in arm(f, ab, rot, elbow, -85, dev).items()}}
     key(n + "low", SIDE, *OUT, sides="rl")
-    key(n + "half", right(12, 4, -25, 82, 0), [.15, -1, .18], [-.36, -.05, 1], [-1, 0, -.36], sides="r")
-    key(n + "top", right(16, 4, -40, 122, 0), [.13, -1, .30], [-.68, .66, .54], [-.54, 0, -.68], sides="r")
+    key(n + "half", right(16, 6, -25, 82, 0), [.20, -1, .30], [-.40, -.05, 1], [-1, 0, -.40], sides="r")
+    key(n + "top", right(28, 8, -40, 120, 0), [.26, -.84, .46], [-.66, .52, .56], [-.60, 0, -.66], sides="r")
     for m in ("low", "half", "top"): G[n + m]["bone"] |= {"upper_arm_l>forearm_l": OUT[0], "forearm_l>hand_l": OUT[1]}
-    clip(n[:-1], [(0, n + "low"), (.3, n + "low"), (.9, n + "half", 1), (1.5, n + "top"), (1.9, n + "top"), (2.6, n + "half", 1), (3.3, n + "low")], 1.7, BOTH, loop=True)
+    for m in ("half", "top"):  # the left arm: the mirror image
+        q = P[n + m]; P[f"{n}{m}_l"] = {**q, "angles": {(j[:-2] + "_l" if j[-2:] == "_r" else j): v for j, v in q["angles"].items()}}; G[f"{n}{m}_l"] = {"mirror": n + m}
+    clip(n[:-1], [(0, n + "low"), (.3, n + "low"), (.9, n + "half", 1), (1.5, n + "top"), (1.8, n + "top"), (2.45, n + "half", 1), (3.1, n + "low"), (3.3, n + "low"), (3.9, n + "half_l", 1), (4.5, n + "top_l"), (4.8, n + "top_l"), (5.45, n + "half_l", 1), (6.1, n + "low")], 1.65, BOTH, loop=True)
 
     # ---- kickback: left foot ahead, left hand on the left thigh, the trunk far forward; the right upper arm stays beside it, about parallel
     n = "triceps_kickback_"; TIP = 66; FAR = .44

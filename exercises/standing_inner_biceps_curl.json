@@ -1,0 +1,72 @@
+{
+  "id": "standing_inner_biceps_curl",
+  "title": "Standing inner biceps curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing, a dumbbell hanging on each side, palms to the body. The elbows stay beside the trunk while the forearms curl up and out to the sides and the palms turn up; the dumbbells end outside the shoulders.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_Inner-Biceps_Curl"
+    ]
+  },
+  "view": [
+    15,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_short",
+      "biceps_brachii_long"
+    ],
+    "assists": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.lifebuddymobileapp.com/workout/out-curls/"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/366/Dumbbell-Seated-Inner-Biceps-Curl"
+    },
+    {
+      "url": "https://loadmuscle.com/exercises/dumbbell-standing-inner-biceps-curl-1"
+    },
+    {
+      "url": "https://learn.athleanx.com/articles/short-head-bicep-exercises"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36976950%20AND%20SRC:MED&resultType=core&format=json"
+    }
+  ],
+  "disputed": [
+    "The way of the forearms: two sources take them out to the sides, as here; one page with the same name curls straight up with the palms facing each other.",
+    "The palms at the start: to the body in one source, forward in another."
+  ],
+  "open": [
+    "No source gives the angle; here the forearms point about 55 degrees out to the sides.",
+    "The source with the same name as this lift that takes the forearms out describes it sitting.",
+    "The measured (EMG) study compares grips in the ordinary curl, and only its abstract was read."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

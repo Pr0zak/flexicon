@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing. One dumbbell, held in both hands, goes from the chest up to the face, once round the head and back to the front, then round the other way.",
+  "movement": "Standing. One dumbbell, held in both hands, goes from the chest up to the face, once round the head by the right side and back to the front, then once round by the left side and down to the chest again.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-halo"
@@ -48,6 +48,9 @@
     },
     {
       "url": "https://www.harvardhealth.org/exercise-and-fitness/coming-full-circle"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/i_raise.py"
     }
   ],
   "disputed": [
@@ -55,16 +58,28 @@
     "The sources set the feet hip-width or shoulder-width apart."
   ],
   "open": [
+    "TalktoFit turns the dumbbell end over end round the head; here it stays upright.",
     "The dumbbell is held upright by its top plate. One source holds it by both ends with the handle level; the others do not say.",
     "The palms press on the sides of the plate; the fingers do not wrap round it.",
-    "At the sides the middle of the dumbbell is level with the top of the head; the sources do not give a height.",
-    "Two of the three sources describe the movement mainly with a kettlebell, and no measured (EMG) study was found."
+    "Two of the three sources describe the movement mainly with a kettlebell, and no measured (EMG) study was found.",
+    "The elbows go from 65 to 102 degrees; in TalktoFit from 40 to 167. They are also closer together than there.",
+    "The head stays upright throughout.",
+    "Behind the head the top of the dumbbell is as high as the crown; in TalktoFit it goes round at the height of the ears, with the forearms tipped back past vertical.",
+    "At the start the upper arms hang 46 degrees below level; in TalktoFit 28."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
 }

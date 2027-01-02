@@ -56,9 +56,9 @@ def add(L):
         merge(G[f"{n}_{k}"], REST_L, {"free": one(ARMS, "l"), "faces": {"palm_face_l": [0, -.6, -.8]}, "palms": 10})
     run(n, [(0, "low"), (.3, "low"), (.8, "q1", 1), (1.2, "half", 1), (1.9, "top"), (2.5, "top"), (3.3, "half", 1), (3.8, "q1", 1), (4.5, "low")], 2.2, ["r"])
 
-    # ---- one-arm incline side raise: lying on the left side on a sloped pad, the left arm over its upper end, the feet on the floor; seen from its left the figure faces the camera
+    # ---- one-arm incline side raise: lying on the left side on a sloped pad, the left upper arm beyond its upper end under the head, the forearm in front of the face, the feet on the floor; seen from its left the figure faces the camera
     n = "one_arm_incline_lateral_raise"; RISE = 42  # the body keeps the same angles throughout: turned to face the camera, leaning onto the pad, the right foot ahead of the left
-    BODY = {"root": {"rotation": 90.1, "flexion": -47.7, "side_bend": -.7}, "thigh_l": {"flexion": -11.2, "abduction": 4.3, "rotation": -25}, "shin_l": {"flexion": 25.8, "rotation": 7.2}, "foot_l": {"dorsiflexion": 29.1, "inversion": -22}, "thigh_r": {"flexion": 7.9, "abduction": -24.8, "rotation": 14.8}, "shin_r": {"flexion": 37, "rotation": -25}, "foot_r": {"dorsiflexion": 36.2, "inversion": 29}, **one(arm(3, 44, -60, 0, -85), "l")}
+    BODY = {"root": {"rotation": 90.1, "flexion": -47.7, "side_bend": -.7}, "thigh_l": {"flexion": -11.2, "abduction": 4.3, "rotation": -25}, "shin_l": {"flexion": 25.8, "rotation": 7.2}, "foot_l": {"dorsiflexion": 29.1, "inversion": -22}, "thigh_r": {"flexion": 12.6, "abduction": -18.1, "rotation": 15.6}, "shin_r": {"flexion": 20.4, "rotation": -19.1}, "foot_r": {"dorsiflexion": 12.1, "inversion": 31}, **one(arm(10, 153.9, 27.7, 120.6, -100), "l")}
     d = lambda deg: [0, sin(radians(deg)), -cos(radians(deg))]  # a direction that many degrees up from the way to the head end
     for k, off in (("low", 7), ("q1", 32), ("half", 58), ("top", 86)):  # how far the arm is off the line of the body
         a = d(RISE + 180 - off); q = d(RISE + 90 - off)
@@ -100,11 +100,11 @@ def add(L):
     run(n, [(0, "top"), (.3, "top"), (.9, "q1", 1), (1.4, "half", 1), (1.85, "q3", 1), (2.5, "low"), (2.8, "low"), (3.4, "q3", 1), (3.85, "half", 1), (4.3, "q1", 1), (4.9, "top")], 2.65, ["r"])
 
     # ---- front squat with the heels on a low board: the arms of the front squat on the flat floor, the trunk more upright
-    n = "heel_elevated_front_squat"; Y = .035; ON = {"prop": "ledge"}; HA = .15; BA = .187; RAISED = [0, cos(.258), sin(.258)]
-    SETUPS["b19wgt_ledge"] = {"props": [{"id": "ledge", "kind": "box", "at": [0, .0125, .021], "size": [.62, .025, .122], "finish": "wood", "edge": .004}, {"id": "step", "kind": "box", "at": [0, .0295, -.004], "size": [.62, .009, .072], "finish": "wood", "edge": .003}]}  # two boards, the upper one under the heel, the lower one under the front of it
+    n = "heel_elevated_front_squat"; Y = .035; ON = {"prop": "ledge"}; HA = .168; BA = .211; RAISED = [0, cos(.258), sin(.258)]
+    SETUPS["b19wgt_ledge"] = {"props": [{"id": "ledge", "kind": "box", "at": [0, .0125, .083], "size": [.62, .025, .122], "finish": "wood", "edge": .004}, {"id": "step", "kind": "box", "at": [0, .0295, .058], "size": [.62, .009, .072], "finish": "wood", "edge": .003}]}  # two boards, the upper one under the heel, the lower one under the front of it
     def lean(v, t): q, w = cos(radians(t)), sin(radians(t)); return [v[0], v[1] * q - v[2] * w, v[1] * w + v[2] * q]
     ENDS = {"end_r": ["hand_r", [-.1291, -.0886, .0389]], "end_l": ["hand_l", [.1291, -.0886, .0389]], "sh_r": ["upper_arm_r", [0, 0, 0]], "sh_l": ["upper_arm_l", [0, 0, 0]]}
-    for k, tip, th, sh, ft, ab, line in (("stand", 1, 5, 4, -14, 10, None), ("50", 7, 52, 62, 6, 18, [.42, -1.0, 1]), ("85", 12, 80, 106, 24, 24, [.44, -.42, 1]), ("low", 16, 102, 132, 32, 20, [.54, -.02, 1])):
+    for k, tip, th, sh, ft, ab, line in (("stand", 2, 20, 32, -2, 14, [.66, -2.8, 1]), ("50", 11, 52, 68, 10, 22, [.42, -1.0, 1]), ("85", 12, 78, 106, 25, 26, [.40, -.42, 1]), ("low", 16, 97, 128, 32, 26, [.40, -.06, 1])):
         x, y, z = lean([-.01, .105, .035], tip); m = f"{n}_{k}"
         pose(m, "bar_grip", {**stand(tip, th, sh, ft, ab, 17, -16), "toes": {"extension": 17}, "upper_arm": {"flexion": 66, "abduction": 4, "rotation": 16}, "forearm": {"flexion": 138}, "radius": {"supination": -56}, "hand": {"deviation": 12}}, hold={"heel": ON, "ball": fl} if k == "stand" else {"heel": PIN, "ball": PIN}, reach=["thigh"], **({"setup": "b19wgt_ledge"} if k == "stand" else {}))
         f = feet(HA, 15, tip, {"stand": .06, "50": .07, "85": .08, "low": .095}[k], line); f["points"] = {**side("heel", HA, Y, 0), **side("ball", BA, 0, .128), "hipmid": [0, None, None]}; f["faces"] = {"sole_r": RAISED, "sole_l": RAISED, "toes_r": UP, "toes_l": UP}
@@ -117,8 +117,12 @@ def add(L):
     for k in ("low", "leave", "mid", "top"):
         p, g = deepcopy(P["superman_" + k]), deepcopy(G["superman_" + k]); p["angles"] = {**{j: v for j, v in p["angles"].items() if j not in FLAT}, **CLOSED}
         g["points"] = {j: v for j, v in g["points"].items() if "flat_palm" not in j}; P[f"{n}_{k}"] = p
-        if k in ("low", "leave"): g["points"] |= side("hub", X, .060, None)
-        G[f"{n}_{k}"] = merge(g, {"spots": HUBS, "meet": both("bar", "hub", [.2, 0, 0]), "faces": {"palm_face": [-.28, -.96, 0], "palm_face_l": [.28, -.96, 0]}, "palms": 12, "within": {"hand": 25}, "bone": both("upper_arm", "hand", [.10, {"mid": .07, "top": .17}.get(k, .03), 1])})
+        if k in ("low", "leave"): p["angles"] |= {"root": {"flexion": 88.2}, "neck": {"flexion": 3.5}, **{f"spine_0{i}": {"flexion": -1.3} for i in range(1, 6)}}
+        if k in ("mid", "top"):  # less bend in the back than without dumbbells; the arms and the legs go higher
+            bow, nod, up, reach = {"mid": (3.6, -1, -6, 172), "top": (5.6, -6, -14, 178)}[k]
+            p["angles"] |= {**{f"spine_0{i + 1}": {"flexion": -bow * v} for i, v in enumerate((1, 1, 1, .8, .8))}, "neck": {"flexion": nod}, "thigh": {"flexion": up, "abduction": 3}, "upper_arm": {"flexion": reach, "abduction": 8, "rotation": -20}}
+        if k in ("low", "leave"): g["points"] |= side("hub", X, .065, None); p["angles"] |= arm(168, 6, -53, 2, -130, -22, 7)
+        G[f"{n}_{k}"] = merge(g, {"spots": HUBS, "meet": both("bar", "hub", [.2, 0, 0]), "faces": {"palm_face": [-.28, -.96, 0], "palm_face_l": [.28, -.96, 0]}, "palms": 12, "within": {"hand": 25}, "bone": both("upper_arm", "hand", [.22 if k in ("mid", "top") else .10, {"mid": .22, "top": .48}.get(k, .03), 1])})
     C[n] = {**C["superman"], "keys": [(t, n + k[len("superman"):], *w) for t, k, *w in C["superman"]["keys"]]}; M[n] = {"mid": M["superman"]["mid"], "bells": BOTH}
 
     # ---- dead bug with a dumbbell in each hand: the right arm and the left leg, then the other two

@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing on the right leg with a dumbbell in each hand. The trunk tips forward from the hip while the left leg rises behind, the dumbbells go down in front of the right leg, then the hip straightens again.",
+  "movement": "Standing on the right leg with the left foot off the floor and a dumbbell in each hand. The trunk tips forward from the hip while the left leg rises behind in line with it and the right knee bends a little, the dumbbells go down in front of the right leg, then the hip straightens again.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "single-leg-dumbbell-romanian-deadlift"
@@ -56,24 +56,31 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716453/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/d_hinge.py"
     }
   ],
   "disputed": [
     "Load: a dumbbell in each hand, or one in the hand opposite the standing leg.",
-    "Depth: the dumbbells just below the knee, at mid-shin, or the trunk level with the floor."
+    "Depth: the dumbbells just below the knee, at mid-shin, or the trunk level with the floor. Here the trunk stops about 25 degrees short of level, as in TalktoFit."
   ],
   "open": [
-    "The feet check fails: the left foot slides 6.9 mm as it leaves the floor (limit 5).",
-    "The dumbbells stop about 28 to 33 cm above the floor.",
     "Only the right leg is shown."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
-    "passed": 15,
-    "failed": [
-      "feet"
-    ]
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

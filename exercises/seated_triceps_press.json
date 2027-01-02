@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Sitting against an upright pad, one dumbbell held overhead in both hands. The elbows bend and lower it behind the head, then straighten again; the upper arms stay beside the head.",
+  "movement": "Sitting against a pad that leans back a little, one dumbbell held overhead in both hands. The elbows bend and lower it behind the head, then straighten almost fully; the upper arms stay beside the head.",
   "catalogs": {
     "free-exercise-db": [
       "Seated_Triceps_Press"
@@ -53,22 +53,35 @@
     },
     {
       "url": "https://weighttraining.guide/exercises/seated-two-arm-overhead-dumbbell-triceps-extension/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [
     "Lowering until the forearms touch the upper arms, or until the forearms are level or a little lower.",
-    "One source uses two dumbbells."
+    "One source uses two dumbbells.",
+    "Top of the movement: DMoose, FitnessVolt and weighttraining.guide straighten the arms fully. TalktoFit keeps a slight bend in the elbows, as shown.",
+    "Back rest: DMoose sets it upright. TalktoFit leans it back a little, as shown."
   ],
   "open": [
     "No measured (EMG) study could be opened for this exercise.",
     "The hands lie open against the sides of the top plate; the fingers do not wrap round the dumbbell.",
-    "The top plate touches the hands by 3 mm on the way."
+    "The seat and the pad are pressed in by up to 6 mm."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

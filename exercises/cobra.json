@@ -9,7 +9,11 @@
     "bodyweight"
   ],
   "movement": "Lying face down with the hands under the shoulders. The chest lifts while the hips stay on the floor and the elbows stay bent.",
-  "catalogs": {},
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "prone-press-up-spinal-extension"
+    ]
+  },
   "view": [
     80,
     6

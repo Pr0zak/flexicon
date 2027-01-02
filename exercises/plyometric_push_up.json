@@ -1,0 +1,74 @@
+{
+  "id": "plyometric_push_up",
+  "title": "Plyometric push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "A push-up that is pressed up so fast that the hands leave the floor for a moment. The toes stay down, the body stays straight, and the hands land on bent elbows into the next push-up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "plyometric-push-up-test"
+    ]
+  },
+  "view": [
+    70,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_clavicular",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "serratus_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.webmd.com/fitness-exercise/how-to-do-plyometric-push-ups"
+    },
+    {
+      "url": "https://hortonbarbell.com/plyometric-push-ups/"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/plyo-push-up"
+    },
+    {
+      "url": "https://www.jssm.org/jssm-25-665.xml-Fulltext"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/g_push.py"
+    }
+  ],
+  "disputed": [
+    "One source claps the hands in the air, the others do not.",
+    "The elbows point outwards in WebMD and TalktoFit, which the figure follows; the other pages keep them closer to the body."
+  ],
+  "open": [
+    "The hands rise 16 cm and are off the floor for about 0.37 seconds, as in TalktoFit; no opened page gives a height.",
+    "At the bottom the forearms lean 36 degrees from upright, in TalktoFit 61 degrees; the elbows bend to 61 degrees, in TalktoFit to 49.",
+    "The balance check fails: while the hands are in the air only the toes are on the floor, and the weight is 786 mm in front of them."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

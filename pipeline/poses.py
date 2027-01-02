@@ -37,10 +37,10 @@ SETUPS["row_bench"] = {"props": [
 ROW_HOLD = {"flat_palm_r": {"prop": "pad"}, "knee_r": {"prop": "pad"}, 
             "heel_l": {"prop": "floor"}, "ball_l": {"prop": "floor"}}
 def row(arm):
-    a = {"root": {"flexion": 82}, "spine": {"flexion": -1}, "neck": {"flexion": -9},
-         "thigh_r": {"flexion": 108, "abduction": 3}, "shin_r": {"flexion": 118}, "foot_r": {"dorsiflexion": -60}, "toes_r": {"extension": -30},
-         "thigh_l": {"flexion": 66, "abduction": 14, "rotation": 6}, "shin_l": {"flexion": 14}, "foot_l": {"dorsiflexion": 20, "inversion": -8},
-         "upper_arm_r": {"flexion": 92, "abduction": -4, "rotation": -33}, "forearm_r": {"flexion": 2},
+    a = {"root": {"flexion": 86}, "spine": {"flexion": -1}, "neck": {"flexion": -9},
+         "thigh_r": {"flexion": 72, "abduction": 3}, "shin_r": {"flexion": 78}, "foot_r": {"dorsiflexion": -55}, "toes_r": {"extension": -30},
+         "thigh_l": {"flexion": 99, "abduction": 14, "rotation": 6}, "shin_l": {"flexion": 38}, "foot_l": {"dorsiflexion": 25, "inversion": -8},
+         "upper_arm_r": {"flexion": 62, "abduction": 8, "rotation": -33}, "forearm_r": {"flexion": 55},
          "radius_r": {"supination": -130}, "hand_r": {"flexion": -86, "deviation": 4}, **fingers("r", FLAT), **fingers("l", GRIP)}
     a.update(arm); return a
 pose("row_low", None, row({"upper_arm_l": {"flexion": 76, "abduction": 0}, "forearm_l": {"flexion": 5},
@@ -137,7 +137,8 @@ def both(point, x, y, z): return {f"{point}_r": [None if x is None else -x, y, z
 PALMS = {"palm_face": DOWN, "palm_face_l": DOWN}
 for n in ("row_low",):
     G[n] = {"free": {**ARM_R, "root": ["flexion", "rotation", "side_bend"], "thigh_r": ["flexion", "abduction"], "shin_r": ["flexion"], "foot_r": ["dorsiflexion"], "thigh_l": LEGS3["thigh"], "shin_l": ["flexion"], "foot_l": LEGS3["foot"]},
-            "points": {"flat_palm_r": [-.10, .42, 1.52], "knee_r": [-.08, .425, 1.00], "instep_r": [None, .478, None], "heel_l": [.262, 0, .69], "ball_l": [.312, 0, .82]}, "com": [.10, None], "faces": {"palm_face": DOWN, "sole_l": UP}}
+            "points": {"flat_palm_r": [-.10, .42, 1.52], "knee_r": [-.08, .425, .93], "instep_r": [None, .478, None], "heel_l": [.235, 0, .93], "ball_l": [.263, 0, 1.065]}, "com": [.10, None], "weigh": 3, "limits": 3, "margin": 4, "faces": {"palm_face": DOWN, "sole_l": UP},
+            "bone": {"thigh_r>shin_r": [-.06, -1, -.26], "spine_01>neck_01": [0, .05, 1], "upper_arm_r>forearm_r": [-.2, -.85, -.48]}}
 for n, y, z, face, line in (("pullover_top", None, None, [0, 1, 0], [1, -.12]), ("pullover_mid", None, None, [0, 1, 0], [.62, -.8]), ("pullover_low", None, None, [0, .6, -.8], [-.04, -1])):
     G[n] = {"free": {k: v for k, v in ARMS.items() if k != "forearm"}, "spread": .1, "palms": 20, "points": both("flat_palm", .055, y, z), "faces": {"palm_face": face, "palm_face_l": face}, "bone": {"upper_arm_r>hand_r": [.3, *line], "upper_arm_l>hand_l": [-.3, *line]}, "bones": 60}
 def dog(n, heel, knee=None):
@@ -199,8 +200,38 @@ def pinned(hold):
     """After the first key hands and feet stay where they were put."""
     return {k: ({"pin": True} if k.split("_r")[0].split("_l")[0] in ("heel", "ball", "knee") else v) for k, v in hold.items()}
 
-MOVES = {"row_low": "row_bench", "thrust_low": "thrust_bench", "heel_low": "seat_block", "lift_low": "rail"}  # setups drawn where the solver put the figure
+MOVES = {"row_low": "row_bench", "thrust_low": "thrust_bench", "heel_low": "seat_block", "lift_low": "rail", "goblet_bulgarian_split_squat_top": "b18dum_split"}  # setups drawn where the solver put the figure
 MOVES |= {c["keys"][0][1]: c["setup"] for c in C.values() if (c.get("setup") or "").startswith("b16sus_")}  # the frame of the suspension trainer, with the place its straps are drawn from
+
+# Lying on the back the head rests on the pad or the floor: how far each of the three neck joints is bent, so that the skull just touches. By pose, for the back lies a little higher or lower with the arms.
+HEADREST = {
+    "press_low": -1.7, "press_half": -1.0, "press_top": 0.0, "decline_low": -0.1, "decline_half": -0.1, "decline_top": -0.1,
+    "tate_press_top": -0.3, "tate_press_mid": -0.3, "tate_press_q3": -0.8, "tate_press_low": -0.6, "one_arm_bench_press_top": -1.3, "one_arm_bench_press_half": -1.3,
+    "one_arm_bench_press_low": -1.7, "fly_top": 0.1, "fly_mid": -0.2, "fly_low": -0.6, "neutral_grip_bench_press_top": -0.1, "neutral_grip_bench_press_half": -1.4,
+    "neutral_grip_bench_press_low": -2.1, "incline_fly_top": 3.1, "incline_fly_mid": 3.1, "incline_fly_low": 3.1, "dumbbell_around_the_world_low": -1.5, "dumbbell_around_the_world_q1": -1.2,
+    "dumbbell_around_the_world_mid": -0.3, "dumbbell_around_the_world_q3": 0.9, "dumbbell_around_the_world_top": 1.3, "dumbbell_floor_fly_top": -3.9, "dumbbell_floor_fly_q1": -4.1, "dumbbell_floor_fly_half": -4.4,
+    "dumbbell_floor_fly_q3": -4.9, "dumbbell_floor_fly_low": -5.1, "one_arm_fly_top": -1.3, "one_arm_fly_half": -1.3, "one_arm_fly_low": -1.3, "single_arm_floor_press_low": -5.8,
+    "single_arm_floor_press_top": -5.7, "single_arm_skullcrusher_top": 0.0, "single_arm_skullcrusher_q1": 0.1, "single_arm_skullcrusher_half": 0.2, "single_arm_skullcrusher_low": 0.2, "squeeze_press_top": -0.2,
+    "squeeze_press_q6": -0.2, "squeeze_press_q5": -0.3, "squeeze_press_q4": -0.5, "squeeze_press_half": -0.8, "squeeze_press_q2": -1.0, "squeeze_press_q1": -1.0,
+    "squeeze_press_low": -1.0, "weighted_dead_bug_low": 0.0, "weighted_dead_bug_r_mid": -0.1, "weighted_dead_bug_r": -0.1, "weighted_dead_bug_l_mid": -0.1, "weighted_dead_bug_l": -0.1,
+    "dgb_low": -6.8, "dgb_mid": 6.0, "dumbbell_sit_up_low": -1.9, "dumbbell_turkish_get_up_u0": -5.0, "dumbbell_turkish_get_up_u1": -5.0, "dumbbell_turkish_get_up_d1": -5.0, "dumbbell_turkish_get_up_d0": -5.0,
+}
+# Decline press: the knees over a raised thigh pad, the feet straight and pointed behind the rollers, the elbows a little closer at the bottom. Set here, for the barbell version takes its legs from the same poses.
+for n in ("decline_low", "decline_half", "decline_top"):
+    P[n]["angles"] = {**P[n]["angles"], "thigh": {"flexion": 18, "abduction": 8, "rotation": 2}, "shin": {"flexion": 87}, "foot": {"dorsiflexion": -40}}
+G["decline_low"] = {**G["decline_low"], "bone": {**G["decline_low"]["bone"], "upper_arm_r>forearm_r": [-.50, -.58, .60], "upper_arm_l>forearm_l": [.50, -.58, .60], "forearm_r>hand_r": [-.20, 1, -.04], "forearm_l>hand_l": [.20, 1, -.04]}}
+M["decline_press"] = {**M["decline_press"], "slopes": [*M["decline_press"]["slopes"], {"id": "thigh_pad", "tilt": 36, "size": [.28, .05, .30], "on": ["thigh_r", "thigh_l"], "press": .004, "post": False}]}
+FEETFORWARD = {"bench_press", "tate_press", "one_arm_bench_press", "dumbbell_fly", "neutral_grip_bench_press"}  # on the flat bench the feet stand a little ahead of the knees
+def laid(only):
+    for n, x in HEADREST.items():
+        if n in P:
+            a = P[n]["angles"] = {k: {**v} for k, v in P[n].get("angles", {}).items() if k != "neck"}
+            for j in ("neck_01", "neck_02", "head"): a[j] = {**a.get(j, {}), "flexion": x}
+    for c in FEETFORWARD & set(only or C):
+        for n in {k[1] for k in C[c]["keys"]}:
+            for j, x in (("thigh", -8), ("shin", 70), ("foot", -19)):
+                for k in (j, j + "_r", j + "_l"):
+                    if k in P[n]["angles"]: P[n]["angles"][k] = {**P[n]["angles"][k], "flexion" if j != "foot" else "dorsiflexion": x}
 
 def write(path, only=()):
     if list(only) == ["cat_cow"]:
@@ -215,6 +246,7 @@ def write(path, only=()):
             if n in MOVES:  # the checker sets the figure down where its root is; the bench goes with it
                 for q in SETUPS[MOVES[n]]["props"]: q["at"] = [round(q["at"][0] - shift[0], 4), q["at"][1], round(q["at"][2] - shift[2], 4)]
             if n in P: P[n] = {**{k: v for k, v in P[n].items() if k not in ("angles", "chains", "base")}, "angles": a, **{k: v for k, v in P.get(P[n].get("base"), {}).items() if k in ("hold", "reach", "setup") and k not in P[n]}}
+    laid(only)
     for n in list(C):
         if only and n not in only: del C[n]
     used = {k[1] for c in C.values() for k in c["keys"]}

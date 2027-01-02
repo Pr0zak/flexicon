@@ -1,0 +1,94 @@
+{
+  "id": "barbell_muscle_snatch",
+  "title": "Barbell muscle snatch",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "With a wide grip the bar goes from the floor to overhead in one movement. After the pull the knees stay straight: the elbows stay high while the forearms turn up under the bar, and the arms press it out. Then the bar is lowered to the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-muscle-snatch"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "trapezius_upper",
+      "deltoid_lateral",
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis",
+      "serratus_anterior",
+      "latissimus_dorsi"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://catalystathletics.com/exercise/96/Muscle-Snatch"
+    },
+    {
+      "url": "https://www.catalystathletics.com/article/2265/Muscle-Snatch-The-How-is-in-the-Why/"
+    },
+    {
+      "url": "https://barbend.com/muscle-snatch/"
+    },
+    {
+      "url": "https://store.torokhtiy.com/blogs/exercises/muscle-snatch-vs-power-snatch-vs-snatch"
+    },
+    {
+      "url": "https://ojs.ub.uni-konstanz.de/cpa/article/view/6360"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/n_power.py"
+    }
+  ],
+  "disputed": [
+    "The end: a plain press in some sources; one wants the speed of the turn to carry the bar with little pressing.",
+    "The hook grip is optional in the sources.",
+    "TalktoFit shows a slightly wider grip than here."
+  ],
+  "open": [
+    "The contact check fails: as the heels come off the floor the toes slip 7.0 mm for a moment (limit 5).",
+    "The feet check fails: while the bar is lowered to the floor the right foot slides 9.1 mm (limit 5).",
+    "The bar presses 3 mm into the front of the hips on the way up, and the hands turn up to 23 degrees off its line.",
+    "Two of the sources are by the same publisher.",
+    "The measured (EMG) study covers the rotator cuff in the full snatch."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 13,
+    "failed": [
+      "contact with floor and equipment",
+      "feet"
+    ]
+  },
+  "reviews": []
+}

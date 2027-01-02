@@ -1,0 +1,76 @@
+{
+  "id": "groiners",
+  "title": "Groiners",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "From a high plank both feet jump forward and land just outside the hands, with the hips low and the knees wide, and then jump back to the plank. The hands stay in place.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Groiners"
+    ]
+  },
+  "view": [
+    60,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "iliacus",
+      "psoas_major",
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "holds": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_anterior"
+    ],
+    "stretched": [
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://lifttrackapp.com/exercises/groiners/"
+    },
+    {
+      "url": "https://www.kovofitness.com/exercises/groiners"
+    },
+    {
+      "url": "https://fitnessdrum.com/groiners-stretch/"
+    }
+  ],
+  "disputed": [
+    "Both feet jump together, or one foot steps forward at a time and is held there.",
+    "Two sources call the inner thighs the main working muscle; one says they are stretched."
+  ],
+  "open": [
+    "The heels stay a few centimetres off the floor at the front; one source, which steps instead of jumping, puts the heel down.",
+    "The feet dip up to 26 mm into the floor as they push off for the jump back.",
+    "The hips bend 0.9 degrees past the joint limit for a moment as the feet land.",
+    "The balance check fails: during the jump only the hands are on the floor, and the weight is up to 363 mm behind them.",
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 13,
+    "failed": [
+      "joint limits",
+      "contact with floor and equipment",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

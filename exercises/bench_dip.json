@@ -6,7 +6,7 @@
     "bodyweight",
     "bench"
   ],
-  "movement": "The hands rest on the front edge of a bench behind the body, the legs reach forward on the heels. The elbows bend until the upper arms are about level, and the arms push the body back up.",
+  "movement": "The hands rest on the front edge of a bench behind the body, the legs reach forward on the heels with the knees a little bent. The elbows bend until the upper arms are about level, and the arms push the body back up without locking.",
   "catalogs": {
     "free-exercise-db": [
       "Bench_Dips"
@@ -58,18 +58,23 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/g_push.py"
     }
   ],
   "disputed": [
     "How deep to go: upper arms level, elbows at about 90 degrees, or as far as is comfortable.",
-    "Hands at shoulder width or just outside the hips."
+    "Hands at shoulder width or just outside the hips.",
+    "Legs: StrengthLog and PureGym keep them extended. TalktoFit bends the knees, as shown.",
+    "Top of the movement: weighttraining.guide and TalktoFit do not lock the elbows, as shown; the other pages do not say."
   ],
   "open": [
     "The little fingers sink 9 mm into the bench."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },

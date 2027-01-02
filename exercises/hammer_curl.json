@@ -43,6 +43,9 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [
@@ -51,23 +54,16 @@
   "open": [],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
   "reviews": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "by": "ai",
       "model": "Gemini",
       "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
       "verdict": "ok"
     }
   ]

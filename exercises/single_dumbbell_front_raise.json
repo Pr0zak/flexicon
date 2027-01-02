@@ -1,0 +1,65 @@
+{
+  "id": "single_dumbbell_front_raise",
+  "title": "Front raise with one dumbbell in both hands",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing with the feet wide, a hand on each side of the upper end of one dumbbell, the fingers under it, so that the dumbbell hangs upright in front of the thighs. The nearly straight arms rise to the front until the hands are just above the shoulders, then go back down; the trunk stays still.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Single_Dumbbell_Raise"
+    ]
+  },
+  "view": [
+    40,
+    4
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "deltoid_lateral",
+      "trapezius_upper",
+      "serratus_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single_Dumbbell_Raise.json"
+    },
+    {
+      "url": "https://gymgeek.com/exercises/shoulder/front-raises/"
+    }
+  ],
+  "disputed": [
+    "The height: above the shoulders in free-exercise-db, level with them on gymgeek.com.",
+    "The stance: wide in free-exercise-db, shoulder width on gymgeek.com."
+  ],
+  "open": [
+    "The upper head of the dumbbell presses up to 9 mm into the hands.",
+    "The muscles that hold the trunk are not named in the sources.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

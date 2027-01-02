@@ -1,0 +1,78 @@
+{
+  "id": "dumbbell_decline_crunch_behind_head",
+  "title": "Decline crunch with a dumbbell behind the head",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying head down on a sloped bench with the shins held, both hands holding a dumbbell across behind the head, elbows out. The head and the trunk curl up, then go back down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-decline-crunch-behind-head"
+    ]
+  },
+  "view": [
+    70,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "holds": [
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/decline-crunch"
+    },
+    {
+      "url": "https://catalystathletics.com/exercise/571/Rotating-Decline-Sit-Up"
+    },
+    {
+      "url": "https://generationiron.com/decline-crunch-exercise-guide/"
+    },
+    {
+      "url": "https://fitnessvolt.com/decline-crunch/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/m_core.py"
+    }
+  ],
+  "disputed": [
+    "The weight: behind the head in TalktoFit, weighttraining.guide and catalystathletics.com; on the chest on generationiron.com; on the chest or overhead on fitnessvolt.com."
+  ],
+  "open": [
+    "The balance check fails by 711 mm because it does not count the bench as support.",
+    "The dumbbell presses up to 3 mm into the thumbs, and the roller 12 mm into the thighs.",
+    "The upper arms point less far past the head than in TalktoFit (109 to 130 degrees from the trunk, there 135 to 142).",
+    "The toes point up, in TalktoFit they are pointed.",
+    "No published page gives the slope of the bench; the 18 degrees follow TalktoFit.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

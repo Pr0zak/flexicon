@@ -1,0 +1,68 @@
+{
+  "id": "dumbbell_jefferson_curl",
+  "title": "Dumbbell Jefferson curl",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "Standing on a box with nearly straight knees and a dumbbell in each hand in front of the thighs. The head drops first, the back rounds from the top down and the hips fold last, until the dumbbells hang in front of the feet; the way up is the reverse.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-spinal-jefferson-curl"
+    ]
+  },
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "external_oblique",
+      "internal_oblique",
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://catalystathletics.com/exercise/521/Jefferson-Curl"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/jefferson-curl"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/d_hinge.py"
+    }
+  ],
+  "disputed": [
+    "garagegymreviews.com quotes a researcher who sees more risk than benefit in this exercise."
+  ],
+  "open": [
+    "The height of the box is not given on the published pages; here it is 28 cm.",
+    "The muscles at the front of the trunk are shown as holding; only the obliques are named in a source.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

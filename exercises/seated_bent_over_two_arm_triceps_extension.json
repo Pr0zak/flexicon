@@ -1,0 +1,72 @@
+{
+  "id": "seated_bent_over_two_arm_triceps_extension",
+  "title": "Seated bent-over triceps extension, both arms",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Sitting at the end of a flat bench, bent far forward, the upper arms level beside the trunk, palms facing each other. Both elbows straighten until the arms point back in one line, then bend again; only the forearms move.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension"
+    ]
+  },
+  "view": [
+    70,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "holds": [
+      "deltoid_posterior",
+      "latissimus_dorsi",
+      "trapezius_middle",
+      "trapezius_lower",
+      "rhomboids",
+      "teres_major",
+      "infraspinatus",
+      "erector_spinae",
+      "extensor_carpi_ulnaris",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://weighttraining.guide/exercises/seated-bent-over-two-arm-dumbbell-kickback"
+    },
+    {
+      "url": "https://fitnessvolt.com/24107/seated-bent-over-two-arm-dumbbell-kickback"
+    },
+    {
+      "url": "https://sweat.com/exercises/standing-bent-over-two-arm-dumbbell-triceps-extension"
+    },
+    {
+      "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/"
+    }
+  ],
+  "disputed": [],
+  "open": [
+    "The trunk is about 27 degrees above level in the figure.",
+    "The measured (EMG) study covers the kickback in general, not the seated one with both arms."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "wrong"
+    }
+  ]
+}

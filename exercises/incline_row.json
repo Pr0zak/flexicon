@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Chest on a sloped bench, arms hanging. Both elbows go up and back close to the body.",
+  "movement": "Astride a sloped bench with the chest on it and the knees bent, arms hanging. Both elbows go up and back close to the body.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-incline-row-elbows-in"
@@ -40,17 +40,20 @@
   "sources": [
     {
       "url": "https://www.strengthlog.com/chest-supported-dumbbell-row/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/k_rows.py"
     }
   ],
   "disputed": [
     "Whether the back of the shoulder is a main or a helping muscle."
   ],
   "open": [
-    "The balance check fails because it does not count the bench or rail as support."
+    "The balance check fails by 267 mm because it does not count the bench as support."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
@@ -58,11 +61,11 @@
   },
   "reviews": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "by": "ai",
       "model": "Gemini",
       "round": 1,
-      "verdict": "ok"
+      "verdict": "minor"
     }
   ]
 }

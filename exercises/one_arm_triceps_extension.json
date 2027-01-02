@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with the left hand on the hip and the right arm straight up, a dumbbell in the hand. Only the elbow bends, until the dumbbell is behind the head, and straightens again.",
+  "movement": "Standing with the left foot ahead and the right foot on its ball behind, the left hand on the hip and the right arm straight up, a dumbbell in the hand. Only the elbow bends, until the dumbbell is behind the head, and straightens again.",
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_One-Arm_Triceps_Extension"
@@ -48,22 +48,34 @@
     },
     {
       "url": "https://www.coachweb.com/tricep-exercises/6053/how-to-do-an-overhead-dumbbell-tricep-extension"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [
+    "The stance: one foot behind the other in TalktoFit, as here; the published pages do not ask for it.",
     "Whether the palm faces forward or in.",
     "Whether it is done standing or sitting."
   ],
   "open": [
+    "The elbow bends to 56 degrees at the bottom, as in TalktoFit; the published pages give no angle.",
     "The left hand lies flat on the side of the hip with the fingers pointing down; it does not wrap round the hip.",
-    "The sources do not give the elbow angle at the bottom.",
     "No measured (EMG) study was opened for this exercise."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

@@ -1,0 +1,81 @@
+{
+  "id": "dumbbell_squat_to_bench",
+  "title": "Dumbbell squat to a bench",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Standing in front of a flat bench with a dumbbell hanging at each side. The hips go back and down until they touch the bench, stay there for a moment without resting, and the legs push up again.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Dumbbell_Squat_To_A_Bench"
+    ]
+  },
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "adductor_magnus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "holds": [
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://exercise.com/exercises/dumbbell-bench-squat"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/474/dumbbell-bench-squat-"
+    },
+    {
+      "url": "https://liftosaur.com/exercises/dumbbell-box-squat"
+    },
+    {
+      "url": "https://www.kovofitness.com/exercises/dumbbell-bench-squat"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21132859%20AND%20SRC:MED&resultType=core&format=json"
+    }
+  ],
+  "disputed": [
+    "Two sources only touch the bench, one pauses on it without resting, one sits down for a few seconds.",
+    "The dumbbells hang at the sides; some sources also allow them at the shoulders or the chest."
+  ],
+  "open": [
+    "At the bottom the trunk leans 35 degrees forward.",
+    "The measured (EMG) study compares the squat and the box squat with a barbell, and only its abstract was read."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

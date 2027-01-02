@@ -40,14 +40,17 @@ def add(L):
     run(n, [(0, "low"), (.3, "low"), (.75, "q1", 1), (1.15, "half", 1), (1.55, "q3", 1), (2.1, "top"), (2.5, "top"), (3.1, "q3", 1), (3.55, "half", 1), (4.0, "q1", 1), (4.6, "low")], 2.3, ["r"])
 
     # ---- wrist curls: sitting at the end of a bench, the forearms on the thighs, the hands past the knees; only the wrists move
-    TOP = .38; bench("b9arms_seat", -.24, 1.10, TOP, .28)
+    TOP = .38; bench("b9arms_seat", -.24, 1.10, TOP, .28); bench("b9arms_lean", .17, 1.10, TOP, .28)
     # the trunk, the thighs and the arms are the same in every key; only the wrists, and the turn of the forearms that keeps the handle level, change
-    for n, way, seat, hold_arm, KEYS in (("wrist_curl", -1, "b9arms_seat", (55.4, -11.6, 4.5, 70.5), (("low", -52, -17, 9, .012), ("half", 3, 2, -18, .03), ("top", 56, 0, -18, 0))),
-                                         ("reverse_wrist_curl", 1, "b9arms_seat", (55.6, -10.5, 7, 72), (("low", 42, -164, -18, -.03), ("half", -5, -164, -20, -.03), ("top", -52, -164, -20, -.03)))):
+    for n, way, seat, hold_arm, KEYS in (("wrist_curl", -1, "b9arms_lean", (62.5, -9, 4.5, 72), (("low", -52, -10, 0, .0), ("half", 3, 5, -8, .0), ("top", 45, 5, -5, 0))),
+                                         ("reverse_wrist_curl", 1, "b9arms_lean", (62.5, -8, 7, 73), (("low", 42, -164, -18, -.03), ("half", -5, -164, -20, -.03), ("top", -52, -164, -20, -.03))),
+                                         ("wrist_curl_round", -1, "b9arms_seat", (55.4, -11.6, 4.5, 70.5), (("low", -52, -17, 9, .012), ("half", 3, 2, -18, .03), ("top", 56, 0, -18, 0)))):  # the last one, with a rounded back, is only the start of the barbell version
+        sit = {"root": {"flexion": 3}, "spine": {"flexion": 11}, "scapula": {"elevation": -7.5, "protraction": 6}} if "round" in n else {"root": {"flexion": 37.4}, "spine": {"flexion": 3}, "scapula": {"elevation": -8, "protraction": 6}}
         for k, bend, sup, dev, yaw in KEYS:  # yaw: how far the handle's little-finger end points forward; held straight across, the wrists would be at the end of their range
-            pose(f"{n}_{k}", "bar_grip", {"root": {"flexion": 3}, "spine": {"flexion": 11}, "neck": {"flexion": -2}, "scapula": {"elevation": -7.5, "protraction": 6}, "thigh": {"flexion": 93.8, "abduction": 13, "rotation": 4}, "shin": {"flexion": 90}, "foot": {"dorsiflexion": 2}, **arm(*hold_arm, sup, dev, bend)}, setup=seat, hold=SIT, reach=["thigh"])
+            pose(f"{n}_{k}", "bar_grip", {**sit, "neck": {"flexion": -2}, "thigh": {"flexion": 93.8 if "round" in n else 128.4, "abduction": 13, "rotation": 4}, "shin": {"flexion": 90}, "foot": {"dorsiflexion": 2}, **arm(*hold_arm, sup, dev, bend)}, setup=seat, hold=SIT, reach=["thigh"])
             G[f"{n}_{k}"] = {"free": {"radius": ["supination"], "hand": ["deviation"]}, "spread": .02, "even": True, "limits": 1, "margin": 4, "points": {**side("seat", None, TOP, .48), **side("heel", None, 0, None)}, "spots": HUBS, "meet": both("bar", "hub", [.197 * way, 0, yaw])}
-        run(n, [(0, "low"), (.3, "low"), (.9, "half", 1), (1.5, "top"), (2.0, "top"), (2.8, "half", 1), (3.6, "low")], 1.75, setup=seat)
+        if n == "wrist_curl": G[f"{n}_half"] |= {"limits": 3, "margin": 5}  # or the turn of the forearm runs past its end between the keys
+        if "round" not in n: run(n, [(0, "low"), (.3, "low"), (.9, "half", 1), (1.5, "top"), (2.0, "top"), (2.8, "half", 1), (3.6, "low")], 1.75, setup=seat)
 
     # ---- rear raise lying: chest on a bench at 30 degrees, the arms go from hanging to level, out to the sides
     n = "lying_rear_lateral_raise"

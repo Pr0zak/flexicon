@@ -1,0 +1,74 @@
+{
+  "id": "incline_bench_one_arm_curl",
+  "title": "One-arm curl over an incline bench",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Standing behind an incline bench, the left foot ahead, the right upper arm on the front of the back pad, palm up. Only the elbow bends and straightens. The left hand rests on the edge of the pad.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-single-arm-incline-bench-preacher-curl"
+    ]
+  },
+  "view": [
+    -60,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "assists": [
+      "brachialis_r",
+      "brachioradialis_r",
+      "flexor_carpi_radialis_r",
+      "flexor_carpi_ulnaris_r"
+    ],
+    "holds": []
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench.json"
+    },
+    {
+      "url": "https://fitnessvolt.com/24003/standing-dumbbell-preacher-curl/"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/103/dumbbell-one-arm-incline-curl"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
+    }
+  ],
+  "disputed": [
+    "fitnessvolt.com stops when the forearm is about upright, free-exercise-db at shoulder height; the figure goes about 20 degrees past upright, as TalktoFit does."
+  ],
+  "open": [
+    "Only the right side is shown.",
+    "No measured (EMG) study of this exercise was found.",
+    "The top of the pad ends a few centimetres below the armpit.",
+    "The left hand is about 1 cm from the edge of the pad it rests on.",
+    "The top edge of the pad goes up to 22 mm into the side of the chest."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

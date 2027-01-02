@@ -1,0 +1,72 @@
+{
+  "id": "dumbbell_back_extension",
+  "title": "Dumbbell back extension",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "On a 45 degree back extension bench, legs straight, a dumbbell held upright against the chest. The trunk starts in line with the legs, folds down over the pad, the back rounding a little, and comes up into the line again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-back-extension"
+    ]
+  },
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "semitendinosus",
+      "semimembranosus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://legionathletics.com/back-extensions/"
+    },
+    {
+      "url": "https://www.strengthlog.com/back-extension/"
+    },
+    {
+      "url": "https://catalystathletics.com/exercise/425/Back-Extension-Hyperextension"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/e_glutes.py"
+    }
+  ],
+  "disputed": [
+    "The top: a straight line in TalktoFit, strengthlog.com and legionathletics.com, as here; catalystathletics.com goes further and arches the back.",
+    "The weight: a plate at the chest on strengthlog.com and legionathletics.com, behind the neck on catalystathletics.com.",
+    "The bench is level on catalystathletics.com."
+  ],
+  "open": [
+    "The balance check fails by 630 mm because it does not count the bench as support.",
+    "The pad presses 14 mm into the thighs.",
+    "The published pages hold a plate, not a dumbbell.",
+    "No measured (EMG) study of this exercise was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

@@ -72,27 +72,26 @@ def add(L):
 
     HANGS["one"] = front(36, [.07, -1, .20], [.02, -1, .28])  # clear of the thigh that is still in front
 
-    # ---- deadlift on the right leg: trunk and left leg tip over the right hip together, until both are nearly level
-    n = "single_leg_deadlift_"
-    key(n + "stand", FOUR, 1, HANGS["top"], S0, S0, {**here, **beside}, SOLES, [0, .07], straight="rl", **bell); again(n + "go", n + "stand", ON2)
-    key(n + "shift", ON, 1, HANGS["top"], S0, S0, {**here, **beside}, SOLES, [-.09, .07], straight="rl", **bell); again(n + "back", n + "shift", ON2)
-    for m, tip, arm, knee, swing, kl in (("off", 2, "top", 5, 12, 20), ("back1", 13, "one", 9, 16, 42), ("peel", 4, "top", 6, 26, 44), ("q1", 22, "one", 12, 6, 30), ("mid", 42, "mid", 15, 0, 16), ("q3", 62, "q3", 17, 0, 9), ("low", 78, "low", 18, 0, 6)):
-        b = radians(tip - swing); up = {"peel": {"heel_l": [W, .11, -.012], "ball_l": [B, .10, .126]}, "off": {"heel_l": [W, .04, -.002], "ball_l": [B, .037, .135]}, "back1": {"ball_l": [B, .15, -.06]}, "q1": {"ball_l": [None, .15, None]}}.get(m, {})
-        key(n + m, ON, tip, HANGS[arm], leg(tip + knee - 2, knee, 2, ab=-5), leg(swing, kl, 4), {**here, **up}, ("sole_r",), [-.09, .07], straight="r" if "heel_l" in up else "rl", bone={} if "heel_l" in up else {"thigh_l>shin_l": [.03, -cos(b), -sin(b)]}, within={"shin": 5, "root": 8, "thigh": 30 if up else 16}, weigh=2, **bell, **(SAFE if up else {}))
-        G[n + m]["free"] |= {"root": ["flexion", "side_bend", "rotation"], "shin_l": ["flexion", "rotation"] if up else []}
-    out_and_back("single_leg_deadlift", [(0, "stand"), (.3, "go"), (.9, "shift"), (1.05, "off", 1), (1.25, "peel", 1), (1.55, "back1", 1), (1.85, "q1", 1), (2.35, "mid", 1), (2.85, "q3", 1), (3.5, "low")], 3.65, BOTH)
+    # ---- deadlift on the right leg: the left foot is off the floor all the time; trunk and left thigh tip over the right hip in one line, the standing knee bends a little
+    n = "single_leg_deadlift_"; ONE_R = {"heel_r": fl, "ball_r": fl}; HANGS |= {"start": front(16, [.16, -1, .20], [.11, -1, .28]), "20": front(36, [.16, -1, .20], [.11, -1, .28]), "42": front(52, [.14, -1, .08], [.10, -1, .15]), "64": front(70, [.13, -1, -.03], [.09, -1, .03])}
+    for m, tip, arm, knee, kl in (("stand", 2, "start", 9, 60), ("q1", 22, "20", 20, 46), ("mid", 43, "42", 30, 32), ("low", 66, "64", 38, 18)):
+        b = radians(tip)
+        key(n + m, ONE_R if m == "stand" else ON, tip, HANGS[arm], leg(tip + knee - 2, knee, 2, ab=-5), leg(0, kl, -12), here, ("sole_r",), [-.09, .07], neck=-tip / 12, straight="rl", bone={"thigh_l>shin_l": [.03, -cos(b), -sin(b)]}, within={"shin": 5, "root": 8, "thigh": 16}, weigh=2, **bell)
+        G[n + m]["free"] |= {"root": ["flexion", "side_bend", "rotation"], "shin_l": []}
+    again(n + "go", n + "stand", ON)
+    clip("single_leg_deadlift", [(0, n + "stand"), (.3, n + "go"), (.95, n + "q1", 1), (1.6, n + "mid", 1), (2.5, n + "low"), (2.8, n + "low"), (3.7, n + "mid", 1), (4.35, n + "q1", 1), (5.0, n + "go")], 2.65, BOTH, loop=True, nopin=True)
 
-    # ---- deadlift with staggered feet: the left toes just behind the right heel, its heel up; the right leg carries the weight
-    n = "b_stance_deadlift_"; stag = {**here, "heel_l": [W, .065, None], "ball_l": [B, 0, -.075]}; HB = {"heel_r": fl, "ball_r": fl, "ball_l": fl}
-    for m, tip, knee, arm in (("top", 1, 6, "top"), ("q1", 20, 12, "q1"), ("mid", 42, 17, "mid"), ("low", 80, 26, "low")):
-        key(n + m, HB, tip, HANGS[arm], leg(tip + knee - 2, knee, 2), leg(tip + knee - 4, knee + 16, 6, 28), stag, TIP, [-.04, .06], within={"shin": 10, "root": 8}, **bell)
+    # ---- deadlift with staggered feet: the left toes just behind the right heel, its heel high; the right leg carries the weight, both knees bend as the hips go back
+    n = "b_stance_deadlift_"; stag = {**here, "heel_l": [.125, .114, None], "ball_l": [.14, 0, -.035]}; HB = {"heel_r": fl, "ball_r": fl, "ball_l": fl}
+    HANGS |= {"apart": front(16, [.28, -1, .26], [.22, -1, .33]), "apart_20": front(36, [.20, -1, .21], [.14, -1, .28])}  # clear of the rear thigh, which is in front of the other one
+    for m, tip, knee, rear, arm in (("top", 1, 14, 52, "apart"), ("q1", 21, 23, 59, "apart_20"), ("mid", 43, 33, 70, "42"), ("low", 66, 44, 84, "64")):
+        key(n + m, HB, tip, HANGS[arm], leg(tip + knee - 2, knee, 2), leg(tip + rear * .55, rear, -8, 42, ab=5), {**stag, "knee_l": [.145, None, None]}, TIP, [-.02, .06], neck=-tip / 12, within={"shin": 12, "root": 8}, **bell, **SAFE)
     clip("b_stance_deadlift", [(0, n + "top"), (.3, n + "top"), (.9, n + "q1", 1), (1.5, n + "mid", 1), (2.5, n + "low"), (2.8, n + "low"), (3.6, n + "mid", 1), (4.1, n + "q1", 1), (4.7, n + "top")], 2.65, BOTH, loop=True)
 
-    # ---- good morning: a dumbbell on each shoulder, its handle from front to back; the knees stay softly bent, the trunk tips from the hips
+    # ---- good morning: one upright dumbbell held at the chest in both hands; the knees bend a little as the hips go back, the trunk tips from the hips
     n = "dumbbell_good_morning_"; stance = {"heel_r": [-.11, 0, 0], "heel_l": [.11, 0, 0], "ball_r": [-.13, 0, None], "ball_l": [.13, 0, None]}
-    GRIPS = {"grip_r": ["hand_r", [-.0247, -.0639, .0456]], "grip_l": ["hand_l", [.0247, -.0639, .0456]], "sh_r": ["upper_arm_r", [0, 0, 0]], "sh_l": ["upper_arm_l", [0, 0, 0]]}
-    for m, tip, knee in (("top", 1, 6), ("q1", 25, 12), ("mid", 50, 17), ("low", 80, 21)):
-        x, y, z = lean([.0, .113, .07], tip); l = leg(tip + knee - 1, knee, 1, ab=4)
-        rest = ({"upper_arm": {"flexion": 60, "abduction": 8, "rotation": 10}, "forearm": {"flexion": 142}, "radius": {"supination": -70}, "hand": {"flexion": -10}}, lean([.25, -.6, .75], tip), lean([-.02, .95, -.3], tip), lean([-1, 0, .28], tip))
-        key(n + m, FOUR, tip, rest, l, l, stance, SOLES, [0, .07], [0, None, None], even=True, spots=GRIPS, meet={"grip_r>sh_r": [-x, y, z], "grip_l>sh_l": [x, y, z]}, within={"shin": 5, "root": 8, "hand": 45, "radius": 60}, **bell); G[n + m]["bones"] = 30
-    clip("dumbbell_good_morning", [(0, n + "top"), (.3, n + "top"), (.95, n + "q1", 1), (1.6, n + "mid", 1), (2.5, n + "low"), (2.8, n + "low"), (3.7, n + "mid", 1), (4.3, n + "q1", 1), (4.9, n + "top")], 2.65, BOTH, loop=True)
+    CHEST = {"chest_r": ["spine_05", [-.085, .02, .265]], "chest_l": ["spine_05", [.085, .02, .265]]}
+    for m, tip, knee in (("top", 1, 14), ("q1", 22, 22), ("mid", 44, 31), ("low", 67, 40)):
+        l = leg(tip + knee - 1, knee, 1, ab=4); cup = (L["CUP"], lean([.36, -1, .16], tip), lean([-.60, .48, .65], tip), lean([-.8, 1, 0], tip))
+        key(n + m, FOUR, tip, cup, l, l, stance, SOLES, [0, .07], [0, None, None], neck=-tip / 12, even=True, spots=CHEST, meet={"flat_palm_r>chest_r": [0, 0, 0], "flat_palm_l>chest_l": [0, 0, 0]}, within={"shin": 5, "root": 8, "upper_arm": 50, "forearm": 40}, **SAFE); G[n + m] |= {"bones": 30, "palms": 40}
+    clip("dumbbell_good_morning", [(0, n + "top"), (.3, n + "top"), (.95, n + "q1", 1), (1.6, n + "mid", 1), (2.5, n + "low"), (2.8, n + "low"), (3.7, n + "mid", 1), (4.3, n + "q1", 1), (4.9, n + "top")], 2.65, ["both"], loop=True)

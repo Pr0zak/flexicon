@@ -1,0 +1,77 @@
+{
+  "id": "dumbbell_close_grip_push_up",
+  "title": "Close-grip push-up on dumbbells",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell"
+  ],
+  "movement": "A push-up with the hands on the handles of two dumbbells that lie close together along the body. The straight body goes down until it is almost level, the elbows moving back and out, then the arms straighten.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Close-Grip_Push-Up_off_of_a_Dumbbell"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-close-grip-push-up"
+    ]
+  },
+  "view": [
+    50,
+    14
+  ],
+  "muscles": {
+    "drives": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "pectoralis_major_sternocostal"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "transversus_abdominis",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Close-Grip_Push-Up_off_of_a_Dumbbell.json"
+    },
+    {
+      "url": "https://loadmuscle.com/exercises/push-up-close-grip-off-dumbbell"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/1061/dumbbell-deep-push-up"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/g_push.py"
+    }
+  ],
+  "disputed": [
+    "The support: one upright dumbbell with both hands on its top in free-exercise-db; two dumbbells in TalktoFit and on loadmuscle.com, as here; two at shoulder width on jefit.com."
+  ],
+  "open": [
+    "The balance check fails by 821 mm because it does not count the hands on the dumbbells as support.",
+    "The feet stand less steeply on the toes than in TalktoFit (42 to 51 against 66 degrees).",
+    "No measured (EMG) study of this version was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
+}

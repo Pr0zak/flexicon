@@ -47,14 +47,21 @@
     "An EMG study with a cable measured slightly less brachioradialis activity with the palms down than with the palms up."
   ],
   "open": [
-    "At the start the inner plates overlap the thighs by 2 mm.",
     "At the start the arms hang slightly forward, so that the dumbbells pass in front of the thighs."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Sitting on the floor, leaning back, knees bent and feet off the floor, one dumbbell in both hands. The trunk turns to one side and then to the other, and the dumbbell goes beside each hip.",
+  "movement": "Sitting on the floor, leaning back, knees bent and feet off the floor, one dumbbell held out in front in both hands. The trunk turns to one side and then to the other and takes the long arms with it.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-russian-twist"
@@ -27,8 +27,7 @@
       "transversus_abdominis",
       "iliacus",
       "psoas_major",
-      "erector_spinae",
-      "latissimus_dorsi"
+      "erector_spinae"
     ]
   },
   "sources": [
@@ -40,22 +39,33 @@
     },
     {
       "url": "https://www.strengthlog.com/russian-twist/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/m_core.py"
     }
   ],
   "disputed": [
     "Feet off the floor for the whole set, or down for an easier version.",
-    "Arms bent with the dumbbell at the chest, or reaching out."
+    "Arms bent with the dumbbell at the chest, or reaching out, as here and in TalktoFit.",
+    "Two sources bring the dumbbell down beside the hip or to the floor; here it stays at the height of the chest."
   ],
   "open": [
     "No measured (EMG) study was found for this exercise.",
-    "No source says which part of the dumbbell is held; the figure holds it upright, the palms under the upper plate.",
-    "The dumbbell stops about 17 cm above the floor; two sources let it touch the floor."
+    "No source says which part of the dumbbell is held; the figure holds it upright, the palms under the upper plate."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

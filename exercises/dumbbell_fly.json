@@ -6,7 +6,7 @@
     "dumbbell",
     "bench"
   ],
-  "movement": "Lying on a flat bench with the arms above the chest, palms facing each other and elbows slightly bent. The arms open out to the sides in an arc until the dumbbells are about level with the chest, and close again.",
+  "movement": "Lying on a flat bench with the arms above the chest, palms facing each other and elbows slightly bent. The arms open out to the sides in an arc until the elbows are about level with the chest, and close again.",
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Flyes"
@@ -31,8 +31,7 @@
     "holds": [
       "triceps_long",
       "triceps_lateral",
-      "triceps_medial",
-      "latissimus_dorsi"
+      "triceps_medial"
     ]
   },
   "sources": [
@@ -47,6 +46,9 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7675616/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/f_bench.py"
     }
   ],
   "disputed": [
@@ -57,9 +59,17 @@
   "open": [],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

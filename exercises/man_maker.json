@@ -61,6 +61,9 @@
     },
     {
       "url": "https://blog.twl.com.au/man-maker-exercise/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/n_power.py"
     }
   ],
   "disputed": [
@@ -68,19 +71,19 @@
     "The sources differ on how many push-ups there are and where they come."
   ],
   "open": [
+    "The feet check fails: a foot moves 9 mm as it lands in the squat (limit 5), and as the figure starts to sink into the squat the left knee is 109 mm inside the foot (limit 100).",
+    "The contact check fails: the figure ends 2.3 mm from where it began, and a hand is 5.1 mm off its place on the dumbbell for a moment as the feet jump back (limits 1 and 5).",
+    "The joint limits check fails: the ankles bend 2.3 degrees too far for a moment as the feet jump back.",
+    "In the jumps the knees bend to about 50 degrees; in TalktoFit they are tucked to about 30.",
+    "In the squat at the dumbbells the feet are flat; in TalktoFit the heels are up.",
     "The balance check fails by 814 mm because it does not count the hands on the dumbbells as support.",
-    "The feet check fails: a foot moves 6.5 mm as it lands in the plank (limit 5), and while the dumbbells come up the left knee is 107 mm inside the foot (limit 100).",
-    "The contact check fails: the figure ends 2.2 mm from where it began (limit 1).",
-    "The joint limits check fails: the ankles bend 1.5 degrees too far for a moment as the feet jump back.",
-    "The dumbbells sink up to 5 mm into the floor.",
-    "A foot sinks 5.8 mm into the floor for a moment as it lands in the plank.",
     "The feet turn 5 degrees as they land in the squat.",
     "At the shoulders the ends of the dumbbells stay about 1.5 cm from where they would rest.",
     "No measured (EMG) study was found."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 11,
     "failed": [
       "joint limits",
@@ -89,5 +92,13 @@
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

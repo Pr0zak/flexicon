@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "The right hand takes a dumbbell from the floor between the feet and brings it overhead in one pull. It is caught with bent knees, the legs straighten, and it comes down by way of the shoulder.",
+  "movement": "Standing with the feet apart and the hips low, the right hand holds a dumbbell between the shins and brings it overhead in one pull close to the body, the elbow high. It is caught with bent knees, the legs straighten, and it comes down by way of the shoulder.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "single-arm-dumbbell-snatch"
@@ -64,24 +64,35 @@
     },
     {
       "url": "https://fitnessvolt.com/single-arm-dumbbell-snatch/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/n_power.py"
     }
   ],
   "disputed": [
     "How deep the start is: from knees only slightly bent to thighs about level.",
     "How wide the feet stand: shoulder width or wider.",
-    "How deep the catch is: soft knees, a partial dip or a squat."
+    "How deep the catch is: soft knees, a partial dip or a squat.",
+    "On the published pages the dumbbell starts on the floor; in TalktoFit, as here, at mid-shin."
   ],
   "open": [
-    "The dumbbell is 5 mm above the floor at its lowest point.",
-    "The sources do not say which way the palm faces overhead.",
-    "At the start the trunk leans about 65 degrees forward and the hips are level with the knees; one source has the hips above the knees.",
-    "On the way down the plates touch the right shin by 2 mm."
+    "The heels stay on the floor in the pull; in TalktoFit they rise for a moment.",
+    "The start is with the dumbbell between the shins, the handle 30 cm above the floor, and the trunk leaning 52 degrees, as in TalktoFit.",
+    "The sources do not say which way the palm faces overhead."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

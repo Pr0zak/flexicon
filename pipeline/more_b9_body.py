@@ -64,15 +64,15 @@ def add(L):
     again("end", "stand", {**TL, "heel_l": PIN})
     clip(i, [(t, f"{i}_{n}", *w) for t, n, *w in keys], round(mid, 2), BOTH, loop=True, nopin=True)
 
-    # ---- overhead squat: two dumbbells held up with straight arms, the arms in line with the trunk, the thighs down to level
+    # ---- overhead squat: two dumbbells held up with straight arms, which stay almost upright while the trunk leans, the thighs down to just above level, as in TalktoFit
     i = "dumbbell_overhead_squat_"
     ENDS = {f"{k}_{x}": [f"hand_{x}", [m * o[0], *o[1:]]] for x, m in (("r", 1), ("l", -1)) for k, o in (("hub", [-.0247, -.0639, .0456]), ("bar", [.1696, -.0179, .0580]))}  # the middle of the handle and a place 20 cm along it
-    for n, tip, th, sh, ft, ab, line in (("stand", 1, 6, 4, 3, 10, None), ("50", 13, 58, 58, 20, 18, [.42, -1.0, 1]), ("85", 25, 88, 96, 32, 24, [.44, -.42, 1]), ("low", 30, 114, 118, 33, 20, [.54, -.04, 1])):
+    for n, tip, th, sh, ft, ab, line in (("stand", 1, 6, 4, 3, 12, None), ("50", 11, 54, 62, 22, 24, [.74, -1.3, 1]), ("85", 18, 78, 96, 34, 29, [.44, -.48, 1]), ("low", 24, 98, 118, 38, 29, [.46, -.18, 1])):
         pose(i + n, "bar_grip", {"root": {"flexion": tip}, "neck": {"flexion": -tip / 3}, "thigh": {"flexion": th, "abduction": ab, "rotation": 17}, "shin": {"flexion": sh, "rotation": -16 if line else 0}, "foot": {"dorsiflexion": ft},
-             "upper_arm": {"flexion": 172, "abduction": 8}, "forearm": {"flexion": 4}, "radius": {"supination": -85}, "scapula": {"elevation": 8}}, hold=FEET, reach=["thigh"])
-        a = radians(tip - (3 if line else 0)); up = lambda x: [x, cos(a), sin(a)]; bar = [0, -.2 * sin(a), .2 * cos(a)]  # the handles lie from front to back, across the forearms
+             "upper_arm": {"flexion": 172, "abduction": 8}, "forearm": {"flexion": 4}, "radius": {"supination": -85}, "scapula": {"elevation": {"stand": 5, "50": 1, "85": -2, "low": -3}[n]}, **{f"spine_0{j}": {"flexion": {"stand": 0, "50": -2, "85": -3, "low": -4}[n]} for j in (3, 4, 5)}}, hold=FEET, reach=["thigh"])  # the upper back straightens as the trunk leans, so that the arms stay upright
+        a = radians(tip / 3); up = lambda x: [x, cos(a), sin(a)]; bar = [0, -.2 * sin(a), .2 * cos(a)]  # the handles lie from front to back, across the forearms
         bone = {"spine_01>neck_01": [0, 1, tan(radians(tip))], **({"thigh_r>shin_r": [-line[0], *line[1:]], "thigh_l>shin_l": line} if line else {})}
-        arms(i + n, up(.20), up(.10), [-.96, 1.4 * bar[1], 1.4 * bar[2]], free={**ARMS, **LEGS3B, "root": ["flexion"]}, within={"root": 6, "forearm": 4}, spread=.03, bones=50, soles=80, even=True, spots={**HIPMID, **ENDS}, meet={f"bar_{x}>hub_{x}": bar for x in "rl"}, points={**side("heel", .15, 0, 0), **side("ball", .187, 0, None), "hipmid": [0, None, None]}, faces=SOLES, bone=bone, com=[None, .095 if line else .075], weigh=3, limits=.5, margin=3)
+        arms(i + n, up(.26), up(.15), [-.96, 1.4 * bar[1], 1.4 * bar[2]], free={**ARMS, **LEGS3B, "root": ["flexion"]}, within={"root": 6, "forearm": 4}, spread=.03, bones=50, soles=80, even=True, spots={**HIPMID, **ENDS}, meet={f"bar_{x}>hub_{x}": bar for x in "rl"}, points={**side("heel", .160, 0, 0), **side("ball", .212, 0, None), "hipmid": [0, None, None], **(side("knee", .1255, None, None) if n == "stand" else {})}, faces=SOLES, bone=bone, com=[None, {"85": .07, "low": .065}.get(n, .065)], weigh=3, limits=.5, margin=3)
     clip(i[:-1], [(t, i + k, *w) for t, k, *w in ((0, "stand"), (.3, "stand"), (.95, "50", 1), (1.5, "85", 1), (2.2, "low"), (2.5, "low"), (3.05, "85", 1), (3.5, "50", 1), (4.1, "stand"))], 2.35, BOTH, loop=True)
 
     # ---- woodchopper: both hands round one dumbbell, from outside the right hip in a half squat, across the body, to above the left shoulder.
@@ -101,12 +101,15 @@ def add(L):
     clip(i[:-1], [(t, i + k, *w) for t, k, *w in ((0, "low"), (.3, "low"), (.65, "q1", 1), (.95, "mid", 1), (1.15, "q25", 1), (1.33, "q3", 1), (1.52, "q4", 1), (1.85, "top"), (2.15, "top"), (2.47, "q4", 1), (2.66, "q3", 1), (2.84, "q25", 1), (3.04, "mid", 1), (3.5, "q1", 1), (4.05, "low"))], 2.0, ["r"], loop=True, nopin=True)
 
     # ---- clean and press with the right arm: from between the legs close up the front to the shoulder, then overhead; back by the same way. Much of it is the snatch.
-    i = "dumbbell_clean_and_press_"; s = "dumbbell_snatch_"
+    i = "dumbbell_clean_and_press_"; s = "dumbbell_snatch_floor_"
     for n in ("low", "knee", "hip", "rack", "half", "top", "swing", "pull"): P[i + n] = {**P[s + n], "angles": {j: dict(v) for j, v in P[s + n]["angles"].items()}}; G[i + n] = {k: dict(v) if isinstance(v, dict) else v for k, v in G[s + n].items()}
     ang, goal = P[i + "low"]["angles"], G[i + "low"]
     ang |= {"root": {"flexion": 54}, "neck": {"flexion": -12}, "thigh": {"flexion": 112, "abduction": 20, "rotation": 14}, "shin": {"flexion": 80, "rotation": -8}, "foot": {"dorsiflexion": 20}, "scapula_r": {"protraction": 10}, "upper_arm_r": {"flexion": 52, "abduction": -10}}
     goal["points"] |= {"handle_r": [-.02, .27, .15], "end_r": [-.12, .27, .15], "hipmid": [0, .55, None]}; goal["bone"] |= {"spine_01>neck_01": [0, cos(radians(54)), sin(radians(54))], **two("thigh", "shin", .50, -.28, 1)}
     G[i + "pull"]["bone"] |= {"upper_arm_r>forearm_r": [-.55, -.90, -.02], "forearm_r>hand_r": [.30, -.05, .95]}; G[i + "pull"]["faces"] |= {"palm_face": [-.28, -1, -.05]}; P[i + "pull"]["angles"] |= {"upper_arm_r": {"flexion": 10, "abduction": 26}, "forearm_r": {"flexion": 86}, "radius_r": {"supination": -155}, "scapula_r": {"elevation": 10}}
+    for n, hand_at, out in (("knee", [.005, .38, .27], [.62, -.75, 1]), ("hip", [-.005, None, .37], [.50, -2, 1])):  # far enough forward and the knees wide enough, so that the inner plate passes the left leg
+        G[i + n]["points"] |= {"handle_r": hand_at, "end_r": [hand_at[0] - .1, *hand_at[1:]]}; G[i + n]["bone"] |= two("thigh", "shin", *out)
+    G[i + "hip"]["bone"]["upper_arm_r>forearm_r"] = [.0, -1, .42]
     for n in ("rack", "half", "top"): G[i + n]["spots"] |= {k: v for k, v in ENDS.items() if k[-1] == "r"}; G[i + n]["meet"] = {"bar_r>hub_r": [-.2, 0, 0]}  # the handle level
     clip(i[:-1], [(t, i + k, *w) for t, k, *w in ((0, "low"), (.4, "low"), (.75, "knee", 1), (1.05, "hip", 1), (1.35, "pull", 1), (1.7, "rack"), (2.1, "rack"), (2.6, "half", 1), (3.1, "top"), (3.6, "top"), (4.15, "half", 1), (4.65, "rack"), (4.9, "rack"), (5.3, "swing", 1), (5.7, "hip", 1), (6.1, "knee", 1), (6.6, "low"))], 3.35, ["r"], loop=True)
 

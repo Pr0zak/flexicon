@@ -24,35 +24,45 @@ def add(L):
 
     # ---- squats with the dumbbells at the shoulders: name, trunk, draft of the legs, line of the thighs
     DEPTHS = {"stand": (2, 6, 4, 3, 10, None), "50": (12, 58, 58, 20, 18, [.42, -1.0, 1]), "85": (23, 88, 96, 32, 24, [.44, -.42, 1]), "low": (31, 118, 120, 33, 20, [.54, -.02, 1])}
+    # the front squat has stance, lean, depth and line of the knees as in TalktoFit: the trunk nearly upright, the thighs just above level, the knees out over the toes
+    UPRIGHT = {"stand": (2, 6, 4, 3, 12, None), "50": (11, 56, 62, 22, 22, [.42, -1.0, 1]), "85": (18, 82, 98, 34, 26, [.40, -.45, 1]), "low": (24, 102, 120, 37, 26, [.40, -.15, 1])}
     HIGH = ([-.01, .105, .035], {"upper_arm": {"flexion": 66, "abduction": 4, "rotation": 16}, "forearm": {"flexion": 138}, "radius": {"supination": -56}, "hand": {"deviation": 12}}, [.16, -.40, .90], [.05, .78, -.60])
     TUCKED = ([.0, .105, .045], {"upper_arm": {"flexion": 34, "abduction": 4, "rotation": 16}, "forearm": {"flexion": 130}, "radius": {"supination": -64}, "hand": {"deviation": 8}}, [.20, -.80, .60], [.10, .95, -.16])
-    def squat(ex, hold):
-        for n, (tip, th, sh, ft, ab, line) in DEPTHS.items():
+    def squat(ex, hold, depths=DEPTHS, half=.15, toe=.037):
+        for n, (tip, th, sh, ft, ab, line) in depths.items():
             k = f"{ex}_{n}"; at, draft, ua, fa = hold
             pose(k, "bar_grip", {"root": {"flexion": tip}, "neck": {"flexion": -tip / 3}, "thigh": {"flexion": th, "abduction": ab, "rotation": 17}, "shin": {"flexion": sh, "rotation": -16 if line else 0}, "foot": {"dorsiflexion": ft}, **draft}, hold=FEET, reach=["thigh"])
-            arms(k, lean(ua, tip), lean(fa, tip), INWARD, **rest(legs(k, .15, .037, tip, line, weigh=3, even=False), at, tip, 32 if hold is HIGH else 23))
-    squat("dumbbell_front_squat", HIGH)
+            arms(k, lean(ua, tip), lean(fa, tip), INWARD, **rest(legs(k, half, toe, tip, line, weigh=3, even=False), at, tip, 32 if hold is HIGH else 23))
+    squat("dumbbell_front_squat", HIGH, UPRIGHT, .168, .043)
     s = "dumbbell_front_squat_"
     clip("dumbbell_front_squat", [(0, s + "stand"), (.3, s + "stand"), (.95, s + "50", 1), (1.5, s + "85", 1), (2.2, s + "low"), (2.5, s + "low"), (3.0, s + "85", 1), (3.4, s + "50", 1), (4.0, s + "stand")], 2.35, BOTH, loop=True)
 
     # ---- overhead: the palms face each other all the way, the elbows pass in front of the shoulders
     ABOVE = {"half": ({"upper_arm": {"flexion": 88, "abduction": 16}, "forearm": {"flexion": 92}}, [.42, .05, .90], [.02, 1, -.06]), "top": ({"upper_arm": {"flexion": 168, "abduction": 8}, "forearm": {"flexion": 6}, "scapula": {"elevation": 8}}, [.14, 1, .04], [.03, 1, .0])}
-    def overhead(ex, half, toe):
-        for n, (draft, ua, fa) in ABOVE.items():
+    def overhead(ex, half, toe, above=ABOVE):
+        for n, (draft, ua, fa) in above.items():
             k = f"{ex}_{n}"
             pose(k, "bar_grip", {"root": {"flexion": 1}, "thigh": {"flexion": 4, "abduction": 7 if half > .14 else 4, "rotation": 15}, "shin": {"flexion": 4}, "foot": {"dorsiflexion": 1}, "radius": {"supination": -85}, **draft}, hold=FEET, reach=["thigh"])
             arms(k, ua, fa, INWARD, **legs(k, half, toe, 1))
 
     # ---- thruster: the squat and the press in one movement
-    squat("dumbbell_thruster", TUCKED); overhead("dumbbell_thruster", .15, .037); s = "dumbbell_thruster_"
+    ex = "dumbbell_thruster"; s = ex + "_"; RAISED = {"upper_arm": {"flexion": 50, "abduction": 4, "rotation": 16}, "forearm": {"flexion": 134}, "radius": {"supination": -60}, "hand": {"deviation": 10}}  # the elbows in front of the body
+    for n, (tip, th, sh, ft, ab, line) in {"stand": (2, 6, 4, 3, 10, None), "50": (8, 54, 56, 18, 18, [.40, -1.0, 1]), "85": (17, 84, 92, 30, 24, [.43, -.48, 1]), "low": (23, 102, 114, 36, 22, [.46, -.20, 1])}.items():
+        pose(s + n, "bar_grip", {"root": {"flexion": tip}, "neck": {"flexion": -tip / 8}, "thigh": {"flexion": th, "abduction": ab, "rotation": 17}, "shin": {"flexion": sh, "rotation": -16 if line else 0}, "foot": {"dorsiflexion": ft}, **RAISED}, hold=FEET, reach=["thigh"])
+        arms(s + n, lean([.19, -.42, .88], tip * .5), lean([.0, .86, -.50], tip * .5), INWARD, **rest(legs(s + n, .15, .037, tip, line, weigh=6, even=False), [-.01, .100, .025], tip, 28))
+    for n, (draft, ua, fa) in {"half": ({"upper_arm": {"flexion": 100, "abduction": 16}, "forearm": {"flexion": 84}}, [.36, .25, .90], [-.20, 1, .05]), "top": ABOVE["top"]}.items():
+        pose(s + n, "bar_grip", {"root": {"flexion": 1}, "thigh": {"flexion": 4, "abduction": 7, "rotation": 15}, "shin": {"flexion": 4}, "foot": {"dorsiflexion": 1}, "radius": {"supination": -85}, **draft}, hold=FEET, reach=["thigh"]); arms(s + n, ua, fa, INWARD, **legs(s + n, .15, .037, 1))
     clip("dumbbell_thruster", [(0, s + "stand"), (.3, s + "stand"), (.9, s + "50", 1), (1.35, s + "85", 1), (1.95, s + "low"), (2.1, s + "low"), (2.5, s + "85", 1), (2.8, s + "50", 1), (3.15, s + "stand", 1), (3.45, s + "half", 1), (3.95, s + "top"), (4.35, s + "top"), (5.0, s + "half", 1), (5.6, s + "stand")], 2.02, BOTH, loop=True)
 
     # ---- push press: a short dip with the trunk upright, the legs drive, the arms finish
-    ex = "dumbbell_push_press"; at, draft, ua, fa = TUCKED
-    for n, tip, th, sh, ft, line in (("rack", 1, 4, 4, 1, None), ("dip", 3, 32, 56, 27, [.12, -1.75, 1])):
+    # the elbows out beside the trunk, the palms forward, the dumbbells level in one line beside the shoulders and straight up from there
+    ex = "dumbbell_push_press"; AHEAD = lambda f, ab, rot, elbow: {"upper_arm": {"flexion": f, "abduction": ab, "rotation": rot}, "forearm": {"flexion": elbow}, "radius": {"supination": -150}}
+    LOW = (AHEAD(8, 42, 50, 140), [.54, -.82, .20], [.05, 1, .04])
+    for n, (draft, ua, fa), tip, th, sh, ft, line, more in (("rack", LOW, 1, 4, 4, 1, None, {}), ("dip", LOW, 3, 32, 56, 27, [.12, -1.75, 1], {}), ("half", (AHEAD(40, 105, 65, 82), [.94, -.02, .34], [-.64, .76, -.12]), 1, 4, 4, 1, None, {}),
+                                               ("top", ({**AHEAD(35, 152, 70, 24), "scapula": {"elevation": 8}}, [.24, .97, .07], [-.18, 1, -.05]), 1, 4, 4, 1, None, {"hub_r": [-.147, None, None], "hub_l": [.147, None, None]})):
         pose(f"{ex}_{n}", "bar_grip", {"root": {"flexion": tip}, "thigh": {"flexion": th, "abduction": 5, "rotation": 8}, "shin": {"flexion": sh}, "foot": {"dorsiflexion": ft}, **draft}, hold=FEET, reach=["thigh"])
-        arms(f"{ex}_{n}", lean(ua, tip), lean(fa, tip), INWARD, **rest(legs(n, .12, .025, tip, line), at, tip, 23))
-    overhead(ex, .12, .025)
+        g = legs(n, .12, .025, tip, line); H = L["HANDLES"]
+        arms(f"{ex}_{n}", ua, fa, [.28, 0, .96], **{**g, **{k: v for k, v in H.items() if k not in ("within", "spots")}, "within": {**g["within"], **H["within"]}, "spots": {**g["spots"], **H["spots"]}, "points": {**g["points"], **more}})
     clip(ex, [(0, ex + "_rack"), (.4, ex + "_rack"), (.95, ex + "_dip"), (1.25, ex + "_rack", 1), (1.5, ex + "_half", 1), (1.95, ex + "_top"), (2.5, ex + "_top"), (3.1, ex + "_half", 1), (3.7, ex + "_rack")], 2.2, BOTH, loop=True)
 
     # ---- stiff-leg deadlift: the knees nearly straight, the dumbbells in front of the legs, palms towards them, down to the lower shins
@@ -69,19 +79,19 @@ def add(L):
     ex = "single_arm_curl"; REST = {**fingers("r", GRIP), **fingers("l", LOOSE), **LEGS, **{f"{j}_l": a for j, a in SIDE.items()}}
     pose(ex + "_low", None, {**REST, "upper_arm_r": {"flexion": 2, "abduction": 3, "rotation": 2}, "forearm_r": {"flexion": 8}, "radius_r": {"supination": -14}, "hand_r": {"deviation": -6}}, hold=FEET, reach=["thigh"])
     pose(ex + "_top", None, {**P[ex + "_low"]["angles"], "upper_arm_r": {"flexion": 8, "abduction": 5, "rotation": 15}, "forearm_r": {"flexion": 128}, "hand_r": {"flexion": 4, "deviation": -12}}, hold=FEET, reach=["thigh"])
-    arms(ex + "_low", [.18, -1, .02], [.17, -1, .14], [0, 0, 1], sides="r"); arms(ex + "_top", [.20, -1, .06], [.14, .71, .70], [.06, .70, -.71], sides="r", palms=60)
+    arms(ex + "_low", [.22, -1, .02], [.20, -1, .15], [0, 0, 1], sides="r"); arms(ex + "_top", [.20, -1, .26], [.14, .71, .70], [.06, .70, -.71], sides="r", palms=60)
     clip(ex, [(0, ex + "_low"), (.3, ex + "_low"), (1.4, ex + "_top"), (1.8, ex + "_top"), (3.4, ex + "_low")], 1.6, ["r"], loop=True)
 
-    # ---- calf raise on the right leg: the ball of the foot on a step, the left foot behind the right ankle, the left hand on a post
+    # ---- calf raise on the right leg: the ball of the foot on a step, the left shin bent back off the floor, the left hand on a post
     ex = "single_leg_calf_raise"; TOP = 1.14
     SETUPS[ex] = {"props": [{"id": "step", "kind": "box", "at": [-.06, .05, .274], "size": [.40, .10, .24], "finish": "wood", "edge": .005},
         {"id": "upright", "kind": "box", "at": [.38, TOP / 2, .37], "size": [.06, TOP, .06], "finish": "steel", "edge": .01}, {"id": "base", "kind": "box", "at": [.38, .02, .37], "size": [.22, .04, .26], "finish": "steel", "edge": .005}]}
-    for n, foot, toe in (("low", 27, -8), ("mid", -4, 12), ("top", -26, 32)):
+    for n, foot, toe in (("low", 27, -8), ("mid", -6, 14), ("top", -35, 40)):
         k = f"{ex}_{n}"
         pose(k, None, {**fingers("r", GRIP), **fingers("l", FLAT), "root": {"flexion": 6, "side_bend": 0}, "thigh_r": {"flexion": {"low": 1, "mid": 2.5, "top": 4}[n], "abduction": -6, "rotation": -13}, "shin_r": {"flexion": 4}, "foot_r": {"dorsiflexion": foot, "inversion": 4}, "toes_r": {"extension": toe},
-            "thigh_l": {"flexion": 16, "abduction": 4, "rotation": 22}, "shin_l": {"flexion": 50}, "foot_l": {"dorsiflexion": -28}, **{f"{j}_r": a for j, a in SIDE.items()},
+            "thigh_l": {"flexion": 7, "abduction": 4, "rotation": 2}, "shin_l": {"flexion": 62}, "foot_l": {"dorsiflexion": -14}, **{f"{j}_r": a for j, a in SIDE.items()},
             "upper_arm_l": {"flexion": 25, "abduction": 16, "rotation": -20}, "forearm_l": {"flexion": 30}, "radius_l": {"supination": -140}, "hand_l": {"flexion": -50}}, setup=ex, hold={"ball_r": {"prop": "step"}})
-        G[k] = {"free": {**ARMS, "thigh_r": ["abduction", "rotation"], "foot_r": ["dorsiflexion", "inversion"], "thigh_l": ["flexion", "abduction", "rotation"], "shin_l": ["flexion"], "root": ["side_bend"]}, "com": [-.058, None], "weigh": 3, "within": {"root": 4, "thigh_r": 9, "foot_r": 12, "upper_arm_l": 40, "thigh_l": 16, "shin_l": 16}, "spread": .06, "palms": 20, "bones": 40,
-            "spots": {"behind": ["shin_r", [.055, -.35, -.125]]}, "meet": {"instep_l>behind": [0, 0, 0]}, "soles": 40, "points": {"ball_r": [-.06, .10, .16], "heel_r": [-.030, {"low": .062, "mid": .12, "top": .18}[n], None], "flat_palm_l": [.38, TOP, .34]}, "faces": {"palm_face": [1, 0, 0], "palm_face_l": [0, -1, 0]},
-            "bone": {"upper_arm_r>forearm_r": [-.23, -1, 0], "forearm_r>hand_r": [-.20, -1, .10]}}
+        G[k] = {"free": {**ARMS, "thigh_r": ["abduction", "rotation"], "foot_r": ["dorsiflexion", "inversion"], "thigh_l": ["flexion", "abduction", "rotation"], "shin_l": ["flexion"], "root": ["side_bend"]}, "com": [-.064, None], "weigh": 3, "within": {"root": 4, "thigh_r": 9, "foot_r": 12, "upper_arm_l": 40, "thigh_l": 16, "shin_l": 16}, "spread": .06, "palms": 20, "bones": 40,
+            "soles": 40, "points": {"ball_r": [-.06, .10, .16], "heel_r": [-.030, {"low": .062, "mid": .125, "top": .195}[n], None], "flat_palm_l": [.38, TOP, .34]}, "faces": {"palm_face": [1, 0, 0], "palm_face_l": [0, -1, 0]},
+            "bone": {"upper_arm_r>forearm_r": [-.23, -1, 0], "forearm_r>hand_r": [-.20, -1, .10], "thigh_l>shin_l": [.03, -1, .07], "shin_l>foot_l": [.02, -.50, -.86]}}
     clip(ex, [(0, ex + "_low"), (.3, ex + "_low"), (.85, ex + "_mid", 1), (1.4, ex + "_top"), (2.0, ex + "_top"), (2.8, ex + "_mid", 1), (3.6, ex + "_low")], 1.7, ["r"], loop=True, setup=ex)

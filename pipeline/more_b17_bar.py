@@ -99,7 +99,7 @@ def add(L):
 
     # ---- wrist curl: the seat, the trunk and the arms of the one with dumbbells, both hands on one bar
     n = "barbell_wrist_curl"
-    for k in ("low", "half", "top"): a = P[f"wrist_curl_{k}"]["angles"]; P[f"{n}_{k}"] = {**P[f"wrist_curl_{k}"], "angles": {**a, "thigh": {**a["thigh"], "abduction": 19}, "upper_arm": {**a["upper_arm"], "rotation": 14}}}; G[f"{n}_{k}"] = {**G[f"wrist_curl_{k}"], "meet": both("bar", "hub", [-.2, 0, 0]), "margin": 3 if k == "half" else 6, "spread": .005, **({} if k == "half" else {"free": {"radius": ["supination"], "hand": ["deviation", "flexion"]}, "within": {"hand": 14}})}
+    for k in ("low", "half", "top"): a = P[f"wrist_curl_round_{k}"]["angles"]; P[f"{n}_{k}"] = {**P[f"wrist_curl_round_{k}"], "angles": {**a, "thigh": {**a["thigh"], "abduction": 19}, "upper_arm": {**a["upper_arm"], "rotation": 14}}}; G[f"{n}_{k}"] = {**G[f"wrist_curl_round_{k}"], "meet": both("bar", "hub", [-.2, 0, 0]), "margin": 3 if k == "half" else 6, "spread": .005, **({} if k == "half" else {"free": {"radius": ["supination"], "hand": ["deviation", "flexion"]}, "within": {"hand": 14}})}
     run(n, [(0, "low"), (.3, "low"), (.9, "half", 1), (1.5, "top"), (2.0, "top"), (2.8, "half", 1), (3.6, "low")], 1.75, setup="b9arms_seat")
 
     # ---- JM press: the elbows stay up and go forward while the bar comes straight down to over the throat, until the forearms meet the upper arms

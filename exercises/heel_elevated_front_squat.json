@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with the heels on a low board and the balls of the feet on the floor, one end of a dumbbell at each shoulder. The hips and knees bend until the thighs are about level, with the trunk nearly upright, then straighten again.",
+  "movement": "Standing with the heels on a low board, the balls of the feet on the floor and the knees a little bent, one end of a dumbbell at each shoulder. The hips and knees bend until the thighs are about level, with the trunk nearly upright, then straighten to the same slight bend.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "heel-elevated-dumbbell-front-squat"
@@ -46,26 +46,38 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820588/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/a_squat.py"
     }
   ],
   "disputed": [
-    "One source holds one dumbbell level across the upper chest; another uses two dumbbells. The figure holds two, as in the dumbbell front squat."
+    "One source holds one dumbbell level across the upper chest; another uses two dumbbells. The figure holds two, as in the dumbbell front squat.",
+    "The top: the figure follows TalktoFit and keeps the knees bent (about 140 degrees). The other pages stand up straight.",
+    "Depth: the figure stops with the thighs about level, as TalktoFit does. Fitnessdocumentation goes as low as the trunk stays upright."
   ],
   "open": [
-    "The balance check fails: on the way down the weight is up to 51 mm behind the feet.",
-    "At the bottom the trunk leans about 16 degrees forward.",
-    "The ends of the dumbbells do not rest on the shoulders, and the palms are 20 degrees off the intended direction.",
+    "The balance check fails: on the way down the weight is up to 24 mm behind the support.",
+    "At the bottom the knees are at 46 degrees and the trunk leans about 16 degrees forward.",
     "No source for the dumbbell version gives a height for the heels. Here they are about 3.5 cm up.",
     "The measured (EMG) study used a barbell.",
     "Muscles other than the front of the thighs rest on two short pages; the front of the shoulder is shown because the arms are held up."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

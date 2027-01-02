@@ -5,10 +5,13 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with a dumbbell at each side. The right foot takes a large step forward and both knees bend until the rear knee is near the floor, then the front leg pushes back to standing.",
+  "movement": "Standing with a dumbbell at each side. One foot takes a step forward and both knees bend until the rear knee is near the floor, then the front leg pushes back to standing. The legs take turns.",
   "catalogs": {
     "free-exercise-db": [
       "Dumbbell_Lunges"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-alternating-forward-lunge"
     ]
   },
   "view": [
@@ -46,6 +49,9 @@
     },
     {
       "url": "https://legionathletics.com/split-squat"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
@@ -54,19 +60,32 @@
     "Back knee: just above the floor, or lightly touching it."
   ],
   "open": [
-    "The balance check fails by 322 mm: just before the front foot lands, the weight is already ahead of the rear foot, as in any large step.",
-    "Only the right leg steps; one of the sources changes legs each time.",
-    "The rear knee stops 10 cm above the floor.",
-    "At the bottom the front knee is at 116 degrees, wider than a right angle, and the rear knee at 72 degrees.",
-    "No measured (EMG) study was opened for this exercise."
+    "The balance check fails by 292 mm: with only the balls of the feet counted as held, the weight is ahead of them at the bottom.",
+    "The rear knee stops about 10 cm above the floor.",
+    "At the bottom the front knee is at 89 degrees and the rear knee at 80 degrees; the rear thigh is 13 degrees and the front shin 15 degrees from vertical.",
+    "No measured (EMG) study was opened for this exercise.",
+    "The feet stand 21 cm apart sideways.",
+    "The step is about 9 cm longer than in TalktoFit for the same height.",
+    "The figure stands with straight knees and the rear knee bends as the other foot goes forward; in TalktoFit the knees stay bent a little all the time.",
+    "Seen from the front, every knee stays within 3 cm of the line from hip to ankle. The hips go only 4 cm to the side during the step, so the weight is not over the standing foot while the other one is in the air; TalktoFit does the same.",
+    "At the bottom the hips and shoulders tip about 3 degrees down on the side of the front leg, and up to 6 degrees on the way down and up; in TalktoFit they stay level.",
+    "The stepping leg swings forward straighter and higher than in TalktoFit."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

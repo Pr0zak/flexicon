@@ -56,6 +56,9 @@
     },
     {
       "url": "https://www.garagegymreviews.com/devil-press-exercise"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/n_power.py"
     }
   ],
   "disputed": [
@@ -64,17 +67,18 @@
     "One source also allows a clean and a separate press; the others bring the dumbbells overhead in one movement, as here."
   ],
   "open": [
+    "The feet check fails: while the dumbbells go back down the right knee is 104 mm inside the foot (limit 100), and a foot slides 7 mm as the feet land (limit 5).",
+    "The contact check fails: the figure ends 2.3 mm from where it began (limit 1).",
+    "The joint limits check fails: the ankles bend 5.9 degrees too far for a moment as the feet jump back.",
+    "In the jumps the knees bend to 53 degrees; in TalktoFit they are tucked to about 25.",
     "At the bottom of the push-up the chest stays about 8 cm above the floor; the sources lower the body to the floor.",
     "The balance check fails by 814 mm because it does not count the hands on the dumbbells as support.",
-    "The feet check fails: a foot slides 6.4 mm as it lands (limit 5), and while the dumbbells go back down the right knee is 104 mm inside the foot (limit 100).",
-    "The contact check fails: the figure ends 1.8 mm from where it began (limit 1).",
-    "The joint limits check fails: the ankles bend 3.5 degrees too far for a moment as the feet jump back, and the forearms press 11 mm into the thighs as the dumbbells swing back.",
-    "The dumbbells pass up to 8 mm into the thighs as they come forward, and sink up to 4 mm into the floor.",
-    "No measured (EMG) study of this exercise was found."
+    "No measured (EMG) study of this exercise was found.",
+    "As they swing between the legs the dumbbells are closer together than in TalktoFit: the wrists are 12 % of the height apart, there 21 %."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 11,
     "failed": [
       "joint limits",
@@ -83,5 +87,13 @@
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

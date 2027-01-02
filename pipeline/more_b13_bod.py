@@ -15,23 +15,22 @@ def add(L):
 
     # ---- leg curl: face down, the knees at the end of the bench, a dumbbell between the feet; only the knees bend
     n = "dumbbell_leg_curl_"; bench("b13bod_prone", 1.01, 1.22, .43, .30)
-    for k, bend, foot in (("low", 6, -40), ("mid", 44, -34), ("top", 82, -26)):
+    for k, bend, foot in (("low", 10, -12), ("mid", 44, -12), ("top", 84, -6)):
         pose(n + k, "bar_grip", {"root": {"flexion": 86.1}, "neck": {"flexion": -12}, "upper_arm": {"flexion": 110, "abduction": 50, "rotation": -45}, "forearm": {"flexion": 110}, "radius": {"supination": -120},
-             "thigh": {"flexion": 5.5, "abduction": -2, "rotation": -6}, "shin": {"flexion": bend, "rotation": -10}, "foot": {"dorsiflexion": foot}}, setup="b13bod_prone", hold={"belly": {"prop": "pad"}})
+             "thigh": {"flexion": 5.5, "abduction": -2, "rotation": -6}, "shin": {"flexion": bend, "rotation": -4 if k == "low" else -10}, "foot": {"dorsiflexion": foot}}, setup="b13bod_prone", hold={"belly": {"prop": "pad"}})
         e = radians(bend - foot); tread = [0, -sin(e), cos(e)]  # the soles square to the dumbbell, which stands upright in the picture from behind
-        G[n + k] = {"free": {**ARMS, "thigh": ["abduction", "rotation"], "shin": ["rotation"], "foot": ["dorsiflexion", "inversion"]}, "within": {"foot": 14, "forearm": 40}, "spread": .03, "even": True, "soles": 60, "palms": 15, "bones": 20, "limits": 1, "faces": {"sole_r": tread, "sole_l": tread, "palm_face": [1, .2, 0], "palm_face_l": [-1, .2, 0]}, "bone": two("upper_arm", "forearm", .8, -.5, .5), "spots": {"mid": ["pelvis", [0, 0, 0]]},
+        G[n + k] = {"free": {**ARMS, "thigh": ["abduction", "rotation"], "shin": ["rotation"], "foot": ["dorsiflexion", "inversion"]}, "within": {"foot": 14, "forearm": 40}, "spread": .03, "even": True, "soles": 60, "palms": 15, "bones": 20, "limits": 4, "margin": 4, "faces": {"sole_r": tread, "sole_l": tread, "palm_face": [1, .2, 0], "palm_face_l": [-1, .2, 0]}, "bone": two("upper_arm", "forearm", .8, -.5, .5), "spots": {"mid": ["pelvis", [0, 0, 0]]},
                     "points": {**side("heel", .039, None, None), **side("ball", .051, None, None), **side("knee", .085, None, .38), **side("palm", .184, .393, 1.55), "mid": [0, .593, None]}}
     run(n, [(0, "low"), (.3, "low"), (1.0, "mid", 1), (1.7, "top"), (2.1, "top"), (3.0, "mid", 1), (3.9, "low")], 1.9, [{"joint": "foot_r", "at": [.019, .013, .07], "own": [.085, 1, 0]}], setup="b13bod_prone")
 
-    # ---- tibialis raise: sitting along the bench with straight legs, the feet past its end, a dumbbell between them; only the ankles move
-    n = "dumbbell_tibialis_raise_"; Z = -.115; bench("b13bod_long", .16 + Z, 1.16, .43, .30); TOP = .43  # Z: where the hips are
-    SITS = {**WRAP, "neck": {"flexion": 4}, "scapula": {"protraction": -4}, "upper_arm": {"flexion": -22, "abduction": 8, "rotation": -20}, "forearm": {"flexion": 14}, "radius": {"supination": -120}, "hand": {"flexion": -75}}
-    HANDS = {**side("flat_palm", .115, TOP + .003, -.25 + Z)}
-    for k, foot in (("low", -46), ("mid", -20), ("top", 8)):
-        pose(n + k, None, {**SITS, "root": {"flexion": -17}, "thigh": {"flexion": 71, "abduction": -2, "rotation": -6}, "shin": {"flexion": 1, "rotation": -10}, "foot": {"dorsiflexion": foot}}, setup="b13bod_long", hold={"seat": {"prop": "pad"}})
-        G[n + k] = {"free": {**ARMS, **{j: v for j, v in LEG.items() if j != "foot"}, "foot": ["dorsiflexion", "inversion"], "shin": ["rotation"], "scapula": ["elevation"]}, "within": {"forearm": 20, "foot": 14, "scapula": 8}, "spread": .03, "even": True, "palms": 20, "bones": 25, "soles": 60, "limits": 1, "faces": {**PALMS, "sole_r": [0, sin(radians(-foot)), -cos(radians(foot))], "sole_l": [0, sin(radians(-foot)), -cos(radians(foot))]}, "spots": {**HIPS, "ank_r": ["foot_r", [0, 0, 0]], "ank_l": ["foot_l", [0, 0, 0]]},
-                    "bone": two("hand", "middle_01", 1, -.08, .25), "points": {**HANDS, **side("hip", None, TOP + .087, Z), **side("ank", None, TOP + .058, None), **side("heel", .043, None, None), **side("ball", .055, None, None)}}
-    run(n, [(0, "low"), (.3, "low"), (.85, "mid", 1), (1.4, "top"), (2.0, "top"), (2.8, "mid", 1), (3.6, "low")], 1.7, [{"joint": "foot_r", "at": [.016, -.09, .07], "own": [-.16, .9, .43]}], setup="b13bod_long")
+    # ---- tibialis raise: sitting on the end of a high bench, the shins hanging and the feet off the floor, a dumbbell between the feet; only the ankles move
+    n = "dumbbell_tibialis_raise_"; TOP = .66; bench("b13bod_high", -.18, .78, TOP, .30)
+    for k, foot in (("low", -35), ("mid", -12), ("top", 11)):
+        pose(n + k, None, {**FLAT, "root": {"flexion": -12}, "neck": {"flexion": 6}, "thigh": {"flexion": 73, "abduction": -2, "rotation": -4}, "shin": {"flexion": 78, "rotation": -8}, "foot": {"dorsiflexion": foot}, "upper_arm": {"flexion": -27, "abduction": 14}, "forearm": {"flexion": 12}, "radius": {"supination": -85}}, setup="b13bod_high", hold={"seat": {"prop": "pad"}})
+        t = radians(foot + 6); tread = [0, cos(t), -sin(t)]
+        G[n + k] = {"free": {**ARMS, "thigh": ["flexion", "abduction", "rotation"], "shin": ["rotation"], "foot": ["dorsiflexion", "inversion"]}, "within": {"forearm": 6, "foot": 14, "thigh": 10}, "spread": .03, "even": True, "palms": 20, "bones": 40, "soles": 60, "limits": 1, "faces": {"palm_face": [1, 0, 0], "palm_face_l": [-1, 0, 0], "sole_r": tread, "sole_l": tread}, "spots": HIPS,
+                    "bone": {**two("upper_arm", "forearm", .30, -1, -.34), **two("forearm", "hand", .20, -1, -.12), **two("thigh", "shin", 0, -.04, 1)}, "points": {**side("hip", None, TOP + .09, 0), **side("heel", .043, None, None), **side("ball", .055, None, None)}}
+    run(n, [(0, "low"), (.3, "low"), (.85, "mid", 1), (1.4, "top"), (2.0, "top"), (2.8, "mid", 1), (3.6, "low")], 1.7, [{"joint": "foot_r", "at": [.016, -.09, .07], "own": [-.16, .9, .43]}], setup="b13bod_high")
 
     # ---- box squat: the hips go back and down until they touch a box, the trunk sits up, then leans a little and the legs push up again
     n = "box_squat_"; SETUPS["b13bod_box"] = {"props": [{"id": "seat_box", "kind": "box", "at": [0, .196, -.37], "size": [.50, .392, .40], "finish": "wood", "edge": .01}]}
@@ -77,7 +76,7 @@ def add(L):
     run(n, [(0, "stand"), (.2, "go"), (.6, "shift", 1), (.85, "land", 1), (1.15, "q", 1), (1.6, "front"), (2.0, "q", 1), (2.3, "pass", 1), (2.55, "behind", 1), (2.9, "back"), (3.25, "behind", 1), (3.5, "pass", 1), (3.8, "q", 1), (4.25, "front"), (4.7, "q", 1), (5.0, "pass", 1), (5.25, "behind", 1), (5.6, "back"), (5.95, "behind", 1), (6.3, "land"), (6.55, "shift"), (6.8, "go")], 1.55, setup="b13bod_rail")
 
     # ---- seated leg pull-in: at the end of a flat bench, leaning back on the hands; the knees and the trunk come together, then open again
-    n = "seated_leg_pull_in_"; Z = -.508; bench("b13bod_end", -.38 + Z, .96, .43, .30)
+    n = "seated_leg_pull_in_"; TOP = .43; Z = -.508; bench("b13bod_end", -.38 + Z, .96, .43, .30)
     for k, root, bow, thigh, shin, tv, sv in (("out", -44, 15, 42, 3, (-.04, -.06, 1), (-.02, -.10, 1)), ("mid", -39, 16, 72, 56, (-.04, .55, 1), (-.02, -.40, 1)), ("in", -36, 30, 110, 112, (-.04, 1.2, 1), (-.02, -1, .55))):
         pose(n + k, None, {**{f: {"flexion": .4 * a["flexion"]} for f, a in WRAP.items()}, "root": {"flexion": -44}, "pelvis": {"flexion": root + 44}, **back(bow), **NOD(5), "upper_arm": {"flexion": {"out": -24, "mid": -36, "in": -40}[k], "abduction": 16, "rotation": -20}, "forearm": {"flexion": {"out": 50, "mid": 60, "in": 62}[k]}, "radius": {"supination": -120}, "hand": {"flexion": -70}, "thigh": {"flexion": thigh - 0, "abduction": -2}, "shin": {"flexion": shin}, "foot": {"dorsiflexion": -20}}, setup="b13bod_end", hold={"seat": {"prop": "pad"}})
         G[n + k] = {"free": {**ARMS, **{j: v for j, v in LEG.items() if j != "foot"}, "foot": ["inversion"], "scapula": ["elevation", "protraction"]}, "within": {"forearm": 50, "hand": 40, "upper_arm": 50, "scapula": 12}, "spread": .02, "even": True, "palms": 12, "bones": 30, "limits": 1, "margin": 3, "faces": PALMS, "spots": HIPS, "points": {**side("hip", None, TOP + .089, Z), **side("flat_palm", .118, TOP + .003, -.25 + Z)},

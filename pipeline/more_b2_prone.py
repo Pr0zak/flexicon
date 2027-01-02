@@ -67,8 +67,8 @@ def add(L):
         if thigh is not None: G[n] |= {"like": [top, ["ball_l"]], "faces": HELD, "free": {**ARM, **ROOT, **ONE(FOOT, "l"), "thigh_r": ["flexion", "abduction"], "shin_r": ["flexion"], "thigh_l": ["flexion", "abduction"]}, "bone": {"thigh_r>shin_r": upper, "shin_r>foot_r": lower, **ahead(5)},
                                        "within": {**G[n]["within"], "thigh_l": 15, "thigh_r": 30, "shin_r": 30, "foot_l": 12, "upper_arm": 20, "radius": 25}, "bones": 60, "spots": {"middle": ["pelvis", [0, 0, 0]]}, "points": {**G[n]["points"], "middle": [0, high, None]}}
         other(n)
-    climb("leave"); climb("lift", 7, 18, 8, 48, 1, .455, 2, [.035, -.40, -.92], [-.01, -.09, -1], -20, 32); climb("off", 21, 43, -12, 45, 2, .48, 4, [-.03, -.62, -.79], [-.01, .10, -1], -14, 20); climb("under", 68, 91, -48, 5, 6, .525, 16, [-.30, -.94, -.17], [0, .2, -1])
-    climb("past", 98, 120, -50, 0, 6, .525, 16, [-.30, -.88, .34], [.05, .17, -1]); climb("up", 122, 135, -46, 0, 5, .515, 10, [-.18, -.69, .69], [0, 0, -1]); climb("knee", 138, 140, -45, 0, 3, .49, 4, [-.05, -.42, .91], [0, -.28, -.96])
+    climb("leave"); climb("lift", 7, 18, 8, 48, 1, .455, 2, [.035, -.40, -.92], [-.01, -.09, -1], -20, 32); climb("off", 21, 43, -12, 45, 2, .485, 3, [-.02, -.62, -.79], [-.01, .10, -1], -14, 20); climb("under", 68, 100, -48, 5, 6, .535, 8, [-.16, -.94, -.17], [0, .3, -1])
+    climb("past", 98, 124, -50, 0, 6, .535, 8, [-.16, -.88, .34], [0, .22, -1]); climb("up", 122, 135, -46, 0, 5, .52, 5, [-.09, -.69, .69], [0, 0, -1]); climb("knee", 134, 140, -45, 0, 3, .495, 4, [-.05, -.56, .83], [0, -.20, -.98])
     g = G[f"{i}_lift_r"]; g["points"]["ball_r"] = [-.08, .05, -1.295]; g["margin"] = 7; del g["bone"]["shin_r>foot_r"]; g["free"]["foot_r"] = ["dorsiflexion"]  # the foot comes straight up
     WAY = [(.32, "lift"), (.44, "off"), (.64, "under"), (.78, "past"), (.92, "up")]
     half = lambda x, t: [(t + .2, f"{i}_leave_{x}"), *[(t + d, f"{i}_{n}_{x}", 1) for d, n in WAY], (t + 1.1, f"{i}_knee_{x}"), (t + 1.2, f"{i}_knee_{x}"), *[(t + 2.3 - d, f"{i}_{n}_{x}", 1) for d, n in WAY[::-1]], (t + 2.1, f"{i}_leave_{x}"), (t + 2.25, top)]

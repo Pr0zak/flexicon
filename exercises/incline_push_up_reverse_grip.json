@@ -1,0 +1,76 @@
+{
+  "id": "incline_push_up_reverse_grip",
+  "title": "Reverse-grip incline push-up",
+  "group": "Bodyweight",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "The hands hold a low bar at shoulder width with an underhand grip, the feet are on the floor behind it. The straight body goes down until the chest is just over the bar, with the elbows close to the sides, and back up to straight arms.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Incline_Push-Up_Reverse_Grip"
+    ],
+    "talktofit-3d-exercises": [
+      "reverse-grip-incline-push-up"
+    ]
+  },
+  "view": [
+    65,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_sternocostal",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial"
+    ],
+    "assists": [
+      "pectoralis_major_clavicular",
+      "deltoid_anterior",
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://liftmanual.com/incline-reverse-grip-push-up/"
+    },
+    {
+      "url": "https://www.drfitology.com/exercises/chest/reverse-grip-incline-push-up"
+    },
+    {
+      "url": "https://repeight.com/exercises/incline-reverse-grip-push-up"
+    },
+    {
+      "url": "https://www.lyfta.app/exercise/incline-reverse-grip-push-up-6n6"
+    },
+    {
+      "url": "https://www.healthline.com/health/exercise-fitness/reverse-push-up"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/g_push.py"
+    }
+  ],
+  "disputed": [
+    "The published pages (Lift Manual, Dr Fitology, Repeight, Lyfta) put the flat hands on a bench with the fingers towards the feet; the figure holds a low bar, as TalktoFit does.",
+    "Which part of the chest works most: the lower part or the upper part.",
+    "The hands are at shoulder width or slightly wider.",
+    "How much the biceps does."
+  ],
+  "open": [
+    "No measured (EMG) study could be opened for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

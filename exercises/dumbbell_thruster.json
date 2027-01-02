@@ -56,22 +56,33 @@
     },
     {
       "url": "https://barbend.com/Dumbbell-Thruster"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/a_squat.py"
     }
   ],
   "disputed": [
-    "One source keeps the elbows by the sides at the shoulders; front squat guides want them higher.",
+    "The elbows are in front of the body in TalktoFit, as here, and front squat guides want them high; one source keeps them by the sides.",
     "One source leaves the wrist angle to the lifter."
   ],
   "open": [
-    "At the shoulders the ends of the dumbbells stay 2 to 3 cm above them.",
-    "At the bottom the trunk leans about 30 degrees forward.",
+    "At the shoulders the ends of the dumbbells stay up to 5 cm from where they would rest.",
+    "At the bottom the trunk leans about 20 degrees forward, as in TalktoFit.",
     "No measured (EMG) study was found for this exercise."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

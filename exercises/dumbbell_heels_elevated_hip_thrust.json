@@ -1,0 +1,89 @@
+{
+  "id": "dumbbell_heels_elevated_hip_thrust",
+  "title": "Dumbbell heels-elevated hip thrust",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "The upper back rests on the edge of a bench and the heels on a low box, a dumbbell held at the front of the hips. The hips rise until the trunk is level and the hips almost straight, the chin tucked, then go back down without touching the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "dumbbell-heels-elevated-hip-thrust"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gluteus_medius",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "adductor_magnus",
+      "adductor_longus",
+      "gracilis",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://marathonhandbook.com/hip-thrust/"
+    },
+    {
+      "url": "https://blog.beactivewear.com.au/exercises/hip-thrust/"
+    },
+    {
+      "url": "https://redefiningstrength.com/feet-raised-hip-thrusters/"
+    },
+    {
+      "url": "https://www.healthline.com/health/fitness-exercise/hip-thrusts"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/d_hinge.py"
+    }
+  ],
+  "disputed": [
+    "The support of the heels: a 20 cm box in TalktoFit, as here; a second bench on marathonhandbook.com; equal to the back bench or slightly higher on healthline.com; a box of no given height on redefiningstrength.com.",
+    "One source points the toes up; the others do not say."
+  ],
+  "open": [
+    "The balance check fails: the centre of mass is up to 520 mm off the support it counts, towards the head; the bench under the back and the box are not counted.",
+    "The plates press 6 mm into the index fingers.",
+    "At the top the knees stay higher than the hips: the thighs slope about 17 degrees.",
+    "The bench is 38 cm high and the box 20 cm.",
+    "No measured (EMG) study is among the sources."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

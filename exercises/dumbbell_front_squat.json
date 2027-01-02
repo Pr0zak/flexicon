@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing with one end of a dumbbell at each shoulder, palms facing each other and elbows forward. The hips and knees bend until the thighs are about level, then straighten again.",
+  "movement": "Standing with one end of a dumbbell at each shoulder, palms facing each other and elbows pointing down and forward. The hips and knees bend until the thighs are just above level, then straighten again.",
   "catalogs": {
     "talktofit-3d-exercises": [
       "dumbbell-front-squat"
@@ -62,22 +62,32 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7831128/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/a_squat.py"
     }
   ],
   "disputed": [
-    "Depth: one source says at least until the thighs are level, one until they are level, one until the hips are slightly below the knees.",
     "One source wants the elbows high, another only pointing forward.",
-    "The measured (EMG) study used a barbell, not dumbbells."
+    "The measured (EMG) study used a barbell, not dumbbells.",
+    "Depth: the figure follows TalktoFit, where the thighs stop a little above level. One page says at least until they are level, one until they are level, one until the hips are slightly below the knees."
   ],
   "open": [
-    "At the bottom the trunk leans about 30 degrees forward; the sources ask for an upright trunk.",
-    "The ends of the dumbbells stay 6 to 9 mm above the shoulders instead of resting on them."
+    "At the bottom the thighs are 7 degrees above level and the trunk leans 25 degrees forward, as in TalktoFit; the other sources ask for an upright trunk."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

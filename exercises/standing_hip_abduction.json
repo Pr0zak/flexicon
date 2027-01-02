@@ -6,11 +6,7 @@
     "bodyweight"
   ],
   "movement": "Standing on the left leg with the left hand on a rail. The straight right leg goes out to the side while the trunk stays upright, holds for a moment and comes back down.",
-  "catalogs": {
-    "talktofit-3d-exercises": [
-      "bodyweight-hip-abduction"
-    ]
-  },
+  "catalogs": {},
   "view": [
     10,
     6

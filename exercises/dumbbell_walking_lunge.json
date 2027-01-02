@@ -51,6 +51,9 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640053"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/b_lunge.py"
     }
   ],
   "disputed": [
@@ -59,17 +62,17 @@
     "The measured study used one dumbbell, not two."
   ],
   "open": [
-    "The contact check fails because the figure walks: it ends 177 cm ahead of where it began, so the picture jumps back when it repeats.",
-    "The contact check also finds the toes up to 14 mm in the floor (limit 8), a planted foot up to 13 mm off its place and the rear heel 9.5 mm off the floor as it lifts (limit 5).",
-    "The feet check fails: the left foot slides 11.5 mm as it leaves the floor and stands 7 mm above the floor as the other foot is let go (limit 5 mm each).",
-    "The balance check fails: the weight is up to 41 cm in front of the supporting foot while the other foot swings forward, as in walking.",
-    "The joint limits check fails by at most 1.0 degree, at the ankles and the shins.",
-    "The planted feet turn up to 11 degrees on the floor while the heel lifts or comes down.",
-    "The rear knee moves a little inwards on the way up."
+    "At the lowest point the front knee is 3.4 cm outside the line from hip to ankle, seen from the front. TalktoFit's knee is also outside it there, by up to 3.6 cm.",
+    "The knees bend to about 80 degrees between thigh and shin at the lowest point, TalktoFit's to 65.",
+    "The contact check fails because the figure walks: it ends 136 cm ahead of where it began, so the picture jumps back when it repeats.",
+    "The contact check also finds the front foot up to 17 mm in the floor as it lands (limit 8) and a heel up to 12 mm off its place (limit 5).",
+    "The feet check fails: the left foot slides 12.3 mm and stands 8.4 mm above the floor as it lands (limit 5 mm each).",
+    "The balance check fails: the weight is up to 33 cm in front of the supporting foot while the other foot swings forward, as in walking.",
+    "The joint limits check fails by at most 1.3 degrees, at the shins and the ankles."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 11,
     "failed": [
       "joint limits",
@@ -78,5 +81,13 @@
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

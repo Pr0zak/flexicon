@@ -5,7 +5,7 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Standing, the dumbbells beside the shoulders with the palms forward. Both arms press straight up and come back down.",
+  "movement": "Standing, the dumbbells beside the shoulders with the palms forward and the elbows a little in front of the body. Both arms press up, the forearms tipping inward on the way, so that the dumbbells end above the shoulders and ears, and come back down; at the top the elbows stay a little bent.",
   "catalogs": {
     "free-exercise-db": [
       "Standing_Dumbbell_Press"
@@ -56,29 +56,32 @@
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6033506"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/h_press.py"
     }
   ],
   "disputed": [
-    "The top: straight arms above the shoulders, or pressing inward without locking the elbows.",
-    "The elbows: out to the sides, as here, or about 45 degrees forward."
+    "The top: pressing inward with the elbows a little bent, as in TalktoFit and here, or straight arms above the shoulders.",
+    "The elbows at the bottom: a little in front of the body, as in TalktoFit and here, straight out to the sides, or about 45 degrees forward."
   ],
   "open": [
-    "Only one of the sources describes the standing version step by step; the others describe it seated."
+    "Only one of the sources describes the standing version step by step; the others describe it seated.",
+    "The wrists are 5 cm ahead of the shoulders at the start and 1 cm at the top."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
   "reviews": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "by": "ai",
       "model": "Gemini",
       "round": 1,
-      "verdict": "wrong",
-      "answer": "Checked against pictures and not upheld: the clip does return to its start, and elbows out to the sides is one of the versions the sources describe."
+      "verdict": "minor"
     }
   ]
 }

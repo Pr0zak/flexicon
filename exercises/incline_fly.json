@@ -40,25 +40,36 @@
     },
     {
       "url": "https://www.puregym.com/exercises/chest/chest-fly/incline-dumbbell-chest-fly/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/f_bench.py"
     }
   ],
   "disputed": [
-    "One page sets the bench at 15 to 30 degrees, another at 45; the figure uses 43.",
+    "One page sets the bench at 15 to 30 degrees, another at 45; the figure uses 35.",
     "One page has the palms facing each other, another turns the shoulders inward so that the elbows point out."
   ],
   "open": [
-    "The balance check fails because it does not count the sloped backrest as support. The centre of mass is 77 mm behind the feet and seat.",
-    "The seat presses 10 mm into the thighs, and the backrest 9 mm into the back.",
-    "At the top the dumbbells stop about 3 cm apart; one source brings them together.",
+    "The balance check fails because it does not count the sloped backrest as support. The centre of mass is 111 mm behind the feet and seat.",
+    "The backrest presses 11 mm into the back.",
+    "At the top the dumbbells stop about 5 cm apart; one source brings them together.",
     "No measured (EMG) study of the incline fly was found."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 16,
     "failed": [
       "balance"
     ]
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

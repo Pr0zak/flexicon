@@ -1,0 +1,86 @@
+{
+  "id": "incline_fly_with_twist",
+  "title": "Incline dumbbell fly with a twist",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Lying back on a bench sloped at 30 degrees. With the arms out to the sides the palms face up; as the arms close above the chest the forearms turn, the thumbs come towards each other and the palms end facing the feet.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Incline_Dumbbell_Flyes_-_With_A_Twist"
+    ],
+    "talktofit-3d-exercises": [
+      "incline-dumbbell-fly-with-twist"
+    ]
+  },
+  "view": [
+    35,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "assists": [
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "rhomboids",
+      "serratus_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.exercise.com/exercises/incline-dumbbell-fly-twist"
+    },
+    {
+      "url": "https://www.jefit.com/my-jefit/exercises/166/dumbbell-incline-fly-with-a-twist"
+    },
+    {
+      "url": "https://www.setforset.com/blogs/news/incline-fly-how-to-muscles-worked-variations"
+    },
+    {
+      "url": "https://www.puregym.com/exercises/chest/chest-fly/incline-dumbbell-chest-fly/"
+    },
+    {
+      "url": "http://www.jasestuart.com/incline-dumbbell-fly"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/f_bench.py"
+    }
+  ],
+  "disputed": [
+    "The turn: in TalktoFit, as here, the thumbs come towards each other on the way up and the palms end facing the feet. exercise.com, jefit.com and setforset.com turn the other way: the little fingers come together and the palms end facing the head.",
+    "The slope of the bench: 30 degrees in TalktoFit, as here; 15 to 30 in three sources, 30 to 45 on setforset.com and 45 on jefit.com."
+  ],
+  "open": [
+    "The balance check fails: the centre of mass is up to 121 mm off the support it counts, towards the head; the back rest is not counted.",
+    "The upper back sinks up to 10 mm into the back rest.",
+    "No measured (EMG) study of the turn was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
+}

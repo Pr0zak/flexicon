@@ -87,7 +87,7 @@ def add(L):
 
     # ---- clamshell: on the left side with bent knees, the feet together; the right knee opens and the pelvis stays where it is
     n = "banded_clamshell"; RESTS = {"b10str_side": fl, "b10str_arm": fl}; KEEPS = {**RESTS, "b10str_hip": PIN, "b10str_elbow": PIN}; LEG = {"thigh": ["flexion", "abduction", "rotation"], "shin": ["flexion"], "foot": ["dorsiflexion", "inversion"]}
-    for k, ab, rot, up in (("low", -4, 0, None), ("half", 12, 14, .085), ("top", 22, 25, .165)):
+    for k, ab, rot, up in (("low", -4, 0, None), ("half", 20, 22, .15), ("top", 38, 40, .293)):
         pose(f"{n}_{k}", None, S({**FLAT, "root": {"side_bend": 90, "rotation": 8}, "neck": {"side_bend": 8}, **one(arm(-17, 155, 20, 4, -85), "l"), **one({**arm(55, 14, -20, 50, -120, 0, -50), "scapula": {"protraction": 12}}, "r"),
             "thigh_l": {"flexion": 48, "abduction": 3, "rotation": 3}, "shin_l": {"flexion": 88}, "foot_l": {"dorsiflexion": -5, "inversion": 5}, "thigh_r": {"flexion": 48, "abduction": ab, "rotation": rot}, "shin_r": {"flexion": 88}, "foot_r": {"dorsiflexion": -5}}), hold=RESTS if k == "low" else KEEPS)
         G[f"{n}_{k}"] = {"free": {**one(ARMS, "r"), **one(ARMS, "l"), **one(LEG, "r"), **one(LEG, "l")}, "within": {"thigh_l": 20, "shin_l": 6, "foot_l": 20, "forearm_l": 6, "thigh_r": 35, "shin_r": 15, "foot_r": 35}, "spread": .04, "palms": 15, "bones": 25, "limits": 1.5,
@@ -95,7 +95,7 @@ def add(L):
             "points": {"hipl": [0, .096, 0], "flat_palm_r": [.41, 0, .42]}, "faces": {"palm_face": [0, -1, 0]}, "bone": {"upper_arm_l>forearm_l": [1, 0, .06], "forearm_l>hand_l": [1, .06, .25], "hand_r>middle_01_r": [.8, 0, .6]},
             "meet": {"ankr>ankl": [0, .078, 0], "ballr>balll": [0, .078, 0], "kneer>kneel": [None, 0, 0] if up is None else [0, 0, 0]}}
         if up is None: G[f"{n}_{k}"]["meet"]["kneer>kneel"] = [0, .118, 0]; G[f"{n}_{k}"]["points"] |= {"kneel": [None, .062, .29], "ankl": [None, .052, -.01], "balll": [None, .050, None]}
-        else: del G[f"{n}_{k}"]["meet"]["kneer>kneel"]; G[f"{n}_{k}"]["points"]["kneer"] = [None, .180 + up, None]; G[f"{n}_{k}"]["like"] = [n + "_low", ["kneel", "ankl", "balll"]]
+        else: del G[f"{n}_{k}"]["meet"]["kneer>kneel"]; G[f"{n}_{k}"]["points"]["kneer"] = [None, .180 + up, None]; G[f"{n}_{k}"]["like"] = [n + "_low", ["kneel", "ankl", "balll"]]; del G[f"{n}_{k}"]["meet"]["ballr>balll"]; G[f"{n}_{k}"]["meet"]["ankr>ankl"] = [0, .09 if k == "half" else .125, 0]  # the heels stay together, the front of the upper foot lifts
     P[n + "_go"] = {**P[n + "_low"], "hold": KEEPS}; G[n + "_go"] = {"same": n + "_low"}
     run(n, [(0, "low"), (.3, "go"), (.85, "half", 1), (1.4, "top"), (1.9, "top"), (2.6, "half", 1), (3.3, "go")], 1.65, kind="mini")
 

@@ -23,7 +23,10 @@
       "biceps_brachii_long",
       "biceps_brachii_short"
     ],
-    "assists": [],
+    "assists": [
+      "brachioradialis",
+      "brachialis"
+    ],
     "holds": [
       "flexor_digitorum_superficialis",
       "rectus_abdominis"
@@ -35,18 +38,28 @@
     },
     {
       "url": "https://www.strengthlog.com/zottman-curl/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [],
   "open": [
-    "While the palms face back at the bottom, the dumbbells hang in front of the thighs instead of at the sides.",
-    "At the top, before the turn, the wrists are bent back by about 30 degrees."
+    "While the palms face back at the bottom, the dumbbells hang in front of the thighs instead of at the sides."
   ],
   "verification": "agree",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "ok"
+    }
+  ]
 }

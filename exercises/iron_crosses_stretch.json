@@ -1,0 +1,61 @@
+{
+  "id": "iron_crosses_stretch",
+  "title": "Iron cross stretch",
+  "group": "Yoga and stretching",
+  "equipment": [
+    "bodyweight"
+  ],
+  "movement": "On the back with the arms straight out to the sides. One straight leg lifts and goes across the body towards the opposite hand while the shoulders stay down, then returns. Then the other leg.",
+  "catalogs": {
+    "free-exercise-db": [
+      "Iron_Crosses_stretch"
+    ]
+  },
+  "view": [
+    30,
+    40
+  ],
+  "muscles": {
+    "stretched": [
+      "gluteus_maximus",
+      "external_oblique",
+      "internal_oblique",
+      "quadratus_lumborum",
+      "erector_spinae",
+      "tensor_fasciae_latae",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "pectoralis_major_sternocostal"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.hercules-gym.com/exercises/iron-cross-stretch"
+    },
+    {
+      "url": "https://www.jefit.com/exercises/748/iron-cross-stretch"
+    },
+    {
+      "url": "https://www.plae.us/exercises/iron-cross"
+    },
+    {
+      "url": "https://www.kovofitness.com/exercises/iron-cross-stretch"
+    }
+  ],
+  "disputed": [
+    "The end position is held for 15 to 30 seconds in one source; the others give no time."
+  ],
+  "open": [
+    "The foot of the moving leg stops about 30 cm above the floor; the sources only say towards the opposite hand.",
+    "The sources do not separate the muscles that move the leg from those that are stretched."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-02",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

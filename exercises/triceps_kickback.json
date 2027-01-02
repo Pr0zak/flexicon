@@ -9,9 +9,6 @@
   "catalogs": {
     "free-exercise-db": [
       "Tricep_Dumbbell_Kickback"
-    ],
-    "talktofit-3d-exercises": [
-      "dumbbell-tricep-kickback"
     ]
   },
   "view": [
@@ -48,6 +45,9 @@
     },
     {
       "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/j_arms.py"
     }
   ],
   "disputed": [
@@ -55,14 +55,21 @@
     "One source also suggests holding the elbow above the shoulder for a longer movement."
   ],
   "open": [
-    "No opened source says which way the palm faces; that it faces the body is an assumption.",
-    "On the way down the plates brush the right thigh by 3 mm."
+    "No opened page says which way the palm faces; that it faces the body is an assumption."
   ],
   "verification": "details_differ",
   "checks": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
-  "reviews": []
+  "reviews": [
+    {
+      "date": "2027-01-02",
+      "by": "ai",
+      "model": "Gemini",
+      "round": 1,
+      "verdict": "minor"
+    }
+  ]
 }

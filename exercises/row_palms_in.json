@@ -5,10 +5,13 @@
   "equipment": [
     "dumbbell"
   ],
-  "movement": "Bent forward with a straight back, palms facing each other. Both elbows go back close to the body.",
+  "movement": "Bent forward with a straight back and bent knees, a dumbbell in each hand, palms facing each other. Both elbows go back close to the body until the dumbbells are beside the waist.",
   "catalogs": {
     "free-exercise-db": [
       "Bent_Over_Two-Dumbbell_Row_With_Palms_In"
+    ],
+    "talktofit-3d-exercises": [
+      "dumbbell-row-bilateral"
     ]
   },
   "view": [
@@ -53,6 +56,9 @@
     },
     {
       "url": "https://acefitness.org/continuing-education/certified/january-2023/8214/what-is-the-best-back-exercise"
+    },
+    {
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/motions/sets/k_rows.py"
     }
   ],
   "disputed": [
@@ -61,23 +67,16 @@
   "open": [],
   "verification": "details_differ",
   "checks": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "passed": 17,
     "failed": []
   },
   "reviews": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "by": "ai",
       "model": "Gemini",
       "round": 1,
-      "verdict": "wrong"
-    },
-    {
-      "date": "2026-12-31",
-      "by": "ai",
-      "model": "Gemini",
-      "round": 2,
       "verdict": "ok"
     }
   ]
