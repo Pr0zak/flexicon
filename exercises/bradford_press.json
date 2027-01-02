@@ -1,0 +1,69 @@
+{
+  "id": "bradford_press",
+  "title": "Bradford press",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing, the bar goes from the front of the shoulders up just over the head and down behind it, then the same way back to the front. The elbows never straighten.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "bradford-press"
+    ]
+  },
+  "view": [
+    50,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "deltoid_lateral"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "trapezius_upper",
+      "serratus_anterior",
+      "deltoid_posterior",
+      "pectoralis_major_clavicular"
+    ],
+    "holds": [
+      "trapezius_middle",
+      "rhomboids",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.elitefts.com/education/exercise-index/over-and-back-press/"
+    },
+    {
+      "url": "https://generationiron.com/bradford-press/"
+    },
+    {
+      "url": "https://fitnessvolt.com/bradford-press/"
+    },
+    {
+      "url": "https://dr-muscle.com/how-to-master-the-bradford-press-technique/"
+    }
+  ],
+  "disputed": [
+    "How low the bar goes behind the head: to the level of the ears, to a light touch on the lower neck, or as far as is comfortable."
+  ],
+  "open": [
+    "The hands turn up to 7 degrees off the line of the bar.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

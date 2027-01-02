@@ -133,7 +133,7 @@ def taut(a, b, push, S, r, far):
         H.append(p)
     return np.interp(s, *zip(*H)), a + s[:, None] * u, e
 
-# ---- suspension trainer. `band` in the clip's settings: {"kind": "straps", "anchor": [x, y, z], "feet": which feet hang in a loop (without it both hands hold the handles; one letter: both straps carry that foot), "sling": where the loop passes the foot, in the foot's frame of the left side}.
+# ---- suspension trainer. `band` in the clip's settings: {"kind": "straps", "anchor": [x, y, z], "feet": which feet hang in a loop (without it the hands hold the handles; one letter: both straps carry that foot), "hands": "r" or "l" when both straps go to one handle in that hand, "sling": where the loop passes the foot, in the foot's frame of the left side}.
 # The straps do not stretch: the poses keep the length, this only draws straight lines and says how well.
 WEB, WEBBING, SLING, YOKE, HALF = {"width": .028, "thick": .003}, {"radius": .004}, {"width": .034, "thick": .004}, .13, .0635  # the strap, the webbing of the handle, the foot loop, from the grip to where its webbing meets the strap, half the grip
 
@@ -150,8 +150,13 @@ def straps(spec, world, at, fps, skin_at, owner):
         lines.extend([{"size": WEB, "closed": True, "finish": "rubber", "path": np.array([top + e, top - e, yoke - e, yoke + e])}, {"size": GRIP, "closed": False, "finish": "rubber", "path": np.array(ends)}, {"size": WEBBING, "closed": False, "finish": "rubber", "path": np.array([ends[0], yoke, ends[1]])}])
         notes.append(f"{s}{off} length {L[0]*100:.1f} cm at the start, {L.min()*100:.1f} ({L.argmin() / fps:.1f}s) to {L.max()*100:.1f} ({L.argmax() / fps:.1f}s); grip {np.degrees(np.arccos(np.abs((d * line).sum(1)))).min():.0f} to {np.degrees(np.arccos(np.abs((d * line).sum(1)))).max():.0f} deg to the strap; strap {near(yoke, top, skip)}; webbing {near(ends[0], yoke, skip)}, {near(ends[1], yoke, skip)}")
     if not feet:
+        hands = spec.get("hands", "rl")
         for s, m in (("r", -1), ("l", 1)):
-            R = world[:, at["hand_" + s], :3, :3]; strand(s, world[:, at["hand_" + s], :3, 3] + R @ PALM[s], R @ np.array(ALONG[s]), np.array([.014 * m, 0, 0]), tuple(f"{j}_{i:02d}_{s}" for j in ("index", "middle", "ring", "little", "thumb") for i in (1, 2, 3)) + (f"hand_{s}",), "")
+            if s not in hands: continue
+            R = world[:, at["hand_" + s], :3, :3]
+            for off, q in (("", m),) if len(hands) == 2 else ((" first", -1), (" second", 1)):
+                strand(s, world[:, at["hand_" + s], :3, 3] + R @ PALM[s], R @ np.array(ALONG[s]), np.array([.014 * q, 0, 0]), tuple(f"{j}_{i:02d}_{s}" for j in ("index", "middle", "ring", "little", "thumb") for i in (1, 2, 3)) + (f"hand_{s}",), off)
+                if off == " second": del lines[-2:]  # one handle: its grip and webbing are there already
             d = A - world[:, at["hand_" + s], :3, 3]; d /= np.linalg.norm(d, axis=1)[:, None]; a = world[:, at["hand_" + s], :3, 3] - world[:, at["forearm_" + s], :3, 3]; a /= np.linalg.norm(a, axis=1)[:, None]; q = np.degrees(np.arccos(np.clip((a * d).sum(1), -1, 1))); notes.append(f"forearm {q.min():.0f} to {q.max():.0f} deg to the strap")
     for s in feet:
         m = -1 if s == "r" else 1; R = world[:, at["foot_" + s], :3, :3]; o = np.array(spec.get("sling", [0, 0, .035]), float) * [m, 1, 1]; p = world[:, at["foot_" + s], :3, 3] + R @ o; own = np.array([q[-2:] == "_" + s and q.startswith(("foot", "toes", "shin")) for q in owner]); ring = []; grip = []; line = []; up = .10

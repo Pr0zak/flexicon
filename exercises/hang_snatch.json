@@ -1,0 +1,83 @@
+{
+  "id": "hang_snatch",
+  "title": "Hang snatch",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "With a wide grip and the bar just above the knees, the legs and hips straighten fast and throw the bar up close to the body. The figure drops under it into a squat with straight arms overhead and stands up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "hang-snatch"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "assists": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "trapezius_upper",
+      "deltoid_anterior",
+      "deltoid_lateral",
+      "deltoid_posterior"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor",
+      "subscapularis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://catalystathletics.com/exercise/63/Hang-Snatch/"
+    },
+    {
+      "url": "https://store.torokhtiy.com/blogs/guides/hang-snatch"
+    },
+    {
+      "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-hang-snatch-exercise"
+    },
+    {
+      "url": "https://generationiron.com/hang-snatch-crossfit/"
+    }
+  ],
+  "disputed": [
+    "Height of the bar at the start: at the knees, just above them, or at the middle of the thighs.",
+    "Feet as wide as the hips or as the shoulders.",
+    "Two sources catch the bar in a full squat; the others give no depth."
+  ],
+  "open": [
+    "The check of the feet fails: when the figure stands up from the squat its knees come 105 mm inside the line of the feet (limit 100 mm).",
+    "The bar presses up to 2 mm into the front of the hips, and the hands turn up to 19 degrees off the line of the bar.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 15,
+    "failed": [
+      "feet"
+    ]
+  },
+  "reviews": []
+}

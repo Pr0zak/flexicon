@@ -1,0 +1,67 @@
+{
+  "id": "kettlebell_goblet_curl",
+  "title": "Kettlebell goblet curl",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell"
+  ],
+  "movement": "Standing, both hands hold the sides of one kettlebell's handle. The elbows stay at the sides and bend until the kettlebell is in front of the chest, then straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-goblet-curl"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis"
+    ],
+    "assists": [
+      "brachioradialis"
+    ],
+    "holds": [
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.getpawer.app/exercises/kettlebell-goblet-curl"
+    },
+    {
+      "url": "https://www.rirlift.com/exercises/arm-exercises-with-kettlebell/"
+    },
+    {
+      "url": "https://bellwork.sfalter.de/exercises/kettlebell-biceps-curl/"
+    },
+    {
+      "url": "https://ptwill.com/exercises/kettlebell-biceps-curl/"
+    },
+    {
+      "url": "https://www.calisteniapp.com/exercises/kettlebell_two_handed_biceps_curl/EX554"
+    }
+  ],
+  "disputed": [
+    "Palms up, or the wrists in the middle position.",
+    "At the top the kettlebell is at chest height, or the hands are at the shoulders."
+  ],
+  "open": [
+    "The hands hold the corners of the handle, and the palms do not lie along its sides.",
+    "The elbows stay slightly bent at the bottom, at 150 degrees.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

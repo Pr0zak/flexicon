@@ -1,0 +1,69 @@
+{
+  "id": "suspension_mountain_climber",
+  "title": "Suspension mountain climber",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "In a straight plank on the hands with both feet in the loops behind. One knee comes in under the chest while the other leg stays long, then it goes back and the other knee comes in.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-mountain-climber"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_abdominis",
+      "rectus_femoris"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "deltoid_anterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://trxtraining.com/blogs/news/moves-of-the-week-trx-mountain-climbers"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/trx-suspension-strap-mountain-climbers"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/trx-mountain-climber"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/how-a-suspension-trainer-can-make-your-core-workout-more-challenging"
+    }
+  ],
+  "disputed": [
+    "Whether the hips stay level, as here, or rise a little each time.",
+    "Whether the body rests on the hands, as here, or on the forearms."
+  ],
+  "open": [
+    "No source gives the angle of the knee at the end. Here it bends to 42°.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 359 mm from the hands towards the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

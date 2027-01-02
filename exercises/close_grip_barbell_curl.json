@@ -1,0 +1,67 @@
+{
+  "id": "close_grip_barbell_curl",
+  "title": "Close-grip barbell curl",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing, palms forward, the hands closer together than the shoulders. Only the elbows bend: the bar travels in an arc from the thighs to in front of the chest and back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "close-grip-barbell-curl"
+    ]
+  },
+  "view": [
+    20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_long",
+      "biceps_brachii_short"
+    ],
+    "assists": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "holds": [
+      "deltoid_anterior",
+      "rectus_abdominis",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.exercise.com/exercises/close-grip-barbell-curl"
+    },
+    {
+      "url": "https://steelsupplements.com/blogs/steel-blog/how-to-do-close-grip-barbell-curls-form-benefits"
+    },
+    {
+      "url": "https://gym-mikolo.com/blogs/home-gym/mastering-the-close-grip-curl-build-bigger-stronger-arms-with-precision"
+    },
+    {
+      "url": "https://scienceinsights.org/close-grip-curls-what-muscles-do-they-work/"
+    }
+  ],
+  "disputed": [
+    "Distance between the hands: from 10 to 20 cm, or just inside the width of the shoulders.",
+    "Two sources say the close grip works the long head of the biceps more, one says the short head."
+  ],
+  "open": [
+    "The middles of the palms are 35 cm apart in the figure: just inside the shoulders, and wider than the 10 to 20 cm of one source.",
+    "The elbows stop at 152 degrees at the bottom, not quite straight.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

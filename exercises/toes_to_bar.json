@@ -9,6 +9,9 @@
   "catalogs": {
     "talktofit-3d-exercises": [
       "toes-to-bar"
+    ],
+    "free-exercise-db": [
+      "Hanging_Pike"
     ]
   },
   "view": [

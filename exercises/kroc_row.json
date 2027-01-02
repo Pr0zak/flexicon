@@ -1,0 +1,70 @@
+{
+  "id": "kroc_row",
+  "title": "Kroc row",
+  "group": "Dumbbell",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "movement": "Standing bent forward with the left hand on a support at hip height and the right foot a little behind. The right arm pulls a dumbbell from a deep stretch to the lower ribs, and the trunk rises slightly with it.",
+  "catalogs": {},
+  "view": [
+    -50,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi_r",
+      "trapezius_middle_r",
+      "rhomboids_r",
+      "deltoid_posterior_r"
+    ],
+    "assists": [
+      "teres_major_r",
+      "teres_minor_r",
+      "infraspinatus_r",
+      "trapezius_upper_r",
+      "trapezius_lower_r",
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "holds": [
+      "erector_spinae",
+      "flexor_digitorum_superficialis_r",
+      "flexor_digitorum_profundus_r",
+      "flexor_pollicis_longus_r",
+      "flexor_carpi_radialis_r",
+      "flexor_carpi_ulnaris_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/kroc-row/"
+    },
+    {
+      "url": "https://legionathletics.com/kroc-rows"
+    },
+    {
+      "url": "https://www.t3.com/active/the-exercise-youre-not-doing-for-a-stronger-back-and-biceps-kroc-rows"
+    },
+    {
+      "url": "https://www.setforset.com/blogs/news/kroc-rows"
+    }
+  ],
+  "disputed": [
+    "Both feet on the floor, or one knee on the bench.",
+    "How far the trunk leans: about 45 degrees, 30 to 45 degrees, or freely chosen."
+  ],
+  "open": [
+    "The handle lies up to 14 degrees off the line of the palm.",
+    "The support is drawn as a flat pad; the sources use an incline bench or a rack.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

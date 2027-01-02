@@ -1,0 +1,67 @@
+{
+  "id": "kettlebell_incline_bench_press",
+  "title": "Kettlebell incline bench press",
+  "group": "Kettlebell",
+  "equipment": [
+    "kettlebell",
+    "bench"
+  ],
+  "movement": "Lying back on a sloped bench with a kettlebell in each hand, palms facing each other. Both go from beside the shoulders to straight arms above the shoulders and come back down.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "kettlebell-incline-bench-press"
+    ]
+  },
+  "view": [
+    40,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular"
+    ],
+    "assists": [
+      "deltoid_anterior",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "pectoralis_major_sternocostal"
+    ],
+    "holds": [
+      "rectus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trainwell.net/exercises/kettlebell-incline-bench-press"
+    },
+    {
+      "url": "https://www.barbellmedicine.com/blog/best-kettlebell-chest-exercises/"
+    },
+    {
+      "url": "https://fmr.pages.dev/exercise/kettlebell-incline-bench-press"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/kettlebell-bench-press"
+    }
+  ],
+  "disputed": [
+    "Palms facing each other or forward.",
+    "At the top the kettlebells are as far apart as the shoulders, or close together."
+  ],
+  "open": [
+    "No source gives a bench angle for kettlebells; it is 43 degrees in the figure.",
+    "The balance check fails: the centre of mass is 71 mm behind the feet and the seat. The check does not count the backrest.",
+    "The seat presses 10 mm into the thighs.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

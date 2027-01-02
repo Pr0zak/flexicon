@@ -1,0 +1,74 @@
+{
+  "id": "suspension_single_leg_chest_press",
+  "title": "Suspension single-leg chest press",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning forward with the anchor behind, on the ball of the right foot, the left leg straight and lifted behind. The elbows bend until the chest is between the hands, then the arms press the body away.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-single-leg-chest-press"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "gluteus_maximus",
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/train/trx-chest-press-single-leg"
+    },
+    {
+      "url": "https://trxtraining.com/blogs/news/trx-chest-press"
+    },
+    {
+      "url": "https://loadmuscle.com/exercises/suspender-one-leg-chest-press"
+    },
+    {
+      "url": "https://fitnesskar.com/en/exercises/1237-suspender-one-leg-chest-press"
+    }
+  ],
+  "disputed": [
+    "How long the straps are: fully long or about half length.",
+    "Whether the legs change after every press or after a set.",
+    "One source presses with one arm at a time. Here both arms press."
+  ],
+  "open": [
+    "No source says which foot stands or where the lifted leg goes. Here it is straight, a little behind the body.",
+    "No source gives the angle of the body in degrees. Here it starts 27° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 388 mm in front of the foot.",
+    "The webbing of the handles passes the forearms with only 1 mm between them."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,82 @@
+{
+  "id": "barbell_jefferson_curl",
+  "title": "Barbell Jefferson curl",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing on a box with straight knees and the bar in front of the thighs. The head drops first, then the back rounds from the top down until the bar hangs in front of the feet; the way up is the reverse, the head last.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "barbell-spinal-jefferson-curl"
+    ]
+  },
+  "view": [
+    75,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "erector_spinae",
+      "gluteus_maximus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "assists": [
+      "adductor_magnus"
+    ],
+    "holds": [
+      "trapezius_upper",
+      "trapezius_middle",
+      "rhomboids",
+      "latissimus_dorsi",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "stretched": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "quadratus_lumborum"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/jefferson-curl/"
+    },
+    {
+      "url": "https://legionathletics.com/jefferson-curl"
+    },
+    {
+      "url": "https://fitnessvolt.com/jefferson-curls-guide/"
+    },
+    {
+      "url": "https://www.garagegymreviews.com/jefferson-curl"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/article/improve-your-back-strength-and-mobility-with-the-jefferson-curl/"
+    },
+    {
+      "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-jefferson-curls"
+    }
+  ],
+  "disputed": [
+    "Feet together or as wide as the hips.",
+    "The hips stay over the feet, or move back a little.",
+    "Whether the exercise should be done with weight at all: some sources warn about it."
+  ],
+  "open": [
+    "The height of the box is not given in the sources; it is 30 cm in the figure.",
+    "No source gives angles for the back; at the lowest point the trunk of the figure hangs 18 degrees past level."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

@@ -1,0 +1,61 @@
+{
+  "id": "suspension_side_plank",
+  "title": "Suspension side plank",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Lying on the right side with both feet in the loops, propped on the right forearm. The hips lift until the body is one straight line, stay there, and go down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-side-plank"
+    ]
+  },
+  "view": [
+    20,
+    10
+  ],
+  "muscles": {
+    "holds": [
+      "external_oblique_r",
+      "internal_oblique_r",
+      "quadratus_lumborum_r",
+      "rectus_abdominis",
+      "deltoid_lateral_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/pros/expert-articles/5313/side-plank-alternatives-5-exercises-to-try/"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/trx-suspension-side-planks/"
+    },
+    {
+      "url": "https://ie.physitrack.com/home-exercise-video/trx-side-plank"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/?p=22102"
+    }
+  ],
+  "disputed": [
+    "How the feet lie: stacked, or one above the other with a gap."
+  ],
+  "open": [
+    "No source says where the left arm goes. Here it lies along the side.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "Here the left foot hangs in front of the right one at nearly the same height, so that each strap is free.",
+    "The sources hold the position. Here it is held for 3 seconds.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 504 mm from the forearm towards the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

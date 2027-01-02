@@ -1,0 +1,95 @@
+{
+  "id": "split_jerk",
+  "title": "Split jerk",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "From the front of the shoulders, a short dip and a hard drive of the legs send the bar up. The right foot goes forward and the left foot back, the arms catch the bar straight overhead; then the feet come back together.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "split-jerk"
+    ]
+  },
+  "view": [
+    60,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "deltoid_lateral",
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "trapezius_upper",
+      "adductor_magnus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "pectoralis_major_clavicular"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "deltoid_posterior",
+      "rhomboids",
+      "adductor_longus",
+      "gluteus_medius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://catalystathletics.com/exercise/60/Jerk-Split-Jerk/"
+    },
+    {
+      "url": "https://mail.catalystathletics.com/video/1643/Split-Position-Self-Checks"
+    },
+    {
+      "url": "https://www.strengthlog.com/split-jerk"
+    },
+    {
+      "url": "https://store.torokhtiy.com/blogs/exercises/split-jerk-exercise"
+    },
+    {
+      "url": "https://fitnessvolt.com/split-jerk/"
+    },
+    {
+      "url": "https://catalystathletics.com/article/2050/The-Effects-of-Knee-Position-in-the-Split-Jerk/"
+    }
+  ],
+  "disputed": [
+    "Depth of the dip: a few centimetres, a tenth of the body height, or a quarter squat."
+  ],
+  "open": [
+    "The balance check fails: while the front foot steps back, the centre of mass is up to 391 mm in front of the rear foot, the only one on the floor.",
+    "The contact check fails: the figure ends 2 mm away from where it began (limit 1 mm).",
+    "The bar tilts up to 3 degrees, and the hands turn up to 5 degrees off its line.",
+    "No source says which foot goes forward; the figure uses the right one.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 14,
+    "failed": [
+      "contact with floor and equipment",
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,75 @@
+{
+  "id": "suspension_assisted_single_leg_squat",
+  "title": "Suspension assisted single-leg squat",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Standing on the right foot in front of the anchor with the handles at chest height, the left leg lifted straight in front. The hips go back and down while the arms reach forward along the straps, then the right leg pushes up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-assisted-single-leg-squat"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris_r",
+      "vastus_lateralis_r",
+      "vastus_medialis_r",
+      "vastus_intermedius_r",
+      "gluteus_maximus_r"
+    ],
+    "assists": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ],
+    "holds": [
+      "gastrocnemius_medial_r",
+      "gastrocnemius_lateral_r",
+      "soleus_r",
+      "iliacus_l",
+      "psoas_major_l"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://theprehabguys.com/vimeo-video/single-leg-squat-trx/"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/trx-pistol-squatstrx-single-leg-squats"
+    },
+    {
+      "url": "https://exercise.com/exercises/trx-single-leg-squat"
+    },
+    {
+      "url": "https://ellymcguinness.com/blog/trx-leg-exercises/"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/?p=22102"
+    }
+  ],
+  "disputed": [
+    "Where the lifted leg goes: straight in front, as here, or behind with the knee bent."
+  ],
+  "open": [
+    "No source gives the angle of the trunk at the bottom. Here it is 25° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 39 mm to the left of the foot."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

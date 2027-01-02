@@ -1,0 +1,56 @@
+{
+  "id": "suspension_hamstring_stretch",
+  "title": "Suspension hamstring stretch",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Standing in front of the anchor with the handles at hip height, the right heel in front and the right leg straight. The hips go back and the flat back tips forward, the left knee bends a little, and the position is held before standing up again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-hamstring-stretch"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "stretched": [
+      "biceps_femoris_long_r",
+      "biceps_femoris_short_r",
+      "semitendinosus_r",
+      "semimembranosus_r"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/blogs/news/lower-back-stretching-exercises"
+    },
+    {
+      "url": "https://en.lifestyle.fit/training/Stretching/trx-stretching/"
+    },
+    {
+      "url": "https://ellymcguinness.com/blog/trx-leg-exercises/"
+    }
+  ],
+  "disputed": [
+    "Whether the heel rests on the floor, as here, or the foot hangs in a loop and slides forward."
+  ],
+  "open": [
+    "No source gives the angle of the trunk. Here it tips to 44° from upright.",
+    "The sources hold the stretch for 20 to 30 seconds. Here it is held for about 3 seconds.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight 3 mm inside the right edge of the feet, where it asks for 10 mm."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "suspension_body_saw",
+  "title": "Suspension body saw",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "On the forearms with both feet in the loops and the body in one straight line. The whole body slides back until the elbows are in front of the shoulders, then comes forward again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-body-saw"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "gluteus_maximus",
+      "iliacus",
+      "psoas_major",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "adductor_longus"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.thenationalnews.com/lifestyle/wellbeing/move-of-the-week-trx-body-saw-with-crunch-1.381523"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/trx-body-saw/"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5384053/"
+    }
+  ],
+  "disputed": [
+    "How high the loops hang: 15 cm above the floor or at the middle of the calf.",
+    "How far the body slides: 15 to 20 cm, or as far as is comfortable."
+  ],
+  "open": [
+    "Here the shoulders move 17 cm.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 559 mm from the forearms towards the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

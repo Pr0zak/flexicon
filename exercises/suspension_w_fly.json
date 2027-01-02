@@ -1,0 +1,53 @@
+{
+  "id": "suspension_w_fly",
+  "title": "Suspension W fly",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back from the straps in one straight line, the arms straight in front and the palms down. The elbows bend and go out and down while the hands turn up and back beside the head, so that the arms make a W, then the arms straighten again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-w-fly"
+    ]
+  },
+  "view": [
+    140,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "infraspinatus",
+      "teres_minor",
+      "deltoid_posterior"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://ellymcguinness.com/blog/trx-shoulder-exercises/"
+    },
+    {
+      "url": "https://www.trxtraining.com/train/trx-moves-of-the-week-shoulder-shred"
+    }
+  ],
+  "disputed": [
+    "Whether the arms start straight, as here, or already bent with the hands turned down.",
+    "Whether the feet stand side by side, as here, or one in front of the other."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 26° from upright.",
+    "One source names the rotator cuff without naming its muscles. The two that turn the arm outwards are marked.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 340 mm behind the feet."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

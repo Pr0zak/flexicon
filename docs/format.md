@@ -73,7 +73,7 @@ An entry of `dumbbells` with `ball` in its `size` is a kettlebell. All sizes are
 
 The places are in the room, not on a joint, because a band that lies against a leg slides over the skin. A tube with handles has five entries: the tube, and for each hand the grip (two points) and the strap from the grip's ends to the tube. A long loop is one closed path through both hands and under the feet, so both of its strands are drawn. A mini loop is one flat closed strip. A band that is tied to something has a post in `props`; a tube also has its knot round the post as one more entry.
 
-The straps of a suspension trainer are drawn with the same key, all with `finish` `rubber`: for each strap a narrow closed flat strip from the anchor to above the handle, the grip (two points) and the webbing from the grip's ends to the strap. A foot loop is one closed flat strip round the foot and up to the ends of the grip. The straps keep their length to within 1 cm.
+The straps of a suspension trainer are drawn with the same key, all with `finish` `rubber`: for each strap a narrow closed flat strip from the anchor to above the handle, the grip (two points) and the webbing from the grip's ends to the strap. A foot loop is one closed flat strip round the foot and up to the ends of the grip. With one hand working, both strips go to that hand's one handle. The straps keep their length to within 1 cm.
 
 ## Drawing it
 

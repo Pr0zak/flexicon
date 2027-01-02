@@ -1,0 +1,78 @@
+{
+  "id": "suspension_atomic_push_up",
+  "title": "Suspension atomic push-up",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "In a straight plank on the hands with both feet in the loops behind. One push-up, then both knees come in towards the chest and the legs go back out.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-atomic-push-up"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "pectoralis_major_abdominal",
+      "rectus_abdominis"
+    ],
+    "assists": [
+      "triceps_long",
+      "triceps_lateral",
+      "triceps_medial",
+      "deltoid_anterior",
+      "iliacus",
+      "psoas_major"
+    ],
+    "holds": [
+      "gluteus_maximus",
+      "erector_spinae",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/77/trx-reg-atomic-push-up"
+    },
+    {
+      "url": "https://workoutlabs.com/exercise-guide/trx-suspension-straps-atomic-push-ups/"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/trx-atomic-push-up"
+    },
+    {
+      "url": "https://yegthrive.ca/move-better-benefits-trx-suspension-training/"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/?p=22102"
+    }
+  ],
+  "disputed": [
+    "How deep the push-up goes: the chest near the floor, or the elbows at about 90°.",
+    "How high the loops hang: 15 to 30 cm above the floor, or at the middle of the calf."
+  ],
+  "open": [
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "No source gives the angle of the knees at the end. Here they bend to 55°.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 359 mm from the hands towards the feet."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

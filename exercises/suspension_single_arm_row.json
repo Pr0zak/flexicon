@@ -1,0 +1,67 @@
+{
+  "id": "suspension_single_arm_row",
+  "title": "Suspension single-arm row",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Leaning back from the straps in one straight line with the one handle in the right hand, the left arm pointing at the anchor. The right elbow bends close to the body and the chest comes up to the hand while the left arm comes down to the side, then the right arm straightens again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-single-arm-row"
+    ]
+  },
+  "view": [
+    -62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi_r"
+    ],
+    "assists": [
+      "biceps_brachii_long_r",
+      "biceps_brachii_short_r"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.trxtraining.com/train/trx-weekly-exercise-trx-single-arm-row"
+    },
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/92/trx-reg-single-arm-row/"
+    },
+    {
+      "url": "https://www.trainwell.net/exercises/trx-single-arm-reach-and-row"
+    },
+    {
+      "url": "https://us.physitrack.com/home-exercise-video/trx-single-arm-row"
+    }
+  ],
+  "disputed": [
+    "What the free arm does: it reaches forward as the working arm straightens, as here, or points to the ceiling during the pull.",
+    "Whether the feet stand side by side, as here, or one in front of the other.",
+    "How far the body leans: moderately, or nearly level with the knees bent."
+  ],
+  "open": [
+    "No source gives the angle of the body in degrees. Here it starts 34° from upright.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "No measured (EMG) study of this exercise was opened.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 448 mm behind the feet."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

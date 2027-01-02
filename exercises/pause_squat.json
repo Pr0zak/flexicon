@@ -1,0 +1,72 @@
+{
+  "id": "pause_squat",
+  "title": "Pause squat",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing with the bar on the top of the back. Hips and knees bend together until the thighs are a little below level; the figure stays still there for two and a half seconds, then stands up.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "pause-squat"
+    ]
+  },
+  "view": [
+    50,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "assists": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.strengthlog.com/pause-squat/"
+    },
+    {
+      "url": "https://barbend.com/pause-squats/"
+    },
+    {
+      "url": "https://www.strongerbyscience.com/implementing-paused-squats/"
+    }
+  ],
+  "disputed": [
+    "Length of the pause: from 1 second to 2 or 3 seconds, later up to 10.",
+    "Depth: thighs level or slightly below, or as deep as possible."
+  ],
+  "open": [
+    "The bar presses 1 mm into the neck while the figure stands.",
+    "The sources do not say how wide the feet stand; the figure uses the stance of the back squat.",
+    "The wrists are bent back about 100 degrees to reach the bar.",
+    "No measured (EMG) study of the paused squat was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

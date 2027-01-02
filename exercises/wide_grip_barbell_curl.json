@@ -1,0 +1,67 @@
+{
+  "id": "wide_grip_barbell_curl",
+  "title": "Wide-grip barbell curl",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing, palms forward, the hands wider apart than the shoulders. Only the elbows bend: the bar travels in an arc from the thighs to in front of the shoulders and back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "wide-grip-barbell-curl"
+    ]
+  },
+  "view": [
+    20,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "biceps_brachii_short",
+      "biceps_brachii_long",
+      "brachialis"
+    ],
+    "assists": [
+      "brachioradialis",
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://fitnessvolt.com/wide-grip-barbell-curl/"
+    },
+    {
+      "url": "https://generationiron.com/wide-grip-barbell-curl-exercise-guide/"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/wide-grip-barbell-curl/"
+    }
+  ],
+  "disputed": [
+    "At the bottom one source stops just short of a straight elbow; the others straighten it.",
+    "The bar goes up to the chest or to the shoulders.",
+    "One source says the wide grip works the short head of the biceps more; no measured study of it was found."
+  ],
+  "open": [
+    "The hands turn up to 2 degrees off the line of the bar.",
+    "No source gives a number for the distance between the hands; in the figure it is 60 cm.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "agree",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

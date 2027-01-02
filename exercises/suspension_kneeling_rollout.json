@@ -1,0 +1,64 @@
+{
+  "id": "suspension_kneeling_rollout",
+  "title": "Suspension kneeling rollout",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Kneeling upright with the anchor behind and the arms straight, the handles at hip height. The body tips forward from the knees in one line while the straight arms go forward and up, then it comes back.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-kneeling-rollout"
+    ]
+  },
+  "view": [
+    62,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi"
+    ],
+    "assists": [
+      "deltoid_anterior"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/79/trx-reg-front-rollout/"
+    },
+    {
+      "url": "https://fitnessvolt.com/ab-rollout-alternatives/"
+    },
+    {
+      "url": "https://experiencelife.lifetime.life/?p=22102"
+    }
+  ],
+  "disputed": [
+    "Which way the person faces: one source says towards the anchor. Here the back is to the anchor.",
+    "Whether the arms stay straight, as here, or bent with the hands beside the face."
+  ],
+  "open": [
+    "The direction used here, with the back to the anchor and the hands going away from it, is our reading of the movement.",
+    "One source ends with the arms at about 45° to the floor. Here they end 20° above level, because the straps keep their length.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The measured (EMG) study that was opened is about the standing version, not this one.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 350 mm in front of the knees.",
+    "The webbing of the handles passes the forearms with only 1 mm between them."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}

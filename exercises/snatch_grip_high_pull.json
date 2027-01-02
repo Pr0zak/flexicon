@@ -1,0 +1,89 @@
+{
+  "id": "snatch_grip_high_pull",
+  "title": "Snatch-grip high pull",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "The hands hold the bar about twice as far apart as the shoulders. The legs lift it from the floor, hips and knees straighten fast, and the elbows go up and out until the bar is at the lower chest; then it goes back to the floor.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "snatch-grip-high-pull"
+    ]
+  },
+  "view": [
+    40,
+    6
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "trapezius_upper"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus",
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus",
+      "deltoid_lateral",
+      "deltoid_posterior",
+      "trapezius_middle",
+      "infraspinatus"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis",
+      "trapezius_lower",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.catalystathletics.com/exercise/99/"
+    },
+    {
+      "url": "https://www.catalystathletics.com/exercise/97/Snatch-Pull/"
+    },
+    {
+      "url": "https://torokhtiy.com/blogs/guides/snatch-high-pull"
+    },
+    {
+      "url": "https://www.boxrox.com/the-snatch-grip-high-pull-an-explosive-exercise-for-stronger-traps-and-shoulders/"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/snatch-grip-high-pull"
+    }
+  ],
+  "disputed": [
+    "The bar starts on the floor or hanging just above the knees.",
+    "Height of the bar at the top: lower chest or chest.",
+    "At the top the trunk is upright, or the shoulders stay slightly over the bar.",
+    "One source sets the hands only 10 to 15 cm wider than the shoulders."
+  ],
+  "open": [
+    "The middles of the palms are 80 cm apart in the figure.",
+    "The bar presses up to 2 mm into the front of the hips, and the hands turn up to 10 degrees off the line of the bar.",
+    "No measured (EMG) study is cited for this exercise."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

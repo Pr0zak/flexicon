@@ -1,0 +1,74 @@
+{
+  "id": "yates_row",
+  "title": "Yates row",
+  "group": "Barbell",
+  "equipment": [
+    "barbell"
+  ],
+  "movement": "Standing with the trunk leaning a little forward and still, palms facing forward. The bar is pulled from the front of the thighs to the belly with the elbows close to the sides.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "yates-row"
+    ]
+  },
+  "view": [
+    40,
+    8
+  ],
+  "muscles": {
+    "drives": [
+      "latissimus_dorsi",
+      "trapezius_middle",
+      "rhomboids"
+    ],
+    "assists": [
+      "biceps_brachii_long",
+      "biceps_brachii_short",
+      "brachialis",
+      "brachioradialis",
+      "deltoid_posterior"
+    ],
+    "holds": [
+      "erector_spinae",
+      "rectus_abdominis",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "flexor_pollicis_longus",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://legionathletics.com/yates-row/"
+    },
+    {
+      "url": "https://www.t3.com/active/the-exercise-youre-not-doing-to-add-size-to-your-back-and-biceps-yates-row"
+    },
+    {
+      "url": "https://breakingmuscle.com/dorian-yates-back-exercise-barbell-row/"
+    },
+    {
+      "url": "https://www.boxrox.com/the-yates-row-how-a-six-time-mr-olympia-trained-his-back-differently/"
+    }
+  ],
+  "disputed": [
+    "Lean of the trunk: one source says about 70 degrees to the floor, another about 45 degrees."
+  ],
+  "open": [
+    "The trunk of the figure stands 60 to 62 degrees over level.",
+    "No measured (EMG) study of the Yates row was found."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 17,
+    "failed": []
+  },
+  "reviews": []
+}

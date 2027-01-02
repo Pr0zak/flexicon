@@ -1,0 +1,74 @@
+{
+  "id": "suspension_hip_press",
+  "title": "Suspension hip press",
+  "group": "Suspension trainer",
+  "equipment": [
+    "suspension_trainer"
+  ],
+  "movement": "Lying on the back with the knees bent and the heels in the loops under the anchor. The hips press up until shoulders, hips and knees are in one line, then go down again.",
+  "catalogs": {
+    "talktofit-3d-exercises": [
+      "suspension-hip-press"
+    ]
+  },
+  "view": [
+    115,
+    10
+  ],
+  "muscles": {
+    "drives": [
+      "gluteus_maximus"
+    ],
+    "assists": [
+      "biceps_femoris_long",
+      "biceps_femoris_short",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "holds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "erector_spinae"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/90/trx-hip-press/"
+    },
+    {
+      "url": "https://uk.physitrack.com/home-exercise-video/trx-glute-bridge"
+    },
+    {
+      "url": "https://www.exercise.com/exercises/trx-hip-press"
+    },
+    {
+      "url": "https://ellymcguinness.com/blog/trx-leg-exercises/"
+    },
+    {
+      "url": "https://health.clevelandclinic.org/how-a-suspension-trainer-can-make-your-core-workout-more-challenging"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5294946/"
+    }
+  ],
+  "disputed": [
+    "Whether the heels are pulled towards the hips before the hips rise. Here they stay under the anchor.",
+    "Whether the knees stay bent, as here, or the legs are straight at the top."
+  ],
+  "open": [
+    "No source gives the angle of the knees. Here they are at 70° at the start and 92° at the top.",
+    "The anchor is 220 cm above the floor, within the 210 to 270 cm that two guides give.",
+    "The measured (EMG) study that was opened is about holding the raised position, not about the movement.",
+    "The balance check fails: it does not count the straps as support and finds the weight up to 25 mm from the upper back towards the feet."
+  ],
+  "verification": "details_differ",
+  "checks": {
+    "date": "2027-01-01",
+    "passed": 16,
+    "failed": [
+      "balance"
+    ]
+  },
+  "reviews": []
+}
